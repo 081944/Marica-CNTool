@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01327	0.0	4.0	マリカは、カナメにこれまでの戦いを説明した。	마리카는 카나메에게 지금까지의 싸움을 설명했다.		玛丽卡向卡娜美说明了至今的战斗。	needs_chinese_translation	False
+01328	5.0	8.0	どうや、お嬢さん。状況は飲み込めたか?	어때, 아가씨. 상황은 이해했어?		怎么样，大小姐。搞清楚状况了吗？	needs_chinese_translation	False
+01329	9.0	13.0	一応ね。あいつらとやり合おう思たら、仲間が必要なんや。	일단은. 그놈들이랑 맞붙으려면, 동료가 필요한 거야.		大概吧。要跟他们斗，就需要同伴。	needs_chinese_translation	False
+01330	14.0	15.0	仲間ね。	동료라.		同伴啊。	needs_chinese_translation	False
+01331	16.0	17.0	いいわよ。	좋아.		好啊。	needs_chinese_translation	False
+01332	18.0	19.0	カナメさん!	카나메 씨!		卡娜美！	needs_chinese_translation	True

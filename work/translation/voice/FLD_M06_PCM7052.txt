@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03834	0.0	2.0	おかえりなさい	어서 와		你们回来了	needs_chinese_translation	False
+03835	2.0	4.0	今テレビでやっておった	지금 TV에서 하고 있더구나		刚才电视上播了	needs_chinese_translation	False
+03836	4.0	6.0	一真新刀は水没したそうじゃな	이신신도 수몰됐다고 하던데		那件新兵器好像沉进水里了	needs_chinese_translation	False
+03837	6.0	8.0	よくやってくれた	잘해 줬다		干得好	needs_chinese_translation	False
+03838	8.0	12.0	金本さんと東堂さんは?	카네모토 씨랑 토도 씨는?		金本和东堂呢？	needs_chinese_translation	False
+03839	12.0	14.0	神崎さん	카나자키 씨		神崎	needs_chinese_translation	True

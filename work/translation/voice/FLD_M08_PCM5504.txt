@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04541	0.0	1.26	信長くんはどこ?	노부나가 군은 어디 있어?		信长在哪？	needs_chinese_translation	False
+04542	1.26	3.46	誰が教えるか?	누가 알려줄 것 같으냐?		谁会告诉你？	needs_chinese_translation	False
+04543	5.74	8.66	しかし拡散されたその技では	하지만 확산된 그 기술로는		不过，那种分散开的招式	needs_chinese_translation	False
+04544	8.66	11.7	俺にとどめを刺すことはできん	나에게 숨통을 끊을 수는 없다		是没法给我致命一击的	needs_chinese_translation	False

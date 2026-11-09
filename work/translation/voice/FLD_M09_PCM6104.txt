@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04685	0.0	2.0	神崎マリカとその一等だな	칸자키 마리카와 그 일당이군		神崎玛丽卡和她那一伙吧	needs_chinese_translation	False
+04686	2.0	4.04	待つ必要もないわね	기다릴 필요도 없네		也没必要等	needs_chinese_translation	False
+04687	4.04	6.92	ああ、あちらさんからお出迎えや	아, 저쪽에서 마중 나왔다 아이가		啊，对方来迎接了	needs_chinese_translation	False

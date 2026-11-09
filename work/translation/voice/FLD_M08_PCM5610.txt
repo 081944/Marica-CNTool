@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04572	0.0	1.32	あ!マリカちゃん!	앗, 마리카! 노부나가 군!	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «信長» 이어짐	啊！玛丽卡！	needs_chinese_translation	False
+04573	1.48	2.24	信長くん!	노부나가 군!		信长！	needs_chinese_translation	False

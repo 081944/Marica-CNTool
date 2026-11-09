@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05767	0.0	1.56	やるわね	제법인데		有两下子	needs_chinese_translation	False
+05768	1.56	4.88	力に目覚めたのはつい最近だと言うけど	힘에 눈뜬 건 아주 최근이라던데		虽说你最近才觉醒力量	needs_chinese_translation	False
+05769	4.88	6.32	切ね	독하네		可惜	needs_chinese_translation	False
+05770	6.32	10.28	あなたに私を傷つけることはできない	넌 날 상처입힐 수 없어		你伤不了我	needs_chinese_translation	False

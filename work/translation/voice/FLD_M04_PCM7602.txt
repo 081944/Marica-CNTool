@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02860	0.0	2.96	アキラン、俺のことが信じられないのか?	아키라, 날 못 믿는 거야?		明，你不信我吗？	needs_chinese_translation	False
+02861	3.76	5.24	ケ、ケニ…	게, 겐니…	이름 통일 ゲンにぃ = 겐니(다른 줄 전부)	源、源……	needs_chinese_translation	False
+02863	7.9	10.66	助けてくれ…助けてくれ、アキラン!	살려줘…살려줘, 아키라!		救我……救我，明！	needs_chinese_translation	False
+02864	11.04	11.9	ケ、ニ…	케, 니…		源……	needs_chinese_translation	False

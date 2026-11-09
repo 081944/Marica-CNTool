@@ -1,0 +1,18 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02644	0.0	4.12	情報だと、この地区の午後3時ちょうどに海音波が流れるそうなんだ。	정보에 따르면, 이 지역 오후 3시 정각에 괴음파가 흐른다고 해.		据说这地区下午3点整会播放海音波。	needs_chinese_translation	False
+02645	4.82	6.28	で、今は1時。	그리고 지금은 1시.		现在1点。	needs_chinese_translation	False
+02646	6.74	7.48	ふーん。	흐음.		哦～	needs_chinese_translation	False
+02647	7.86	11.48	確かにここ数週間で、この地区の犯罪発生率が上がってる。	확실히 최근 몇 주 사이, 이 지역 범죄 발생률이 올라가고 있어.		这几周这地区犯罪率确实上升。	needs_chinese_translation	False
+02648	12.14	13.36	それも3時過ぎにだ。	그것도 3시 지나서.		而且都在3点后。	needs_chinese_translation	False
+02649	13.76	15.58	そやけど、ポリも調べてるんやろ?	그래도, 경찰도 조사하고 있잖아?		可警察也在查吧？	needs_chinese_translation	False
+02650	15.88	19.16	うん。スピーカーを見つけては撤去してるみたいなんだけど、	응. 스피커를 찾아내서 철거하고 있는 모양인데,		嗯。好像找到喇叭就拆	needs_chinese_translation	False
+02651	19.84	21.3	イタチごっこになってるみたいだね。	숨바꼭질이 되고 있는 것 같아.		成了猫鼠游戏。	needs_chinese_translation	False
+02652	21.7	23.62	敵もご苦労さんやな、ほんま。	적도 고생이네, 정말.		敌人也真辛苦。	needs_chinese_translation	False
+02653	23.62	26.7	まあ、無駄が多い上に消極的な作戦ね。	뭐, 헛수고 많고 소극적인 작전이네.		浪费多又消极的作战。	needs_chinese_translation	False
+02654	27.08	28.86	テストをしているのかもしれない。	시험하고 있는 걸지도 몰라.		也许在测试。	needs_chinese_translation	False
+02655	28.86	33.34	普通の人たちがある時を境にファクトの言いなりになる	평범한 사람들이 어느 시점을 기점으로 팩트가 시키는 대로 하게 되는 거		普通人从某时起听命法克特	needs_chinese_translation	False
+02656	33.34	35.86	考えただけでもゾッとするよ	생각만 해도 소름 돋아		想想都发毛	needs_chinese_translation	False
+02657	35.86	40.44	でもトゥルーワールドは密室で聞かないと効力を発揮しないわ	근데 트루월드는 밀실에서 안 들으면 효력을 발휘 못 해		但《真实世界》不在密闭空间听就没效	needs_chinese_translation	False
+02658	40.44	44.36	現に3時過ぎに凶暴化する人間も限られているのよ	실제로 3시 넘어서 흉포해지는 사람도 한정적이야		实际3点后凶暴化的人也有限	needs_chinese_translation	False
+02659	44.36	45.06	そうだね	그러게		是啊	needs_chinese_translation	False
+02660	45.06	48.5	だからより効果の高い方法を実験してるんじゃないのかな	그러니까 더 효과 높은 방법을 실험하고 있는 거 아닐까		所以在实验更有效的方法	needs_chinese_translation	False

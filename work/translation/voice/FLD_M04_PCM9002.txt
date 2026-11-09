@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02903	0.0	3.06	上の階からか	위층에서인가		从楼上？	needs_chinese_translation	False
+02904	3.06	4.46	神崎君、急ぐぞ	칸자키 군, 서두르자		神崎，快	needs_chinese_translation	False
+02905	4.46	4.82	はい	네		是	needs_chinese_translation	False

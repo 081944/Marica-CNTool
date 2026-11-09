@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04995	0.0	1.6	ウミヤウミヤ!	바다다 바다!	받아쓰기 대조(2026-10-25 하스피 승인) — «うみやうみや» = 海や	海宫海宫！	needs_chinese_translation	False
+04996	1.6	4.76	つまり、ここにあなたのおじいさまの家があるのね?	그러니까, 여기에 네 할아버님 댁이 있는 거지?		也就是说，你外公的家就在这里？	needs_chinese_translation	False
+04997	4.76	9.38	うん。小さい頃はよく遊びに来てたんだ。	응. 어릴 때는 자주 놀러 왔었어.		嗯。小时候常来玩。	needs_chinese_translation	False
+04998	9.38	11.18	おじいちゃん、元気かな?	할아버지, 잘 계시려나?		外公还好吗？	needs_chinese_translation	False

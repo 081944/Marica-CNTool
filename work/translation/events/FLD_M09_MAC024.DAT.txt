@@ -1,0 +1,88 @@
+# FLD/M09/MAC024.DAT | source_sha256=FEA8D26E757A1946D85B6398AF907E11A34236D5F168860AC110EF50A5588704 | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M09_MAC024.DAT.json
+
+[0000] @0x010404 len=16 kind=dialogue | ここは味方村だよ | 这儿是味方村
+[0001] @0x010438 len=24 kind=dialogue | 農民「ここは味方村だよ」 | 农民“这儿是味方村”
+[0002] @0x01045c len=20 kind=dialogue | 農民「テロリストねぇ | 农民“恐怖分子啊，
+[0003] @0x010474 len=24 kind=dialogue | 　　　見たことないねぇ」 | 　　　没见过呢”
+[0004] @0x010498 len=30 kind=dialogue | 農民「い　いまのはひょっとして | 农民“刚、刚才那该不会
+[0005] @0x0104ba len=22 kind=dialogue | 　　　テロリスト…？」 | 　　　是恐怖分子…？”
+[0006] @0x0104dc len=30 kind=dialogue | 農民「な　なにが起こった…？」 | 农民“发、发生什么事了……？”
+[0007] @0x010506 len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0008] @0x010538 len=20 kind=dialogue | 農民「東京から来た？ | 农民“从东京来的？
+[0009] @0x010550 len=30 kind=dialogue | 　　　テロ騒ぎで大変でしょぉ」 | 　　　那边闹恐袭，够呛吧”
+[0010] @0x01057a len=24 kind=dialogue | 農民「太陽みたいなもの？ | 农民“像太阳的东西？
+[0011] @0x010596 len=34 kind=dialogue | 　　　太陽なら空にあるでしょぉ？」 | 　　　太阳不就在天上吗？”
+[0012] @0x0105c4 len=32 kind=dialogue | 農民「い　いま大きなのが空を…」 | 农民“刚、刚才天上好大一个……”
+[0013] @0x0105f0 len=30 kind=dialogue | 農民「は　早く逃げないと！！」 | 农民“快、快逃啊！！”
+[0014] @0x010622 len=28 kind=dialogue | 子供「とーきょーからきたんだ | 小孩“你是从东京来的呀，
+[0015] @0x010642 len=22 kind=dialogue | 　　　いーなー　ぼくも | 　　　真好，我也
+[0016] @0x01065c len=26 kind=dialogue | 　　　いってみたいな！！」 | 　　　想去看看！！”
+[0017] @0x010682 len=22 kind=dialogue | 子供「あう…　うあ…」 | 小孩“啊呜…呜啊…”
+[0018] @0x0106a4 len=34 kind=dialogue | 子供「ここはていしょくやだよ！！」 | 小孩“这里是套餐店啦！！”
+[0019] @0x0106f2 len=32 kind=dialogue | 農民「この村はすごしやすいだろ」 | 农民“这村子住着舒服吧”
+[0020] @0x01071e len=30 kind=dialogue | 農民「テロリスト？　こんな村だ | 农民“恐怖分子？这种村子
+[0021] @0x010740 len=32 kind=dialogue | 　　　怪しい奴ならすぐわかるけど | 　　　来了生人一眼就能认出，
+[0022] @0x010764 len=28 kind=dialogue | 　　　そんな噂は聞かないよ」 | 　　　可没听过这说法”
+[0023] @0x01078c len=22 kind=dialogue | 農民「なんだなんだ！！ | 农民“怎么了怎么了！！
+[0024] @0x0107a6 len=34 kind=dialogue | 　　　一体なにが起こったんだ！？」 | 　　　到底出了什么事！？”
+[0025] @0x0107d4 len=18 kind=dialogue | 農民「こ　この村も | 农民“这、这村子
+[0026] @0x0107ea len=26 kind=dialogue | 　　　もうおしまいだ！！」 | 　　　也完蛋了！！”
+[0027] @0x010810 len=28 kind=dialogue | 農民「あの巨大な球体の爆発で | 农民“那颗巨大球体爆炸，
+[0028] @0x010830 len=38 kind=dialogue | 　　　村人もみんな死んでしまったよ…」 | 　　　村民全都没命了……”
+[0029] @0x01086a len=18 kind=dialogue | 店主「やぁお客さん | 店主“哎呀，客人，
+[0030] @0x010880 len=32 kind=dialogue | 　　　ここの二階は宿になっている | 　　　这儿二楼是旅店，
+[0031] @0x0108a4 len=26 kind=dialogue | 　　　泊まるんならどうぞ」 | 　　　要住就请便”
+[0032] @0x0108ca len=32 kind=dialogue | 店主「あの爆発でこの村もすっかり | 店主“那场爆炸过后，
+[0033] @0x0108ee len=32 kind=dialogue | 　　　人がいなくなっちまった…」 | 　　　这村子就没人了……”
+[0034] @0x01095c len=20 kind=dialogue | 不安からか　まりかは | 许是不安，玛丽卡
+[0035] @0x010974 len=18 kind=dialogue | 早く起きてしまった | 早早就醒过来了
+[0036] @0x01098a len=22 kind=dialogue | あきら達はまだ寝ている | 明他们还睡着呢
+[0037] @0x0109ac len=24 kind=dialogue | まりかは強烈なるサイキの | 玛丽卡察觉到强烈
+[0038] @0x0109c8 len=16 kind=dialogue | 気配を感じた！！ | 的超能力气息！！
+[0039] @0x0109e4 len=26 kind=dialogue | 巨大球は炎上をはじめた！！ | 巨大球体开始燃烧！！
+[0040] @0x010a0a len=16 kind=dialogue | 瀕死のロナルドは | 濒死的罗纳德
+[0041] @0x010a1e len=24 kind=dialogue | 手溜弾のピンを抜いた！！ | 拔掉了手榴弹的保险销！！
+[0042] @0x010a42 len=32 kind=dialogue | 工作員「オルガ様！　敵機確認！！ | 特工“奥尔加大人！发现敌机！！
+[0043] @0x010a66 len=38 kind=dialogue | 　　　　日本政府の防衛戦闘機です！！」 | 　　　　是日本政府的防卫战斗机！！”
+[0044] @0x010a98 len=32 kind=dialogue | 工作員「フレイムボマー発射！！」 | 特工“火焰轰炸弹发射！！”
+[0045] @0x010ac4 len=28 kind=dialogue | 工作員「敵機撃墜！！　あ！！ | 特工“击落敌机！！啊！！
+[0046] @0x010ae4 len=38 kind=dialogue | 　　　　ミサイル！　ミサイルです！！」 | 　　　　导弹！是导弹！！”
+[0047] @0x010b16 len=26 kind=dialogue | 工作員「被弾！　被弾！！」 | 特工“中弹！中弹！！”
+[0048] @0x010c3e len=22 kind=dialogue | ケースには#1手榴弾#0が | 盒子里
+[0049] @0x010c58 len=10 kind=dialogue | 入っていた | 放着#1手榴弹#0
+[0050] @0x010c72 len=22 kind=dialogue | ケースには#1手榴弾#0が | 盒子里
+[0051] @0x010c8c len=10 kind=dialogue | 入っていた | 放着#1手榴弹#0
+[0052] @0x010ca6 len=32 kind=dialogue | ロッカーには#1アーミーネット#0が | 储物柜里
+[0053] @0x010cca len=10 kind=dialogue | 入っていた | 放着#1军用网#0
+[0054] @0x010ce4 len=30 kind=dialogue | ロッカーには#1プロテクター#0が | 储物柜里
+[0055] @0x010d06 len=10 kind=dialogue | 入っていた | 放着#1护具#0
+[0056] @0x010d20 len=32 kind=dialogue | ロッカーには#1アーミーブーツ#0が | 储物柜里
+[0057] @0x010d44 len=10 kind=dialogue | 入っていた | 放着#1军靴#0
+[0058] @0x010d5e len=26 kind=dialogue | ランチャーには#1手榴弾#0が | 发射器里
+[0059] @0x010d7c len=10 kind=dialogue | 入っていた | 放着#1手榴弹#0
+[0060] @0x010d96 len=24 kind=dialogue | ロッカーには#1回復薬#0が | 储物柜里
+[0061] @0x010db2 len=10 kind=dialogue | 入っていた | 放着#1恢复药#0
+[0062] @0x010dcc len=22 kind=dialogue | ロッカーには#1毒矢#0が | 储物柜里
+[0063] @0x010de6 len=10 kind=dialogue | 入っていた | 放着#1毒箭#0
+[0064] @0x010e00 len=30 kind=dialogue | ロッカーには#1ドーピング剤#0が | 储物柜里
+[0065] @0x010e22 len=10 kind=dialogue | 入っていた | 放着#1兴奋剂#0
+[0066] @0x010e3c len=24 kind=dialogue | ロッカーには#1特効薬#0が | 储物柜里
+[0067] @0x010e58 len=10 kind=dialogue | 入っていた | 放着#1特效药#0
+[0068] @0x010e72 len=26 kind=dialogue | ロッカーには#1バーナー#0が | 储物柜里
+[0069] @0x010e90 len=10 kind=dialogue | 入っていた | 放着#1喷灯#0
+[0070] @0x010eaa len=20 kind=dialogue | オルガ「来たわね…」 | 奥尔加“来了呢……”
+[0071] @0x010ece len=26 kind=dialogue | ロッカーには#1ハリセン#0が | 储物柜里
+[0072] @0x010eec len=10 kind=dialogue | 入っていた | 放着#1纸扇#0
+[0073] @0x010922 len=12 kind=choice | 身体を休める | 休息一下
+[0074] @0x010932 len=14 kind=choice | 身体を休めない | 暂不休息
+[0075] @0x010b44 len=14 kind=choice | エリア２に移動 | 去区域２
+[0076] @0x010b56 len=14 kind=choice | エリア３に移動 | 去区域３
+[0077] @0x010b68 len=8 kind=choice | 使わない | 不用
+[0078] @0x010b9a len=14 kind=choice | エリア１に移動 | 去区域１
+[0079] @0x010bac len=14 kind=choice | エリア３に移動 | 去区域３
+[0080] @0x010bbe len=8 kind=choice | 使わない | 不用
+[0081] @0x010bf0 len=14 kind=choice | エリア１に移動 | 去区域１
+[0082] @0x010c02 len=14 kind=choice | エリア２に移動 | 去区域２
+[0083] @0x010c14 len=8 kind=choice | 使わない | 不用

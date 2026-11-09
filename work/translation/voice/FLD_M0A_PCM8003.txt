@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04921	0.0	1.0	あ、こちらです	아, 이쪽입니다		啊，这边请	needs_chinese_translation	False
+04922	1.0	5.42	ふん、東道システムの一人娘か	흥, 토도 시스템의 외동딸인가		哼，东道系统的独生女吗	needs_chinese_translation	False
+04923	5.42	9.16	うまく付き合えば逆玉も夢じゃねえな	잘 사귀면 부잣집 사위가 되는 것도 꿈이 아니겠는데		处得好，攀上门亲也不是梦	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04944	0.0	7.46	選手の罰が行方不明?ふざけんな!もう客は入っちまってるんだぞ!いくらの損害になると思ってるんだ!	선수들 버스가 행방불명? 장난하나! 이미 관객은 들어와 있다고! 손해가 얼마나 될 것 같아!		选手的大巴失踪？开什么玩笑！客人已经进场了！你知道要损失多少！	needs_chinese_translation	False
+04945	7.94	10.38	損害なんて関係ないもの。	손해 같은 건 상관없어.		损失什么的，跟我无关。	needs_chinese_translation	False

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00218	0.0	4.96	どうだソロモン	어때 솔로몬		怎么样，所罗门	needs_chinese_translation	False
+00219	4.96	5.62	やったか	해치웠나		干掉了？	needs_chinese_translation	False
+00220	5.62	8.68	弾が当たってれば死んでるはずだ	총알 맞았으면 죽었을 거다		要是打中了就该死了	needs_chinese_translation	False
+00221	8.68	11.86	ガキのくせになんて冷静な	꼬맹이 주제에 어쩜 저렇게 냉정한지		一个小鬼居然这么冷静	needs_chinese_translation	False
+00222	11.86	13.7	やはり茨の関係者か	역시 이바라 관계자인가		果然是茨那边的人	needs_chinese_translation	False

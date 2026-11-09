@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04992	0.0	3.96	戦う原因が気迫って、金本さんが言っていたけど、	싸우는 이유가 희박하다고 카네모토 씨가 말했었는데,	받아쓰기 대조(2026-10-25 하스피 승인) — «気迫» = 希薄(04464 희박과 같음)	金本说过，战斗的理由太薄弱，	needs_chinese_translation	False
+04993	5.26	9.24	イライラする父親に、つまらないことばかり考えている大人。	짜증 내는 아버지에, 시시한 생각만 하는 어른들.		让人烦躁的父亲，净想些无聊事的大人。	needs_chinese_translation	False
+04994	10.4	11.9	戦っている方がマシよ。	싸우는 쪽이 낫지.		还不如去战斗。	needs_chinese_translation	False

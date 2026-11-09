@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05533	0.0	2.5	行きましょう! 下にあの子がいるはずよ!	가자! 아래에 그 아이가 있을 거야!		走吧！那女孩应该在下面！	needs_chinese_translation	False
+05534	2.5	3.5	え、ええ…	으, 응…		呃，好……	needs_chinese_translation	False

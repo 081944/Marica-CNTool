@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05406	0.0	2.16	神崎さん!金本さん!敵よ!	간자키 씨! 가네모토 씨! 적이야!		神崎！金本！有敌人！	needs_chinese_translation	False
+05407	2.64	2.96	敵?	적?		敌人？	needs_chinese_translation	False
+05408	3.36	4.12	先に行くから!	먼저 갈게!		我先去了！	needs_chinese_translation	False

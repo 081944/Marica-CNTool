@@ -1,0 +1,24 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01447	0.0	0.96	行くで	가자		走了	needs_chinese_translation	False
+01448	0.96	2.18	アキラさん	아키라 씨		明	needs_chinese_translation	False
+01449	2.18	4.84	カナメがセミナーの場所見たんやったら	카나메가 세미나 장소를 봤다면		既然卡娜美看到了研讨会的地方	needs_chinese_translation	False
+01450	4.84	7.14	ウチがそこにテレポればいいんや	내가 거기로 텔레포트하면 되는 기라		我传送过去就行	needs_chinese_translation	False
+01451	7.14	8.6	ふーん	흐음		哦～	needs_chinese_translation	False
+01452	8.6	12.32	あなたの空間跳躍ってどういう理屈でやれるの?	네 공간 도약은 무슨 원리로 되는 거야?		你的空间跳跃是什么原理？	needs_chinese_translation	False
+01453	12.32	15.36	ウチが行ったことある場所は確実やろ?	내가 가 본 적 있는 장소는 확실하제?		我去过的地方是确定的吧	needs_chinese_translation	False
+01454	15.36	17.24	あとは見えてる場所	그리고 보이는 장소		还有看得见的地方	needs_chinese_translation	False
+01455	17.24	20.32	それと、ある程度予測できるんやったら	그리고 어느 정도 예측할 수 있으면		以及能一定程度预测的地方	needs_chinese_translation	False
+01456	20.32	22.86	家の外から中なんかは楽勝や	집 밖에서 안으로는 식은 죽 먹기다		从屋外到屋里很轻松	needs_chinese_translation	False
+01457	22.86	26.48	ま、その場合どの部屋に出るかは分からんけどな	뭐, 그 경우 어느 방에 나올지는 모르지만		不过会出现在哪个房间就不知道了	needs_chinese_translation	False
+01458	26.48	29.98	私の見たビジョンをあなたに流し込むのはいいとして	내가 본 비전을 너한테 흘려 넣는 건 그렇다 쳐도		把我看到的影像灌给你是可以	needs_chinese_translation	False
+01459	30.0	33.16	でも、似たような部屋はいくらでもあるんじゃなくて?	하지만 비슷한 방은 얼마든지 있지 않아?		可相似的房间不是有很多吗？	needs_chinese_translation	False
+01460	33.16	35.98	せやから、詳しく読んでもろたんや	그래서 자세히 읽어 달라 한 기다		所以才让你读得详细	needs_chinese_translation	False
+01461	35.98	40.22	イメージが鮮明なほど、確実な跳躍ができる境にな	이미지가 선명할수록 확실하게 도약할 수 있으니까		影像越鲜明，跳跃越可靠	needs_chinese_translation	False
+01462	40.22	42.56	わかったわ、けど	알았어, 그런데		明白了，不过	needs_chinese_translation	False
+01463	42.56	43.62	けど?	그런데?		不过？	needs_chinese_translation	False
+01464	43.62	49.1	ビジョンを流すのには、あなたが言った気味の悪い力を使わなくちゃいけないのよ	비전을 흘려 보내려면 네가 말한 그 기분 나쁜 힘을 써야만 한단 말이야		要传影像，就得用你说的那种恶心能力	needs_chinese_translation	False
+01465	49.1	50.72	こだわるやっちゃな	고집부리는 녀석이네		你真爱计较	needs_chinese_translation	False
+01466	50.72	53.0	ふん、なら始めるわよ	흥, 그럼 시작할게		哼，那就开始	needs_chinese_translation	False
+01467	53.0	56.06	おう、見えたと同時に飛ぶ境に	그래, 보이는 즉시 날아갈 테니까		好，看到的同时就跳	needs_chinese_translation	False
+01468	56.06	58.88	マリカ、うちの手握ってくれへんか?	마리카, 내 손 좀 잡아 주지 않을래?		玛丽卡，能握我的手吗？	needs_chinese_translation	False
+01469	58.88	59.2	うん	응		嗯	needs_chinese_translation	False

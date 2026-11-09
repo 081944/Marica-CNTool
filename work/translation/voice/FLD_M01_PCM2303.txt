@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00673	0.0	5.44	エジプト旅行、行けないよな。どうやって断ろう。	이집트 여행, 못 가겠네. 어떻게 거절하지.		埃及旅行去不成了。怎么拒绝呢。	needs_chinese_translation	False
+00674	6.54	10.92	キラーゼロとの首闘は、マリカにある確信を抱かせていた。	킬러 제로와의 사투는, 마리카에게 어떤 확신을 품게 했다.		与杀手零的殊死搏斗，让玛丽卡产生了某种确信。	needs_chinese_translation	False
+00675	12.12	17.9	このままじゃ、母さんやハルミたちもきっと巻き込まれる。力のこともバレちゃうし。	이대로면, 엄마나 하루미 일행도 분명 휘말릴 거야. 힘에 대한 것도 들킬 거고.		这样下去，妈妈和晴美她们一定也会被卷进来。力量的事也会暴露。	needs_chinese_translation	False
+00676	18.7	21.0	マリカは、ある決心をした。	마리카는, 어떤 결심을 했다.		玛丽卡下定了决心。	needs_chinese_translation	False

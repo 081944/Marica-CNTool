@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00233	0.0	1.54	いた!逃がすか!	있다! 놓칠까 보냐!		在那儿！别想跑！	needs_chinese_translation	False

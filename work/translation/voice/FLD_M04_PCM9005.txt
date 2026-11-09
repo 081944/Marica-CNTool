@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02907	0.0	7.24	こいつはオーディションに来た子達だな	이 녀석들은 오디션 보러 온 애들이네		这些是来参加选拔的孩子	needs_chinese_translation	False
+02908	7.24	11.34	クリスのやつ狩りの方法を変えやがった	크리스 녀석, 사냥 방식을 바꿨구나		克里斯那家伙换了狩猎方式	needs_chinese_translation	False
+02909	11.34	15.14	やつは上か	놈은 위인가		他在楼上？	needs_chinese_translation	False

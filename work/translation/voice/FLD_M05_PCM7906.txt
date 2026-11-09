@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03690	0.0	4.86	カナメお嬢様。今日の午後3時からなのですが。	카나메 아가씨, 오늘 오후 3시부터인데요.		卡娜美小姐。今天下午三点开始的那个。	needs_chinese_translation	False
+03691	5.18	7.2	何か予定が入っていたかしら?	무슨 일정이 있었던가?		我有安排吗？	needs_chinese_translation	False
+03692	7.52	11.58	はい。Fリーグサッカーの試合観戦があるのですが。	네, F리그 축구 경기 관전이 있습니다만.		是。有F联赛足球比赛的观赛安排。	needs_chinese_translation	False
+03693	12.12	13.18	行きたくないな。	가기 싫은데.		不想去啊。	needs_chinese_translation	False
+03694	13.8	19.16	ええ。ですが今日の試合は東道システムの主催ゲームなのです。	네. 하지만 오늘 경기는 토도 시스템이 주최하는 게임입니다.		是。但今天的比赛是东道系统主办的。	needs_chinese_translation	False
+03695	19.64	21.44	ならお父様が行けばいいのよ。	그럼 아버지가 가면 되잖아.		那让父亲去就行了。	needs_chinese_translation	False

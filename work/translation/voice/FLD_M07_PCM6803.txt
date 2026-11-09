@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04110	0.0	3.34	明さんはやっぱりこっち側の人なんだ	아키라 씨는 역시 이쪽 사람이구나		明果然还是那边的人	needs_chinese_translation	False
+04111	3.34	5.44	僕とは違う	나와는 달라		和我不同	needs_chinese_translation	False
+04112	5.44	7.94	信長、どないした?	노부나가, 왜 그래?		信长，怎么了？	needs_chinese_translation	False
+04113	8.58	11.06	あ、うん、なんでもないさ	아, 응, 아무것도 아냐		啊，嗯，没什么	needs_chinese_translation	False
+04114	11.06	14.34	お前も慣れてきたもんやな	너도 많이 익숙해졌네		你也习惯了嘛	needs_chinese_translation	False
+04115	14.34	16.44	そりゃそうさ	그야 그렇지		那是当然	needs_chinese_translation	False
+04116	16.44	18.52	ま、いっか	뭐, 됐나		嘛，算了	needs_chinese_translation	False
+04117	18.52	20.34	世内で	세나이에서		在外面	needs_chinese_translation	False
+04118	20.34	20.5	え?	어?		咦？	needs_chinese_translation	False
+04119	21.24	22.16	裏通りにおる	뒷골목에 있어		在后巷	needs_chinese_translation	False
+04120	22.16	24.26	あいつらの気配や	그놈들의 기척이야		有他们的气息	needs_chinese_translation	False

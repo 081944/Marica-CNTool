@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02521	0.0	3.38	マリカ、どないする?今までの逆や。	마리카, 어떡할래? 지금까지랑은 반대야.		玛丽卡，怎么办？和之前相反。	needs_chinese_translation	False
+02522	4.32	9.72	こんだけ情報が多いと、賞味の話、どれを信用して動いたらええかわからへんで。	이렇게 정보가 많으면, 어느 게 진짜인지, 뭘 믿고 움직여야 할지 모르겠네.		情报这么多，反而不知道信哪个。	needs_chinese_translation	False
+02523	11.3	12.72	まいったなぁ。	곤란하네.		真难办啊。	needs_chinese_translation	False
+02524	13.34	18.9	ファクト機関の動きをリークしているか、非難しているか、どちらかの意見しかないわね。	팩트 기관의 움직임을 폭로하거나, 비난하거나, 둘 중 하나밖에 없네.		意见只有泄露法克特动向或谴责两种。	needs_chinese_translation	False
+02525	19.44	21.8	トゥルーマン並みに過激な意見もあるしね。	트루먼 못지않게 과격한 의견도 있고.		也有像楚门一样偏激的意见。	needs_chinese_translation	False

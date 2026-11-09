@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02984	0.0	2.0	カブラギさん!	카부라기 씨!		镝木先生！	needs_chinese_translation	False
+02985	3.6	5.0	やったのか…	해치운 건가…		干掉了吗……	needs_chinese_translation	False
+02986	5.0	6.0	はい	네		是	needs_chinese_translation	False
+02987	6.0	7.0	そうか…	그런가…		这样啊……	needs_chinese_translation	False
+02988	9.4	12.6	もう無駄だ、傷を塞いでも	이제 소용없다, 상처를 막아봤자		没用了，就算把伤口堵住	needs_chinese_translation	False
+02989	12.6	13.8	カブラギさん!	카부라기 씨!		镝木先生！	needs_chinese_translation	False
+02990	13.8	16.8	血が出過ぎちまった	피가 너무 많이 나버렸어		血流得太多了	needs_chinese_translation	False
+02991	16.8	19.0	俺はもう助からん	난 이제 살 수 없어		我已经没救了	needs_chinese_translation	False
+02992	19.0	22.2	それよりもここから、早く逃げるんだ	그것보다 어서 여기서 도망쳐라		比起这个，快从这里逃走吧	needs_chinese_translation	False
+02993	22.2	24.0	じきに警察が来る	곧 경찰이 올 거다		警察马上就到	needs_chinese_translation	False
+02994	26.2	29.2	人が死ぬのは見慣れているんだろう	사람 죽는 건 익숙하잖나		人死这种事，你也该看惯了吧	needs_chinese_translation	False
+02995	29.2	33.2	さっさとこっから出て行くんだ! あとは俺がどうにかしておく!	얼른 여기서 나가! 뒷일은 내가 어떻게든 해두마!		赶紧离开这儿！剩下的我来想办法！	needs_chinese_translation	False
+02996	33.7	36.7	カブラギさん! カブラギさーん!	카부라기 씨! 카부라기 씨이!		镝木先生！镝木先生——！	needs_chinese_translation	False
+02997	37.2	42.2	お前さんの力があれば、エブシオンの野望を打ち砕くことができる!	자네 힘이 있다면 에브시온의 야망을 꺾을 수 있어!		有你的力量，就能打碎埃布西翁的野心！	needs_chinese_translation	False
+02998	42.7	43.7	行け!	가!		去吧！	needs_chinese_translation	True

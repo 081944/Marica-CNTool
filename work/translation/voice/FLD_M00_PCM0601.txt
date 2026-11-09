@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00331	0.0	4.3	マリカ! 無事だったのか! よかった!	마리카! 무사했구나! 다행이야!		玛丽卡！你没事！太好了！	needs_chinese_translation	False
+00332	4.3	6.44	うん! 逃げられた!	응! 도망쳤어!		嗯！逃掉了！	needs_chinese_translation	False
+00333	6.44	8.54	そうか! そうか!	그래! 그래!		是吗！是吗！	needs_chinese_translation	False
+00334	8.54	11.58	なんで嘘ついてるの? 私…	왜 거짓말하는 거지? 나…		我为什么要撒谎？我……	needs_chinese_translation	False

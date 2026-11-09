@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00338	0.0	2.76	男は懐からIDカードを取り出した。	남자는 품에서 ID카드를 꺼냈다.		男人从怀里取出了ＩＤ卡。	needs_chinese_translation	False
+00339	3.62	9.78	カードには、内閣特務調査室、次長代行、かぶらぎしんやと書かれてあった。	카드에는, 내각 특무조사실, 차장 대행, 가부라기 신야라고 적혀 있었다.		卡上写着：内阁特务调查室　次长代理　镝木信也。	needs_chinese_translation	False
+00340	10.76	11.44	内閣?	내각?		内阁？	needs_chinese_translation	False
+00341	11.72	14.98	ええ、この一件を担当していましてね。	네, 이 사건을 담당하고 있어서요.		是的，这件案子由我负责。	needs_chinese_translation	False
+00342	15.74	18.34	概ねの事情は今聴取したんですが。	대체적인 사정은 방금 들었습니다만.		大致情况刚才已经听说了。	needs_chinese_translation	False
+00343	18.92	19.32	はい。	네.		是。	needs_chinese_translation	False
+00344	20.18	20.66	成田!	마리카!	받아쓰기 오인식 成田→マリカ(용어 프롬프트 다시 받아쓰기 2026-10-25, 하스피 «ㄱㄱ»)	成田！	needs_chinese_translation	False
+00345	20.98	21.62	成田ね!	마리카언니!	マリカねえ(언니)를 マリカね로 받아씀 — 하스피 불러 줌(2026-10-25)	成田啊！	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03976	0.0	4.0	犬の嗅覚を甘く見ないことね	개의 후각을 얕보지 않는 게 좋아		可别小看狗的嗅觉	needs_chinese_translation	False
+03977	4.0	6.68	絶対に追い詰めてみせるわ	반드시 몰아붙여 보이겠어		我一定把你们逼到绝路	needs_chinese_translation	False

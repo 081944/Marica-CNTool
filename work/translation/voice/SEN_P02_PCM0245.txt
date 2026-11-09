@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05880	0.0	3.88	その音さえなければ、あなたなんてどうということはないわ。	그 소리만 없으면, 너 따위는 아무것도 아니야.		只要没有那声音，你根本不算什么。	needs_chinese_translation	False

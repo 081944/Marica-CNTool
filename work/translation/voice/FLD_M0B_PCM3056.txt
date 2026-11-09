@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05359	0.0	2.08	眠くない?コーヒー入れようか。	졸리지 않아? 커피 타 줄까.		不困吗？我泡咖啡吧。	needs_chinese_translation	False
+05360	2.66	4.12	うん、平気。	응, 괜찮아.		嗯，没事。	needs_chinese_translation	False
+05361	6.0	7.46	いつもソファーでごめんね。	늘 소파에서 자게 해서 미안해.		总让你睡沙发，抱歉。	needs_chinese_translation	False
+05362	7.94	12.18	いいんだよ。戦ってるマリカちゃんたちがぐっすり眠れないと意味がないし。	괜찮아. 싸우고 있는 마리카 쨩네가 푹 못 자면 의미가 없으니까.		没关系。战斗的玛丽卡她们不能好好睡就没意义了。	needs_chinese_translation	False
+05363	12.98	15.88	別の部屋で僕だけ寝てて敵にさらわれたりしたらね。	다른 방에서 나만 자다가 적한테 납치당하기라도 하면 말이지.		要是我一个人睡别的房间被敌人绑走就糟了。	needs_chinese_translation	False
+05364	16.5	16.74	うん。	응.		嗯。	needs_chinese_translation	False
+05365	18.5	19.8	いつまで続くんだろうね。	언제까지 계속되려나.		要持续到什么时候呢。	needs_chinese_translation	False
+05366	20.58	24.2	あいつらを倒すまで。そしたら…	그놈들을 쓰러뜨릴 때까지. 그러고 나면…		到打倒那帮人为止。然后……	needs_chinese_translation	False
+05367	24.2	26.78	僕はどうすればいいんだろう。	나는 어떻게 하면 좋을까.		我该怎么办呢。	needs_chinese_translation	False
+05368	27.36	29.4	信長くん…	노부나가 군…		信长……	needs_chinese_translation	False
+05369	29.4	33.26	いろいろあるんだろうけど、マリカちゃんには帰るところがある。	여러 사정이 있겠지만, 마리카 쨩에게는 돌아갈 곳이 있어.		虽然有很多事，但玛丽卡有回去的地方。	needs_chinese_translation	False
+05370	34.64	36.64	だけど僕には…	하지만 나에게는…		可我却没有……	needs_chinese_translation	False

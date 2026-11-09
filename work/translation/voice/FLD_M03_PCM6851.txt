@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02379	0.0	1.1	やったのか	해낸 건가		干掉了？	needs_chinese_translation	False
+02380	1.1	5.66	終わったのね	끝난 거네요		结束了	needs_chinese_translation	False

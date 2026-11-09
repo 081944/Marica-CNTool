@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00066	0.0	1.5	さっきの犬…	아까 그 개…		刚才那只狗……	needs_chinese_translation	False
+00067	2.7	5.4	ベック、食料か?	베크, 먹이냐?		贝克，是食物吗？	needs_chinese_translation	False

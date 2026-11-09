@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04034	0.0	8.62	な、やってみればいいわ。もともと私とその子、何の関係もないんだし。今はあんたたちを倒す方が先だもの。	자, 해 보면 되잖아. 원래 나랑 그 애는 아무 관계도 없고. 지금은 너희를 쓰러뜨리는 게 먼저니까.		你、你有本事就试试。本来我和那孩子就没什么关系。现在先打倒你们更要紧。	needs_chinese_translation	False
+04035	9.0	9.58	なんだと?	뭐라고?		你说什么？	needs_chinese_translation	False
+04036	9.9	13.92	やりなさいよ。人が死ぬのも見飽きたわ。だけど。	해 봐. 사람이 죽는 것도 지겹도록 봤어. 하지만.		动手啊。人死我也看腻了。不过。	needs_chinese_translation	False

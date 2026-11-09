@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02562	0.0	2.64	ここで洗脳CDが生産されてるのね	여기서 세뇌 CD가 생산되고 있는 거네		洗脑ＣＤ在这里生产	needs_chinese_translation	False
+02563	2.64	6.0	普通の工場に見えるんはファクトの偽装や	평범한 공장처럼 보이는 건 팩트의 위장이야		看起来像普通工厂是伪装	needs_chinese_translation	False
+02564	6.0	9.08	中には連中がうようよいてる	안에는 그놈들이 우글우글해		里面全是他们的人	needs_chinese_translation	False
+02565	9.08	12.32	時計男…だっけ?	시계남…이었지?		钟表男……来着？	needs_chinese_translation	False
+02566	12.92	13.28	せや	맞아		是啊	needs_chinese_translation	False
+02567	13.28	15.9	ごつ手強い化け物や	엄청 강적인 괴물이야		很强的怪物	needs_chinese_translation	False
+02568	15.9	17.78	こっちの先手を取ってきよる	이쪽 선수를 쳐 와		会抢我们先手	needs_chinese_translation	False

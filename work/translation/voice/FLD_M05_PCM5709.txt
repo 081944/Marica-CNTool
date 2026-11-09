@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03586	0.0	7.5	垂れ込みか、品川インペリアルホテルがF資本の所有物にしても誰なんだ	제보인가, 시나가와 임페리얼 호텔이 F자본 소유물이라 치더라도 대체 누구지		是密报吗。品川帝国酒店就算是F资本的产业，那又是谁	needs_chinese_translation	False

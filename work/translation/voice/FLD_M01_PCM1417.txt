@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00612	0.0	2.74	少女の部屋にサッカーボール	소녀의 방에 축구공		少女的房间里有足球	needs_chinese_translation	False

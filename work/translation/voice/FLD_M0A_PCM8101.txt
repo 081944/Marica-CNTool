@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04954	0.0	2.14	林、麻布トンネルに行って。	하야시, 아자부 터널로 가.		林，去麻布隧道。	needs_chinese_translation	False
+04955	3.14	4.36	この女お嬢様。	카나메 아가씨.	받아쓰기 대조(2026-10-25 하스피 승인) — A «カナメお嬢様»	这大小姐真是……	needs_chinese_translation	False
+04956	4.88	7.3	別にお父様の会社を助けるわけじゃないわ。	딱히 아버님 회사를 돕는 건 아니야.		又不是要帮父亲的公司。	needs_chinese_translation	False
+04957	8.36	8.66	林。	하야시.		林。	needs_chinese_translation	False
+04958	9.54	10.36	かしこまりました。	알겠습니다.		明白了。	needs_chinese_translation	False

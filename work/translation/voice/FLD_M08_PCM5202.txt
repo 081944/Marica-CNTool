@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04392	0.0	0.9	おはようございます	안녕하세요		早上好	needs_chinese_translation	False
+04393	0.9	3.34	おはようございます、村上さん	안녕하세요, 무라카미 씨		早上好，村上先生	needs_chinese_translation	False
+04394	3.34	5.66	当ホテルはいかがですか?	저희 호텔은 어떠십니까?		本酒店如何？	needs_chinese_translation	False
+04395	6.28	8.46	ええ、とても気に入りましたわ	네, 아주 마음에 들었어요		嗯，非常中意	needs_chinese_translation	False
+04396	8.46	11.16	内装もヨーロッパ風にまとめてあって	인테리어도 유럽풍으로 꾸며져 있고		装潢也统一成欧式风格	needs_chinese_translation	False
+04397	11.16	14.46	それでいて嫌味がなくシックな印象を受けます	그러면서도 거슬리지 않고 세련된 인상을 받아요		却又不显做作，给人雅致的印象	needs_chinese_translation	False
+04398	14.46	17.7	きっとこのホテル人気が出ますわね	분명 이 호텔은 인기가 오를 거예요		这酒店一定会受欢迎	needs_chinese_translation	False
+04399	17.7	23.12	そう言ってもらえると従業員の励みになります	그렇게 말씀해 주시니 직원들에게 힘이 됩니다		听您这么说，员工们也会受鼓舞	needs_chinese_translation	False
+04400	23.12	26.22	なんでもええけど、メッシャーまだかいな	뭐든 좋은데, 밥은 아직이냐		什么都行，饭还没来吗	needs_chinese_translation	False
+04401	26.22	28.32	うちは腹減ってるんや	나 배고프단 말이야		我肚子饿了	needs_chinese_translation	False
+04402	28.32	29.78	かしこまりました	알겠습니다		明白了	needs_chinese_translation	False

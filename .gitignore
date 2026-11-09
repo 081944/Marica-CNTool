@@ -1,0 +1,77 @@
+# Whitelist repository: only documentation, reusable tools, translation text,
+# hand-edited PNGs and the two stable glyph-code maps are tracked.
+# Disc images, unpacked data, audio, build output, research scratch,
+# debug/test scripts and generated font binaries stay local.
+*
+
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/requirements-asr.txt
+
+# --- 1. Documentation ---
+!/docs/
+!/docs/*.md
+!/analysis/
+!/analysis/README.md
+!/analysis/font-demand.md
+!/skills/
+!/skills/**/
+!/skills/**/*.md
+!/skills/**/*.yaml
+!/work/
+!/work/README.md
+!/work/translation/
+!/work/translation/README.md
+!/work/imageedit/
+!/work/imageedit/README.md
+!/work/imageedit/**/
+!/work/imageedit/**/README.md
+!/work/imageori/
+!/work/imageori/*.md
+
+# --- 2. Reusable tools (debug/probe/test scripts stay local) ---
+!/tools/
+!/tools/*.py
+!/tools/*.ps1
+!/tools/*.md
+/tools/debug/
+/tools/test-*.py
+/tools/*-probe.py
+/tools/probe-*.py
+/tools/sh2sim.py
+/tools/sh2asm.py
+
+# Mapping / parameter sheets read by the tools above (not research output).
+!/analysis/file-manifest.csv
+!/analysis/translation-sentence-groups.csv
+!/analysis/translation-context-exceptions.csv
+!/analysis/text-supplement-layout.csv
+!/analysis/localization-images.csv
+!/analysis/image-layout.csv
+!/analysis/image-export.csv
+!/analysis/image-import.csv
+!/analysis/image-scan.csv
+!/analysis/palette-overrides.csv
+!/analysis/image-edit-validation.json
+!/analysis/image-export-all-summary.json
+!/work/imageori/sprites-template.csv
+!/work/imageori/manifests/
+!/work/imageori/manifests/*.csv
+
+# --- 3. Translation text ---
+!/work/translation/events/
+!/work/translation/events/*.txt
+!/work/translation/voice/
+!/work/translation/voice/*.txt
+!/work/translation/专用名词表.txt
+
+# --- 4. Localized (hand-edited) pictures ---
+!/work/imageedit/*.png
+!/work/imageedit/**/*.png
+
+# --- 5. Glyph-code assignments (font bitmaps / sheets are generated) ---
+!/work/fonts/
+!/work/fonts/chinese/
+!/work/fonts/chinese/code-map.csv
+!/work/fonts/chinese/charset-plan.csv

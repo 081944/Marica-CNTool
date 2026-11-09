@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04614	0.0	7.0	やはり私たちが誘拐された時と同じです。トンネルから出る時点でバスは消えたそうです。	역시 저희가 납치당했을 때와 같습니다. 터널을 나오는 시점에서 버스가 사라졌다고 합니다.		果然和我们被绑时一样。听说大巴在出隧道的时候就消失了。	needs_chinese_translation	False
+04615	7.6	10.38	私たちの時みたいにトレーラーで運ばれたの?	우리 때처럼 트레일러로 옮겨진 거야?		像我们那次一样用拖车运走的？	needs_chinese_translation	False
+04616	10.74	16.36	それが、そこまで目撃している人間がどうにもいないようなのです。	그게, 거기까지 목격한 사람이 도무지 없는 모양입니다.		问题是，似乎没有目击到那一步的人。	needs_chinese_translation	False
+04617	16.86	17.26	そう。	그래.		这样啊。	needs_chinese_translation	False
+04618	17.82	19.22	いかがいたしますか。	어떻게 하시겠습니까.		您看怎么办。	needs_chinese_translation	False
+04619	20.1	21.94	もう少し詳しい情報があれば。	조금 더 자세한 정보가 있으면.		要是有更详细的情报。	needs_chinese_translation	False
+04620	23.24	24.46	金目お嬢様。	카나메 아가씨.		卡娜美小姐。	needs_chinese_translation	False
+04621	24.72	27.06	分かってるわ、林。でも。	알고 있어, 하야시. 하지만.		我知道，林。可是。	needs_chinese_translation	False

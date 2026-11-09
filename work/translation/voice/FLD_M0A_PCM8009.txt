@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04946	0.0	1.56	コナメお嬢様	카나메 아가씨		卡娜美小姐	needs_chinese_translation	False
+04947	1.56	5.56	試合が始められない以上、ここにいても仕方ないわ	시합을 시작할 수 없는 이상, 여기 있어봤자 소용없어		比赛开不了，待在这儿也没用	needs_chinese_translation	False
+04948	5.56	7.4	林、帰るわよ	하야시, 돌아가자		林，回去了	needs_chinese_translation	False
+04949	7.4	8.92	は、はい	네, 네		是、是	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04011	0.0	1.16	神崎マリカだな	칸자키 마리카로군		神崎玛丽卡是吧	needs_chinese_translation	False
+04012	1.8	4.36	マリカ、こいつの装甲はめちゃ硬い!	마리카, 이 녀석 장갑 엄청 단단해!		玛丽卡，这家伙的装甲硬得要命！	needs_chinese_translation	False
+04013	4.72	6.28	波の攻撃は効けへんで!	파동 공격은 안 통해!		波攻击不管用！	needs_chinese_translation	False

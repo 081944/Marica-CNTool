@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04586	0.0	0.74	やっぱり	역시		果然	needs_chinese_translation	False
+04587	0.74	1.24	ちっ	쳇		啧	needs_chinese_translation	False
+04588	1.24	2.28	失敗か	실패인가		失败了吗	needs_chinese_translation	False

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05784	0.0	1.54	やるな	제법인데		有两下子	needs_chinese_translation	False
+05785	1.54	3.76	そっちもな	그쪽도		你也是	needs_chinese_translation	False
+05786	3.76	5.5	しかし脅かされるな	그나저나 놀랍군		不过真让人吃惊	needs_chinese_translation	False
+05787	5.5	7.98	これだけの能力者がいたとは	이 정도의 능력자가 있었다니		居然有这么多能力者	needs_chinese_translation	False
+05788	7.98	9.84	まだまだネタはあるで	아직 보여줄 건 많다꼬		我还有的是招	needs_chinese_translation	False

@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00929	0.0	0.86	さすがだな。	과연이군.		了不起。	needs_chinese_translation	False
+00930	1.88	4.8	嫌な話ですけど、見慣れましたから。	기분 나쁜 얘기지만, 이젠 익숙해졌으니까요.		虽然不好受，但我已经看惯了。	needs_chinese_translation	False
+00931	6.5	11.0	でな、これは連続殺人事件の現場写真でな。	그래서 말인데, 이건 연쇄살인사건 현장 사진이야.		然后，这是连环杀人案现场的照片。	needs_chinese_translation	False
+00932	11.86	15.36	私に犯人の逮捕に協力してほしいと?	저에게 범인 체포에 협력해 달라는 건가요?		想让我协助逮捕犯人？	needs_chinese_translation	False
+00933	15.98	18.94	いや、犯人を殺してほしい。	아니, 범인을 죽여줬으면 해.		不，希望你杀掉犯人。	needs_chinese_translation	False
+00934	20.56	26.62	その3枚目の写真な、それは俺の妻と娘だ。	그 세 번째 사진 말이야, 그건 내 아내와 딸이다.		第三张照片，是我的妻子和女儿。	needs_chinese_translation	False

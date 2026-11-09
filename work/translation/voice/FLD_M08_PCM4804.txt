@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04273	0.0	6.8	秋野浩二、五十五歳。元製粉会社の役、おっさんか。	아키노 고지, 쉰다섯 살. 전 제분 회사 임원, 아저씨인가.		秋野浩二，五十五岁。原是制粉公司的董事，是个大叔啊。	needs_chinese_translation	False
+04274	7.9	11.9	こりゃ追い詰めるのも骨だが、やりがいもある。	이거 몰아붙이기도 힘들겠지만, 보람도 있겠군.		这家伙逼起来费劲，但也有价值。	needs_chinese_translation	False
+04275	12.4	15.0	なんせ二億円目の顧客だからな。	어쨌든 2억 엔째 고객이니까.		毕竟是两亿日元的客户。	needs_chinese_translation	False
+04276	15.1	17.0	私は帰らせてもらうわよ。	난 돌아가겠어.		我先回去了。	needs_chinese_translation	False
+04277	17.5	18.5	ところで。	그런데.		对了。	needs_chinese_translation	False
+04278	18.7	19.2	何?	뭐야?		什么？	needs_chinese_translation	False
+04279	19.8	23.0	お前たち姉妹はいつも装甲服を着ているが。	너희 자매는 늘 장갑복을 입고 있는데.		你们姐妹总是穿着装甲服。	needs_chinese_translation	False
+04280	23.0	25.8	好きで着ているわけじゃないわ。脱ぎたくても。	좋아서 입는 게 아니야. 벗고 싶어도.		可不是因为喜欢才穿的。想脱也脱不掉。	needs_chinese_translation	False
+04281	25.8	31.68	あんたに話す必要もないわね	너한테 말할 필요도 없지		也没必要跟你说	needs_chinese_translation	False

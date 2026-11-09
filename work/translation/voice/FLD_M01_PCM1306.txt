@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00580	0.0	2.0	諦めさせるのは多分無理	포기하게 만드는 건 아마 무리		让他们放弃大概不可能	needs_chinese_translation	False
+00581	2.46	4.0	なら、やっつけるしかない!	그럼, 해치우는 수밖에 없어!		那就只能打垮他们！	needs_chinese_translation	False
+00582	4.34	6.34	それも、夏休み前に	그것도, 여름방학 전에		而且在暑假前	needs_chinese_translation	False
+00583	7.16	9.16	まずは、あのゼロってやつを	먼저, 그 제로라는 녀석부터		首先是那个叫零的	needs_chinese_translation	False

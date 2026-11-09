@@ -1,0 +1,23 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01555	0.0	5.04	彼、加藤玄一郎君は、明ちゃんの先輩みたいなもんだね。	그, 가토 겐이치로는 아키라의 선배 같은 사람이지.		他，加藤玄一郎，算是明的师兄吧。	needs_chinese_translation	False
+01556	5.48	7.22	先輩?学校の?	선배? 학교의?		师兄？学校的？	needs_chinese_translation	False
+01557	8.18	11.0	いや、みたいなもんだって、明ちゃんが。	"아니, ""같은 사람""이라고, 아키라가 그랬어."		不，明说算是那样。	needs_chinese_translation	False
+01558	12.48	18.3	3年ぐらい前だったかな。この渋谷に流れてきたばかりの頃にね。	3년쯤 전이었나. 이 시부야에 흘러들어온 지 얼마 안 됐을 때였지.		大概三年前吧。刚流落到涩谷的时候。	needs_chinese_translation	False
+01559	18.38	22.72	ちょ、ちょっと待ってください。明さんはここの生まれじゃなかったんですか?	자, 잠깐만요. 아키라 씨는 여기 출신이 아니었어요?		等、等一下。明不是这里出生的吗？	needs_chinese_translation	False
+01560	22.94	24.02	だって関西弁だろ?	그야 간사이 사투리잖아?		可她说关西腔吧？	needs_chinese_translation	False
+01561	24.52	26.92	あ、そっか。で?	아, 그렇네요. 그래서요?		啊，对。然后？	needs_chinese_translation	False
+01562	26.92	32.5	あきらちゃんがこの町に来る前どうしていたか僕は知らない	아키라가 이 동네에 오기 전에 어떻게 지냈는지 난 몰라		明来这镇子之前做什么，我不知道	needs_chinese_translation	False
+01563	32.5	36.48	とにかく彼女は3年前この店にやってきたんだ	아무튼 그 애는 3년 전에 이 가게에 왔어		总之她三年前来到这家店	needs_chinese_translation	False
+01564	36.48	39.9	気の強そうな目で僕を睨んで	억세 보이는 눈으로 나를 노려보더군		用倔强的眼神瞪着我	needs_chinese_translation	False
+01565	39.9	45.38	ああこれはそういった筋の子だなってピンときたよ	아, 이 애는 그런 쪽 애구나 하고 딱 감이 왔지		我一下就知道这是那种来路的孩子	needs_chinese_translation	False
+01566	45.38	47.54	この子が不良だってさ	이 애가 불량이라는 거지		说这孩子是不良	needs_chinese_translation	False
+01567	47.54	48.3	はい	네		是	needs_chinese_translation	False
+01568	48.3	52.98	注文を聞いても答えずにとにかく睨んでいた	주문을 물어도 대답 없이 그저 노려보기만 했어		问她点什么也不答，只是瞪着	needs_chinese_translation	False
+01569	52.98	57.08	それで僕はホットミルクを出したんだよ	그래서 나는 따뜻한 우유를 내줬지		所以我给了她热牛奶	needs_chinese_translation	False
+01570	57.08	59.62	まるで犬か猫ですね	마치 개나 고양이 같네요		简直像猫狗	needs_chinese_translation	False
+01571	59.62	62.5	何も言わずに飲んでくれてね	아무 말 없이 마셔 줬어		她一声不响喝了	needs_chinese_translation	False
+01572	62.5	64.62	まあそれ以来さ	뭐, 그 뒤로 쭉이야		那之后	needs_chinese_translation	False
+01573	64.62	67.34	彼女はこの町に住み着いて	그 애는 이 동네에 눌러살게 됐고		她就住在这镇子	needs_chinese_translation	False
+01574	67.34	70.36	ここによく出入りするようになったんだ	여기에 자주 드나들게 됐지		常来这家店	needs_chinese_translation	False
+01575	70.36	75.54	そこであのトラブルがあったんだ	그러던 중 그 사건이 있었어		然后就出了那件事	needs_chinese_translation	False
+01576	75.54	76.58	トラブル?	사건?		那件事？	needs_chinese_translation	False

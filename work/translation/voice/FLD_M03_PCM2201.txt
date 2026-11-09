@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01927	0.0	3.1	オルガ、神崎マリカの件は聞いているな?	올가, 칸자키 마리카 건은 들었겠지?		奥尔加，神崎玛丽卡的事听说了吧？	needs_chinese_translation	False
+01928	3.46	6.06	ええ、昨日の会議で議題になったわ	네, 어제 회의에서 안건으로 올라왔어요		嗯，昨天的会议成了议题	needs_chinese_translation	False
+01929	6.06	7.54	キラーゼロがやられたのだ!	킬러제로가 당했단 말이다!		杀手零被干掉了！	needs_chinese_translation	False

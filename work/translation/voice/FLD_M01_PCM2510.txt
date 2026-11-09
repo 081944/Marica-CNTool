@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00852	0.0	5.46	幸きを二人同時に	사이키 둘을 동시에	받아쓰기 대조(2026-10-25 하스피 승인) — B·C «サイキ»(幸き 아님) — 01201 사이키와 같음	同时对付两个赛琪	needs_chinese_translation	False
+00853	5.46	7.52	こちらの不利は自命の利	이쪽의 불리는 곧 내 쪽의 이득		我们处于明显劣势	needs_chinese_translation	False

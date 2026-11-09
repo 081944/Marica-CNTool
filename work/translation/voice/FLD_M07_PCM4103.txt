@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03983	0.0	0.88	動いたみたいね	움직인 것 같네		好像动了	needs_chinese_translation	False
+03984	0.88	2.82	こっちは10分後か	이쪽은 10분 후인가		这边是十分钟后吗	needs_chinese_translation	False
+03985	2.82	4.38	カナメさん	카나메 씨		卡娜美	needs_chinese_translation	False

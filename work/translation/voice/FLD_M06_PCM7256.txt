@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03881	0.0	2.24	お前は	네놈은		你是	needs_chinese_translation	False
+03882	2.24	4.9	私はトゥルーマン	나는 트루먼		我是楚门	needs_chinese_translation	False
+03883	4.9	10.28	賢人同盟に選ばれた三代目トゥルーマンだ	현인동맹이 선택한 3대 트루먼이다		是贤人同盟选出的第三代楚门	needs_chinese_translation	False
+03884	10.28	14.36	シンザキお前の役目は終わった	신자키, 네 역할은 끝났다		新崎，你的任务结束了	needs_chinese_translation	False
+03885	14.36	17.38	黙らっしゃいトゥルーマンは私だ	닥쳐라, 트루먼은 나다		闭嘴，楚门是我	needs_chinese_translation	False
+03886	17.38	21.82	いや今のお前はただの黄色い豚だ	아니, 지금의 너는 그저 노란 돼지일 뿐이다		不，现在的你只是头黄皮猪	needs_chinese_translation	False
+03887	21.82	25.82	陰謀も計画も私が引き継いでやる	음모도 계획도 내가 이어받겠다		阴谋和计划都由我接手	needs_chinese_translation	False
+03888	25.82	29.06	安心して地獄に落ちるんだな	안심하고 지옥에 떨어지거라		安心下地狱去吧	needs_chinese_translation	False

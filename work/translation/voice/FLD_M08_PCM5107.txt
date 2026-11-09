@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04340	0.0	2.68	これは失礼。お怪我ありませんでしたか?	이거 실례했습니다. 다치신 데는 없으십니까?		失礼了。您没受伤吧？	needs_chinese_translation	False
+04341	3.3	6.18	あ、うちは別に平気やけど。	아, 난 딱히 괜찮은데.		啊，我倒没事。	needs_chinese_translation	False
+04342	7.08	12.42	そうですか。ところで、私どものホテルに何かご用ですか?	그렇습니까. 그런데, 저희 호텔에 무슨 볼일이라도 있으십니까?		这样啊。那么，几位来我们酒店有事吗？	needs_chinese_translation	False
+04343	13.06	16.16	え?あなた、ここのホテルの人ですの?	어머? 당신, 이 호텔 분이세요?		咦？你是这家酒店的人？	needs_chinese_translation	False
+04344	16.16	23.02	え?あ、申し遅れました。私は当ホテルのオーナー、村上と言います。	아, 소개가 늦었습니다. 저는 이 호텔의 오너, 무라카미라고 합니다.		呃？啊，失礼了。我是本酒店的老板，姓村上。	needs_chinese_translation	False
+04345	23.44	24.78	ホテルのオーナー?	호텔 오너?		酒店老板？	needs_chinese_translation	False
+04346	24.78	28.3	私たち今日の宿を探していましたの	저희 오늘 묵을 곳을 찾고 있었어요		我们正在找今天的住处	needs_chinese_translation	False
+04347	28.3	31.36	それでこちらのホテルが素晴らしいと思いまして	그래서 이 호텔이 멋지다고 생각했답니다		觉得这家酒店很不错	needs_chinese_translation	False

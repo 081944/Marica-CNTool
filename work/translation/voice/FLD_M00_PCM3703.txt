@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00507	0.0	2.0	アキラさん	아키라 씨		明小姐	needs_chinese_translation	False
+00508	2.0	4.0	自分がやるんか?	네가 할 거냐?		你要自己来吗？	needs_chinese_translation	False
+00509	4.0	6.0	せやな	그래야지		是啊	needs_chinese_translation	False
+00510	6.0	10.0	鉄砲にはPKバリアーが一番やしな	총에는 PK배리어가 제일이지		对枪来说ＰＫ屏障最管用	needs_chinese_translation	False
+00511	10.0	13.0	信長くん	노부나가 군		信长	needs_chinese_translation	False
+00512	13.0	17.0	私を撃って気が済むのなら、そうしたらいいわ	날 쏴서 속이 풀린다면, 그렇게 해		开枪打我你就能消气的话，那就打吧	needs_chinese_translation	False
+00513	17.0	18.0	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+00514	18.0	21.0	だけど、あなたのご両親の敵を撃てるのは	하지만, 당신 부모님의 원수를 쏠 수 있는 건		可是，能为你父母报仇的	needs_chinese_translation	False
+00515	21.0	23.0	君たちだって痛いのかい!	너희도 아픈 거잖아!		你们也会痛吗！	needs_chinese_translation	False
+00516	23.0	25.0	そう	맞아		是啊	needs_chinese_translation	False
+00517	25.0	28.0	でも、ダメだよね	근데, 안 되지		可是，不行啊	needs_chinese_translation	False
+00518	28.0	30.5	私だって、あなたと同じ目に遭えば	나도, 당신이랑 같은 일을 당하면		我要是也遭遇你那样的事	needs_chinese_translation	False
+00519	31.5	35.0	私に比べれば、あきらさんや信長くんの方が	나에 비하면, 아키라 씨랑 노부나가 군 쪽이		比起我，明和信长	needs_chinese_translation	False
+00520	35.5	37.5	ずっと辛い目に遭ってるんだもんね	훨씬 더 괴로운 일을 당했으니까		受的苦要多得多	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00134	0.0	8.64	軍服着たのがいて、揉めてて、とにかくわかってるのは、私が殺されかけたってこと。	군복 입은 사람이 있고, 실랑이하고, 아무튼 아는 건, 내가 죽을 뻔했다는 것.		有穿军服的人，起了冲突，总之我只知道，我差点被杀。	needs_chinese_translation	False
+00135	8.64	14.54	警察に届けないと、それとも母さんに相談?	경찰에 신고해야 하나, 아니면 엄마한테 상담?		得报警，还是跟妈妈商量？	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01595	0.0	1.4	ま、待たねえか!	야, 기다려!		等、等等！	needs_chinese_translation	False
+01596	3.2	4.7	恥かかせやがって!	망신을 줘 놓고!		让我丢脸！	needs_chinese_translation	False
+01597	4.7	5.7	しつこいにゃ!	끈질기네!		真烦人！	needs_chinese_translation	False

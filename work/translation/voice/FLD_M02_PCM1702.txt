@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01138	0.0	3.12	アキラは今、一つの問題を抱えていた。	아키라는 지금 한 가지 문제를 안고 있었다.		明现在有一个问题。	needs_chinese_translation	False

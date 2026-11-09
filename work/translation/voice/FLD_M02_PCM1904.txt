@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01177	0.0	2.0	えらい協賛売ってるわ	엄청나게 많이 팔고 있네		居然卖这么多	needs_chinese_translation	False

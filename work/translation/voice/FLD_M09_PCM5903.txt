@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04663	0.0	2.0	金本さん、見えて?	카네모토 씨, 보여?		金本，看得见吗？	needs_chinese_translation	False
+04664	2.7	5.5	ああ、ビジョンが浮かんでるで	응, 비전이 떠올라 있다 아이가		嗯，影像浮出来了	needs_chinese_translation	False
+04665	6.8	9.1	なんや、荒れ地やな	뭐꼬, 황무지네		什么啊，是荒地	needs_chinese_translation	False

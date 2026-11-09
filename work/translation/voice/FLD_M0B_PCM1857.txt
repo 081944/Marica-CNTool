@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05072	0.0	1.24	外国の方なんですか?	외국 분이세요?		您是外国人吗？	needs_chinese_translation	False
+05073	1.66	3.56	いえ、私は日本人ですよ。	아뇨, 저는 일본인입니다.		不，我是日本人。	needs_chinese_translation	False
+05074	4.38	6.58	ただ、外国での生活が長くてね。	다만, 외국 생활이 길어서요.		只是在国外生活久了。	needs_chinese_translation	False
+05075	7.42	9.6	仕事も部下に任せられるようになったので、	일도 부하에게 맡길 수 있게 되어서,		工作也能交给部下了，	needs_chinese_translation	False
+05076	10.26	12.38	こうして祖国に帰ってきたのですよ。	이렇게 조국에 돌아온 겁니다.		所以就这样回到祖国来了。	needs_chinese_translation	False
+05077	14.02	16.28	外から見るとよくわかるのですが、	밖에서 보면 잘 알 수 있는데,		从外面看就很清楚，	needs_chinese_translation	False
+05078	17.02	18.94	日本の自然は素晴らしい。	일본의 자연은 훌륭합니다.		日本的自然是极好的。	needs_chinese_translation	False
+05079	19.7	23.12	控えめでいて力強く、そして美しい。	절제되어 있으면서도 힘차고, 그리고 아름답죠.		克制而有力，而且美。	needs_chinese_translation	False
+05080	23.74	24.0	ええ。	네.		是啊。	needs_chinese_translation	False
+05081	24.4	26.5	だが人間の心はいけない。	하지만 인간의 마음은 좋지 않아요.		但人心不行。	needs_chinese_translation	False
+05082	26.5	26.56	はい。	네.		是。	needs_chinese_translation	False
+05083	27.18	28.08	荒んでいます。	황폐해져 있습니다.		荒废了。	needs_chinese_translation	False
+05084	28.08	30.46	私は思うのですよ	저는 생각하는 겁니다		我在想啊	needs_chinese_translation	False
+05085	30.46	33.68	日本はこのままどうなってしまうのか	일본은 이대로 어떻게 되어 버리는 걸까		日本就这样下去会变成什么样	needs_chinese_translation	False

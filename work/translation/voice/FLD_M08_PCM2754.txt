@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04161	0.0	5.6	あ、死にたくない	아, 죽고 싶지 않아		啊，我不想死	needs_chinese_translation	False
+04162	5.6	12.92	ルーマン、私はまだ戦えます	트루먼, 저는 아직 싸울 수 있습니다		楚门，我还能战斗	needs_chinese_translation	False
+04163	12.92	14.6	チャンスを	기회를		给我机会	needs_chinese_translation	False
+04164	14.6	23.72	おじいちゃん、仇が打てなくてごめんね	할아버지, 원수를 갚지 못해서 미안해		爷爷，对不起，我没能报仇	needs_chinese_translation	False

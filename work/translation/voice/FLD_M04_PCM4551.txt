@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02695	0.0	2.22	焦ってる焦ってる	초조해하네, 초조해해		急了急了	needs_chinese_translation	False
+02696	2.22	4.24	だけど無駄だよ	근데 소용없어		但没用	needs_chinese_translation	False
+02697	4.24	7.4	私はハーミオンたちと違って慎重なんだ	난 헤르미온 일당이랑 다르게 신중하거든		我和哈敏他们不同，很谨慎	needs_chinese_translation	False
+02698	7.4	9.86	簡単に尻尾はつかめないよ	그렇게 쉽게 꼬리 못 잡아		不会轻易被抓住尾巴	needs_chinese_translation	False

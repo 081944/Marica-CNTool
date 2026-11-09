@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05813	0.0	5.5	何度やっても同じこと	몇 번을 해봤자 똑같아		来多少次都一样	needs_chinese_translation	False
+05814	5.5	8.82	俺に物理攻撃は効かん	나한텐 물리 공격이 안 통한다		物理攻击对我无效	needs_chinese_translation	False

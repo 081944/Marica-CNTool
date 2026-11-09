@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00771	0.0	3.28	自分の力と同質の気配	내 힘과 같은 성질의 기척		和自己力量同质的气息	needs_chinese_translation	False
+00772	3.28	5.46	足元から来る	발밑에서 온다		从脚下传来	needs_chinese_translation	False
+00773	5.46	8.66	それは初めての感覚であった	그건 처음 느끼는 감각이었다		那是初次体验的感觉	needs_chinese_translation	False
+00774	8.66	10.26	私と同じ	나랑 똑같은		和我一样	needs_chinese_translation	False
+00775	10.26	12.3	誰	누구		谁	needs_chinese_translation	False

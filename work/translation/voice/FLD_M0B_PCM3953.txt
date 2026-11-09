@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05495	0.0	1.32	本当にやるのかい?	정말 할 거야?		真的要做吗？	needs_chinese_translation	False
+05496	1.72	3.44	もうこの手しかあらへん	이제 이 방법밖에 없어		只能这么做了	needs_chinese_translation	False
+05497	3.44	5.68	だけど泥棒だよ	하지만 도둑질이잖아		可那是偷啊	needs_chinese_translation	False
+05498	5.68	7.44	金やったら置いてくさかいに	돈이라면 두고 갈 테니까		钱我会留下	needs_chinese_translation	False
+05499	7.44	11.0	それに今は細かいこと言うてる余裕はあらへん	게다가 지금은 따질 여유가 없어		而且现在没空计较细节	needs_chinese_translation	False
+05500	12.26	13.0	見張っといてや	망 좀 봐 줘		帮我望风	needs_chinese_translation	False

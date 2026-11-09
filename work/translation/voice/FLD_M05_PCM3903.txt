@@ -1,0 +1,27 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03448	0.0	0.72	東堂さん	도도 씨		东堂先生	needs_chinese_translation	False
+03449	0.72	1.92	はい	네		是	needs_chinese_translation	False
+03450	1.92	5.46	確かに犯人の要求するダイヤ	분명 범인이 요구하는 다이아		犯人要求的钻石	needs_chinese_translation	False
+03451	5.46	7.42	ナイルの雫は	나일의 물방울은		尼罗河之滴	needs_chinese_translation	False
+03452	7.42	9.16	時価10億円です	시가 10억 엔입니다		时价十亿日元	needs_chinese_translation	False
+03453	9.16	11.34	我が家の財産ですが	우리 집 재산이긴 합니다만		虽是我家的财产	needs_chinese_translation	False
+03454	11.34	12.98	仕方ありません	어쩔 수 없습니다		也没办法	needs_chinese_translation	False
+03455	12.98	14.8	用意できるんですね	준비하실 수 있는 거죠		能准备好吧	needs_chinese_translation	False
+03456	14.8	16.64	ええ	네		是	needs_chinese_translation	False
+03457	16.64	18.58	それでは明日の正午	그럼 내일 정오		那么明天正午	needs_chinese_translation	False
+03458	18.58	21.0	我々と新宿駅に行きましょう	저희와 신주쿠역에 가시죠		和我们一起去新宿站吧	needs_chinese_translation	False
+03459	21.0	22.48	刑事さん	형사님		刑警先生	needs_chinese_translation	False
+03460	22.48	23.84	保証はできかねますが	보장은 드릴 수 없습니다만		我不能打包票	needs_chinese_translation	False
+03461	23.84	25.48	娘さんもダイヤも	따님도 다이아도		但你女儿和钻石	needs_chinese_translation	False
+03462	25.48	28.66	日本政府の威信にかけて守ってみせます	일본 정부의 위신을 걸고 지켜 내겠습니다		我以日本政府的威信担保，一定守住	needs_chinese_translation	False
+03463	28.66	30.68	よろしくお願いします	잘 부탁드립니다		拜托了	needs_chinese_translation	False
+03464	30.68	35.02	娘は幼い頃に母を亡くし	딸은 어릴 때 어머니를 여의고		女儿小时候就没了母亲	needs_chinese_translation	False
+03465	35.02	37.7	男手で育てたものですから	남자 손으로 키웠기 때문에		是我一个人拉扯大的	needs_chinese_translation	False
+03466	37.7	39.74	わがままなところもあります	제멋대로인 구석도 있습니다		所以有些任性的地方	needs_chinese_translation	False
+03467	39.74	44.58	しかし私にとってはたった一人の娘なのです	하지만 저에게는 하나뿐인 딸입니다		但对我来说，她是唯一的女儿	needs_chinese_translation	False
+03468	44.58	44.96	ええ	네		是啊	needs_chinese_translation	False
+03469	44.96	48.78	私にも娘がいるんでお気持ちは察します	저도 딸이 있어서 심정은 이해합니다		我也有女儿，能体会您的心情	needs_chinese_translation	False
+03470	48.78	50.48	それと東道さん	그리고 도도 씨		还有，东堂先生	needs_chinese_translation	False
+03471	50.48	51.32	はい	네		是	needs_chinese_translation	False
+03472	51.32	55.12	私は内閣調査室次長代行	저는 내각조사실 차장 대행이고		我是内阁调查室次长代理	needs_chinese_translation	False
+03473	55.12	56.94	刑事じゃないんで	형사는 아니라서요		不是刑警	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+﻿file,entry_name,entry_offset,width,height,pixel_offset,palette_file,palette_offset,label,note
+TITLE.BIN,TITL_WK.DT,0x38A00,320,240,0x12C00,TITLE.BIN,0x38000,TITL_WK,title screen city background; window verified byte-identical to VDP1 VRAM 0x13C00
+TITLE.BIN,TITL_WK.DT,0x38A00,320,256,0x37000,TITLE.BIN,0x38200,TITL_WK-logo,title logo layer; rows 1-64 wordmark 66-89 subtitle 203-247 Victor

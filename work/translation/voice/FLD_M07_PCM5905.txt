@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04088	0.0	1.0	カナメさん	카나메 씨		卡娜美	needs_chinese_translation	False
+04089	1.0	2.0	何?	왜?		什么？	needs_chinese_translation	False
+04090	2.0	7.0	カナメさんの予知能力で敵の作戦なんてわかるのかしら?	카나메 씨의 예지 능력으로 적의 작전 같은 걸 알 수 있을까?		用卡娜美的预知能力，能知道敌人的作战吗？	needs_chinese_translation	False
+04091	7.0	12.0	私の予知は近いうちに起こる一番印象的な事件を見ることができる力	내 예지는 가까운 시일 내에 일어날 가장 인상적인 사건을 볼 수 있는 힘이야		我的预知是能看到近期最印象深刻的事件的能力	needs_chinese_translation	False
+04092	13.0	15.0	できないことはないと思うけど	못 할 건 없다고 생각하지만		也不是做不到	needs_chinese_translation	False
+04093	15.0	16.0	ならお願い	그럼 부탁해		那就拜托了	needs_chinese_translation	False
+04094	16.0	19.0	やっぱりこっちから先手を打っていかないとダメだから	역시 이쪽에서 선수를 쳐야 하니까		毕竟还是得我们先出手	needs_chinese_translation	False
+04095	20.0	21.0	わかったわ	알았어		知道了	needs_chinese_translation	True

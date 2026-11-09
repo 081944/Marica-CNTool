@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01373	0.0	1.7	な、なんや?	뭐, 뭐야?		什、什么？	needs_chinese_translation	False
+01374	1.7	4.1	俺に金を与えろ!	나한테 돈을 내놔!		给我钱！	needs_chinese_translation	False
+01375	4.1	5.14	強盗か!	강도냐!		抢劫吗！	needs_chinese_translation	False
+01376	6.94	9.26	俺は強盗なんかじゃない	난 강도 따위가 아니야		我不是抢劫	needs_chinese_translation	False
+01377	9.26	11.94	真実の資本主義を実践する	진정한 자본주의를 실천하는		我是实践真实资本主义的	needs_chinese_translation	False
+01378	11.94	13.4	求道者だ!	구도자다!		求道者！	needs_chinese_translation	False
+01379	13.4	14.94	エリクスが好きな強盗ね	억지 논리를 좋아하는 강도네	받아쓰기 대조(2026-10-25 하스피 승인) — A·B «ヘリクツ»(エリクス 아님)	还挺有信仰的强盗吧	needs_chinese_translation	False
+01380	14.94	16.0	うるせえ!	시끄러워!		闭嘴！	needs_chinese_translation	False
+01381	16.0	17.76	金を出しやがれ!	돈 내놔!		把钱拿出来！	needs_chinese_translation	False

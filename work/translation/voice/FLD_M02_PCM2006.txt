@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01207	0.0	3.0	ファクション・オブ・トゥルー 工作員31号	팩션 오브 트루 공작원 31호		真实派　工作员31号	needs_chinese_translation	False
+01208	3.5	4.8	身分証明書	신분증명서		身份证明	needs_chinese_translation	False
+01209	5.8	8.5	参加作戦名 トゥルーリーガー作戦	참가 작전명 트루 리거 작전		参加作战名　真实同盟作战	needs_chinese_translation	False
+01210	9.7	10.5	CD	CD		ＣＤ	needs_chinese_translation	False
+01211	11.5	12.5	ブレーク作戦	브레이크 작전		破坏作战	needs_chinese_translation	False
+01212	14.1	14.7	これや!	이거다!		就是这个！	needs_chinese_translation	False

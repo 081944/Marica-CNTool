@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03300	0.0	0.96	やっぱり僕嫌だ!	역시 난 싫어!		我还是不干！	needs_chinese_translation	False

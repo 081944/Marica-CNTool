@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00088	0.0	4.44	くそ、こうも早く捕捉されるとは	젠장, 이렇게나 빨리 포착당하다니		可恶，没想到这么快就被发现	needs_chinese_translation	False

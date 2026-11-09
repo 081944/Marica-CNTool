@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05845	0.0	1.8	空間に消えてもらったわ	공간 속으로 사라지게 해줬어		让她消失在空间里了	needs_chinese_translation	False
+05846	1.8	3.6	オルガー	올가ー		奥尔加——	needs_chinese_translation	False

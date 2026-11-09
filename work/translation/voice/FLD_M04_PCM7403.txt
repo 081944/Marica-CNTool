@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02801	0.0	7.56	うん、この近所だよ。被害者は仕事帰りのOL、帰宅途中の女子大生に女子高生。	응, 이 근처야. 피해자는 퇴근길 회사원, 귀가하던 여대생에 여고생.		嗯，就在附近。被害者是下班ＯＬ、回家路上的女大学生和女高中生。	needs_chinese_translation	False
+02802	8.56	16.56	流れてる情報を総合して考えてみると、被害者は全て女性。多分ファクトの仕業だよ。	나도는 정보를 종합해서 생각해 보면, 피해자는 전부 여성. 아마 팩트 짓일 거야.		综合情报，被害者全是女性。大概是法克特干的。	needs_chinese_translation	False
+02803	17.34	26.52	そっか。ポリが捜査始めてるんやったら、うちらがつかめるネタも少ないかもしれへんけど、調べてみる必要はあるな。	그렇구나. 경찰이 수사 시작했으면, 우리가 잡을 수 있는 건도 적을지 모르지만, 알아볼 필요는 있네.		这样。警察在查的话我们能抓的线索可能少，但有必要查。	needs_chinese_translation	False

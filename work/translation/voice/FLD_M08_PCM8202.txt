@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04650	0.0	3.24	敵?もう巻き込まれちゃったみたいね	적? 벌써 휘말려 버린 것 같네		敌人？看来已经被卷进来了	needs_chinese_translation	False
+04651	3.24	4.66	カナメお嬢様	카나메 아가씨		卡娜美小姐	needs_chinese_translation	False
+04652	4.66	6.4	いい機会だわ	좋은 기회야		正好是个机会	needs_chinese_translation	False
+04653	6.4	8.98	林、見てらっしゃい	하야시, 잘 보고 있어		林，你看着	needs_chinese_translation	False
+04654	8.98	11.8	あれから私が何をしてきたのか	그 뒤로 내가 무엇을 해왔는지		那之后我都做了些什么	needs_chinese_translation	False
+04655	11.8	13.9	たった三人で	겨우 셋이서		就凭三个人	needs_chinese_translation	False
+04656	13.9	16.68	東道カナメを甘く見ないことね	토도 카나메를 우습게 보지 않는 게 좋을걸		可别小看东道卡娜美	needs_chinese_translation	False
+04657	16.68	18.58	カナメお嬢様	카나메 아가씨		卡娜美小姐	needs_chinese_translation	False

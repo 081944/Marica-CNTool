@@ -1,0 +1,19 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03789	0.0	0.88	マリカ!	마리카!		玛丽卡！	needs_chinese_translation	False
+03790	0.88	1.8	母さん!	엄마!		妈妈！	needs_chinese_translation	False
+03791	1.8	3.4	今どこにいるの?	지금 어디 있어?		你现在在哪儿？	needs_chinese_translation	False
+03792	3.4	6.28	うん、安心して	응, 안심해		嗯，放心	needs_chinese_translation	False
+03793	6.28	9.36	私今、東京で一番安全な場所にいるわ	나 지금, 도쿄에서 제일 안전한 곳에 있어		我现在在东京最安全的地方	needs_chinese_translation	False
+03794	9.36	10.52	マリカ…	마리카…		玛丽卡……	needs_chinese_translation	False
+03795	10.52	15.4	母さん、明後日にはきっと家に帰れる	엄마, 모레면 꼭 집에 돌아갈게		妈妈，后天我一定能回家	needs_chinese_translation	False
+03796	15.4	18.96	だから、安心して	그러니까, 안심해		所以，别担心	needs_chinese_translation	False
+03797	18.96	24.0	絶対に帰るから、約束する	꼭 돌아갈게, 약속해		我一定回去，约好了	needs_chinese_translation	False
+03798	24.0	25.84	わかったわ、マリカ	알았어, 마리카		知道了，玛丽卡	needs_chinese_translation	False
+03799	25.84	28.84	母さんは何も聞かない	엄마는 아무것도 안 물어볼게		妈妈什么都不问	needs_chinese_translation	False
+03800	28.84	31.44	ありがとう信じてくれるのね	고마워, 믿어주는 거네		谢谢，你愿意相信我	needs_chinese_translation	False
+03801	31.44	34.08	娘を信じない母親なんていないわよ	딸을 안 믿는 엄마는 없어		哪有母亲不信自己女儿的	needs_chinese_translation	False
+03802	34.08	37.56	マリカ気をつけてね	마리카 조심해		玛丽卡，小心点	needs_chinese_translation	False
+03803	37.56	38.22	うん	응		嗯	needs_chinese_translation	False
+03804	38.22	42.54	マリカが大好きなシチューを作って待ってるから	마리카가 좋아하는 스튜 만들어 놓고 기다릴 테니까		我会做你最爱吃的炖菜等你回来	needs_chinese_translation	False
+03805	42.54	43.56	うん	응		嗯	needs_chinese_translation	False
+03806	43.56	45.58	うん	응		嗯	needs_chinese_translation	False

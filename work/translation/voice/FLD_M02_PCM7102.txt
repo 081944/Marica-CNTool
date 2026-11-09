@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01650	0.0	3.48	ほんで、今に至る。そういうわけや。	그래서 지금에 이르렀다. 그런 사정이다.		然后就是现在。就是这么回事。	needs_chinese_translation	False
+01651	5.3	7.74	なんや?聞いてへんかったんか?	와? 안 듣고 있었나?		什么？你没听说吗？	needs_chinese_translation	False
+01652	9.1	12.36	話は長い。そんな内容。	이야기가 길다. 그런 내용이다.		话很长。就这些内容。	needs_chinese_translation	False
+01654	16.16	16.62	なんや?	와?		什么？	needs_chinese_translation	False

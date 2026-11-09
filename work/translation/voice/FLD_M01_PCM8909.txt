@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01111	0.0	4.0	クリスって人、表向きはどこで何をやっているんですか?	크리스라는 사람, 겉으로는 어디서 뭘 하고 있나요?		克里斯表面上是做什么的？	needs_chinese_translation	False
+01112	4.0	6.0	芸能プロダクションの社長だ	연예 기획사 사장이다		演艺公司的社长	needs_chinese_translation	False
+01113	6.0	7.0	え?	네?		诶？	needs_chinese_translation	False
+01114	7.0	13.0	F資本の出資だろうが、今日はそのプロダクションのオーディションに出席しているらしい	FC-1의 출자겠지만, 오늘은 그 기획사의 오디션에 참석하고 있다는군		Ｆ资本出资的，今天好像出席那家公司的选拔会	needs_chinese_translation	False
+01115	13.0	14.0	ケイコが…	케이코가…		惠子她……	needs_chinese_translation	False
+01116	14.0	15.0	あ?	응?		啊？	needs_chinese_translation	False
+01117	15.0	17.0	ケイコが危ない!	케이코가 위험해!		惠子有危险！	needs_chinese_translation	False
+01118	17.0	19.0	カブラギさん、その場所わかっているんですか?	카부라기 씨, 그 장소 알고 계세요?		镝木先生，你知道地点吗？	needs_chinese_translation	False
+01119	19.0	20.0	お、おう	어, 어		哦、哦	needs_chinese_translation	False
+01120	20.0	22.0	今すぐ連れていってください!	지금 당장 데려가 주세요!		请马上带我去！	needs_chinese_translation	False
+01121	22.0	25.0	私の友達がそのオーディションに行ってるかもしれないんです!	제 친구가 그 오디션에 갔을지도 몰라요!		我朋友可能去了那个选拔会！	needs_chinese_translation	False
+01122	25.0	26.0	わかった!	알았다!		好！	needs_chinese_translation	True

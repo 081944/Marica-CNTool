@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05897	0.0	3.66	トゥルーマンを思う気持ちが、私の力を膨らませる。	트루먼을 생각하는 마음이, 내 힘을 부풀게 한다.		思念楚门的心情，让我的力量膨胀。	needs_chinese_translation	False
+05898	4.74	6.54	なら、私と一緒だ。	그럼, 나랑 똑같네.		那和我一样。	needs_chinese_translation	False
+05899	8.14	9.98	私も自分の世界が好き。	나도 내 세계가 좋아.		我也喜欢自己的世界。	needs_chinese_translation	False
+05900	11.08	13.12	決して誰にも壊させはしない。	절대 누구에게도 망가뜨리게 두지 않아.		绝不让任何人破坏。	needs_chinese_translation	False
+05901	14.18	15.58	私とあなたは同じ。	나랑 너는 같아.		我和你一样。	needs_chinese_translation	False
+05902	16.72	18.04	どっちが悪いとかじゃない!	어느 쪽이 나쁘다거나 하는 게 아니야!		不是谁对谁错的问题！	needs_chinese_translation	False

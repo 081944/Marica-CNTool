@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04298	0.0	0.58	ダーニティス	다니티스		达尼提斯	needs_chinese_translation	False

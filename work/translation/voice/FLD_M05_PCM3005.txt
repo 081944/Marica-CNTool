@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03267	0.0	3.96	PKバリアーによる冗談は	PK 배리어에 튕긴 탄환은		念力屏障挡下的子弹	needs_chinese_translation	False
+03268	3.96	6.58	道行く人々の命を奪っていた	길 가던 사람들의 목숨을 앗아갔다		夺走了路人的命	needs_chinese_translation	False
+03269	6.58	9.5	む、むちゃくちゃシオル	무, 무모한 짓을 하는구먼		太、太乱来了	needs_chinese_translation	False

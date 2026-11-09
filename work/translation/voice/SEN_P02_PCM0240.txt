@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05863	0.0	4.42	その程度の力で私たちに立ち向かおうなんて、笑わせるわ。	그 정도 힘으로 우리한테 맞서려 하다니, 웃기는군.		就那点力量想对抗我们，可笑。	needs_chinese_translation	False
+05864	5.42	7.68	まだだ!まだ終わらんぞ!	아직이다! 아직 안 끝났어!		还没！还没结束！	needs_chinese_translation	False

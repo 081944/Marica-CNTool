@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03592	0.0	2.54	あれ?お父様?	어라? 아버지?		咦？父亲？	needs_chinese_translation	False
+03593	3.76	17.04	この度、我が東道グループは一連のファクト問題に対応すべく、資本の一部を援助金として政府各機関に寄付することを決定いたしました。	이번에, 저희 토도 그룹은 일련의 팩트 문제에 대응하고자, 자본 일부를 지원금으로 정부 각 기관에 기부하기로 결정했습니다.		此次，我东道集团为应对一连串法克特问题，决定将部分资本作为援助金捐给政府各机关。	needs_chinese_translation	False
+03594	18.94	27.4	凶悪なテロリストに対抗するため、我々グループは政府への全面的な協力をここに宣言します。	흉악한 테러리스트에 대항하기 위해, 저희 그룹은 정부에 전면적으로 협력할 것을 이 자리에서 선언합니다.		为对抗凶恶的恐怖分子，本集团在此宣布全面协助政府。	needs_chinese_translation	False
+03595	27.4	30.7	資金援助なんて	자금 지원이라니		资金援助什么的	needs_chinese_translation	False
+03596	30.7	34.02	カナメさんのお父さんも思い切ったことするな	카나메 씨 아버지도 과감한 일을 하시네		卡娜美的父亲也真敢做	needs_chinese_translation	False
+03597	34.02	35.84	どうせスタンドプレイよ	어차피 혼자 공치사하는 거야		反正就是作秀	needs_chinese_translation	False
+03598	35.84	39.02	あの人が自分の利益にならないことするわけないわ	저 사람이 자기 이익이 안 되는 일을 할 리가 없어		那人才不会做对自己没好处的事	needs_chinese_translation	False
+03599	39.02	40.4	素直やないな	순순하지 않네		真不坦率啊	needs_chinese_translation	False
+03600	40.4	41.66	何よ金本さん	뭐야, 카네모토 씨		干嘛啊金本	needs_chinese_translation	False
+03601	41.66	44.8	ああやって声明出さんでも援助の方法はあるやろ	저렇게 성명 안 내도 지원할 방법은 있잖아		用不着那样发声明，也有援助的办法吧	needs_chinese_translation	False
+03602	44.8	48.06	命狙われる覚悟があっての発表や	목숨을 노려질 각오를 하고 한 발표야		那是做好了被盯上性命的觉悟才发的	needs_chinese_translation	False

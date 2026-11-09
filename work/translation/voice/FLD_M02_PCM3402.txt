@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01280	0.0	6.34	レーザーによる傷口は塞がることなく、マリカの足にその刻印を焼き付けていた。	레이저에 의한 상처는 아물지 않은 채, 마리카의 다리에 그 각인을 새기고 있었다.		激光造成的伤口没能合上，在她的脚上烙下了印记。	needs_chinese_translation	False
+01281	7.52	7.98	マリカ?	마리카?		玛丽卡？	needs_chinese_translation	False
+01282	8.7	13.04	物を動かす力があるなら、傷を治すこともできると思うの。	물건을 움직이는 힘이 있다면, 상처를 치료할 수도 있을 것 같아.		既然有移动物体的力量，应该也能治伤。	needs_chinese_translation	False

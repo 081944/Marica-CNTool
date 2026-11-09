@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04339	0.0	1.2	どこに目つけてるんや!	눈을 어디다 달고 다니는 거야!		你看哪儿呢！	needs_chinese_translation	False

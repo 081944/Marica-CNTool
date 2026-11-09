@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01427	0.0	5.02	また取り逃した。あいつら、戦いに慣れてきているのか?	또 놓쳤다. 저 녀석들, 싸움에 익숙해지고 있는 건가?		又让她们跑了。她们开始习惯战斗了吗？	needs_chinese_translation	False

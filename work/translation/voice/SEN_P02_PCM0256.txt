@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05906	0.0	1.0	行くわよ!	간다!		上！	needs_chinese_translation	False
+05907	1.0	2.0	ええ!	응!		好！	needs_chinese_translation	False

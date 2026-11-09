@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05338	0.0	1.26	カナベさん、どうだった?	카나메 씨, 어땠어?		卡娜美，怎么样？	needs_chinese_translation	False
+05339	2.02	8.06	専門的な内容はよくわからないけど、遺伝子破損を薬品で治療するための研究をしているみたい。	전문적인 내용은 잘 모르겠지만, 유전자 파손을 약품으로 치료하기 위한 연구를 하는 것 같아.		专业内容我不太懂，但好像在做用药物治疗基因损伤的研究。	needs_chinese_translation	False
+05340	8.72	10.22	よくわからないね。	잘 모르겠네.		不太懂啊。	needs_chinese_translation	False
+05341	10.96	13.74	幸い、薬品はまだ盗まれていないみたいね。	다행히, 약품은 아직 도난당하지 않은 것 같네.		幸好药品好像还没被偷。	needs_chinese_translation	False
+05342	14.42	17.92	ただ、それらしい連中は夜中にうろうろしているよね。	다만, 그럴싸한 놈들이 한밤중에 어슬렁거리고 있잖아.		只是，看着像那伙人的家伙半夜在晃。	needs_chinese_translation	False
+05343	18.56	19.86	そうやったら、ちょうどええ。	그렇다면, 마침 잘됐네.		那正好。	needs_chinese_translation	False

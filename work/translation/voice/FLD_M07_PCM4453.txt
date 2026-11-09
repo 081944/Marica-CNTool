@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04053	0.0	6.46	これではっきりしたわ。あいつらの狙いは、強化されたトゥルーワールドで暴動を起こすこと。	이걸로 확실해졌어. 저들의 목적은 강화된 트루 월드에서 폭동을 일으키는 거야.		这样就清楚了。他们的目的是用强化过的《真实世界》引发暴动。	needs_chinese_translation	False
+04054	7.46	13.52	その隙にクーデターでも起こすんでしょうけど、だとすれば、いずれ各地にあのライトバンが出現するわ。	그 틈에 쿠데타라도 일으키려는 거겠지만, 그렇다면 머지않아 각지에 저 라이트밴이 출현할 거야.		趁那空档发动政变吧。那样的话，迟早各地都会出现那种面包车。	needs_chinese_translation	False
+04055	14.2	15.66	そんなことになったら…	그렇게 되면…		要是变成那样……	needs_chinese_translation	False
+04056	15.66	21.52	東京は大変なことになるわね。元が民間人だけに、私たちも攻撃できないし。	도쿄는 큰일이 나겠네. 원래 민간인이라 우리도 공격할 수 없고.		东京就不得了了。毕竟原本是平民，我们也不能攻击。	needs_chinese_translation	False
+04057	22.1	23.04	どないしたらええんや。	어쩌면 좋냐.		那该怎么办啊。	needs_chinese_translation	False
+04058	23.04	27.04	ライト板がどこから発射しているのかを突き止められれば	라이트밴이 어디서 발사되는지 알아낼 수 있다면	받아쓰기 대조(2026-10-25 하스피 승인) — C «ライトバン»	只要能查出发射光板的地方	needs_chinese_translation	False
+04059	27.04	31.92	結局元になっている支部なり作戦の指揮者なりをどうにかすればね	결국 근원인 지부든 작전 지휘자든 어떻게든 처리하면 되는데		总之把作为源头的支部或者作战指挥者解决掉就行	needs_chinese_translation	False
+04060	31.92	34.44	手間はかかるけどしゃあないな	품은 들겠지만 어쩔 수 없지		虽然费事，也没办法	needs_chinese_translation	False
+04061	34.44	37.16	で、どないして突き止めるんや	그래서, 어떻게 알아낼 건데		那，怎么查出来	needs_chinese_translation	False
+04062	37.16	41.18	連中のことや手がかりなんて大してあらへんやろ	그놈들이라 단서도 별로 없겠지		关于那帮人，也没什么线索吧	needs_chinese_translation	False
+04063	41.18	44.24	そう、そこが問題なのよね	맞아, 그게 문제야		对，问题就在这儿	needs_chinese_translation	False

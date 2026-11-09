@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01325	0.0	3.44	中学の頃の同級生って、住所はわかるの?	중학교 때 동급생인데, 주소는 알아?		初中同学你还知道地址？	needs_chinese_translation	False
+01326	3.8	4.74	わかる、わかるよ。	알아, 알고말고.		知道，知道啊。	needs_chinese_translation	False

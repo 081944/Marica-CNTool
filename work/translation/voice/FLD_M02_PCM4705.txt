@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01470	0.0	0.38	僕は?	나는?		我呢？	needs_chinese_translation	False
+01471	0.86	4.02	戦力が嫌。ここでこいつの見張りしとき。	넌 전력이 안 돼. 여기서 이 녀석 감시하고 있어.		不用你。在这看着这家伙。	needs_chinese_translation	False
+01472	5.3	5.78	行くわよ。	간다.		走了。	needs_chinese_translation	False

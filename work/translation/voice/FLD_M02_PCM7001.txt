@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01579	0.0	4.04	あれは3年前、雨の日やった。	그건 3년 전, 비 오는 날이었다.		那是三年前，一个雨天。	needs_chinese_translation	False

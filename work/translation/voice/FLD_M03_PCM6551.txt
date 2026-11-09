@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02318	0.0	5.14	神崎マリカ、あなたは取り返しのつかないことをしているのよ。	칸자키 마리카, 당신은 돌이킬 수 없는 짓을 하고 있는 거예요.		神崎玛丽卡，你在做无法挽回的事。	needs_chinese_translation	False
+02319	6.28	7.92	どうしても邪魔するなら。	그래도 방해하겠다면.		非要妨碍的话。	needs_chinese_translation	False

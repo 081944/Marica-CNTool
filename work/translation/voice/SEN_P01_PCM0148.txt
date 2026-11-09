@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05739	0.0	2.66	これが真実の光だ!	이것이 진실의 빛이다!		这就是真实之光！	needs_chinese_translation	False

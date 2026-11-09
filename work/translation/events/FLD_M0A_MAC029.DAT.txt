@@ -1,0 +1,85 @@
+# FLD/M0A/MAC029.DAT | source_sha256=9720961F07813D0A9BF3FE4D708803904553C86F892207DFEDFBAA98FB7C0B9A | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M0A_MAC029.DAT.json
+
+[0000] @0x010404 len=22 kind=dialogue | かなめは精神を集中した | 卡娜美集中了精神
+[0001] @0x010426 len=28 kind=dialogue | あきらは日記をまりかに見せた | 明把日记给玛丽卡看了
+[0002] @0x01044e len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0003] @0x010468 len=36 kind=dialogue | 会社員「怪しい奴？　知らないなぁ…」 | 职员“可疑的人？　没听说过啊……”
+[0004] @0x010498 len=38 kind=dialogue | 会社員「左の路地に怪しい奴を見たが…」 | 职员“左边巷子倒是见过个可疑的人…”
+[0005] @0x0104ca len=34 kind=dialogue | 会社員「テロリストもいつになったら | 职员“恐怖分子到底
+[0006] @0x0104f0 len=32 kind=dialogue | 　　　　退治されるのだろうか…」 | 　　　　什么时候才能消灭呢……”
+[0007] @0x01051c len=30 kind=dialogue | 会社員「うーむ　通信でこの街に | 职员“唔，通讯里说
+[0008] @0x01053e len=26 kind=dialogue | 　　　　テロリストがいると | 　　　　这座城里有
+[0009] @0x01055c len=22 kind=dialogue | 　　　　聞いたのだが」 | 　　　　恐怖分子啊……”
+[0010] @0x01057e len=22 kind=dialogue | 主婦「この辺は平和よぉ | 主妇“这一带挺太平的
+[0011] @0x010598 len=26 kind=dialogue | 　　　今のところはだけど」 | 　　　——至少现在是”
+[0012] @0x0105be len=32 kind=dialogue | 主婦「あやしい奴？　テロリスト？ | 主妇“可疑的人？　恐怖分子？
+[0013] @0x0105e2 len=34 kind=dialogue | 　　　うーんこの街にもいるかもね」 | 　　　唔，这城里说不定也有呢”
+[0014] @0x010610 len=22 kind=dialogue | 主婦「ここは西馬込よ」 | 主妇“这儿是西马込”
+[0015] @0x010632 len=14 kind=dialogue | 工作員「く…」 | 特工“唔……”
+[0016] @0x010650 len=26 kind=dialogue | 子供「まだまだあついなー」 | 小孩“还是好热啊——”
+[0017] @0x010676 len=32 kind=dialogue | 子供「おねぇちゃん　あそぼーよ」 | 小孩“姐姐　陪我玩嘛——”
+[0018] @0x0106a2 len=26 kind=dialogue | 子供「あたしテロリストって | 小孩“我好想看一次
+[0019] @0x0106c0 len=28 kind=dialogue | 　　　いちどみてみたいなー」 | 　　　恐怖分子啊——”
+[0020] @0x0106e8 len=30 kind=dialogue | 子供「ママがあんまりおそくまで | 小孩“妈妈说太晚了
+[0021] @0x01070a len=20 kind=dialogue | 　　　あそぶなって」 | 　　　就别玩了……”
+[0022] @0x010732 len=16 kind=dialogue | 会社員「ここは今 | 职员“这儿好像
+[0023] @0x010746 len=24 kind=dialogue | 　　　　工事中らしいね」 | 　　　　正在施工呢”
+[0024] @0x01076a len=16 kind=dialogue | 会社員「ここは今 | 职员“这儿正在施工，
+[0025] @0x01077e len=30 kind=dialogue | 　　　　工事中で通れないんだ」 | 　　　　过不去呢”
+[0026] @0x0107a6 len=32 kind=dialogue | 会社員「地上の通風口からなら中を | 职员“从地上的通风口
+[0027] @0x0107ca len=32 kind=dialogue | 　　　　のぞけるんだろうけど…」 | 　　　　应该能看见里面吧……”
+[0028] @0x0107f6 len=34 kind=dialogue | 会社員「この駅の下で工事をしている | 职员“听说这站底下在施工，
+[0029] @0x01081c len=38 kind=dialogue | 　　　　そうだけど　何の工事なんだ？」 | 　　　　也不知是啥工程啊？”
+[0030] @0x01084e len=26 kind=dialogue | かなめは作業員の心を読んだ | 卡娜美读出了工人的心
+[0031] @0x010872 len=30 kind=dialogue | 『工事現場の更に地下　収容施設 | 工地再往下　收容设施
+[0032] @0x010894 len=20 kind=dialogue | 　武蔵野ライズを拉致 | 　绑架武藏野莱斯
+[0033] @0x0108ac len=24 kind=dialogue | 　トゥルーリーガー作戦』 | 　真实同盟作战
+[0034] @0x0108d4 len=26 kind=dialogue | かなめは作業員の心を読んだ | 卡娜美读出了工人的心
+[0035] @0x0108f8 len=32 kind=dialogue | 『きれいな子だなぁ…　性格悪そう | 长得真漂亮…　脾气好像不咋样
+[0036] @0x01091c len=32 kind=dialogue | 　いいにおいすんなぁ…　俺は臭い | 　好香啊…　可我身上臭
+[0037] @0x010940 len=30 kind=dialogue | 　早く仕事おわんねぇかなぁ…』 | 　活儿早点干完就好了…
+[0038] @0x01096a len=22 kind=dialogue | 扉には鍵がかかっている | 门上着锁
+[0039] @0x01098c len=34 kind=dialogue | 選手「た　助けに来てくれたのかい？ | 选手“你、你是来救我们的吗？
+[0040] @0x0109b2 len=22 kind=dialogue | 　　　ありがとう！！」 | 　　　谢谢！！”
+[0041] @0x0109d8 len=32 kind=dialogue | 選手「き　きみは何者なんだ！？」 | 选手“你、你到底是什么人！？”
+[0042] @0x010a02 len=32 kind=dialogue | かなめ「説明している暇はないわ」 | 卡娜美“没空跟你解释了”
+[0043] @0x010a2c len=18 kind=dialogue | 選手「あ　ああ…」 | 选手“啊、啊……”
+[0044] @0x010a4e len=28 kind=dialogue | 選手「ほ　他のみんなは！？」 | 选手“大、大家呢！？”
+[0045] @0x010a74 len=22 kind=dialogue | かなめ「全員助かります | 卡娜美“所有人都能得救，
+[0046] @0x010a8e len=32 kind=dialogue | 　　　　とにかく今は逃げて！！」 | 　　　　总之快逃！！”
+[0047] @0x010abe len=18 kind=dialogue | 選手「お　おまえも | 选手“你、你也是
+[0048] @0x010ad4 len=28 kind=dialogue | 　　　誘拐犯の一味だな！！」 | 　　　绑架犯的同伙吧！！”
+[0049] @0x010b20 len=28 kind=dialogue | かなめ「早く逃げてください！ | 卡娜美“请快逃！
+[0050] @0x010b40 len=28 kind=dialogue | 　　　　選手は全員無事に解放 | 　　　　选手全都平安
+[0051] @0x010b60 len=24 kind=dialogue | 　　　　されました！！」 | 　　　　获救了！！”
+[0052] @0x010b82 len=24 kind=dialogue | 監督「き　君はもしかして | 教练“你、你该不会
+[0053] @0x010b9e len=30 kind=dialogue | 　　　オーナーの娘さんじゃ…」 | 　　　是老板的女儿吧……”
+[0054] @0x010bc6 len=18 kind=dialogue | かなめ「早く！！」 | 卡娜美“快！！”
+[0055] @0x010be8 len=32 kind=dialogue | かなめ「早く逃げてください！！」 | 卡娜美“请快点逃出去！！”
+[0056] @0x010c12 len=20 kind=dialogue | 監督「私は最後でいい | 教练“我最后就行，
+[0057] @0x010c2a len=26 kind=dialogue | 　　　先に選手を全員助けて | 　　　先把选手们
+[0058] @0x010c48 len=18 kind=dialogue | 　　　やってくれ」 | 　　　全都救出来吧”
+[0059] @0x010c6e len=24 kind=dialogue | 扉にはコントロールルーム | 门上写着“控制室”
+[0060] @0x010c8a len=14 kind=dialogue | と書かれている | 几个字
+[0061] @0x010ca8 len=30 kind=dialogue | 信長はコンピューターを操作した | 信长操作了电脑
+[0062] @0x010cda len=24 kind=dialogue | 足元の通風口から地下鉄の | 从脚边的通风口能看见
+[0063] @0x010cf6 len=12 kind=dialogue | 線路が見える | 地铁轨道
+[0064] @0x010d12 len=22 kind=dialogue | あきらはデータルームの | 明操作了
+[0065] @0x010d2c len=24 kind=dialogue | コンピューターを操作した | 资料室的电脑
+[0066] @0x010d58 len=24 kind=dialogue | 隠し扉は警察の手によって | 暗门已经被警方
+[0067] @0x010d74 len=12 kind=dialogue | 塞がれている | 封死了
+[0068] @0x010d94 len=26 kind=dialogue | まりかはかなめの手を握った | 玛丽卡握住了卡娜美的手
+[0069] @0x010dba len=30 kind=dialogue | かなめは敵の頭に軽く手を当てた | 卡娜美轻轻把手按在敌人头上
+[0070] @0x010de4 len=26 kind=dialogue | 関係者はかなめの手を取った | 相关人员拉起了卡娜美的手
+[0071] @0x010e0a len=22 kind=dialogue | かなめは林の手を取った | 卡娜美拉起了林的手
+[0072] @0x010e2c len=12 kind=dialogue | ロッカーには | 储物柜里
+[0073] @0x010e3c len=18 kind=dialogue | #1アップツール#0が | #1强化工具#0
+[0074] @0x010e52 len=10 kind=dialogue | 入っていた | 就在里面
+[0075] @0x010e6c len=12 kind=dialogue | ロッカーには | 储物柜里
+[0076] @0x010e7c len=18 kind=dialogue | #1アップツール#0が | #1强化工具#0
+[0077] @0x010e92 len=10 kind=dialogue | 入っていた | 就在里面
+[0078] @0x010eac len=12 kind=dialogue | ロッカーには | 储物柜里
+[0079] @0x010ebc len=18 kind=dialogue | #1アップツール#0が | #1强化工具#0
+[0080] @0x010ed2 len=10 kind=dialogue | 入っていた | 就在里面

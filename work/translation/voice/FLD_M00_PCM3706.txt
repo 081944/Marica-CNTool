@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00539	0.0	1.92	撃てるわけないだろ?	쏠 수 있을 리가 없잖아?		怎么可能开得了枪？	needs_chinese_translation	False
+00540	1.92	3.8	あんた何考えてんだよ!	당신 무슨 생각하는 거야!		你到底在想什么！	needs_chinese_translation	False
+00541	8.4	13.82	信長君、私もどうしていいか分かんないよ	노부나가 군, 나도 어떻게 해야 할지 모르겠어		信长，我也不知道该怎么办	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04513	0.0	3.92	フハハハハハ!ディスクは頂いたぞ!	푸하하하하! 디스크는 받았다!		呼哈哈哈哈！光盘我收下了！	needs_chinese_translation	False
+04514	3.92	4.84	しまった!	아차!		糟了！	needs_chinese_translation	False

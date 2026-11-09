@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01744	0.0	2.08	伊豆南端遥か400キロ	이즈 남단에서 멀리 400킬로미터		伊豆南端远外400公里	needs_chinese_translation	False
+01745	2.08	4.3	ここは風間新島	여기는 가쓰마 신지마	받아쓰기 대조(2026-10-25 하스피 승인) — 장소 이름 加妻新島(메뉴 «가쓰마신지마»)과 통일	这里是风间新岛	needs_chinese_translation	False
+01746	4.3	11.72	15年前海底火山の噴火により浮上した直径10キロの離島である	15년 전 해저 화산 분화로 떠오른 직경 10킬로미터의 외딴섬이다		是15年前因海底火山喷发而浮起、直径10公里的离岛	needs_chinese_translation	False

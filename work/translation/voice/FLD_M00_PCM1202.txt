@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00478	0.0	6.56	サイキ、ギリシャ神話に登場するエロスに愛された少女、プシュケイのことを意味する。	사이키, 그리스 신화에 등장하는 에로스가 사랑한 소녀, 프시케를 의미한다.		赛琪，指希腊神话中被爱神厄洛斯所爱的少女普绪克。	needs_chinese_translation	False
+00479	8.56	17.4	1920年代にいた自称超能力者、マージェリーことミナ・クランドンは、夫のクランドン博士からこの名で呼ばれていた。	1920년대에 있었던 자칭 초능력자, 마저리라는 미나 크랜던은, 남편인 크랜던 박사에게서 이 이름으로 불렸다.		1920年代自称超能力者的玛杰丽，本名米娜·克兰顿，被丈夫克兰顿博士以此名称呼。	needs_chinese_translation	False
+00480	19.02	27.72	また、超常現象のことを超心理学の世界でサイと呼ぶのは、サイキの意味する心、魂の意味から来ている。	또한, 초상현상을 초심리학 세계에서 사이라고 부르는 건, 사이키가 의미하는 마음, 영혼이란 뜻에서 온 것이다.		此外，超心理学界把超常现象称作“赛”，也源自赛琪所代表的心与灵魂之意。	needs_chinese_translation	False
+00481	27.72	32.68	なんでもいいけど全然わかんないな	뭐든 상관없지만 전혀 모르겠네		随便吧，完全听不懂	needs_chinese_translation	False
+00482	32.68	36.52	あいつら何者なんだろう	그놈들 대체 뭘까		那些家伙到底是什么人	needs_chinese_translation	False
+00483	36.52	41.7	でもいいわ何回来たってこの力さえあれば	근데 됐어 몇 번을 와도 이 힘만 있으면		不过没关系，不管来几次，只要有这股力量	needs_chinese_translation	False

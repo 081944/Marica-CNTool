@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04916	0.0	1.0	見つけたで	찾았다 아이가		找到了	needs_chinese_translation	False

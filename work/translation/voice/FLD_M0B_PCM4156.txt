@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05546	0.0	6.8	神崎さん、どんどん戦い慣れしてる。戦い方に迷いがなくなったわ。	간자키 씨, 점점 싸움에 익숙해지고 있어. 싸우는 방식에 망설임이 없어졌어.		神崎越来越习惯战斗了。打法上不再犹豫。	needs_chinese_translation	False

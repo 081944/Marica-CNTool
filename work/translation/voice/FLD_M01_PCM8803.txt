@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01031	0.0	6.54	なんだろう、ケイコのことは大して好きでもなかったのに、なんかホッとする。	뭘까, 케이코를 그다지 좋아하지도 않았는데, 왠지 안심이 돼.		怎么回事，明明不怎么喜欢惠子，却觉得安心。	needs_chinese_translation	False
+01032	8.3	9.14	どうしたの?	왜 그래?		怎么了？	needs_chinese_translation	False
+01033	9.86	10.62	お土産。	기념품.		伴手礼。	needs_chinese_translation	False
+01034	11.78	17.88	あ、ごめん、まだ整理とかしてないから、新学期になったら渡すね。	아, 미안, 아직 정리도 못 해서, 새 학기 되면 줄게.		啊，抱歉，还没整理，开学再给你。	needs_chinese_translation	False
+01035	18.14	18.36	うん。	응.		嗯。	needs_chinese_translation	False
+01036	19.2	20.06	まいったな。	곤란하네.		糟了。	needs_chinese_translation	False

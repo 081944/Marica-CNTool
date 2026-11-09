@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02457	0.0	4.38	ファクト。早めに何とかしないと被害者は増える一方だな。	팩트. 빨리 어떻게든 안 하면 피해자는 계속 늘어날 거야.		法克特。不早点想办法受害者只会增加。	needs_chinese_translation	False
+02458	4.78	8.24	そうだよ。あいつらやり方に分別がなくなってきてる。	맞아. 걔네들 하는 짓에 분별이 없어지고 있어.		是啊。他们的手法越来越没分寸。	needs_chinese_translation	False
+02459	8.68	12.72	どないする?うちはトゥルーマンを見つけ出すのがいっちゃん早いと思うけど。	어떡할래? 난 트루먼을 찾아내는 게 제일 빠를 것 같은데.		怎么办？我觉得找出楚门最快。	needs_chinese_translation	False
+02460	12.9	16.52	よく考えてみたら、僕たちってトゥルーマンを見たこともないんだよな。	곰곰이 생각해 보니까, 우리 트루먼을 본 적도 없잖아.		想想我们也没见过楚门。	needs_chinese_translation	False

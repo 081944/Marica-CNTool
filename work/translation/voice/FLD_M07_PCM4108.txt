@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03992	0.0	0.4	この目!	카나메!	받아쓰기 오인식 この目→カナメ(다시 받아쓰기, 0.4초 부르는 소리)	这眼睛！	needs_chinese_translation	False

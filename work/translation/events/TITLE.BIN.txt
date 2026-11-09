@@ -1,0 +1,120 @@
+# TITLE.BIN | source_sha256=9B9A884D536BEABF17C5D1EFF0AF6AF6150A941CBF3E1A4E754BC307BCB01946 | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/TITLE.BIN.json
+
+[0000] @0x0229d5 len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00  
+[0001] @0x066810 len=6 kind=fixed_text | ロード | 读档
+[0002] @0x066819 len=5 kind=fixed_text | 切 替 | 切 换
+[0003] @0x066821 len=10 kind=fixed_text | 本体ＲＡＭ | 主机内存
+[0004] @0x06682e len=18 kind=fixed_text | カートリッジＲＡＭ | 卡带内存
+[0005] @0x06684d len=4 kind=fixed_text | はい | 是
+[0006] @0x066853 len=6 kind=fixed_text | いいえ | 否
+[0007] @0x06685c len=18 kind=fixed_text | セーブポイント：E8 | 存档点：E8
+[0008] @0x066881 len=10 kind=fixed_text | オプション | 选项
+[0009] @0x06688f len=30 kind=fixed_text | サウンド出力　　　　　　　　E0 | 声音输出　　　　　　　　　　E0
+[0010] @0x0668b1 len=12 kind=fixed_text | ＢＧＭテスト | ＢＧＭ测试
+[0011] @0x0668c5 len=32 kind=fixed_text | アイテム説明　　　　　　　　　E2 | 道具说明　　　　　　　　　　　E2
+[0012] @0x066906 len=4 kind=fixed_text | 終了 | 结束
+[0013] @0x06690d len=6 kind=fixed_text | 代々木 | 代代木
+[0014] @0x066916 len=10 kind=fixed_text | まりかの家 | 玛丽卡家
+[0015] @0x066923 len=6 kind=fixed_text | 冬木堂 | 冬木堂
+[0016] @0x06692c len=4 kind=fixed_text | 公園 | 公园
+[0017] @0x066933 len=6 kind=fixed_text | 工場跡 | 旧工厂
+[0018] @0x06693c len=8 kind=fixed_text | 渋谷東口 | 涩谷东口
+[0019] @0x066947 len=8 kind=fixed_text | 父の職場 | 父亲职场
+[0020] @0x066952 len=16 kind=fixed_text | ブルセラショップ | 制服二手店
+[0021] @0x066965 len=12 kind=fixed_text | 渋谷ハチ公口 | 涩谷八公口
+[0022] @0x066974 len=8 kind=fixed_text | ガレージ | 车库
+[0023] @0x06697f len=6 kind=fixed_text | ＣＤ店 | ＣＤ店
+[0024] @0x066988 len=16 kind=fixed_text | フルメタルカフェ | 全金属咖啡馆
+[0025] @0x06699b len=8 kind=fixed_text | デパート | 百货店
+[0026] @0x0669a6 len=14 kind=fixed_text | 真実の人の部屋 | 真实之人的房间
+[0027] @0x0669b7 len=12 kind=fixed_text | 真実の徒本部 | 真实之徒总部
+[0028] @0x0669c6 len=8 kind=fixed_text | 加妻新島 | 加妻新岛
+[0029] @0x0669d1 len=6 kind=fixed_text | 錦糸町 | 锦丝町
+[0030] @0x0669da len=14 kind=fixed_text | ビジネスホテル | 商务饭店
+[0031] @0x0669eb len=6 kind=fixed_text | 南千住 | 南千住
+[0032] @0x0669f4 len=12 kind=fixed_text | 南千住警察署 | 南千住警署
+[0033] @0x066a03 len=6 kind=fixed_text | 一ノ橋 | 一之桥
+[0034] @0x066a0c len=6 kind=fixed_text | 東堂家 | 东堂家
+[0035] @0x066a15 len=10 kind=fixed_text | 茨の研究所 | 茨的研究所
+[0036] @0x066a22 len=8 kind=fixed_text | 新宿南口 | 新宿南口
+[0037] @0x066a2d len=12 kind=fixed_text | 新宿中央公園 | 新宿中央公园
+[0038] @0x066a3c len=8 kind=fixed_text | 新宿東口 | 新宿东口
+[0039] @0x066a47 len=10 kind=fixed_text | 真実起業塾 | 真实创业塾
+[0040] @0x066a54 len=8 kind=fixed_text | 成陽皮店 | 成阳皮店
+[0041] @0x066a5f len=4 kind=fixed_text | 品川 | 品川
+[0042] @0x066a66 len=16 kind=fixed_text | 品川インペリアル | 品川帝国饭店
+[0043] @0x066a79 len=18 kind=fixed_text | シスター布地商倉庫 | 修女的布行仓库
+[0044] @0x066a8e len=6 kind=fixed_text | 西麻布 | 西麻布
+[0045] @0x066a97 len=6 kind=fixed_text | 味方村 | 味方村
+[0046] @0x066aa0 len=6 kind=fixed_text | 定食屋 | 定食店
+[0047] @0x066aa9 len=6 kind=fixed_text | 西馬込 | 西马込
+[0048] @0x066ab2 len=6 kind=fixed_text | 地下鉄 | 地铁
+[0049] @0x066abb len=10 kind=fixed_text | 地下鉄通路 | 地铁通道
+[0050] @0x066ac8 len=16 kind=fixed_text | 装甲姉妹のアジト | 装甲姐妹据点
+[0051] @0x066adb len=4 kind=fixed_text | 銚子 | 铫子
+[0052] @0x066ae2 len=6 kind=fixed_text | ホテル | 饭店
+[0053] @0x066aeb len=8 kind=fixed_text | 祖父の家 | 爷爷家
+[0054] @0x066af6 len=4 kind=fixed_text | 筑波 | 筑波
+[0055] @0x066afd len=12 kind=fixed_text | 遺伝子研究所 | 基因研究所
+[0056] @0x066b0c len=10 kind=fixed_text | 合金研究所 | 合金研究所
+[0057] @0x066b19 len=6 kind=fixed_text | 三国山 | 三国山
+[0058] @0x066b22 len=6 kind=fixed_text | 山小屋 | 小木屋
+[0059] @0x066b2b len=8 kind=fixed_text | テレビ局 | 电视台
+[0060] @0x066b36 len=8 kind=fixed_text | スタジオ | 演播室
+[0061] @0x066b41 len=6 kind=fixed_text | 石廊崎 | 石廊崎
+[0062] @0x066b4a len=4 kind=fixed_text | 灯台 | 灯塔
+[0063] @0x066b51 len=8 kind=fixed_text | ステレオ | 立体声
+[0064] @0x066b5c len=8 kind=fixed_text | モノラル | 单声道
+[0065] @0x066b67 len=4 kind=fixed_text | 標準 | 标准
+[0066] @0x066b6e len=4 kind=fixed_text | 高速 | 高速
+[0067] @0x066b7d len=14 kind=fixed_text | メインタイトル | 主标题
+[0068] @0x066b9b len=12 kind=fixed_text | オープニング | 片头
+[0069] @0x066bb9 len=10 kind=fixed_text | 平和な町並 | 平静的街景
+[0070] @0x066bd5 len=10 kind=fixed_text | 戒厳令の街 | 戒严之街
+[0071] @0x066c11 len=6 kind=fixed_text | まりか | 玛丽卡
+[0072] @0x066c5f len=12 kind=fixed_text | 迫りくる恐怖 | 逼近的恐惧
+[0073] @0x066c7f len=8 kind=fixed_text | 真実の徒 | 真实之徒
+[0074] @0x066c9b len=8 kind=fixed_text | 獣人来襲 | 兽人来袭
+[0075] @0x066cb1 len=14 kind=fixed_text | 対決・ブリッジ | 桥上的对决
+[0076] @0x066cc5 len=22 kind=fixed_text | 対決・ロングバージョン | 桥上的对决·加长版
+[0077] @0x066ceb len=12 kind=fixed_text | 高校生の日常 | 高中生的日常
+[0078] @0x066d2b len=4 kind=fixed_text | 始動 | 启动
+[0079] @0x066d63 len=4 kind=fixed_text | 救出 | 营救
+[0080] @0x066d77 len=12 kind=fixed_text | トゥルーマン | 楚门
+[0081] @0x066d99 len=6 kind=fixed_text | あきら | 明
+[0082] @0x066dab len=16 kind=fixed_text | フルメタルカフェ | 全金属咖啡馆
+[0083] @0x066ded len=6 kind=fixed_text | 時計男 | 钟表男
+[0084] @0x066dfd len=18 kind=fixed_text | 超能力剣士・オルガ | 超能力剑士·奥尔加
+[0085] @0x066e15 len=22 kind=fixed_text | マーダーチーム・カオス | 杀人小队·混沌
+[0086] @0x066e3f len=8 kind=fixed_text | 装甲姉妹 | 装甲姐妹
+[0087] @0x066e59 len=10 kind=fixed_text | 不定形の罠 | 不定形陷阱
+[0088] @0x066e77 len=8 kind=fixed_text | 茨研究所 | 茨研究所
+[0089] @0x066e93 len=8 kind=fixed_text | 故郷の里 | 故乡之里
+[0090] @0x066eab len=12 kind=fixed_text | ガリーナの笛 | 加莉娜的笛子
+[0091] @0x066ec7 len=12 kind=fixed_text | 静かなる衝動 | 寂静的冲动
+[0092] @0x066ee1 len=14 kind=fixed_text | アジト潜入・１ | 潜入据点·1
+[0093] @0x066efd len=14 kind=fixed_text | アジト潜入・２ | 潜入据点·2
+[0094] @0x066f1b len=12 kind=fixed_text | オルガの真実 | 奥尔加的真实
+[0095] @0x066f37 len=12 kind=fixed_text | オルガの決意 | 奥尔加的决心
+[0096] @0x066f53 len=12 kind=fixed_text | サイキの宿命 | 超能者的宿命
+[0097] @0x066f6d len=14 kind=fixed_text | それぞれの心情 | 各自的心绪
+[0098] @0x066f89 len=14 kind=fixed_text | ブリッジ・翌日 | 桥·次日
+[0099] @0x066fa5 len=14 kind=fixed_text | ブリッジ・一方 | 桥·另一方
+[0100] @0x066fbd len=18 kind=fixed_text | ブリッジ・ショック | 桥·冲击
+[0101] @0x066fd7 len=20 kind=fixed_text | ブリッジ・味方の登場 | 桥·同伴登场
+[0102] @0x066ff5 len=18 kind=fixed_text | ブリッジ・敵の出現 | 桥·敌人出现
+[0103] @0x067015 len=14 kind=fixed_text | バトル・まりか | 战斗·玛丽卡
+[0104] @0x067031 len=14 kind=fixed_text | バトル・あきら | 战斗·明
+[0105] @0x06704d len=14 kind=fixed_text | バトル・かなめ | 战斗·卡娜美
+[0106] @0x067069 len=14 kind=fixed_text | バトル・オルガ | 战斗·奥尔加
+[0107] @0x06707f len=20 kind=fixed_text | バトル・三人のサイキ | 战斗·三名超能者
+[0108] @0x06709d len=18 kind=fixed_text | バトル・真実の刺客 | 战斗·真实的刺客
+[0109] @0x0670b9 len=18 kind=fixed_text | バトル・究極日本人 | 战斗·究极日本人
+[0110] @0x067112 len=6 kind=fixed_text | ＯＦＦ | 关闭
+[0111] @0x06711b len=26 kind=fixed_text | ファイル1 1999.12.31-23:12 | 存档1     1999.12.31-23:12
+[0112] @0x067138 len=25 kind=fixed_text | ファイル1  未    使    用 | 存档1      未    使    用
+[0113] @0x067154 len=25 kind=fixed_text | ファイル1  壊 れ て い る | 存档1      已损坏        
+[0114] @0x067170 len=25 kind=fixed_text | ファイル1  使  用  不  可 | 存档1      无法使用      
+[0115] @0x06718c len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00  

@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04810	0.0	3.14	この赤く点滅してるのが、僕たちのいるここ。	이 빨갛게 깜빡이는 게 우리가 있는 여기.		这个闪红光的是我们所在的这里。	needs_chinese_translation	False
+04811	4.08	7.36	で、黄色く点滅してるのがデータルームだよ。	그리고 노랗게 깜빡이는 게 데이터 룸이야.		然后闪黄光的是数据室。	needs_chinese_translation	False
+04812	10.26	12.28	今データルームの扉の鍵を解除した。	지금 데이터 룸 문 잠금을 해제했어.		刚把数据室的门锁解开了。	needs_chinese_translation	False
+04813	12.9	14.2	これで中に入れるはずだ。	이러면 안으로 들어갈 수 있을 거야.		这样就能进去了。	needs_chinese_translation	False
+04814	15.02	16.48	金本さん、飛べて?	카네모토 씨, 날 수 있어?		金本，能跳过去吗？	needs_chinese_translation	False
+04815	17.2	23.34	無理や。直接見えへんし、このマップではうまくテレポルこともできん。	무리다 아이가. 직접 안 보이고, 이 지도로는 텔레포트도 제대로 못 한다.		不行。没直接看到，光靠这地图也瞬移不好。	needs_chinese_translation	False
+04816	23.52	25.54	なら、部屋の前か近くまで飛ぼうよ。	그럼 방 앞이나 가까운 곳까지 날아가자.		那就跳到房间前面或者附近吧。	needs_chinese_translation	False
+04817	25.54	31.64	あかん。こん中、みんな同じような構造になってて、イメージする自信があらへん。	안 된다 아이가. 이 안은 다 비슷한 구조라서 이미지할 자신이 없다.		不行。这里面结构都差不多，我没信心想象出来。	needs_chinese_translation	False
+04818	31.64	34.72	信長くん、データルームの映像は出せないの?	노부나가 군, 데이터 룸 영상은 못 띄워?		信长，不能调出数据室的影像吗？	needs_chinese_translation	False
+04819	34.72	37.06	うん。さっきからやってるんだけど。	응. 아까부터 해보고 있는데.		嗯。刚才就在试了。	needs_chinese_translation	False
+04820	38.26	39.02	行きましょう。	가자.		走吧。	needs_chinese_translation	False

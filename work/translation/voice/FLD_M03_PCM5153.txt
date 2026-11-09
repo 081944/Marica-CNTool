@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02117	0.0	4.24	だけど、唐突すぎるわ。あの人もよくやっている。	하지만, 너무 갑작스러워. 그 사람도 잘해내고 있잖아.		可是太突然了。那个人也做得不错。	needs_chinese_translation	False

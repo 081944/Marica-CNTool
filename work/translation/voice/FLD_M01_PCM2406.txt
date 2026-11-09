@@ -1,0 +1,21 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00790	0.0	3.48	言ったでしょ。私はあなたと同じサイキ。	말했잖아. 난 너랑 같은 사이키.		说过了吧。我和你一样是赛琪。	needs_chinese_translation	False
+00791	4.02	5.3	超能力者ってこと?	초능력자란 거?		就是超能力者？	needs_chinese_translation	False
+00792	5.78	11.02	そう。まあ座って。いろいろと話を聞いておきたいの。	맞아. 자, 앉아. 여러모로 얘기를 들어두고 싶거든.		对。坐下吧。我想听你说很多事。	needs_chinese_translation	False
+00793	11.44	14.94	ふざけないでよ!あなた、私を殺しに来たんでしょ?	웃기지 마! 너, 날 죽이러 온 거잖아?		别开玩笑了！你是来杀我的吧？	needs_chinese_translation	False
+00794	15.42	20.0	お話が終わり次第そうするわ。私、悔しいの。	얘기 끝나는 대로 그렇게 할 거야. 나, 분해.		话说完就杀。我不甘心。	needs_chinese_translation	False
+00795	20.4	20.64	え?	어?		诶？	needs_chinese_translation	False
+00796	22.08	26.8	あのバルブは、起動させる能力者に高いレベルの資質が必要だった。	그 밸브는, 기동시키는 능력자한테 높은 수준의 자질이 필요했어.		那个阀，要启动它的能力者需要极高资质。	needs_chinese_translation	False
+00797	26.8	30.9	私ですら起動させることができなかったのに	나조차 기동시킬 수 없었는데		连我都无法启动	needs_chinese_translation	False
+00798	30.9	33.2	なぜあなたには	왜 너한테는		为什么你能	needs_chinese_translation	False
+00799	33.2	35.86	殺されかけたら勝手になったのよ	죽을 뻔하니까 멋대로 그렇게 된 거야		差点被杀，它自己就启动了	needs_chinese_translation	False
+00800	35.86	38.46	死室だなんてそんなこと言われたって	필사의 순간이라고 해도 그런 식으로 말하면		什么资质，就算你这么说	needs_chinese_translation	False
+00801	38.46	40.0	そうなんだ	그렇구나		这样啊	needs_chinese_translation	False
+00802	40.0	43.12	あんたたちって本当にわからないわ	너희들 정말 이해가 안 돼		你们真让人搞不懂	needs_chinese_translation	False
+00803	43.12	45.44	人を食べるやつがいると思ったら	사람 잡아먹는 놈이 있는가 하면		以为有吃人的家伙	needs_chinese_translation	False
+00804	45.44	46.58	紳士っぽいのがいたり	신사적인 녀석도 있고		又有像绅士的	needs_chinese_translation	False
+00805	46.58	48.08	あなたみたいなのやら	너 같은 애도 있고		还有你这样的	needs_chinese_translation	False
+00806	48.08	49.68	わからない	모르겠어		搞不懂	needs_chinese_translation	False
+00807	49.68	51.3	そうかもね	그럴지도 모르지		也许吧	needs_chinese_translation	False
+00808	52.64	54.56	私たちファクションオブトゥルーは	우리 팩션 오브 트루는		我们真实派	needs_chinese_translation	False
+00809	54.56	57.82	社会に理解されない者たちの集団	사회에 이해받지 못하는 자들의 집단		是不被社会理解者的集团	needs_chinese_translation	False

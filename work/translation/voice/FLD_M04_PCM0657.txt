@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02479	0.0	1.6	ターゲット捕捉	타깃 포착		发现目标	needs_chinese_translation	False
+02480	1.6	2.6	たった一人で!?	단 혼자서!?		一个人！？	needs_chinese_translation	False

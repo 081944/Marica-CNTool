@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05478	0.0	1.44	無念	분하다		遗憾	needs_chinese_translation	False
+05479	1.44	5.86	しょ、所詮俺たちの実力とは	겨, 결국 우리 실력이란		归、归根到底我们的实力	needs_chinese_translation	False
+05480	5.86	7.8	こんなものか	이 정도인가		就这点吗	needs_chinese_translation	False
+05481	7.8	12.76	地の本土では負けていなかったのに	본토에서는 지지 않았는데		在本土明明没输过	needs_chinese_translation	False

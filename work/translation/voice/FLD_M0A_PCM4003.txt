@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04865	0.0	7.42	東道かなめ17歳。あなたを非日常へと導く媒体となる3人目の少女である。	토도 카나메 17세. 당신을 비일상으로 이끄는 매개가 되는 세 번째 소녀이다.		东道卡娜美，十七岁。是将你引向非日常的媒介，第三位少女。	needs_chinese_translation	False

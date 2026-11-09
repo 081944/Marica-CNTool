@@ -1,0 +1,63 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04184	0.0	4.14	私は15年間、会社に奉仕し続けてきたのです。	저는 15년간 회사에 봉사해 왔습니다.		我为公司奉献了十五年。	needs_chinese_translation	False
+04185	4.6	7.86	それが、不景気を理由に解雇されてしまい、	그런데 불황을 이유로 해고되어 버려서,		结果却以不景气为理由被解雇了，	needs_chinese_translation	False
+04186	8.28	12.72	ここに来るのは皆、そのような事情を持った人ばかりです。	여기 오는 사람은 모두 그런 사정을 가진 이들뿐입니다.		来这里的人，都是有着这种遭遇的。	needs_chinese_translation	False
+04187	13.5	18.94	先生、私はどうすれば、社会復帰をすることができるのでしょうか?	선생님, 저는 어떻게 하면 사회에 복귀할 수 있을까요?		老师，我要怎么做才能重返社会？	needs_chinese_translation	False
+04188	18.94	20.74	焦ることはありません。	조급해할 필요 없습니다.		不必着急。	needs_chinese_translation	False
+04189	21.48	27.12	顧客の社会復帰はもちろん、企業家としていかに成功するかを指導することが、	고객의 사회 복귀는 물론, 기업가로서 어떻게 성공할지를 지도하는 것이,		指导顾客重返社会，以及作为企业家如何成功，	needs_chinese_translation	False
+04190	27.46	29.68	当セミナーの目的なのです。	저희 세미나의 목적입니다.		正是本研讨会的目的。	needs_chinese_translation	False
+04191	30.0	33.56	起業家になるにはどうしたらよいのでしょうか	기업가가 되려면 어떻게 하면 좋을까요		要成为创业家该怎么做	needs_chinese_translation	False
+04192	33.56	40.34	それにはまず真実の資本主義を理解し実践することが必要なのです	그러려면 먼저 진실의 자본주의를 이해하고 실천해야 합니다		首先需要理解并实践真实的资本主义	needs_chinese_translation	False
+04193	40.34	43.8	真実の資本主義	진실의 자본주의		真实的资本主义	needs_chinese_translation	False
+04194	43.8	44.76	そう	그렇습니다		没错	needs_chinese_translation	False
+04195	44.76	49.64	この国の戦後資本主義は真実からほど遠い	이 나라의 전후 자본주의는 진실과 거리가 멉니다		这个国家战后的资本主义离真实很远	needs_chinese_translation	False
+04196	49.64	53.8	略奪と搾取そして疑問に満ちた奇形的なものです	약탈과 착취, 그리고 의문으로 가득 찬 기형적인 것입니다		是充满掠夺、剥削与疑问的畸形之物	needs_chinese_translation	False
+04197	53.8	56.22	当セミナーにやってきたあなたは	저희 세미나에 오신 당신은		来到本研讨会的你	needs_chinese_translation	False
+04198	56.22	58.3	そうした既定的資本主義とは	그런 기성 자본주의와는		与那种既成的资本主义	needs_chinese_translation	False
+04199	58.3	60.64	気質の合わない真実の資本主義を	기질이 맞지 않는, 진실의 자본주의를		气质不合的真实的资本主义	needs_chinese_translation	False
+04200	60.64	62.72	実践できる可能性を秘めた	실천할 가능성을 품은		有实践它的可能性	needs_chinese_translation	False
+04201	62.72	64.4	エリートなのです	엘리트입니다		你是精英	needs_chinese_translation	False
+04202	64.4	65.58	エリート?	엘리트?		精英？	needs_chinese_translation	False
+04203	66.38	68.54	会社から落語者の落雲をされた	회사에서 낙오자 낙인을 찍힌		被公司当成落伍者扫地出门	needs_chinese_translation	False
+04204	68.54	69.62	この私が?	이런 제가?		就我？	needs_chinese_translation	False
+04205	70.0	72.22	あなたは失敗などしてはいません	당신은 실패 같은 건 하지 않았습니다		你并没有失败	needs_chinese_translation	False
+04206	72.22	74.16	落雲をした資本家が	낙인을 찍은 자본가가		给你打上烙印的资本家	needs_chinese_translation	False
+04207	74.16	76.1	そもそも間違っているのです	애초에 잘못된 것입니다		本来就错了	needs_chinese_translation	False
+04208	76.1	78.88	あなたがその会社をおやめになったのは	당신이 그 회사를 그만두신 것은		你离开那家公司	needs_chinese_translation	False
+04209	78.88	80.44	むしろ正しい展開	오히려 올바른 전개		反而是正确的进展	needs_chinese_translation	False
+04210	80.44	83.56	真実への第一歩だったのですよ	진실을 향한 첫걸음이었던 겁니다		是走向真实的第一步	needs_chinese_translation	False
+04211	83.56	85.26	よかったですね	다행이네요		太好了	needs_chinese_translation	False
+04212	85.26	89.52	言っていることの意味がよくわからないんですが	하시는 말씀의 뜻을 잘 모르겠는데요		我不太明白你说的话是什么意思	needs_chinese_translation	False
+04213	89.52	93.92	理解は言葉ではなく感覚によってなされるもの	이해는 말이 아니라 감각으로 이루어지는 것입니다		理解不是靠语言，而是靠感觉	needs_chinese_translation	False
+04214	93.92	98.44	あなた会社に対して恨みありますか	당신, 회사에 원한이 있습니까		你对公司有怨恨吗	needs_chinese_translation	False
+04215	98.44	100.34	そりゃあまあ	그야 뭐		那倒是有	needs_chinese_translation	False
+04216	100.34	104.32	オッケーその感覚は正常です	좋습니다, 그 감각은 정상입니다		很好，那种感觉是正常的	needs_chinese_translation	False
+04217	104.32	109.44	しかしあなたは今後おそらくどのような企業に就職しても	하지만 당신은 앞으로 아마 어떤 기업에 취직하더라도		不过你今后不管进哪家公司	needs_chinese_translation	False
+04218	109.44	112.64	常に落語者として扱われるでしょうな	항상 낙오자로 취급받을 겁니다		大概都会被当成落伍者	needs_chinese_translation	False
+04219	112.64	113.62	そ、それは	그, 그건		那、那是	needs_chinese_translation	False
+04220	113.62	116.02	そうなのです	그렇습니다		正是如此	needs_chinese_translation	False
+04221	116.02	117.28	なぜなら	왜냐하면		因为	needs_chinese_translation	False
+04222	117.28	122.6	この国の企業はあなたのような人材を恐れているのです	이 나라의 기업은 당신 같은 인재를 두려워하기 때문입니다		这个国家的企业害怕你这样的人材	needs_chinese_translation	False
+04223	122.6	123.82	恐れて?	두려워한다고요?		害怕？	needs_chinese_translation	False
+04224	124.46	124.9	そう	그렇습니다		没错	needs_chinese_translation	False
+04225	124.9	128.38	真実を見つめることができるあなたは	진실을 직시할 수 있는 당신은		能直视真实的你	needs_chinese_translation	False
+04226	128.38	133.8	この国の資本主義からは天敵として迫害される運命にあるのですから	이 나라의 자본주의로부터 천적으로서 박해받을 운명이니까요		注定会被这个国家的资本主义当作天敌迫害	needs_chinese_translation	False
+04227	133.8	136.76	私はどうしたらいいのでしょうか	저는 어떻게 하면 좋을까요		我该怎么办	needs_chinese_translation	False
+04228	136.76	138.46	心配めさるな	걱정 마십시오		请不必担心	needs_chinese_translation	False
+04229	138.46	141.02	真実は欺瞞を駆逐するもの	진실은 기만을 몰아내는 법		真实会驱逐欺瞒	needs_chinese_translation	False
+04230	141.02	143.58	あなたが真実の資本主義に目覚め	당신이 진실의 자본주의에 눈뜨고		只要你觉醒于真实的资本主义	needs_chinese_translation	False
+04231	143.58	145.48	実践することができるのなら	실천할 수 있다면		只要能够实践	needs_chinese_translation	False
+04232	145.48	149.68	欺瞞たるこの国の資本主義を必ず打倒できます	기만적인 이 나라의 자본주의를 반드시 타도할 수 있습니다		就一定能打倒这个欺瞒的资本主义	needs_chinese_translation	False
+04233	149.68	154.72	あなたは真実の資本主義にのっとった起業主となるのです	당신은 진실의 자본주의에 입각한 기업주가 될 것입니다		你要成为遵循真实资本主义的创业主	needs_chinese_translation	False
+04234	154.72	158.54	そのためには	그러기 위해서는		为此	needs_chinese_translation	False
+04235	158.54	163.4	まずこの国の経済体系をそのから破壊することが必要です	먼저 이 나라의 경제 체계를 근본부터 파괴해야 합니다		首先必须把这个国家的经济体系从根基上破坏	needs_chinese_translation	False
+04236	163.4	166.7	不当な中間手数料を取る小売店	부당한 중간 수수료를 챙기는 소매점		收取不当中间手续费的小零售店	needs_chinese_translation	False
+04237	166.7	168.92	資金運用を名目に	자금 운용을 명목으로		以资金运用为名	needs_chinese_translation	False
+04238	168.92	171.72	バータリ的な顧客拡大を図る銀行	주먹구구식으로 고객 확대를 꾀하는 은행	받아쓰기 대조(2026-10-25 하스피 승인) — A·B «場当たり的»	图谋掠夺式扩大客户的银行	needs_chinese_translation	False
+04239	171.72	176.66	すべて真実の追求をはまぶ憎むべき敵なのです	모두 진실 추구를 가로막는 증오해야 할 적입니다		全都是妨碍追寻真实的可憎敌人	needs_chinese_translation	False
+04240	176.66	182.22	しかしそれらを破壊した暁にはきっとあなたの世界	하지만 그것들을 파괴한 날에는 분명 당신의 세계,		但等破坏了它们，你的世界	needs_chinese_translation	False
+04241	182.22	185.86	すなわち真実の資本主義による公正な経済体系が	즉 진실의 자본주의에 의한 공정한 경제 체계가		也就是基于真实资本主义的公正经济体系	needs_chinese_translation	False
+04242	185.86	189.02	この国をよりよく導くことができるでしょう	이 나라를 더 좋은 쪽으로 이끌 수 있을 겁니다		一定能更好地引导这个国家	needs_chinese_translation	False
+04243	189.02	193.34	疲れているようですね	피곤하신 모양이군요		你好像累了	needs_chinese_translation	False
+04244	193.34	197.24	ではこの指示を聞いてリラックスしてください	그럼 이 지시를 들으면서 긴장을 풀어 주세요		那就听着这个指示放松吧	needs_chinese_translation	False
+04245	197.24	202.48	企業化への具体的な道はその後示唆いたします	기업화로 가는 구체적인 길은 그 뒤에 알려 드리겠습니다		通往企业化的具体道路，我之后再指点	needs_chinese_translation	False

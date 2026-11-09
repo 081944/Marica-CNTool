@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05857	0.0	7.42	どんな奴と戦ってきたのかは知らないけれど、私は戦うために強化された装甲姉妹、今までのようにはいかないわ。	어떤 놈들이랑 싸워왔는지는 모르겠지만, 난 싸우기 위해 강화된 장갑자매야, 지금까지와는 다를 거야.		不知道你跟什么样的家伙打过，但我是为战斗而强化的装甲姐妹，不会像以前那样了。	needs_chinese_translation	False

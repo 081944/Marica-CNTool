@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02314	0.0	3.58	アキラさん、カナベさん、突破するわ。信長くんは援護。	아키라 씨, 카나메 씨, 돌파할게요. 노부나가 군은 엄호.		明、卡娜美，我们突破。信长掩护。	needs_chinese_translation	False
+02315	3.96	4.16	ああ。	그래.		嗯。	needs_chinese_translation	False
+02316	4.58	5.14	わかったわ。	알겠어요.		明白。	needs_chinese_translation	False
+02317	5.32	6.12	これで最後だ。	이걸로 끝이다.		这是最后一次。	needs_chinese_translation	False

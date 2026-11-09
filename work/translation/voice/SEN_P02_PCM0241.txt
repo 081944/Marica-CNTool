@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05865	0.0	2.9	あなたに恨みはないけど、抵抗するなら	너한테 원한은 없지만, 저항한다면		我对你没怨恨，但你要抵抗的话	needs_chinese_translation	False
+05866	2.9	3.7	私はある	난 있어		我有	needs_chinese_translation	False
+05867	3.7	10.1	私の祖父は、対戦前、貴様の祖母に殺された	내 할아버지는, 전쟁 전, 네놈 할머니한테 살해당했다		我的祖父在大战前被你的外婆杀了	needs_chinese_translation	False
+05868	10.1	13.74	マリカ、作戦やん、耳貸したらあかん	마리카, 작전이야, 귀 기울이면 안 돼		玛丽卡，是作战，别听他说	needs_chinese_translation	False
+05869	13.74	17.6	私の祖父は、イギリスの諜報部員だった	내 할아버지는, 영국의 첩보원이었다		我的祖父是英国的情报员	needs_chinese_translation	False
+05870	17.6	22.64	しかしこの国で、貴様の祖母に斬殺されてな	하지만 이 나라에서, 네놈 할머니한테 베여 죽었지		但在这个国家被你的外婆砍死了	needs_chinese_translation	False
+05871	22.64	27.0	以来私の家は貧困の底に喘えた	그 후로 우리 집은 빈곤의 밑바닥에서 허덕였다		自那以后我家就在贫困底层挣扎	needs_chinese_translation	False
+05872	28.9	29.26	そんな	그런		怎么会	needs_chinese_translation	False

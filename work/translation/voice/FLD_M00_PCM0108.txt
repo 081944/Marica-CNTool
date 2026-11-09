@@ -1,0 +1,39 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00020	0.0	3.38	ハイジマケイコ マリカのクラスメイトである	하이지마 케이코, 마리카의 반 친구이다		灰岛惠子　玛丽卡的同班同学	needs_chinese_translation	False
+00021	3.38	4.9	買い物?	장보기?		去买东西？	needs_chinese_translation	False
+00022	5.54	7.4	ドジな母親のフォローよ	덜렁대는 엄마 뒤치다꺼리야		是替笨手笨脚的妈妈善后啦	needs_chinese_translation	False
+00023	7.4	11.66	お母さんのことそんなに悪く言っちゃダメだよ	엄마를 그렇게 나쁘게 말하면 안 되지		别把妈妈说那么难听嘛	needs_chinese_translation	False
+00024	11.66	14.8	ケイコって返しがストレートなのよね	케이코는 정말 직구로 받아치네		惠子你回话真是直白	needs_chinese_translation	False
+00025	14.8	20.62	そうそうところでさマリカちゃんって超能力とか信じる方?	맞다 맞다, 근데 말이야 마리카는 초능력 같은 거 믿는 쪽이야?		对了对了，玛丽卡信超能力之类的吗？	needs_chinese_translation	False
+00026	21.04	24.38	今日テレビでやるのよすごそうなの	오늘 TV에서 하거든, 엄청 대단해 보이던데		今天电视要播哦，看起来超厉害	needs_chinese_translation	False
+00027	24.38	28.48	何言い出すのかと思ったら超能力なんてインチキの話?	무슨 소린가 했더니 초능력 같은 사기 얘기야?		还以为你要说什么，超能力那种骗人的东西？	needs_chinese_translation	False
+00028	28.48	30.56	決めつけちゃうんだ	단정 짓는 거야		你就这样一口断定	needs_chinese_translation	False
+00029	30.56	34.74	うんだって本物ならテレビなんて出ないもん	응, 왜냐면 진짜라면 TV에 안 나오잖아		可要是真的，就不会上电视了嘛	needs_chinese_translation	False
+00030	34.74	40.56	でもさもし自分が超能力者だったら面白いだろうね	근데 말이야, 만약 자기가 초능력자라면 재밌겠지		不过要是自己有超能力，应该挺有趣	needs_chinese_translation	False
+00031	40.56	41.48	まあね	뭐 그렇지		也是	needs_chinese_translation	False
+00032	41.48	45.5	ねえマリカちゃんがもし使えたらどうするの	저기, 마리카가 만약 쓸 수 있다면 뭐 할 거야		那，玛丽卡要是能用会怎样？	needs_chinese_translation	False
+00033	45.5	48.72	私そうだな	나는, 글쎄		我啊，嗯……	needs_chinese_translation	False
+00034	48.72	51.1	学校行くのやめちゃう	학교 가는 거 관둬 버릴래		就不去学校了	needs_chinese_translation	False
+00035	51.1	51.78	はいはい	네네		好好	needs_chinese_translation	False
+00036	51.78	55.54	超能力が使えるならつまんない毎日とバイバイね	초능력 쓸 수 있으면 지루한 매일이랑 안녕이지		能用超能力的话，就能和无聊的日子告别了	needs_chinese_translation	False
+00037	55.54	57.78	好きなものいっぱい食べて	좋아하는 거 잔뜩 먹고		吃好多喜欢的东西	needs_chinese_translation	False
+00038	57.78	59.72	面白いゲーム死ぬほどやって	재밌는 게임 죽도록 하고		有趣游戏玩到死	needs_chinese_translation	False
+00039	59.72	60.62	はいはい	네네		好好	needs_chinese_translation	False
+00040	60.62	63.04	稽古のペースに乗ってるよ私	케이코의 페이스를 타고 있네. 나	받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)	我已经进入练功的节奏了	needs_chinese_translation	False
+00041	63.04	67.5	でそういう稽古はどうなのよ	근데 케이코는 어때?	받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)	那那种练功呢？	needs_chinese_translation	False
+00042	67.5	68.88	使えたら	쓸 수 있으면		要是能用的话	needs_chinese_translation	False
+00043	68.88	71.5	うーんそうだな	음, 글쎄		嗯……是啊	needs_chinese_translation	False
+00044	71.5	74.04	正義の味方になる	정의의 편이 될래		当正义的伙伴	needs_chinese_translation	False
+00045	74.04	75.52	何よそれ	뭐야 그게		那是什么啊	needs_chinese_translation	False
+00046	75.52	78.82	ほら最近嫌な事件がいっぱい起きてるでしょ	봐 봐, 요즘 안 좋은 사건이 잔뜩 일어나잖아		你看，最近不是出了很多糟心事吗	needs_chinese_translation	False
+00047	78.82	81.18	爆弾テロに毒ガステロ	폭탄 테러에 독가스 테러		炸弹袭击还有毒气袭击	needs_chinese_translation	False
+00048	81.18	83.3	悪いのは偉い人にもいるよ	나쁜 놈은 높은 사람 중에도 있다고		干坏事的里也有大人物哦	needs_chinese_translation	False
+00049	83.3	84.46	捕食とか	착취라든가		还有贪污之类	needs_chinese_translation	False
+00050	84.46	85.68	まあね	뭐 그렇지		也是	needs_chinese_translation	False
+00051	85.68	90.5	だからね私正義の超能力でそんな悪い奴らをやっつけるのよ	그러니까 말이야, 나는 정의의 초능력으로 그런 나쁜 놈들을 해치울 거야		所以我要用正义的超能力，打垮那些坏蛋	needs_chinese_translation	False
+00052	90.5	93.04	サイコキネシスにテレパシー	사이코키네시스에 텔레파시		念动力加上心灵感应	needs_chinese_translation	False
+00053	93.04	94.94	超能力を使うとき	초능력을 쓸 때는		使用超能力的时候	needs_chinese_translation	False
+00054	94.94	97.22	排除もけこの瞳を燃える	배제도, 이 눈동자를 불태우고		排除邪恶　惠子的双眸燃起火焰	needs_chinese_translation	False
+00055	97.22	98.88	なんなのよそれは	뭔데 그게		那是什么啊	needs_chinese_translation	False
+00056	98.88	100.38	不満なやつこ見れないの	불만인 녀석은 못 봐주는 거야		我容不下让人不爽的家伙	needs_chinese_translation	False
+00057	100.38	104.02	そうなったらかっこいいだろうな	그렇게 되면 멋있겠지		那样一定很帅吧	needs_chinese_translation	False

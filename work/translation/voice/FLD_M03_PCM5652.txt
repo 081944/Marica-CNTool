@@ -1,0 +1,27 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02166	0.0	4.24	なんだね、今私は辞伝の執筆中なのだよ	뭔가, 지금 나는 자서전 집필 중이란 말이다		什么，我正在写自传	needs_chinese_translation	False
+02167	4.24	7.42	はい、ですが報告があります	네, 하지만 보고드릴 게 있습니다		是，但有报告	needs_chinese_translation	False
+02168	7.42	9.56	迷い、言ってみろ	주저 말고 말해봐라		犹豫什么，说吧	needs_chinese_translation	False
+02169	9.56	14.54	コンドルによる前哨戦は我々の敗北に終わりました	콘도르에 의한 전초전은 저희의 패배로 끝났습니다		康多尔的前哨战以我方败北告终	needs_chinese_translation	False
+02170	14.54	16.32	な、なに?	뭐, 뭐라고?		什、什么？	needs_chinese_translation	False
+02171	17.0	21.96	ソドムの柱を投下することはおろか、時間を稼ぐこともできませんでした	소돔의 기둥을 투하하기는커녕, 시간을 버는 것도 할 수 없었습니다		别说投下索多玛之柱，连争取时间都没做到	needs_chinese_translation	False
+02172	21.96	28.24	そして、神崎マリカとその一等の足取りは未だつかめておりません	그리고 칸자키 마리카와 그 검사의 행방은 아직 파악하지 못했습니다		而且仍未掌握神崎玛丽卡及其同伴的行踪	needs_chinese_translation	False
+02173	28.24	38.18	したがって工作員を二千名この国の中枢にテレポートさせるサンダーボルト作戦は不可能となりました	따라서 공작원 2000명을 이 나라 중추로 텔레포트시키는 선더볼트 작전은 불가능해졌습니다		因此传送2000工作员的雷霆作战已不可能	needs_chinese_translation	False
+02174	38.18	42.06	もう終わりだ	이제 끝이다		完了	needs_chinese_translation	False
+02175	42.06	47.36	この本部に神崎マリカが侵入しないとも限りません	이 본부에 칸자키 마리카가 침입하지 않으리라는 보장도 없습니다		神崎玛丽卡未必不会侵入这本部	needs_chinese_translation	False
+02176	47.36	48.98	こうなれば	이렇게 된 이상		既然这样	needs_chinese_translation	False
+02177	48.98	49.56	は?	예?		是？	needs_chinese_translation	False
+02178	50.74	57.56	こうなればあの忌々しいサイキどもを始末するより他に我々が生き延びる手はない	이렇게 된 이상 그 지긋지긋한 사이키놈들을 처리하는 것 외에 우리가 살아남을 방법은 없다		既然这样只能除掉那些赛琪	needs_chinese_translation	False
+02179	57.56	63.38	事実、政府レベルでの対決ではことごとく勝利しておるのだ	사실, 정부 차원의 대결에서는 하나같이 승리해왔다		事实上政府层面的对决我们全胜	needs_chinese_translation	False
+02180	63.38	67.26	しかしトゥルーマン、ムハマドも敗れたのです	하지만 트루먼, 무하마드도 패배했습니다		可是楚门，穆罕默德也败了	needs_chinese_translation	False
+02181	67.26	71.94	我々にはもうあの三人に対抗する手立てはありません	저희에게는 더 이상 그 셋에 대항할 방법이 없습니다		我们已无对抗那三人的手段	needs_chinese_translation	False
+02182	71.94	72.96	ある	있다		有	needs_chinese_translation	False
+02183	72.96	75.94	トゥルーマン、まさか	트루먼, 설마		楚门，难道	needs_chinese_translation	False
+02184	75.94	79.96	そうだ、もうこの手しか残っておらん	그렇다, 이제 이 방법밖에 남지 않았다		没错，只剩这手了	needs_chinese_translation	False
+02185	79.96	81.46	しかし	하지만		可是	needs_chinese_translation	False
+02186	81.46	83.72	どの道私は解任されるであろう	어차피 나는 해임될 것이다		反正我会被解任	needs_chinese_translation	False
+02187	83.72	87.88	そうなれば惨めな生活か死が待っているのみ	그렇게 되면 비참한 생활이나 죽음만이 기다릴 뿐		那样只有悲惨生活或死	needs_chinese_translation	False
+02188	87.88	90.56	第六研究室を呼び出せ	제6연구실을 호출해라		叫第六研究室	needs_chinese_translation	False
+02189	90.56	92.34	トゥルーマン	트루먼		楚门	needs_chinese_translation	False
+02190	92.34	95.62	全ては私の爪の甘さが原因なのだ	모든 건 나의 물러터진 판단이 원인이다		全怪我不够狠	needs_chinese_translation	False
+02191	95.62	97.7	蹴りは自分でつける	매듭은 내 손으로 짓는다		我自己了结	needs_chinese_translation	False

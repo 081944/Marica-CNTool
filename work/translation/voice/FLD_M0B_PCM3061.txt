@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05391	0.0	0.86	私が見張るわ	내가 망볼게		我来盯梢	needs_chinese_translation	False

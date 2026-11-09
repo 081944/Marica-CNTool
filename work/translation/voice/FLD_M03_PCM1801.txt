@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01890	0.0	8.46	ああ、キラーゼロ、なんということだ。お前ほどの暗殺プロフェッショナルが返り討ちに会うとは。	아아, 킬러 제로, 이게 무슨 일이냐. 너만 한 암살 프로페셔널이 역습을 당하다니.		啊，杀手零，怎么会这样。你这样的暗杀专家竟被反杀。	needs_chinese_translation	False
+01891	8.86	9.34	トゥルーム。	트루먼.		楚门。	needs_chinese_translation	False
+01892	9.84	14.28	待て。悲しみの感情がようやく沸き起こりそうだ。	기다려라. 슬픔이라는 감정이 겨우 솟아오를 것 같다.		等等。悲伤的感情终于要涌上来了。	needs_chinese_translation	False
+01893	15.04	15.36	はい。	네.		是。	needs_chinese_translation	False

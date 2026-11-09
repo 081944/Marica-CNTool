@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01702	0.0	1.0	アキラ	아키라		明	needs_chinese_translation	False
+01703	1.0	2.9	ん? なんや?	응? 와?		嗯？什么？	needs_chinese_translation	False
+01704	2.9	6.9	すまん トイレに行きたいんだ 手を貸してくれ	미안 화장실 가고 싶은데 손 좀 빌려 줘		抱歉，我想去厕所，扶我一把	needs_chinese_translation	False
+01705	9.3	10.8	ゲンニー	겐니		源哥	needs_chinese_translation	False
+01706	10.8	12.2	なんだ?	왜?		什么？	needs_chinese_translation	False
+01707	12.2	13.6	肥えたやろ	살쪘제		你胖了吧	needs_chinese_translation	False
+01708	13.6	15.2	え?	어?		诶？	needs_chinese_translation	False
+01709	15.2	18.2	この間 担いだ時も感じたんや	저번에 업었을 때도 느꼈다		前几天扛你的时候就感觉到了	needs_chinese_translation	False
+01710	18.2	21.5	ゲンニー 体重増えてる	겐니 체중 늘었네		源哥你重了	needs_chinese_translation	False
+01711	21.5	23.5	そうかもな	그럴지도		也许吧	needs_chinese_translation	False
+01712	23.5	27.4	なんせ修行してる時は 旨そうなのが周りにいっぱいあるだろ	하여튼 수행할 땐 맛있어 보이는 게 주변에 가득하잖아		毕竟修行时周围有很多好吃的东西	needs_chinese_translation	False
+01713	27.4	29.7	ついついつまんじまってさ	자꾸 집어 먹게 되더라고		忍不住就吃了	needs_chinese_translation	False
+01714	29.7	31.26	せやからクビになるんや	그러니까 잘리는 기다		所以才被开除	needs_chinese_translation	False
+01715	31.26	32.14	かもな	그럴지도		也许吧	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01617	0.0	3.0	それが、ウチとゲンニーの出会いやった。	그게 나랑 겐니의 만남이었다.		那就是我和源哥的相遇。	needs_chinese_translation	False
+01618	5.0	10.0	加藤君は、当時この辺り一帯を占めていた不良グループのボスでね。	가토는 당시 이 일대를 차지하고 있던 불량 그룹의 보스였어.		加藤当时是占据这一带的不良集团老大。	needs_chinese_translation	False
+01619	11.0	18.0	まあ、不良グループって言っても、立場の弱い者同士が寄り集まった結果だったわけなんだけど。	뭐, 불량 그룹이라고 해도 입장이 약한 사람들끼리 모인 결과였지만.		不过所谓不良集团，其实都是弱势者凑在一起。	needs_chinese_translation	False

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00083	0.0	10.82	だめだがそれをそのディスクと増幅バルブを君に託す	안 되나, 그걸, 그 디스크랑 증폭 밸브를 너한테 맡기마		不过，这张光盘和增幅阀就交给你了	needs_chinese_translation	False
+00084	10.82	14.96	茨博士という男に届けてくれ	이바라 박사라는 남자한테 전해 줘		交给一个叫茨博士的男人	needs_chinese_translation	False
+00085	14.96	19.86	茨ちょっと待ってください私何が何だか	이바라, 잠깐만요, 저 뭐가 뭔지…		茨……请等一下，我完全搞不清状况	needs_chinese_translation	False
+00086	19.86	23.56	速やかに届ければ君に危険は負えば	신속히 전달하면 너한테 위험은 없을 거다		只要尽快送到　危险就不会波及你	needs_chinese_translation	False
+00087	23.56	25.26	手遅れだな	늦었나		已经太迟了	needs_chinese_translation	False

@@ -1,0 +1,29 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02193	0.0	3.16	トゥルーマン、意識を集中している最中よ。	트루먼, 지금 의식을 집중하고 있는 중이에요.		楚门，我正集中意识。	needs_chinese_translation	False
+02194	3.78	8.16	もうよいのだ。サンダーボルト作戦は中止だ。	이제 됐다. 선더볼트 작전은 중지다.		不必了。雷霆作战中止。	needs_chinese_translation	False
+02195	8.62	8.82	え?	네?		诶？	needs_chinese_translation	False
+02196	9.62	11.7	ムハマドとコンドルがやられたのだ。	무하마드와 콘도르가 당했다.		穆罕默德和康多尔被干掉了。	needs_chinese_translation	False
+02197	12.64	18.16	ソドムの柱を打ち込めん以上、サンダーボルト作戦を実行する意味はない。	소돔의 기둥을 박아 넣을 수 없는 이상, 선더볼트 작전을 실행할 의미는 없다.		打不进索多玛之柱，雷霆作战就没意义。	needs_chinese_translation	False
+02198	19.28	23.42	カンザキ・マリカとその一刀を始末するより他にもう手は残っていない。	칸자키 마리카와 그 검사를 처리하는 것 외에는 더 이상 방법이 남지 않았다.		只能除掉神崎玛丽卡和她的同伴。	needs_chinese_translation	False
+02199	24.04	29.84	しかし、兵力を分散しても、今までのようにかっこ撃破されるだけだ。	하지만 병력을 분산해봤자, 지금까지처럼 각개격파당할 뿐이다.		可分散兵力只会像之前一样被各个击破。	needs_chinese_translation	False
+02200	30.0	34.6	そこでな、この本部に連中を呼び込むことにした	그래서 말이다, 이 본부로 그놈들을 끌어들이기로 했다		所以我要把他们引进这本部	needs_chinese_translation	False
+02201	34.6	38.06	ドゥルーマン、それは危険よ	트루먼, 그건 위험해요		楚门，那太危险	needs_chinese_translation	False
+02202	38.06	39.3	何がだ	뭐가		什么	needs_chinese_translation	False
+02203	39.3	44.7	私の力をもってしても、今の彼女たちとなら引き分けるのが精一杯	제 힘으로도, 지금의 그녀들을 상대로는 무승부가 고작이에요		就算是我，和现在的她们也只能打平	needs_chinese_translation	False
+02204	44.7	47.54	あなたの身を守りきれる自信は	당신을 끝까지 지켜낼 자신은		没信心护住你	needs_chinese_translation	False
+02205	47.54	50.42	自分の身は自分で守る	내 몸은 내가 지킨다		我自己护自己	needs_chinese_translation	False
+02206	50.42	50.62	え?	네?		诶？	needs_chinese_translation	False
+02207	52.24	53.66	ま、まさか	서, 설마		难、难道	needs_chinese_translation	False
+02208	53.66	57.36	そう、私はアルティメット・ジェイとなる	그래, 나는 얼티밋 제이가 되겠다		对，我要成为终极J	needs_chinese_translation	False
+02209	57.36	59.68	これは総力戦だ	이건 총력전이다		这是总力战	needs_chinese_translation	False
+02210	59.68	62.96	もうあのサイキどもを過小評価はせん	더 이상 그 사이키놈들을 과소평가하지 않겠다		不再低估那些赛琪	needs_chinese_translation	False
+02211	62.96	64.14	ダメよトゥルーマン	안 돼요 트루먼		不行啊楚门	needs_chinese_translation	False
+02212	64.14	66.1	そうなったらあなたの体は	그렇게 되면 당신 몸은		那样你的身体	needs_chinese_translation	False
+02213	66.1	69.88	遺伝子破損を防ぐワクチンも手に入れることができなかった以上	유전자 손상을 막는 백신도 구하지 못한 이상		既然连防基因破损的疫苗都没拿到	needs_chinese_translation	False
+02214	69.88	72.3	一年と生き延びられんだろう	일 년도 버티지 못할 거예요		活不过一年	needs_chinese_translation	False
+02215	72.3	75.38	しかしもう決めたことだ	하지만 이미 결정한 일이다		但我已决定	needs_chinese_translation	False
+02216	75.38	78.24	必要な手術はすでに受けた	필요한 수술은 이미 받았다		必要的手术已做	needs_chinese_translation	False
+02217	78.24	80.44	トゥルーマン	트루먼		楚门	needs_chinese_translation	False
+02218	80.44	83.68	素晴らしきオルガン	훌륭한 올가		美妙的奥尔加	needs_chinese_translation	False
+02219	83.68	84.92	そのただけだ	그대뿐이다		只有你	needs_chinese_translation	False
+02220	84.92	88.7	私のことを本当に思ってくれる者は	나를 진심으로 생각해주는 이는		真正为我着想的人	needs_chinese_translation	False

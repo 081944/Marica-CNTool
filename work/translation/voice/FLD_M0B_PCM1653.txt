@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05012	0.0	2.24	どうしたオルガ	무슨 일이냐, 올가		怎么了，奥尔加	needs_chinese_translation	False
+05013	2.24	4.2	この気配	이 기척		这气息	needs_chinese_translation	False
+05014	4.2	6.36	トゥルーマン	트루먼		楚门	needs_chinese_translation	False
+05015	6.36	9.72	カンザキマリカたちがこの近辺に出現したわ	칸자키 마리카 일행이 이 근처에 나타났어		神崎玛丽卡她们出现在附近了	needs_chinese_translation	False
+05016	9.72	10.22	何	뭐라		什么	needs_chinese_translation	False
+05017	10.22	12.62	新鋭隊を呼び出しますか	신예대를 호출할까요		要叫新锐队吗	needs_chinese_translation	False
+05018	12.62	15.32	いや私に考えがある	아니, 나한테 생각이 있다		不，我有主意	needs_chinese_translation	False
+05019	15.32	16.4	オルガ	올가		奥尔加	needs_chinese_translation	False
+05020	16.4	18.86	サイキの気配を逃すなよ	사이키의 기척을 놓치지 마라		别放跑超能力者的气息	needs_chinese_translation	False
+05021	18.86	19.08	え	어		呃	needs_chinese_translation	False

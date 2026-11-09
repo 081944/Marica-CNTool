@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05347	0.0	2.84	そやけど連中、なんで薬なんか狙うんやろ。	그런데 놈들, 왜 약 같은 걸 노리는 걸까.		可那帮人为什么盯上药啊。	needs_chinese_translation	False
+05348	3.18	3.88	そうだね。	그러게.		是啊。	needs_chinese_translation	False
+05349	4.36	6.9	薬品だったらいくらでも作れるはずよね。	약품이라면 얼마든지 만들 수 있을 텐데.		药品的话，想造多少都行吧。	needs_chinese_translation	False
+05350	7.82	9.92	あいつらにも作れない薬があるんじゃないのかな。	그놈들도 만들 수 없는 약이 있는 게 아닐까.		会不会有连他们都造不出来的药。	needs_chinese_translation	False
+05351	10.4	10.58	え?	응?		咦？	needs_chinese_translation	False
+05352	11.4	15.64	言いづらいんだけど、加藤さんやラブフレースとのことがあるでしょ。	말하기 거북하지만, 가토 씨나 러브레이스 일이 있었잖아.		不太好说，但有加藤先生和拉布·弗雷斯特那些事吧。	needs_chinese_translation	False
+05353	16.28	16.52	ええ。	그래.		是。	needs_chinese_translation	False
+05354	17.26	19.88	生体改造に失敗してホルモンを欲しがっていた。	생체 개조에 실패해서 호르몬을 원하고 있었어.		生物改造失败，渴求荷尔蒙。	needs_chinese_translation	False
+05355	20.62	22.88	つまり連中の技術も完璧じゃない。	즉 놈들의 기술도 완벽하지 않아.		也就是说那帮人的技术也不完美。	needs_chinese_translation	False
+05356	23.52	25.18	遺伝子破損って聞いてピンときたんだ。	유전자 파손이라는 말을 듣고 감이 왔어.		听到基因损伤我就想到了。	needs_chinese_translation	False
+05357	25.84	28.88	敵は改造人間のための薬を狙っている?	적은 개조 인간을 위한 약을 노리고 있다고?		敌人是盯上了给改造人用的药？	needs_chinese_translation	False
+05358	28.88	33.26	研究所の薬品をそのまま使うかどうかまではわからないけどね	연구소의 약품을 그대로 쓸지까지는 모르겠지만 말이야		但不知道会不会直接使用研究所的药品	needs_chinese_translation	False

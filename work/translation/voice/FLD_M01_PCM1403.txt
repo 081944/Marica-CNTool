@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00586	0.0	5.22	窓際の部屋。まるで殺してくださいと言っているようなもの。	창가 방. 마치 죽여달라고 말하는 것 같군.		窗边的房间。简直像在说请杀了我。	needs_chinese_translation	False

@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01945	0.0	1.12	オルガ!	올가!		奥尔加！	needs_chinese_translation	False
+01946	2.94	7.0	トゥルーマン、オルガ様は意識を失っています。	트루먼, 올가 님은 의식을 잃으셨습니다.		楚门，奥尔加大人失去意识了。	needs_chinese_translation	False
+01947	7.64	15.78	神崎マリカめ、私が見逃さなければ今頃カバネを晒していたものを、許さんぞ、許さんぞ!	칸자키 마리카 이놈, 내가 눈감아주지 않았다면 지금쯤 시체를 드러내고 있었을 것을, 용서 못 해, 용서 못 한다!		神崎玛丽卡，要不是我放过她，她早该曝尸了，不可饶恕，不可饶恕！	needs_chinese_translation	False
+01948	16.54	20.26	フランソワス、神崎マリカの家族はどうなっておるのだ?	프랑소와즈, 칸자키 마리카의 가족은 어떻게 돼 있나?		弗朗索瓦兹，神崎玛丽卡的家人怎样了？	needs_chinese_translation	False
+01949	20.72	24.22	はい、現在エジプト旅行の最中です。	네, 현재 이집트 여행 중입니다.		是，正在埃及旅行。	needs_chinese_translation	False
+01950	25.16	28.62	渡航規制が敷かれておりますので、まだ帰国はできません。	도항 규제가 걸려 있어서, 아직 귀국은 못 합니다.		因出境限制，还无法回国。	needs_chinese_translation	False
+01951	30.0	31.36	エジプトか	이집트인가		埃及啊	needs_chinese_translation	False
+01952	31.36	36.36	フランソワーズ刀を持ってエジプトへ飛ぶぞ	프랑소와즈, 칼을 들고 이집트로 날아가겠다		弗朗索瓦兹，带上刀飞往埃及	needs_chinese_translation	False
+01953	36.36	38.2	しかしドゥルーマン	하지만 트루먼		可是楚门	needs_chinese_translation	False
+01954	38.2	39.84	黙らっしゃい	닥치거라		闭嘴	needs_chinese_translation	False
+01955	39.84	44.32	神崎マリカは私の一番大切なものを傷つけた	칸자키 마리카는 내가 가장 소중히 여기는 것을 상처 입혔다		神崎玛丽卡伤了我最珍贵的东西	needs_chinese_translation	False
+01956	44.32	47.26	今度は私がそうする番だ	이번엔 내가 그렇게 할 차례다		这次轮到我了	needs_chinese_translation	False
+01957	47.26	49.08	これで相方だ	이걸로 피차일반이다		这样就扯平了	needs_chinese_translation	False

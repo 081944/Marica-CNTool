@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00551	0.0	2.52	つけてきてる	따라오고 있어		被跟踪了	needs_chinese_translation	False
+00552	2.52	4.46	どこかでやっつけないと	어딘가에서 해치우지 않으면		得在哪解决掉	needs_chinese_translation	False

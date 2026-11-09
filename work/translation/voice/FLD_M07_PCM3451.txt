@@ -1,0 +1,53 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03897	0.0	2.4	ミサキさん、気になる情報があるんです。	미사키 씨, 신경 쓰이는 정보가 있어요.		三崎，有个我在意的消息。	needs_chinese_translation	False
+03898	2.7	2.8	え?	응?		咦？	needs_chinese_translation	False
+03899	3.42	7.88	野良犬やカラスが減った。そして人々がそういった動物たちに襲われた。	들개나 까마귀가 줄었어요. 그리고 사람들이 그런 동물들한테 습격당했고요.		野狗和乌鸦变少了。然后人们被那些动物袭击了。	needs_chinese_translation	False
+03900	8.9	10.64	どうにも詳しい情報がなくて。	아무래도 자세한 정보가 없어서요.		可就是没有详细的情报。	needs_chinese_translation	False
+03901	11.38	16.32	野良犬…ファクト機関がリバイブの技術を持っている可能性はあるわ。	들개… 팩트 기관이 리바이브 기술을 가지고 있을 가능성이 있어		野狗……法克特机关有可能掌握着“复苏”技术。	needs_chinese_translation	False
+03902	16.84	18.46	リバイブ?何それ?	리바이브? 그게 뭐예요?		复苏？那是什么？	needs_chinese_translation	False
+03903	18.9	23.76	蘇生技術。死んで人間や動物を生き返らせ奴隷化することよ。	소생 기술. 죽은 인간이나 동물을 되살려 노예화하는 거야.		复苏技术。让死掉的人或动物活过来，再奴役它们。	needs_chinese_translation	False
+03904	24.04	27.68	何や。今度はゾンビ相手にせにあかんのかいな。	뭐야. 이번엔 좀비를 상대해야 하는 거야		什么啊。这回还得跟僵尸打交道？	needs_chinese_translation	False
+03905	28.1	29.3	断定はできないけど。	단정할 수는 없지만		虽然不能断定。	needs_chinese_translation	False
+03906	29.3	32.76	でも野良犬やカラスが減ったっていう情報	근데 들개나 까마귀가 줄었다는 정보,		但野狗和乌鸦变少的消息	needs_chinese_translation	False
+03907	32.76	34.74	一致する面もあるわね	일치하는 면도 있네		也有吻合的地方呢	needs_chinese_translation	False
+03908	34.74	37.14	証拠も残りづらいだろうし	증거도 잘 안 남을 테고		证据也很难留下来	needs_chinese_translation	False
+03909	37.14	40.5	連中が戦力として動物を使う可能性だってあるわ	놈들이 전력으로 동물을 쓸 가능성도 있어		那帮人也有可能把动物当战力用	needs_chinese_translation	False
+03910	40.5	41.94	犬にカラス	개랑 까마귀라니		狗和乌鸦	needs_chinese_translation	False
+03911	41.94	45.5	なんかこうガタッとレベルが落ちよんな	뭔가 이렇게 뚝 레벨이 떨어지는 느낌이네		总觉得水平一下子掉下来了	needs_chinese_translation	False
+03912	45.5	47.08	そんなことないよアキラさん	그렇지 않아, 아키라 씨		不是那样，明	needs_chinese_translation	False
+03913	47.08	48.12	なんや信長	뭐야 노부나가		什么啊信长	needs_chinese_translation	False
+03914	48.12	51.06	動物の身体能力や感覚機能は	동물의 신체 능력이나 감각 기능은		动物的身体能力和感觉机能	needs_chinese_translation	False
+03915	51.06	53.26	人間を遥かに超える部分もあるんだ	인간을 훨씬 뛰어넘는 부분도 있어		有些地方远远超过人类	needs_chinese_translation	False
+03916	53.26	55.52	人間は道具を使えるから	인간은 도구를 쓸 수 있으니까		人类会用工具	needs_chinese_translation	False
+03917	55.52	57.3	他の動物から命を守ることが	다른 동물로부터 목숨을 지키는 게		所以能保护自己不受其他动物侵害	needs_chinese_translation	False
+03918	57.3	58.76	偉そうなこと抜かすな	잘난 척하는 소리 하지 마		别说得那么了不起	needs_chinese_translation	False
+03919	58.76	60.56	犬にカラスやで	개랑 까마귀라고		不过是狗和乌鸦	needs_chinese_translation	False
+03920	60.56	62.52	ワンワンとかカーカーとか	멍멍이나 까악까악이잖아		汪汪、嘎嘎的	needs_chinese_translation	False
+03921	62.52	64.44	ほらシューって相手にしてられっか	봐, 쉿 하면 될 상대잖아		就这，哪值得当回事	needs_chinese_translation	False
+03922	64.44	67.46	だけど昔の日本じゃよく夜間の被害があったって	근데 옛날 일본에서는 야간 피해가 많았다던데		但听说以前的日本常有夜间受害	needs_chinese_translation	False
+03923	67.46	68.44	学校で	학교에서		学校里学的	needs_chinese_translation	False
+03924	68.44	69.04	そうだ	맞다		对	needs_chinese_translation	False
+03925	69.04	71.42	道具で思い出したんだけど	도구 얘기 하니까 생각났는데		说到工具，我想起来了	needs_chinese_translation	False
+03926	71.42	72.34	神崎さん	카나자키 씨		神崎	needs_chinese_translation	False
+03927	72.34	74.68	あなたたちに頼みたいことがあるの	너희한테 부탁하고 싶은 게 있어		有件事想拜托你们	needs_chinese_translation	False
+03928	74.68	75.06	え?	네?		咦？	needs_chinese_translation	False
+03929	75.88	77.34	茨博士の研究で	이바라 박사님의 연구에		茨博士的研究	needs_chinese_translation	False
+03930	77.34	79.88	どうしても必要なものが3つあるのよ	꼭 필요한 게 3개 있어		有三样东西无论如何都需要	needs_chinese_translation	False
+03931	79.88	81.36	それが手に入れば	그걸 구하면		只要拿到那些	needs_chinese_translation	False
+03932	81.36	84.76	あなたたちに最強の武器を作ってあげることができるわ	너희한테 최강의 무기를 만들어 줄 수 있어		就能为你们做出最强的武器	needs_chinese_translation	False
+03933	84.76	85.7	わー	와―		哇——	needs_chinese_translation	False
+03934	85.7	88.24	なんかいいなそういうのって	뭔가 좋은데, 그런 거		那种感觉真好啊	needs_chinese_translation	False
+03935	88.24	92.16	でねまずは神崎さんのリボンに必要な布地	그래서 먼저 카나자키 씨 리본에 필요한 천		首先，是神崎的缎带需要的布料	needs_chinese_translation	False
+03936	92.16	95.46	それから金本さんのバット用の金属	그다음 카네모토 씨 배트용 금속		然后，是金本的球棒用的金属	needs_chinese_translation	False
+03937	95.46	98.74	そして東道さんのグローブに必要な革	그리고 토도 씨 글러브에 필요한 가죽		还有，东堂的手套需要的皮革	needs_chinese_translation	False
+03938	98.74	101.16	場所はこのメモに書いてあるわ	장소는 이 메모에 적혀 있어		地点都写在这张便条上	needs_chinese_translation	False
+03939	101.16	101.96	あの	저기		那个	needs_chinese_translation	False
+03940	101.96	103.4	何東道さん	뭔데, 토도 씨		什么？东堂	needs_chinese_translation	False
+03941	103.4	107.34	この3つの素材って美咲さんが集めるのは無理なんですか	이 세 가지 재료 말인데요, 미사키 씨가 모아오는 건 무리인가요		这三样素材，三崎小姐去收集不行吗	needs_chinese_translation	False
+03942	107.34	109.86	別にそうしても構わないんだけど	딱히 그래도 상관없긴 한데		也不是不行	needs_chinese_translation	False
+03943	109.86	111.86	最強の武器を作るには	최강의 무기를 만들려면		但要做出最强的武器	needs_chinese_translation	False
+03944	112.04	115.04	その素材をあなたたちが自分の手に取って	그 재료를 너희가 직접 손에 들고		得你们亲手去拿那些素材	needs_chinese_translation	False
+03945	115.04	118.32	力の伝導率の高いものを見つける方がいいのよ	힘의 전도율이 높은 걸 찾는 편이 좋아		找出传导率高的东西才行	needs_chinese_translation	False
+03946	118.32	123.46	だからこのメモの場所でも素材はよく選んだ方がいいわ	그래서 이 메모의 장소에서도 재료는 신중히 고르는 게 좋아		所以就算在这些地方，素材也要好好挑	needs_chinese_translation	False
+03947	123.46	128.56	伝導率が100%に近いものほどいい武器を作ることができるから	전도율이 100%에 가까울수록 좋은 무기를 만들 수 있으니까		传导率越接近100%，做出来的武器越好	needs_chinese_translation	False
+03948	128.56	129.64	わかりました	알겠습니다		明白了	needs_chinese_translation	False

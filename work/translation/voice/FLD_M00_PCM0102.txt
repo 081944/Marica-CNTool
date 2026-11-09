@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00002	0.0	1.92	少女の名は神崎マリカ。	소녀의 이름은 카미사키 마리카.		少女名叫神崎玛丽卡。	needs_chinese_translation	False
+00003	3.0	6.36	あなたを非日常へと導く媒体である。	당신을 비일상으로 이끄는 매개체이다.		是引领你步入非日常的媒介。	needs_chinese_translation	False

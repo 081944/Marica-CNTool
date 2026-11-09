@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04703	0.0	3.24	え?何だって言うのよ!	어? 뭐라는 거야!		咦？你说什么！	needs_chinese_translation	False
+04704	3.82	7.38	オロガス様!秀吉さん作戦の発動時間です!	올가 님! 히데요시 작전의 발동 시간입니다!		奥罗加斯大人！秀吉作战发动时间到了！	needs_chinese_translation	False
+04705	8.38	9.62	勝負はお預けね	승부는 다음으로 미루지		胜负先搁着吧	needs_chinese_translation	False
+04706	11.16	11.82	マリカ!	마리카!		玛丽卡！	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01185	0.0	2.3	なんや?またポリかいな	뭐야? 또 짭새냐		什么？又是警察啊	needs_chinese_translation	False

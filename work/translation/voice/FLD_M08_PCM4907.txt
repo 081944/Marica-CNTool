@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04309	0.0	1.8	そ、ソロモン!	소, 솔로몬!		所、所罗门！	needs_chinese_translation	False
+04310	1.8	3.4	マリカ、知ってるんか?	마리카, 아는 거야?		玛丽卡，你知道？	needs_chinese_translation	False
+04311	3.4	8.84	うん。アキラさんもカナメさんも気をつけて。あいつタフで手強いから。	응. 아키라 씨도 카나메 씨도 조심해. 저 녀석 터프하고 만만치 않으니까.		嗯。明和卡娜美都小心。那家伙又硬又难缠。	needs_chinese_translation	False

@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04770	0.0	8.22	この人工太陽ホワイトの内部には、半径30キロメートルを焦土と化す爆弾、ソドムの柱が搭載されている。	이 인공 태양 화이트 내부에는 반경 30킬로미터를 불바다로 만드는 폭탄, 소돔의 기둥이 탑재되어 있다.		这人工太阳“白色”内部，搭载着能把半径三十公里化为焦土的炸弹——索多玛之柱。	needs_chinese_translation	False
+04771	9.36	13.06	爆発まであと20分。逃げるのなら今のうちよ。	폭발까지 앞으로 20분. 도망치려면 지금뿐이야.		距爆炸还有二十分钟。要逃就趁现在。	needs_chinese_translation	False
+04772	13.68	14.4	15分で。	15분이면 돼.		十五分钟。	needs_chinese_translation	False
+04773	15.2	15.4	え?	뭐?		咦？	needs_chinese_translation	False
+04774	16.34	22.7	15分であなたを倒して、残りの5分で爆発を防げばいいのよ。私たちのことバカにして。	15분 안에 널 쓰러뜨리고, 남은 5분으로 폭발을 막으면 되잖아. 우리를 얕보고.		十五分钟打倒你，剩下五分钟阻止爆炸就行。别小看我们。	needs_chinese_translation	False
+04775	24.0	28.94	この子たちの意識には、私たちに対する憎悪と戦意しかない。	이 아이들의 의식에는 우리에 대한 증오와 전의밖에 없어.		这些孩子的意识里，只有对我们的憎恶和战意。	needs_chinese_translation	False
+04776	30.0	31.56	かかってらっしゃい	덤벼봐		来吧	needs_chinese_translation	False
+04777	31.56	34.02	力の使い方を教えてあげるわ	힘 쓰는 법을 가르쳐 줄게		我来教你怎么用力量	needs_chinese_translation	False

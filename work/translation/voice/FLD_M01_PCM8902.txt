@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01068	0.0	1.18	俺だ	나다		是我	needs_chinese_translation	False
+01069	1.18	2.46	カブラギさん	카부라기 씨		镝木先生	needs_chinese_translation	False
+01070	2.46	4.14	この電話で起きたのか?	이 전화에 깬 거냐?		被这电话吵醒了？	needs_chinese_translation	False
+01071	4.14	5.84	あ、はい	아, 네		啊，是	needs_chinese_translation	False
+01072	5.84	7.78	まあいい	뭐, 됐다		算了	needs_chinese_translation	False
+01073	7.78	9.84	重要な情報を手に入れた	중요한 정보를 입수했어		我拿到了重要情报	needs_chinese_translation	False
+01074	9.84	12.0	そこの公園まで出られるか?	거기 공원까지 나올 수 있나?		能到那个公园来吗？	needs_chinese_translation	False
+01075	12.0	13.7	ええ、すぐ行きます	네, 바로 갈게요		好，马上来	needs_chinese_translation	False

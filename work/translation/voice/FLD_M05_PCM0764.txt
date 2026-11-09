@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03013	0.0	5.28	この研究所はファクト機関と対抗するために	이 연구소는 팩트 기관에 대항하기 위해		这座研究所，是为了对抗法克特机关	needs_chinese_translation	False
+03014	5.28	7.06	博士がお作りになった施設	박사님이 만드신 시설		由博士建起来的设施	needs_chinese_translation	False
+03015	7.06	10.76	日本をファクト機関から守る最後の砦よ	일본을 팩트 기관으로부터 지키는 마지막 보루야		是守护日本不受法克特机关侵害的最后堡垒	needs_chinese_translation	False

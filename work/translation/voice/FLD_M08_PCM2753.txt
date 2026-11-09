@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04150	0.0	7.6	来たか。私はファクト機関、ハーミヨン。この作戦の指揮者だ。	왔나. 나는 팩트 기관의 허미온. 이 작전의 지휘자다.		来了吗。我是法克特机关的哈米恩。这次作战的指挥者。	needs_chinese_translation	False
+04151	8.18	10.24	こいつ、なんなんや?	이 녀석, 뭐야?		这家伙，什么来头？	needs_chinese_translation	False
+04152	10.94	17.28	テレビマスコミとは暴力。そこに真実を注入するのが私の任務だ。	TV 매스컴이란 폭력이다. 거기에 진실을 주입하는 것이 내 임무다.		电视媒体就是一种暴力。往里面注入真实，就是我的任务。	needs_chinese_translation	False
+04153	18.28	24.6	評論家などという霞を食べる泥棒は、いずれその全てが真実の言葉を語り出す。	평론가라는 안개를 먹고 사는 도둑들은, 머지않아 모두 진실의 말을 하기 시작한다.		那些不食人间烟火的评论家小偷，迟早全都会开始讲出真实之言。	needs_chinese_translation	False
+04154	25.52	29.4	愚民どもはその言葉にやがて耳を傾けるであろう。	우민들은 그 말에 곧 귀를 기울이게 될 것이다.		愚民们迟早会侧耳倾听那些话。	needs_chinese_translation	False
+04155	30.0	33.82	そうすれば最終作戦はより効果を増す	그렇게 하면 최종 작전은 더욱 효과를 더한다		那样最终作战的效果就会更大	needs_chinese_translation	False
+04156	33.82	35.06	最終作戦?	최종 작전?		最终作战？	needs_chinese_translation	False
+04157	35.44	35.88	そうだ	그렇다		没错	needs_chinese_translation	False
+04158	35.88	40.96	この国は自ら抱える愚民の手によって滅ぶのだ	이 나라는 스스로 품은 우민들의 손에 멸망한다		这个国家会毁在自己怀抱的愚民手里	needs_chinese_translation	False
+04159	40.96	43.3	邪魔はさせんぞ	방해는 못 하게 하겠다		我不会让你碍事	needs_chinese_translation	False
+04160	43.3	44.78	神崎マリカ	칸자키 마리카		神崎玛丽卡	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05688	0.0	1.18	ウィングランチャー!	윙 런처!		翼型发射器！	needs_chinese_translation	False

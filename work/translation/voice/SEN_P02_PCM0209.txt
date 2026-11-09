@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05777	0.0	2.26	私はオルガ	나는 올가		我是奥尔加	needs_chinese_translation	False
+05778	2.26	4.04	貴様と同じ	네놈과 같은		和你一样	needs_chinese_translation	False
+05779	4.04	5.76	サイキだ	사이키다		是超能力者	needs_chinese_translation	False
+05780	5.76	6.94	なんやと	뭐라꼬		什么	needs_chinese_translation	False
+05781	6.94	9.62	王国にあった関西弁のサイキだな	진짜 있었구나, 간사이 사투리 쓰는 사이키라니		是关西腔的超能力者吧	needs_chinese_translation	False
+05782	9.62	11.94	一緒に始末してくれる	같이 처리해줄게		把你们一起收拾掉	needs_chinese_translation	False
+05783	11.94	14.06	それはこっちのセリフや	그건 이쪽 대사다		那是我的台词	needs_chinese_translation	False

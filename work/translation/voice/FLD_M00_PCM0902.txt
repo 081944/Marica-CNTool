@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00448	0.0	2.0	本にスプーンか	책에 숟가락이라		书和勺子啊	needs_chinese_translation	False
+00449	2.52	4.84	私は大きな瓦礫だって動かせたのに	난 커다란 잔해도 움직일 수 있었는데		我连大瓦砾都能动	needs_chinese_translation	False
+00450	6.18	8.18	でもそんなことがバレたら	근데 그런 게 들키면		可要是这事被发现	needs_chinese_translation	False
+00451	8.88	10.88	きっと	분명		一定	needs_chinese_translation	True

@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04000	0.0	2.0	私は装甲姉妹、蘭!	나는 장갑자매, 란!		我是装甲姐妹，兰！	needs_chinese_translation	False
+04001	2.0	4.0	装甲?	장갑?		装甲？	needs_chinese_translation	False
+04002	4.0	6.0	人間やったんかいな?	사람이었던 거냐?		原来是人啊？	needs_chinese_translation	False
+04003	6.0	8.0	真実の追求を阻む者	진실의 추구를 가로막는 자		阻碍追寻真实者	needs_chinese_translation	False
+04004	8.0	10.0	あんたなんてここで死んじゃえ!	너 같은 건 여기서 죽어 버려!		你就在这儿死掉吧！	needs_chinese_translation	False
+04005	10.0	12.0	てりゃああああ!	테리야아아아아!		嘿呀啊啊啊啊！	needs_chinese_translation	True

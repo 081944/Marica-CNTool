@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00249	0.0	2.24	ソロモンを連れてきたのは失敗だったか	솔로몬을 데려온 게 실수였나		带所罗门来是个失误吗	needs_chinese_translation	False
+00250	2.24	4.64	騒ぎが大きくなりすぎちゃう	소동이 너무 커지겠어		动静闹得太大了	needs_chinese_translation	False
+00251	4.64	5.26	くそ	젠장		可恶	needs_chinese_translation	False

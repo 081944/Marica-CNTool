@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03271	0.0	9.44	空間跳躍か、厄介だな。それと物理バリア、実弾はあまり効果がないか。ん?	공간 도약인가, 성가시군. 그리고 물리 배리어, 실탄은 별로 효과가 없나. ...응?		空间跳跃吗，麻烦。还有物理屏障，实弹不太有效吗。嗯？	needs_chinese_translation	False

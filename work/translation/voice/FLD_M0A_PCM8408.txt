@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04982	0.0	10.2	さてと、これで全員ね。でもよかったわ、洗脳される前で。もっともそうなっていても、私の力でどうにかできたでしょうけど。	자, 이걸로 전원이네. 그래도 다행이야, 세뇌되기 전이라서. 뭐, 그렇게 됐더라도 내 힘으로 어떻게든 됐겠지만.		好了，这样就全都救出来了。不过还好，赶在洗脑之前。就算已经被洗了，用我的力量也能解决。	needs_chinese_translation	False
+04983	10.84	13.6	さあ、息が。よくも計画を邪魔してくれたね。	잘도 계획을 방해해 줬겠다.		好啊，喘过来了吧。你可真敢搅我的计划。	needs_chinese_translation	False

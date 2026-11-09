@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03663	0.0	4.34	オルガってやつにやられて、気づいたら自分の部屋で倒れていた。	올가라는 자에게 당해서, 정신을 차려 보니 자기 방에 쓰러져 있었다.		被那个叫奥尔加的打倒，回过神时已经倒在自己房间里了。	needs_chinese_translation	False
+03664	5.68	10.52	自分の体が恐怖に震えていることを、カナメは認識していた。	자신의 몸이 공포에 떨고 있다는 것을, 카나메는 자각하고 있었다.		卡娜美意识到自己的身体正因恐惧而颤抖。	needs_chinese_translation	False
+03665	11.84	15.62	こんなうちが嫌いだからって、もうあんな目に遭うのは。	이런 집이 싫다는 이유로, 또 그런 꼴을 당하는 건.		虽说讨厌这个家，可再遭那种事，还是免了。	needs_chinese_translation	False
+03666	16.4	17.66	カナメ王女様。	카나메 아가씨.		卡娜美公主殿下。	needs_chinese_translation	False
+03667	18.52	19.34	入っていいわよ。	들어와도 좋아.		进来吧。	needs_chinese_translation	False

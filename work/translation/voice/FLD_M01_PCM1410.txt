@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00600	0.0	1.66	引っかかったわね	걸려들었네		上钩了呢	needs_chinese_translation	False
+00601	1.66	3.4	な、なんと	이, 이럴 수가		什、什么	needs_chinese_translation	False

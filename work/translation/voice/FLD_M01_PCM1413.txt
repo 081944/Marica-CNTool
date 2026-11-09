@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00606	0.0	2.54	俺を騙すとは、ますます嬉しいぞ。	나를 속이다니, 점점 더 마음에 드는군.		竟敢骗我，我越来越高兴了。	needs_chinese_translation	False
+00607	3.18	5.3	だが、どう逃げても無駄な努力。	하지만, 어떻게 도망쳐도 소용없는 발버둥.		不过，怎么逃都是徒劳。	needs_chinese_translation	False

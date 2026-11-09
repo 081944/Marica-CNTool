@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02635	0.0	2.4	うちの仇討ちは、まだ終われへん。	내 원수 갚기는, 아직 안 끝났어.		我的报仇还没结束。	needs_chinese_translation	False
+02636	3.2	6.8	トゥルーマンチャツを、必ずうちのパッドでぶん殴ったる。	트루먼 녀석을, 반드시 내 패드로 때려눕혀 줄 거야.		一定要用我的球棒揍楚门那家伙。	needs_chinese_translation	False
+02637	8.8	13.9	私も、このままじゃ父さんや母さんたちだって危ないから、それに…	나도, 이대로면 아빠랑 엄마도 위험하니까, 그리고…		我也，这样下去爸妈他们也危险，而且……	needs_chinese_translation	False
+02638	15.9	20.3	影文って人、このディスクを茨博士に届けてくれって。	카게후미라는 분이, 이 디스크를 이바라키 박사님께 전해 달랬어.		叫影文的人说把这光盘交给茨博士。	needs_chinese_translation	False
+02639	21.2	23.9	その博士に会えば、いろいろとわかるかもしれない。	그 박사님을 만나면, 여러 가지로 알 수 있을지도 몰라.		见到那博士也许能知道很多。	needs_chinese_translation	False
+02640	26.0	27.3	改めてよろしくね。	다시 한번, 잘 부탁해.		重新请多关照。	needs_chinese_translation	False
+02641	27.3	30.52	アキラとマリカ	아키라와 마리카		明和玛丽卡	needs_chinese_translation	False
+02642	30.52	34.68	二人のサイキは手を握り合うことで	두 사이킥은 손을 맞잡음으로써		两个赛琪握手	needs_chinese_translation	False
+02643	34.68	36.86	互いの目的を確かめ合っていた	서로의 목적을 확인하고 있었다		确认了彼此的目的	needs_chinese_translation	False

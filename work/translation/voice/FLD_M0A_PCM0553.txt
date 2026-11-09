@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04784	0.0	2.74	ああ、ホワイトの時と同じだ。	아, 화이트 때랑 똑같다.		嗯，跟“白色”那次一样。	needs_chinese_translation	False
+04785	3.3	7.84	これだけの規模だったら、きっと管理するための部屋があるはずね。	이 정도 규모라면 분명 관리하기 위한 방이 있을 거야.		这么大规摸，一定有管理用的房间。	needs_chinese_translation	False
+04786	8.24	12.04	せやな。情報が行産詰まったコンピューターなんかもあるやろ。	그렇지. 정보가 가득 찬 컴퓨터 같은 것도 있을 기다.		是啊。应该也有塞满情报的电脑吧。	needs_chinese_translation	False
+04787	12.9	13.22	信長。	노부나가.		信长。	needs_chinese_translation	False
+04788	13.64	15.82	ああ、そっちの操作は任せてくれ。	아, 그쪽 조작은 나한테 맡겨.		嗯，那边的操作交给我。	needs_chinese_translation	False
+04789	16.24	18.72	信長君、簡単に言ってるけど。	노부나가 군, 쉽게 말하지만.		信长，你说得倒轻松。	needs_chinese_translation	False
+04790	19.32	24.04	ファクトのコンピューターって言っても、そんなに特殊なタイプじゃないと思う。できるさ。	팩트의 컴퓨터라고 해도, 그렇게 특수한 타입은 아닐 거라고 생각해. 할 수 있어.		虽说是法克特的电脑，我想也不是什么特别特殊的型号。能做。	needs_chinese_translation	False

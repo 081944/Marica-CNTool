@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00524	0.0	4.88	ゴミ箱?そいつを飛ばして僕にぶつけるんだな?やってみろよ!	쓰레기통? 그걸 날려서 나한테 부딪치겠다는 거지? 해보시지!		垃圾桶？你要把它飞过来砸我？试试看啊！	needs_chinese_translation	False
+00525	6.56	14.1	確かに君たちはすごい超能力者だ。僕なんかと違って本物の化け物だ!	확실히 너희는 대단한 초능력자야. 나 같은 거랑은 달리 진짜 괴물이라고!		你们确实是厉害的超能力者。和我不一样，是真正的怪物！	needs_chinese_translation	False
+00526	15.32	16.96	そら、ぶつけてみろよ!	자, 맞혀보라고!		来啊，砸过来试试！	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03346	0.0	2.0	勝者!	승자!		胜者！	needs_chinese_translation	False

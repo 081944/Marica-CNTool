@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04480	0.0	1.0	どこに行くの?	어디 가?		你去哪？	needs_chinese_translation	False
+04481	1.0	2.14	シャワーや	샤워하러.		去冲个澡。	needs_chinese_translation	False

@@ -1,0 +1,25 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02526	0.0	0.32	あれ?	어라?		咦？	needs_chinese_translation	False
+02527	2.1	3.78	3日前からの日付である。	3일 전 날짜네.		日期是三天前开始的。	needs_chinese_translation	False
+02528	4.62	8.32	わずかであるが、ファクト機関を擁護する意見が書き込まれていた。	얼마 안 되지만, 팩트 기관을 옹호하는 의견이 올라와 있었어.		有少量拥护法克特的意见。	needs_chinese_translation	False
+02529	9.44	13.26	それは、いずれも理論的に高い水準の書き込みであり、	그건 하나같이 논리적으로 수준 높은 글이었고,		都是理论水平很高的帖子	needs_chinese_translation	False
+02530	14.12	19.44	現在の日本政府を批判しつつ、ファクトの正義を消極的に謳っていた。	현재 일본 정부를 비판하면서, 팩트의 정의를 소극적으로 주장하고 있었어.		批判现日本政府，消极地宣扬法克特的正义。	needs_chinese_translation	False
+02531	21.04	25.38	書き込んでるのは違う人だけど、意見は似たようなものが多いな。	올린 사람은 다른 사람인데, 의견은 비슷한 게 많네.		发帖人不同，但意见大多相似。	needs_chinese_translation	False
+02532	26.28	27.24	間違いないわ。	틀림없어.		没错。	needs_chinese_translation	False
+02533	27.24	33.94	ファクト機関を擁護する意見がファクション・オブ・トゥルー自身の手によって書き込まれており	팩트 기관을 옹호하는 의견이 팩션 오브 트루 자신의 손으로 올려진 거고		拥护法克特的意见是真实派自己写的	needs_chinese_translation	False
+02534	33.94	39.06	その目的は一般民意をさらに煽ろうとしたものである	그 목적은 일반 여론을 더 선동하려는 거였어		目的是进一步煽动民意	needs_chinese_translation	False
+02535	39.06	41.52	マリカはそう確信した	마리카는 그렇게 확신했다		玛丽卡如此确信	needs_chinese_translation	False
+02536	41.52	45.64	ファクト機関はわざと周りの感情を煽ってる	팩트 기관은 일부러 주변 감정을 선동하고 있어		法克特故意煽动周围情绪	needs_chinese_translation	False
+02537	45.64	47.4	ボートを作り出すため?	표를 만들어 내기 위해서?		为了造“船”？	needs_chinese_translation	False
+02538	47.98	49.28	そうかもしれないわ	그럴지도 몰라		也许吧	needs_chinese_translation	False
+02539	49.28	51.74	パソツーなんてオタクのやってるもんや	컴퓨터 글질 같은 건 오타쿠나 하는 짓이야		电脑通信是宅男玩的	needs_chinese_translation	False
+02540	51.74	54.12	そないなもんで暴れ出したりはせえへんやろ	그런 걸로 날뛰거나 하진 않을걸		那种东西不会让人暴动吧	needs_chinese_translation	False
+02541	54.12	55.66	そうかもしれないけど	그럴지도 모르지만		也许吧	needs_chinese_translation	False
+02542	55.66	58.86	敵が何かを狙ってるのは事実よ	적이 뭔가를 노리고 있다는 건 사실이야		但敌人确实在图谋什么	needs_chinese_translation	False
+02543	58.86	61.66	どうしてこの書き込みが連中だってわかるんだい?	이 글이 그놈들 짓이라는 건 어떻게 알아?		怎么知道这帖是他们？	needs_chinese_translation	False
+02544	62.24	65.16	私たちトゥルーマンに会ったのよ	우리 트루먼을 만났잖아		我们见过楚门	needs_chinese_translation	False
+02545	65.16	65.46	え?	어?		诶？	needs_chinese_translation	False
+02546	65.88	67.26	多分そうだと思うの	아마 그럴 거라고 생각해		我觉得大概	needs_chinese_translation	False
+02547	67.26	69.74	向こうも名乗ったわけじゃないし	상대도 이름을 댄 건 아니지만		对方也没报名字	needs_chinese_translation	False
+02548	69.74	72.7	でもここに出ている意見は	근데 여기 나온 의견은		但这里的意见	needs_chinese_translation	False
+02549	72.7	75.58	あの時トゥルーマンが言ったこととすごく似てるんだ	그때 트루먼이 했던 말이랑 정말 비슷해		和楚门那时说的非常像	needs_chinese_translation	False

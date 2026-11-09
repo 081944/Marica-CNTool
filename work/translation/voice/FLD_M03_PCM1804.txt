@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01911	0.0	2.36	よーし、私が手を打とう	좋아, 내가 손을 쓰겠다		好，我亲自出手	needs_chinese_translation	False
+01912	2.36	4.7	はい、お任せいたします	네, 맡기겠습니다		是，交给您	needs_chinese_translation	False
+01913	4.7	9.58	うん、そうそう、それとな、CDブレイク計画はどうなっている?	음, 맞다, 그리고 말이다, CD 브레이크 계획은 어떻게 되어 가나?		嗯，对了，ＣＤ破坏计划怎么样了？	needs_chinese_translation	False
+01914	10.22	13.38	はい、作戦は順調に進んでおります	네, 작전은 순조롭게 진행되고 있습니다		是，作战顺利推进	needs_chinese_translation	False
+01915	13.38	18.22	ダミー会社を通じ、販売枚数は現在4000枚	더미 회사를 통해 판매 매수는 현재 4000장		通过空壳公司，目前售出4000张	needs_chinese_translation	False
+01916	18.22	22.9	1日あたり平均11%の伸びを続けています	하루 평균 11%씩 계속 늘고 있습니다		每天平均增长11%	needs_chinese_translation	False
+01917	22.9	25.94	そうか、それで効果のほどは	그렇군, 그래서 효과는		是吗，效果如何	needs_chinese_translation	False

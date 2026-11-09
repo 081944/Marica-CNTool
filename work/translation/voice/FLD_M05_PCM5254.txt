@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03562	0.0	2.0	どう? カナメさん	어때? 카나메 씨		怎么样？卡娜美。	needs_chinese_translation	False
+03563	4.0	6.0	20年間のすべてだったわりには	20년의 전부였던 거치곤		说是二十年的全部，可	needs_chinese_translation	False
+03564	6.0	9.0	ずいぶんモヤモヤしたビジョンしか浮かばないのね	꽤나 흐릿한 비전밖에 안 떠오르네		浮出来的影像都是模模糊糊的	needs_chinese_translation	False
+03565	11.0	14.0	最近物忘れが激しくてな	요즘 건망증이 심해서 말이지		最近忘性大得很	needs_chinese_translation	False
+03566	15.0	17.0	ダメね こんないい加減な記憶じゃ	안 되겠네, 이렇게 대충인 기억으로는		不行啊，这么马虎的记忆	needs_chinese_translation	False
+03567	17.0	19.0	テレポートの参考になんてならないわ	텔레포트의 참고는 안 되겠어		根本没法当瞬移的参照	needs_chinese_translation	False
+03568	20.0	21.0	おじいさんだもんね	할아버지니까 그렇지		毕竟是老爷子了	needs_chinese_translation	False
+03569	22.0	24.0	その上エロな妄想までしているんだもの	게다가 야한 망상까지 하고 있고		而且还尽是些色情的妄想	needs_chinese_translation	False
+03570	24.0	26.0	勘弁してほしいわ	진짜 봐줬으면 좋겠어		真是受不了	needs_chinese_translation	False
+03571	27.0	28.0	すまんのう	미안하구나		抱歉啊	needs_chinese_translation	False

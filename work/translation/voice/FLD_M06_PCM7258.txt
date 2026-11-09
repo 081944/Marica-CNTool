@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03890	0.0	3.1	戦いは終わらん。それが真実だ。	싸움은 끝나지 않는다. 그게 진실이다.		战斗不会结束。这就是真实。	needs_chinese_translation	False

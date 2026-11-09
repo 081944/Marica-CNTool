@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03003	0.0	1.0	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+03004	1.0	2.94	なに、アキラさん	왜, 아키라 씨		怎么了，明	needs_chinese_translation	False
+03005	2.94	6.18	こいつらがファクトやったら、それでもええ	이 녀석들이 팩트라면 그래도 상관없어		这帮家伙要是法克特的，那也行	needs_chinese_translation	False
+03006	6.18	9.34	いざとなったら、テレポレばいいんや	여차하면 텔레포트하면 되잖아		真到要紧关头，瞬移跑掉就是了	needs_chinese_translation	False
+03007	9.34	11.58	そのとおりよ、金本さん	맞아, 가네모토 씨		说得对，金本	needs_chinese_translation	False
+03008	11.58	12.74	ふん	흥		哼	needs_chinese_translation	False
+03009	12.74	15.32	まずはその少年を手当てしないとね	우선 그 소년부터 치료해야겠네		先得给那个少年处理伤口	needs_chinese_translation	False
+03010	15.32	16.04	ついてきて	따라와		跟我来	needs_chinese_translation	False

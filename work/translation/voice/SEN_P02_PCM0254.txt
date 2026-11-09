@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05903	0.0	1.9	そんな力しかないのか?	그 정도 힘밖에 없는 거냐?		就只有这种力量吗？	needs_chinese_translation	False
+05904	2.84	5.76	それでは真実を超えることなどできる!	그걸로는 진실을 뛰어넘을 수 없다!		这样怎么可能超越真实！	needs_chinese_translation	False

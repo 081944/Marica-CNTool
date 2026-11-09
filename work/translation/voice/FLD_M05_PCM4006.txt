@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03500	0.0	2.0	神崎さん、金本さん!	신자키 씨, 카네모토 씨!		神崎、金本！	needs_chinese_translation	False
+03501	2.5	4.0	堂々さんを助けよう!	토도 씨를 구합시다!		去救东堂吧！	needs_chinese_translation	False
+03502	4.0	7.0	せやな、ここで恩を討っといた方が得やし	그래, 여기서 은혜를 베풀어 두는 게 이득이고 말이지		是啊，在这儿先卖个人情更划算	needs_chinese_translation	False

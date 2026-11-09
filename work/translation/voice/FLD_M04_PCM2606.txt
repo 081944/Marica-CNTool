@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02588	0.0	1.2	円盤頭	원반 머리		圆盘头	needs_chinese_translation	False
+02589	1.2	3.3	私は神崎真理か!	나는 칸자키 마리카야!		我是神崎玛丽卡！	needs_chinese_translation	False
+02590	3.3	4.3	行くわよ!	간다!		上！	needs_chinese_translation	False

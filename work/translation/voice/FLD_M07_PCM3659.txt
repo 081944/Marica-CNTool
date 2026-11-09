@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03973	0.0	1.68	神崎さん、キリがないわ。	카나자키 씨, 끝이 없어.		神崎，没完没了了。	needs_chinese_translation	False
+03974	1.9	2.1	うん。	응.		嗯。	needs_chinese_translation	False
+03975	2.66	3.2	アキラさん!	아키라 씨!		明！	needs_chinese_translation	False

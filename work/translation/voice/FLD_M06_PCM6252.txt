@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03779	0.0	1.26	はい、神崎です	네, 카나자키입니다		喂，这里是神崎家	needs_chinese_translation	False
+03780	1.26	3.12	あ、はるみ	아, 하루미		啊，晴美	needs_chinese_translation	False
+03781	3.12	4.64	お姉ちゃん?	언니?		姐姐？	needs_chinese_translation	False
+03782	5.18	9.26	うん、ねえ、母さんか父さんいる?	응, 저기, 엄마나 아빠 계셔?		嗯，妈妈或爸爸在吗？	needs_chinese_translation	False
+03783	9.82	12.56	うん、パパは仕事だけどママならいるよ	응, 아빠는 일하러 갔는데 엄마는 있어		嗯，爸爸在工作，妈妈在	needs_chinese_translation	False
+03784	12.56	13.66	代わって	바꿔줘		让她接	needs_chinese_translation	False
+03785	13.66	17.74	いいけど、マリカね、今どこにいるの?	그래도 되는데, 마리카, 지금 어디 있어?		可以啊，玛丽卡，你现在在哪儿？	needs_chinese_translation	False
+03786	18.58	19.5	うーん	으음		嗯……	needs_chinese_translation	False
+03787	19.5	22.3	まあいいや、ママと代わるね	뭐 됐어, 엄마랑 바꿔줄게		算了，我叫妈妈来	needs_chinese_translation	False
+03788	22.3	24.18	ありがとう、はるみ	고마워, 하루미		谢谢，晴美	needs_chinese_translation	False

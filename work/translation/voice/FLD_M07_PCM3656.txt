@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03963	0.0	6.16	私はガリーナ。あなたたちに、動物の真実の姿を教えてあげるわ。	나는 갈리나. 너희에게, 동물의 진정한 모습을 알려주지.		我是嘉莉娜。让我来教你们动物真实的模样。	needs_chinese_translation	False

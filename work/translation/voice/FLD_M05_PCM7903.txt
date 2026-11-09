@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03660	0.0	0.82	カナメのやつ	카나메 녀석		卡娜美那丫头	needs_chinese_translation	False
+03661	0.82	3.68	戻ってきてからずっとあの調子だ	돌아온 뒤로 줄곧 저 상태다		回来之后一直是那个样子	needs_chinese_translation	False
+03662	3.68	5.98	一体何があったというのだ	대체 무슨 일이 있었던 거냐		到底发生了什么	needs_chinese_translation	False

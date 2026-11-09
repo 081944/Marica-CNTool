@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00129	0.0	1.28	ついてるぜ、兄貴	운이 좋았네요, 형님		运气不错啊，大哥	needs_chinese_translation	False
+00130	1.28	4.46	へっ、あいつの学生賞か	헷, 저 녀석의 배짱인가		嘿，是那家伙的学生证吗	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04914	0.0	1.96	ぐ、ぐひょひょひょひょ	그, 그히요요요요		咕、咕嘻嘻嘻嘻	needs_chinese_translation	False
+04915	1.96	5.38	た、大変なことになったぞ	큰일 났다		出、出大事了	needs_chinese_translation	False

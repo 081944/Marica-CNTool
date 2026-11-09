@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02466	0.0	4.08	もう一歩だったのに惜しかったね	한 발짝만 더였는데 아쉬웠네		就差一步，可惜	needs_chinese_translation	False
+02467	4.08	4.48	ええ	응		是啊	needs_chinese_translation	False
+02468	4.48	6.82	でもあれだけ人数がいる上	근데 그만큼 인원이 있는 데다		但那么多人	needs_chinese_translation	False
+02469	6.82	9.64	装甲姉妹が二人とも揃っているとなると	장갑 자매가 둘 다 모여 있다면		而且装甲姐妹两人都在	needs_chinese_translation	False
+02470	9.64	11.9	今の私たちの戦力じゃ	지금 우리 전력으로는		以我们现在的战力	needs_chinese_translation	False
+02471	11.9	13.9	どっちみち勝つのは難しいわ	어차피 이기긴 어려워		反正很难赢	needs_chinese_translation	False
+02472	13.9	14.9	このままじゃ	이대로라면		这样下去	needs_chinese_translation	False
+02473	14.9	18.0	フルメタルカフェに戻っても迷惑かけちゃうね	풀메탈 카페로 돌아가도 민폐만 끼치겠네		回全金属咖啡馆也会添麻烦	needs_chinese_translation	False
+02474	18.0	19.12	せやな	그렇네		是啊	needs_chinese_translation	False
+02475	19.12	23.18	うちらはあの施設を知ってしもた境に	우린 그 시설을 알아 버린 이상		既然知道了那设施	needs_chinese_translation	False
+02476	23.18	25.16	どないしたらええんや	어떡해야 되는 거야		该怎么办	needs_chinese_translation	False

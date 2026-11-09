@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05827	0.0	9.44	力が違いすぎるのよ。バルブをオーバーブローさせた才能は認めるけど、今のあなたじゃ私には勝てない。	힘의 차이가 너무 커. 밸브를 오버블로우시킨 재능은 인정하지만, 지금의 너로는 날 못 이겨.		力量差太多了。让你把增幅管超载的才能我承认，但现在的你赢不了我。	needs_chinese_translation	False
+05828	11.16	15.34	だとしても、このままやられるわけにはいかない!	그렇다 해도, 이대로 당할 수는 없어!		就算这样，也不能就这么被打倒！	needs_chinese_translation	False
+05829	16.16	16.44	何?	뭐?		什么？	needs_chinese_translation	False
+05830	17.38	23.0	止めないと、人の命を簡単に奪うようなことは絶対に…	막아야 해, 사람 목숨을 쉽게 빼앗는 짓은 절대로…		必须阻止，随手夺人性命这种事，绝对……	needs_chinese_translation	False
+05831	23.78	29.18	世界真実の追求には仕方ないの。あなたにも死んでもらうわ。	세계의 진실을 추구하는 데는 어쩔 수 없어. 너도 죽어줘야겠어.		为了追求世界的真实，没办法。你也去死吧。	needs_chinese_translation	False

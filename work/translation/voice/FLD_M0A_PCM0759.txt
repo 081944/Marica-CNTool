@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04849	0.0	3.74	もうちょっと早く接触を取りたかったんだけど、ごめんね。	좀 더 일찍 접촉하고 싶었는데, 미안해.		本想更早接触你们的，抱歉。	needs_chinese_translation	False
+04850	4.38	7.38	あなたたちの居場所を掴むのに思ったより手間取っちゃって。	너희 소재를 파악하는 데 생각보다 애를 먹어서.		查你们的落脚处比想的花时间。	needs_chinese_translation	False

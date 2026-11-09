@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04353	0.0	4.38	それにしても、凄い部屋だよね。	그건 그렇고, 굉장한 방이네.		不过，这房间真厉害。	needs_chinese_translation	False
+04354	4.38	9.54	そやな。ウチもこないなとこ泊まるんは初めてや。	그러게. 나도 이런 데서 묵는 건 처음이야.		是啊。我也是第一次住这种地方。	needs_chinese_translation	False
+04355	9.54	12.58	やっぱり泊まるところはこうじゃないとね。	역시 묵는 곳은 이래야지.		住的地方还是得这样才行。	needs_chinese_translation	False
+04356	12.58	15.7	カナメさんはこういうのって慣れてるんでしょ?	카나메 씨는 이런 거 익숙하죠?		卡娜美对这种事习惯了吧？	needs_chinese_translation	False
+04357	15.7	18.04	ええ、そうよ。	응, 그래.		是啊。	needs_chinese_translation	False
+04358	18.04	20.34	なんやその言い方。	뭐야 그 말투.		什么口气啊。	needs_chinese_translation	False
+04359	20.34	22.12	気にさわったかしら?	기분 나빴어?		惹你不快了？	needs_chinese_translation	False
+04360	22.12	24.1	でも仕方ないでしょ?	그래도 어쩔 수 없잖아?		可也没办法吧？	needs_chinese_translation	False
+04361	24.1	29.22	あなたたちと関わってからしばらく、あんなウサギ声に泊まらされていたんですもの。	너희와 엮인 뒤로 한동안, 그런 토끼장 같은 데서 묵어야 했으니까.		跟你们扯上关系之后，好一阵子都被迫住在那种兔窝里。	needs_chinese_translation	False
+04362	29.22	31.68	メタカフェのことボロ屋言うてるんか?	메타카페를 허름한 집이라고 하는 거야?		你是说金属咖啡馆是破屋？	needs_chinese_translation	False
+04363	31.68	33.2	事実でしょ?	사실이잖아?		是事实吧？	needs_chinese_translation	False
+04364	33.2	35.96	金本さんはあれが性に合うんでしょうけど	가나모토 씨는 그게 성에 맞겠지만		金本倒是跟那种地方合得来吧	needs_chinese_translation	False
+04365	35.96	39.46	私にはほんまムカつくやっちゃな	나한테는… 정말 열받게 하는 녀석이네		对我来说真是气人的家伙	needs_chinese_translation	False

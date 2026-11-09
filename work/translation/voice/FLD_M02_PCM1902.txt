@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01168	0.0	6.0	どういうことなんや。こないにやつれて。まるで別人や。	이게 무슨 일이야. 이렇게 수척해져서. 완전 딴사람이야.		怎么回事。瘦成这样，简直像另一个人。	needs_chinese_translation	False
+01169	6.0	8.0	救急車呼ぼうか?	구급차 부를까?		要叫救护车吗？	needs_chinese_translation	False
+01170	8.0	12.0	その必要はあらへん。マモルにでも引き取らせる境に。	그럴 필요 없어. 마모루한테라도 데려가라 할 테니까.		不用。让守来接他吧。	needs_chinese_translation	True

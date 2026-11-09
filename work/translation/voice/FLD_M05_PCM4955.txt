@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03503	0.0	8.56	これがあなたたちに渡せる最後の武器。値段も高いけど、効果もそれに比例しているわ。これやったら、いけるで。	이게 너희한테 줄 수 있는 마지막 무기야. 값도 비싸지만, 효과도 그만큼이지. 이거면, 될 거야.		这是能交给你们最后的武器。价钱也贵，效果也跟价钱成正比。有这个的话，能行。	needs_chinese_translation	False
+03504	9.58	12.86	ええ。あ、そうだ、ミサキさん。	네. 아, 맞다, 미사키 씨.		嗯。啊，对了，三崎。	needs_chinese_translation	False
+03505	13.26	13.5	何?	뭐?		什么？	needs_chinese_translation	False
+03506	14.22	16.0	コンドルって名前、知ってます?	콘도르라는 이름, 아세요?		康多尔这个名字，你知道吗？	needs_chinese_translation	False
+03507	16.88	17.64	コンドル?	콘도르?		康多尔？	needs_chinese_translation	False
+03508	18.32	19.3	知ってるんですか?	아시는 거예요?		你知道？	needs_chinese_translation	False
+03509	20.12	26.56	博士から聞いたことがあるわ。以前、そういう名前の爆撃機を開発したことがあるって。	박사님한테 들은 적이 있어. 예전에, 그런 이름의 폭격기를 개발한 적이 있다고.		听博士说过。以前开发过一种叫这名字的轰炸机。	needs_chinese_translation	False

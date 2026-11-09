@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05881	0.0	1.6	コレクションって言ったわね	컬렉션이라고 했지		你说了收藏吧	needs_chinese_translation	False
+05882	1.6	5.32	あんたたちは真実なんて追求してない	너희들은 진실 같은 거 추구하지 않아		你们根本没在追求什么真实	needs_chinese_translation	False

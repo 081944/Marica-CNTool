@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03475	0.0	2.38	こりゃあ、同一犯の犯行だな。	이건 동일범의 소행이군.		这是同一个犯人干的。	needs_chinese_translation	False
+03476	2.9	3.38	やはり。	역시.		果然。	needs_chinese_translation	False
+03477	3.86	6.9	新宿駅か。他の2件は?	신주쿠역인가. 다른 두 건은?		新宿站吗。另外两件呢？	needs_chinese_translation	False
+03478	7.48	15.3	橋本家の子息誘拐が品川駅11時50分、高田家の老婆誘拐が上野駅12時15分です。	하시모토 가 아들 유괴가 시나가와역 11시 50분, 다카다 가 노파 유괴가 우에노역 12시 15분입니다.		桥本家儿子被绑是品川站11点50分，高田家老妇被绑是上野站12点15分。	needs_chinese_translation	False
+03479	15.5	17.76	10分から15分おきの指定か。	10분에서 15분 간격 지정인가.		每隔十到十五分钟指定一处吗。	needs_chinese_translation	False
+03480	18.38	24.32	わかりません。複数犯であれば、なぜ同時刻に身の白金の受領をさせないのでしょうか。	모르겠습니다. 복수범이라면 왜 같은 시각에 몸값을 받게 하지 않는 걸까요.		不清楚。如果是多人作案，为什么不让他们在同一时刻取赎金呢。	needs_chinese_translation	False
+03481	24.32	32.4	うーん、仮に単独犯としてだ、品川から新宿へ10分で移動できる手段はあるか?	으음, 가령 단독범이라고 치고, 시나가와에서 신주쿠까지 10분 만에 이동할 수단이 있나?		嗯，假设是单独作案，有办法十分钟内从品川到新宿吗？	needs_chinese_translation	False
+03482	33.08	39.16	道路はまず無理です。仮に移動ができたとしても、身の代金の受け取り時間が足りません	도로는 일단 무리입니다. 설령 이동이 가능하다 해도, 몸값 수령 시간이 부족합니다		走道路基本不可能。就算能移动，收赎金的时间也不够	needs_chinese_translation	False
+03483	39.16	47.02	そうか、なら組織犯対応で行こう。駅周辺の幹線道路をあらゆる方角から封鎖するんだ	그런가, 그럼 조직범 대응으로 가지. 역 주변 간선도로를 모든 방향에서 봉쇄하는 거다		好，那就按组织作案来应对。把车站周边的干道从各个方向封锁。	needs_chinese_translation	False
+03484	47.02	48.66	道路封鎖?	도로 봉쇄요?		封锁道路？	needs_chinese_translation	False
+03485	48.66	52.58	警察署一行ものの数分で壊滅させた相手だ	경찰서 하나를 단 몇 분 만에 궤멸시킨 상대다		对手可是几分钟就灭掉了一整座警察署	needs_chinese_translation	False
+03486	52.58	54.38	やりすぎということはないさ	과하다고 할 건 없지		怎么过头都不算过分	needs_chinese_translation	False

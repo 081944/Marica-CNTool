@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01178	0.0	2.0	安心し、もうおしまいや。	안심해, 이제 끝났어.		放心，已经结束了。	needs_chinese_translation	False
+01179	3.4	6.4	ここにはもう、あの腐れCDがあらへん。	여기엔 이제 그 썩을 CD는 없어.		这里已经没有那种烂ＣＤ了。	needs_chinese_translation	False

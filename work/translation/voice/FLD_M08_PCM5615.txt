@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04591	2.3	6.76	神崎さんやで、信長はそないな呼び方はせえへん!	'칸자키 씨'라 카이, 노부나가는 그런 식으로 안 부른다 아이가!		是神崎！信长不会那样叫！	needs_chinese_translation	False

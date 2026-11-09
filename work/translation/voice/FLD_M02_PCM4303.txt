@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01339	0.0	5.14	私の力があいつらに知られた以上、あなたたちと行動を共にした方が安全ですもの。	내 힘이 그놈들에게 알려진 이상, 당신들과 함께 행동하는 편이 안전하니까.		既然我的力量被他们知道了，跟你们一起行动更安全。	needs_chinese_translation	False
+01340	5.54	6.88	こら、話が早いわ。	이거, 얘기가 빠르네.		你倒是爽快。	needs_chinese_translation	False
+01341	8.3	11.38	どうやらあなたたち、嘘をついているようでもないし。	보아하니 당신들, 거짓말을 하는 것 같지도 않고.		看来你们也没在撒谎。	needs_chinese_translation	False
+01342	11.56	13.02	ついとれへん、ついとれへん。	안 했어, 안 했다니까.		没撒谎，没撒谎。	needs_chinese_translation	False
+01343	13.3	14.66	手で触れてみてわかったわ。	손으로 만져 보고 알았어.		用手碰一下就知道。	needs_chinese_translation	False
+01344	15.3	16.82	堂々さん、よろしくね。	토도 씨, 잘 부탁해.		东堂小姐，请多关照。	needs_chinese_translation	False
+01345	17.26	17.9	こちらこそ。	저야말로.		彼此彼此。	needs_chinese_translation	False
+01346	18.7	20.02	でも、その前に。	하지만, 그 전에.		不过，在那之前。	needs_chinese_translation	False

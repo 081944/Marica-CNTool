@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04553	0.0	2.54	信長くん、どこに捕まってたの?	노부나가 군, 어디에 붙잡혀 있었어?		信长，你被关在哪？	needs_chinese_translation	False
+04554	2.54	6.36	ボイラー室だよ。あいつ凄い手を使って僕を閉じ込めたんだ	보일러실이야. 그 녀석이 엄청난 수를 써서 날 가뒀어		锅炉房。那家伙用很厉害的手段把我关起来了	needs_chinese_translation	False
+04555	6.36	7.76	凄い手?	엄청난 수?		厉害的手段？	needs_chinese_translation	False
+04556	7.76	9.06	こんな手さ!	이런 수(手)지!		就是这种手段！	needs_chinese_translation	False

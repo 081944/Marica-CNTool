@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00004	0.0	0.7	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+00005	0.7	1.96	母さん	엄마		妈妈	needs_chinese_translation	False

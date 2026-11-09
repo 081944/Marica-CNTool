@@ -1,0 +1,23 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03751	0.0	5.56	娘にも見せてへん、これがワイの唯一の取り柄や	딸한테도 안 보여준 거야, 이게 내 유일한 재주지		连女儿都没给她看过，这是我唯一的本事	needs_chinese_translation	False
+03752	5.56	10.42	ワイの血引いとる明らかで、このような力を持っとっても	내 피를 받은 아키라가, 이런 힘을 가지고 있다 해도		明是我的血脉，有这种力量	needs_chinese_translation	False
+03753	10.42	13.32	ちーっとも不思議なことはあらへん	조금도 이상할 게 없지		一点都不奇怪	needs_chinese_translation	False
+03754	13.32	15.56	な、な、な、何が起こったのだ	무, 무, 무슨 일이 일어난 거냐		发、发、发生了什么	needs_chinese_translation	False
+03755	15.56	19.08	な、な、納得するしかないが	아, 아, 인정할 수밖에 없지만		也、也只能认了	needs_chinese_translation	False
+03756	19.08	24.38	しかし、マリカたちがあのテログループと戦ってるなんて	하지만, 마리카 일행이 그 테러 그룹이랑 싸우고 있다니		可是，玛丽卡她们居然在跟那个恐怖组织战斗	needs_chinese_translation	False
+03757	24.38	26.86	どう受け止めたらいいんだ	어떻게 받아들여야 좋을지		我该怎么接受这件事	needs_chinese_translation	False
+03758	26.86	30.56	マリカはもう殺されてるかもしれない	마리카는 벌써 살해당했을지도 몰라		玛丽卡说不定已经被杀了	needs_chinese_translation	False
+03759	30.56	31.62	殺されて?	살해당했다고?		被杀了？	needs_chinese_translation	False
+03760	32.4	32.88	カナメは	카나메는		卡娜美她	needs_chinese_translation	False
+03761	32.88	34.66	カナメが	카나메가		卡娜美她	needs_chinese_translation	False
+03762	34.66	37.56	東道グループはどうなるのだ	토도 그룹은 어떻게 되는 거냐		东道集团要怎么办	needs_chinese_translation	False
+03763	37.56	41.2	あんたたちの娘と関わらなければ	당신네 딸이랑 엮이지만 않았다면		要是没跟你们女儿扯上关系	needs_chinese_translation	False
+03764	41.2	44.12	娘はこんな目に遭うことはなかったんだ	딸은 이런 꼴을 당하지 않았을 거다		我女儿就不会遭这种事	needs_chinese_translation	False
+03765	44.12	45.68	お前たちのせいだぞ	너희들 탓이야		都是你们害的	needs_chinese_translation	False
+03766	45.68	47.62	どう責任を取ってくれるんだ	어떻게 책임질 거냐		你们要怎么负责	needs_chinese_translation	False
+03767	47.62	49.2	いい加減にしてください	적당히 좀 하세요		请您适可而止	needs_chinese_translation	False
+03768	49.2	50.04	旦那様	주인님		老爷	needs_chinese_translation	False
+03769	50.04	51.86	怪しい	수상해		这太奇怪了	needs_chinese_translation	False
+03770	51.86	55.22	今はカナメお嬢様を信じるしかないのです	지금은 카나메 아가씨를 믿는 수밖에 없습니다		现在只能相信卡娜美小姐	needs_chinese_translation	False
+03771	55.22	59.64	あなたも一代で東道グループを大越しになった方でしたら	당신도 맨손으로 토도 그룹을 일으킨 분이라면		您也是凭一代就把东道集团做大的人	needs_chinese_translation	False
+03772	59.64	61.92	もっと弾力をお見せください	좀 더 배짱을 보여주세요		请拿出更多气度来	needs_chinese_translation	False

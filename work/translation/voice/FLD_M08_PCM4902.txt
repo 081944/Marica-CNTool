@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04286	0.0	6.52	定年前だというのに、こんなことになってしまい、お恥ずかしい限りです。	정년을 앞두고 이런 일이 생겨서, 부끄러울 따름입니다.		明明还没到退休年龄，却变成这样，实在惭愧。	needs_chinese_translation	False
+04287	6.98	11.18	恥じることはありません。あなたはついに選ばれたのです。	부끄러워할 것 없습니다. 당신은 마침내 선택받은 겁니다.		不必羞愧。你终于被选中了。	needs_chinese_translation	False
+04288	11.94	13.98	え、選ばれた?	어, 선택받았다고요?		咦，被选中？	needs_chinese_translation	False
+04289	14.42	21.5	はい。あなたは真実の資本主義を実践する、その求道者としての才能があったからこそ、	네. 당신에게는 진실의 자본주의를 실천하는 구도자로서의 재능이 있었기에,		是。正因为你有实践真实资本主义的求道者才能，	needs_chinese_translation	False
+04290	21.94	25.9	この国の欺瞞に満ちた経済体系からドロップアウトをしたのです。	이 나라의 기만으로 가득 찬 경제 체계에서 이탈하게 된 겁니다.		才会从这国家充满欺瞒的经济体系中脱落出来。	needs_chinese_translation	False
+04291	26.38	28.78	はみ出したことを恥じることはありません。	밀려난 것을 부끄러워할 필요는 없습니다.		不必为被排挤出来而羞愧。	needs_chinese_translation	False
+04292	28.78	33.48	あなたを弾き出したシステムそのものが間違っていたのですから	당신을 튕겨 낸 시스템 자체가 잘못되어 있었으니까요		因为把你弹出去的那个体系本身才是错的	needs_chinese_translation	False
+04293	33.48	37.16	私はどうすればよいのでしょうか	저는 어떻게 하면 좋을까요		我该怎么做	needs_chinese_translation	False
+04294	37.16	38.54	起業家です	기업가가 되는 겁니다		当创业家。	needs_chinese_translation	False
+04295	38.54	42.78	事業を起こし今度はあなたが雇う側となるのです	사업을 일으켜 이번에는 당신이 고용하는 쪽이 되는 겁니다		开创事业，这次由你来当雇主。	needs_chinese_translation	False
+04296	42.78	48.2	そう真実の資本主義を実践する正義の起業主となるのです	그렇습니다, 진실의 자본주의를 실천하는 정의의 기업주가 되는 겁니다		对，成为实践真实资本主义的正义创业主。	needs_chinese_translation	False
+04297	48.2	53.38	しかしそのためにはいくつかのハードルを乗り越えてもらわなければなりません	하지만 그러기 위해서는 몇 가지 허들을 넘어 주셔야 합니다		但为此你必须跨过几道关卡。	needs_chinese_translation	False

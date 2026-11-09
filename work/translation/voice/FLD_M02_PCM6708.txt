@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01524	0.0	3.46	信長はホワイトでの経緯をアキラに説明した	노부나가는 화이트에서의 경위를 아키라에게 설명했다		信长向明说明了在“白色”的经过	needs_chinese_translation	False
+01525	3.46	5.44	そうか	그렇나		这样	needs_chinese_translation	False
+01526	5.44	9.04	オルガはうちらを殺さへん	올가는 우릴 안 죽인다 카네		奥尔加不杀我们	needs_chinese_translation	False
+01527	9.04	10.78	そう言うたんやな	그리 말했던 기가		是这么说的吧	needs_chinese_translation	False
+01528	10.78	11.62	うん	응		嗯	needs_chinese_translation	False
+01529	11.62	14.5	僕もその後消されちゃって	나도 그 뒤에 지워져서		我之后也被处理掉了	needs_chinese_translation	False
+01530	14.5	16.58	それで気づいたら	그래서 정신 차려 보니		然后回过神来	needs_chinese_translation	False
+01531	16.58	19.18	新宿の中央公園で目が覚めて	신주쿠 중앙공원에서 눈을 떴어		在新宿中央公园醒来	needs_chinese_translation	False
+01532	19.18	24.44	こうなったら	이렇게 된 이상		既然这样	needs_chinese_translation	False
+01533	24.44	26.9	うちらだけでやるしかあらへん	우리끼리 할 수밖에 없다		只能靠我们自己干了	needs_chinese_translation	False
+01534	26.9	28.5	手伝ってもらうで	도와줘야 한데이		你也来帮忙	needs_chinese_translation	False
+01535	28.5	32.6	近場に潜んでる敵を片っ端から叩き潰していくんや	가까운 곳에 숨어 있는 적을 닥치는 대로 때려 부수는 기라		把附近潜伏的敌人一个个打掉	needs_chinese_translation	False
+01536	32.6	34.0	うん	응		嗯	needs_chinese_translation	False

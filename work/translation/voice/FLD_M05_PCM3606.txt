@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03410	0.0	4.76	あいつらは僕の命を狙ってるんだ	그놈들은 내 목숨을 노리고 있어		他们要我的命	needs_chinese_translation	False
+03411	4.76	5.86	そうだ	그래		没错	needs_chinese_translation	False

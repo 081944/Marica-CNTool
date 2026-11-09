@@ -1,0 +1,34 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02082	0.0	2.24	何でしょうか、トゥルーマン。	무슨 일이신가요, 트루먼.		什么事，楚门。	needs_chinese_translation	False
+02083	3.12	4.0	オルガン、	올가,		奥尔加，	needs_chinese_translation	False
+02084	4.98	6.38	御性でありながら、	본디 그런 품성이면서도,		虽是圣性之身	needs_chinese_translation	False
+02085	6.92	10.52	私などという癒やしい人間を愛してくれる女神よ。	나 같은 비천한 인간을 사랑해주는 여신이여.		却爱着我这样卑贱之人的女神啊。	needs_chinese_translation	False
+02086	11.76	14.5	トゥルーマン、どうしたの?	트루먼, 왜 그래요?		楚门，怎么了？	needs_chinese_translation	False
+02087	15.58	16.62	あなたらしくもない。	당신답지 않게.		不像你。	needs_chinese_translation	False
+02088	18.56	22.48	担当を任された時から、私はあなたの理想に信服し、	담당을 맡게 됐을 때부터, 저는 당신의 이상에 매료되어,		从被委任负责时起，我就信服你的理想	needs_chinese_translation	False
+02089	23.4	26.32	あなたの一部でいられることを幸せに感じているの。	당신의 일부로 있을 수 있다는 걸 행복하게 느끼고 있어요.		能成为你的一部分我很幸福。	needs_chinese_translation	False
+02090	27.46	29.92	そんな弱気は私を苦しめるだけ。	그런 약한 소리는 저를 괴롭게 할 뿐이에요.		那样的软弱只会让我痛苦。	needs_chinese_translation	False
+02091	30.0	32.0	工作員を…	공작원을…		工作员……	needs_chinese_translation	False
+02092	32.0	33.0	はい?	네?		是？	needs_chinese_translation	False
+02093	33.0	35.0	工作員を二千名!	공작원을 2000명!		工作员两千名！	needs_chinese_translation	False
+02094	35.0	39.0	この国の中枢にテレポートさせることはできるか?	이 나라의 중추로 텔레포트시킬 수 있겠나?		能传送到这国家的中心吗？	needs_chinese_translation	False
+02095	39.0	41.0	トゥルーマン…	트루먼…		楚门……	needs_chinese_translation	False
+02096	41.0	44.0	私は崖っぷちに立たされている	나는 벼랑 끝에 몰려 있다		我被逼到悬崖边了	needs_chinese_translation	False
+02097	44.0	48.0	このままではスポンサーからの援助もあてにはできなくなる	이대로라면 스폰서의 지원도 기대할 수 없게 된다		这样下去赞助者的援助也靠不住了	needs_chinese_translation	False
+02098	48.0	51.0	しかし、五星の間でもそのような話を…	하지만, 오성(五星) 사이에서도 그런 얘기를…		可五星之间也没这种说法……	needs_chinese_translation	False
+02099	51.0	54.0	ここに神崎マリカが来てからでは遅いのだ	여기에 칸자키 마리카가 오고 나서는 늦다		等神崎玛丽卡来了就晚了	needs_chinese_translation	False
+02100	54.0	57.0	その前にこの国を制圧せんことには	그 전에 이 나라를 제압해두지 않으면		必须在那之前压制这个国家	needs_chinese_translation	False
+02101	57.0	59.0	私はあのお方に消される!	나는 그분께 지워지고 만다!		我会被那位大人抹消！	needs_chinese_translation	False
+02102	59.0	63.0	痛恨にして恐怖の対象であるあのお方に	통한이자 공포의 대상인 그분에게		被那位痛恨又恐惧的大人	needs_chinese_translation	False
+02103	63.0	69.6	このままでは私は人間以下であったあの生活に戻ってしまう	이대로라면 나는 인간 이하였던 그 생활로 되돌아가고 만다		这样下去我会回到那种不如人的生活	needs_chinese_translation	False
+02104	69.6	71.3	それだけは嫌だ	그것만은 싫다		只有那个我不要再	needs_chinese_translation	False
+02105	71.3	72.52	頼む	부탁한다		求你	needs_chinese_translation	False
+02106	72.52	74.12	頼むオルガ	부탁한다, 올가		求你，奥尔加	needs_chinese_translation	False
+02107	74.12	77.0	私に力を貸してくれ	나에게 힘을 빌려다오		把力量借给我	needs_chinese_translation	False
+02108	77.0	78.94	わかりました	알겠어요		明白了	needs_chinese_translation	False
+02109	78.94	80.5	オルガ	올가		奥尔加	needs_chinese_translation	False
+02110	80.5	85.72	しかし2000名もの工作員を同時に転院するには	하지만 2000명이나 되는 공작원을 동시에 전송하려면		但要同时转移2000名工作员	needs_chinese_translation	False
+02111	85.72	88.92	それなりの力を貯め込む必要があります	그만한 힘을 비축해둘 필요가 있어요		需要积蓄相当的力量	needs_chinese_translation	False
+02112	88.92	92.92	4日間時間を稼いでください	나흘간 시간을 벌어주세요		请争取四天时间	needs_chinese_translation	False
+02113	92.92	96.9	オルガ!素晴らしきオルガ!	올가! 훌륭한 올가!		奥尔加！美妙的奥尔加！	needs_chinese_translation	False
+02114	97.9	102.48	私は、私はなんというか大物なのだ!	나는, 나는 참으로 대단한 인물이구나!		我，我真是个大人物！	needs_chinese_translation	False

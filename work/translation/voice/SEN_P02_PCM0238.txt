@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05859	0.0	7.34	今わかったわ。あなたたちは危険な存在。野放しにしていてはいけない。	이제 알겠어. 너희들은 위험한 존재야. 그냥 놔둬서는 안 돼.		现在明白了。你们是危险的存在。不能放任不管。	needs_chinese_translation	False
+05860	8.18	9.74	やっとその気になったのね。	드디어 마음먹었구나.		你终于有这意思了。	needs_chinese_translation	False
+05861	10.52	14.46	存在が対等になった以上、私も本気を出させてもらう。	존재가 대등해진 이상, 나도 본격적으로 나서겠어.		既然存在对等了，我也拿出真本事。	needs_chinese_translation	False

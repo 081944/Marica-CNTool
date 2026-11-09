@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00136	0.0	2.0	なんだろう、このボール	뭐지, 이 공은		这是什么啊，这个球	needs_chinese_translation	False
+00137	3.38	7.1	影文 って名前の人、これを増幅バルブって	카게부미라는 이름의 사람이, 이걸 증폭 밸브라고		叫影文的人，说这个是增幅阀	needs_chinese_translation	False
+00138	8.56	10.56	増幅?	증폭?		增幅？	needs_chinese_translation	True

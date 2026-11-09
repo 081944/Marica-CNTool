@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05538	0.0	0.56	音波よ	음파야		是音波。	needs_chinese_translation	False
+05539	0.56	4.38	何かの本で読んだことがあったの	어떤 책에서 읽은 적이 있어		我在哪本书上读到过	needs_chinese_translation	False
+05540	4.38	10.32	犬や動物はそれぞれ人間が感知できない音波を聞き分けることができるって	개나 동물은 저마다 사람이 감지할 수 없는 음파를 구분해 들을 수 있다고		狗和动物能分辨人类感知不到的音波	needs_chinese_translation	False
+05541	10.32	13.64	私のPKは物質を動かす力	내 PK는 물질을 움직이는 힘		我的念力是移动物质的力量	needs_chinese_translation	False
+05542	13.64	16.32	そうした音波を作り出すことだって	그런 음파를 만들어 내는 것도		也能制造出那种音波	needs_chinese_translation	False
+05543	16.32	18.12	行くわよ	간다		上了	needs_chinese_translation	False

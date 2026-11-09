@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03302	0.0	1.0	ヤマキ君!	야마키 군!		山木！	needs_chinese_translation	False
+03303	2.0	11.0	僕は、確かに超能力者だ。だけど、人を傷つけるような力はない。かえって、足手まといだよ。	나는 분명 초능력자야. 하지만 사람을 해칠 만한 힘은 없어. 오히려 짐만 될 뿐이야.		我确实是超能力者。但我没有能伤人的力量。反而只会拖累人。	needs_chinese_translation	False
+03304	11.0	18.0	んなことないって!スプーンや鉄パイプ曲げれるんやったら、相手の骨ずらすんはわけないはずや。	그렇지 않아! 숟가락이나 쇠파이프를 구부릴 수 있다면, 상대의 뼈를 어긋나게 하는 건 일도 아닐 텐데.		哪有那种事！能把勺子、铁管弄弯的话，挪开对手的骨头还不是轻而易举。	needs_chinese_translation	False
+03305	18.0	28.0	そうよ。私だって、つい最近までは自分にこんな力があるだなんて気づきもしなかったの。ヤマキ君は小さい頃から目覚めてるんでしょ?	맞아. 나도 얼마 전까지는 내게 이런 힘이 있다는 것도 몰랐어. 야마키 군은 어릴 때부터 눈뜬 거잖아?		是啊。连我都是最近才发觉自己有这种力量的。山木是从小就觉醒了吧？	needs_chinese_translation	False
+03306	28.0	29.0	そうだけど。	그렇긴 한데.		是这样没错。	needs_chinese_translation	False
+03307	29.0	33.0	だったら、私より上手く戦えるはず。ね?	그렇다면 나보다 더 잘 싸울 수 있을 거야. 응?		那你应该能比我打得更好。对吧？	needs_chinese_translation	False
+03308	34.5	35.5	分かったよ。	알았어.		我知道了。	needs_chinese_translation	False
+03309	36.5	39.5	とりあえず、パパとママに状況を説明しないと。	우선 아빠 엄마한테 상황을 설명해야 해.		总之，得先跟爸爸妈妈说明情况。	needs_chinese_translation	False
+03310	40.0	41.5	パパとママ?	아빠 엄마?		爸爸妈妈？	needs_chinese_translation	False
+03311	42.0	47.0	でも本当、上手く説明しないと、ご両親も命を狙われることになるわ。	하지만 정말, 잘 설명하지 않으면 부모님도 목숨을 노려지게 될 거야.		不过真的，要是不说清楚，你父母也会被盯上性命。	needs_chinese_translation	False

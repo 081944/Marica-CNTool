@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04349	0.0	2.3	レア、マリカ	레아, 마리카		喂，玛丽卡	needs_chinese_translation	False
+04350	2.3	6.38	うん、これで大丈夫だと思うわ	응, 이제 괜찮을 거라고 생각해		嗯，这样应该没问题	needs_chinese_translation	False
+04351	6.38	8.84	怪我も大したことなかったみたいだし	상처도 대단하지 않았던 것 같고		伤好像也不严重	needs_chinese_translation	False
+04352	8.84	9.88	そうか	그런가		这样啊	needs_chinese_translation	False

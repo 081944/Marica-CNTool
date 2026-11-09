@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05502	0.0	1.28	なんでお前が	왜 네가		为什么是你	needs_chinese_translation	False
+05503	1.28	3.22	保身のためからかしら	보신 때문일까		是为了自保吧	needs_chinese_translation	False
+05504	3.22	6.72	最近は協力者も増えてきたのよ	요즘은 협력자도 늘었어		最近帮手也多了	needs_chinese_translation	False
+05505	6.72	10.98	ファクトの構成員は民間人の中にもいる	팩트의 구성원은 민간인 중에도 있어		法克特的成员也在平民当中	needs_chinese_translation	False
+05506	10.98	14.32	あの職員狂ったんかいな	저 직원 미쳤나		那个职员是疯了吗	needs_chinese_translation	False
+05507	14.32	16.58	泥棒には番犬ね	도둑에게는 번견이지		对付小偷就用看门狗	needs_chinese_translation	False
+05508	16.58	18.02	たかが犬ころ	고작 강아지 따위		不过是条狗	needs_chinese_translation	False
+05509	18.02	20.0	うち一人で十分や	나 혼자로 충분해		我一个人就够	needs_chinese_translation	False
+05510	20.0	21.18	おやり	해치워		来吧	needs_chinese_translation	False

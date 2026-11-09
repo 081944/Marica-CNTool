@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03032	0.0	3.96	あなたたちのために博士が作った道具よ。手に取ってみて。	너희를 위해 박사님이 만드신 도구야. 손에 들어 봐.		这是博士为你们做的工具。拿起来试试。	needs_chinese_translation	False

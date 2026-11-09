@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05371	0.0	2.0	みんな起きて!敵よ!	다들 일어나! 적이야!		大家起来！有敌人！	needs_chinese_translation	False
+05372	2.0	3.0	う、うーん	으, 으음		唔、唔——	needs_chinese_translation	False
+05373	3.0	4.0	先に行ってるから!	먼저 가 있을게!		我先去了！	needs_chinese_translation	False

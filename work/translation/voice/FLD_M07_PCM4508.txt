@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04067	0.0	4.04	この事務所じゃないわね。あの男から見えたビジョンとは違うわ。	이 사무실이 아니야. 그 남자에게서 본 비전과는 달라.		不是这个事务所。和从那男人身上看到的影像不一样。	needs_chinese_translation	False
+04068	4.7	7.26	なんや?うちの心を読んどるんかいな。	뭐야? 내 마음을 읽고 있는 거야?		什么？你在读我的心？	needs_chinese_translation	False
+04069	8.08	12.38	違うってことは、セミナーをやってる場所は別にあるってこと?	아니라는 건, 세미나를 하는 장소는 따로 있다는 거야?		不一样的话，就是说办研讨会的地方在别处？	needs_chinese_translation	False
+04070	12.82	15.1	そうね。出直しやな。	그렇네. 다시 시작해야겠어.		是啊。得重新来。	needs_chinese_translation	False
+04071	16.2	21.78	カナメ、あんたのその力使うて、強盗の心をもっと詳しく読まなあかん。	카나메, 네 그 힘을 써서 강도의 마음을 더 자세히 읽어야 해.		卡娜美，得用你那力量，把强盗的心读得更仔细些。	needs_chinese_translation	False
+04072	22.56	24.26	読んで、どうするの?	읽어서, 어쩌려고?		读了又怎样？	needs_chinese_translation	False
+04073	24.26	26.26	うちに考えがある境に	나한테 생각이 있으니까		我有我的打算	needs_chinese_translation	False
+04074	26.26	31.02	あんたは今の気色悪い力を使うてくれたらええんや	너는 그 기분 나쁜 힘을 써 주기만 하면 돼		你只要用那恶心的力量就行	needs_chinese_translation	False
+04075	31.02	33.02	気色悪い	기분 나쁘다니		恶心	needs_chinese_translation	False
+04076	33.02	33.62	ね	미안해	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «悪いね»	是吧	needs_chinese_translation	False

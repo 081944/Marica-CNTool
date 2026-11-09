@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01272	0.0	4.22	目覚めたか?	깼어?		醒了？	needs_chinese_translation	False
+01273	6.32	7.06	ここは?	여긴?		这里是？	needs_chinese_translation	False
+01274	8.06	11.48	フルメタルカフェ、うちがよう使うとるバーの2階や	풀 메탈 카페, 내가 자주 쓰는 바의 2층이야		全金属咖啡馆，我常去的酒吧二楼	needs_chinese_translation	False
+01275	11.48	15.0	マスターにはなし通っとる境、安心し	마스터한테는 말해뒀으니까, 안심해		跟老板说过了，放心	needs_chinese_translation	False
+01276	15.0	16.26	そうなんだ	그렇구나		这样啊	needs_chinese_translation	False
+01277	16.26	18.56	一応手当てはしておいた	일단 응급처치는 해뒀어		先做了处理	needs_chinese_translation	False
+01278	18.56	23.2	傷は治るかどうかわからへん	상처가 나을지는 모르겠어		伤能不能好不知道	needs_chinese_translation	False
+01279	23.2	25.66	そやけどここやったら一応安全や	하지만 여기라면 일단 안전해		不过这里暂时安全	needs_chinese_translation	False

@@ -1,0 +1,24 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00346	0.0	0.5	お母さん	엄마		妈妈	needs_chinese_translation	False
+00347	0.5	3.46	よかった、無事だったのね	다행이야, 무사했구나		太好了，你没事	needs_chinese_translation	False
+00348	3.46	7.16	お取り込み中、大変申し訳ありません	대화 중에 정말 죄송합니다		打扰您了，非常抱歉	needs_chinese_translation	False
+00349	7.16	8.76	はい	네		是	needs_chinese_translation	False
+00350	8.76	11.74	マリカさんですね	마리카 씨 맞으시죠		是玛丽卡小姐吧	needs_chinese_translation	False
+00351	11.74	12.82	はい	네		是	needs_chinese_translation	False
+00352	12.82	18.92	ではマリカさん、家から出た後どうなされましたか?	그럼 마리카 씨, 집에서 나온 후 어떻게 되셨나요?		那么玛丽卡小姐，您离家之后做了什么？	needs_chinese_translation	False
+00353	21.38	23.76	とりあえず交番に行こうと思って	일단 파출소에 가려고 생각해서		我想着先去派出所	needs_chinese_translation	False
+00354	23.76	24.26	はい	네		是	needs_chinese_translation	False
+00355	24.26	26.88	でも交番も壊されて	근데 파출소도 부서져서		可派出所也被毁了	needs_chinese_translation	False
+00356	26.88	27.5	なるほど	그렇군요		原来如此	needs_chinese_translation	False
+00357	27.5	29.64	それで公園に逃げたんです	그래서 공원으로 도망쳤어요		于是我就逃到公园去了	needs_chinese_translation	False
+00358	29.64	32.14	公園ね	공원이요		公园啊	needs_chinese_translation	False
+00359	32.14	36.2	それでここに戻ってきたんですね	그래서 여기로 돌아오신 거군요		然后就回到这里了	needs_chinese_translation	False
+00360	36.2	37.42	そうです	맞아요		是的	needs_chinese_translation	False
+00361	37.42	39.48	わかりました	알겠습니다		明白了	needs_chinese_translation	False
+00362	39.48	42.94	で失礼ですけどその三人組	그리고 실례지만 그 세 명		那么失礼问一句，那三个人	needs_chinese_translation	False
+00363	42.94	47.58	何か心当たりがあるんでしたら教えていただけませんか	뭔가 짚이는 게 있으시면 알려주시겠어요?		如果您有什么线索，能告诉我吗	needs_chinese_translation	False
+00364	47.58	49.58	心当たりなんてありません	짚이는 거 전혀 없어요		我没有任何线索	needs_chinese_translation	False
+00365	49.58	51.5	そりゃそうでしょうな	그렇겠죠		那倒也是	needs_chinese_translation	False
+00366	51.5	54.28	わかりました	알겠습니다		明白了	needs_chinese_translation	False
+00367	54.28	58.1	また改めてお邪魔しますんで今日はこの辺で	다시 한번 찾아뵐 테니 오늘은 이만 가보겠습니다		我改日再来拜访，今天就到这里	needs_chinese_translation	False
+00368	58.1	59.82	どうもお世話かけます	정말 수고 많으셨습니다		真是麻烦您了	needs_chinese_translation	False

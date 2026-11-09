@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01283	0.0	5.6	まだちょっと突っ張るけど、歩くことならできるわ	아직 좀 당기지만, 걷는 건 할 수 있어		还有点发紧，但能走路	needs_chinese_translation	False
+01284	5.6	7.64	治るもんなんやな	낫긴 낫는구나		还真能治	needs_chinese_translation	False
+01285	7.64	12.52	わからない、慣れればもっと確実に治せるんだろうけど	모르겠어, 익숙해지면 더 확실히 고칠 수 있겠지만		不知道，习惯了应该能更稳妥	needs_chinese_translation	False
+01286	12.52	15.1	ヤマキ君は?	야마키는?		山木呢？	needs_chinese_translation	False
+01287	15.82	18.54	あんへたれ、イカ様やったんや	그 겁쟁이, 사기꾼이었어		那个笨蛋，是假的	needs_chinese_translation	False
+01288	18.54	19.82	イカ様って?	사기꾼이라니?		假的？	needs_chinese_translation	False

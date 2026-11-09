@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00836	0.0	6.52	アリマー、驚けへんな。大抵の奴はこれ見ただけで腰抜かして逃げよるのに。	아리마ー, 안 놀라네. 대부분 놈들은 이것만 보고도 겁먹고 도망치는데.		哎呀～，你还真不吃惊。一般人看到这个就吓瘫了。	needs_chinese_translation	False
+00837	7.0	8.68	き、貴様もサイキか!	너, 너도 사이키냐!		你、你也是赛琪！	needs_chinese_translation	False
+00838	9.14	14.84	その言い方、ファクトやな。許せへんで。マモルたちの仇!	그 말투, 팩트지. 못 참겠네. 마모루 일행의 원수!		这说法，是法克特吧。不能饶你。为守他们报仇！	needs_chinese_translation	False
+00839	15.32	16.64	え、あなたは?	어, 당신은?		诶，你是？	needs_chinese_translation	False
+00840	16.96	19.4	ん?なや?連中の仲間か?	응? 뭐야, 저놈들 동료야?		嗯？什么？是那伙人的同伙吗？	needs_chinese_translation	False
+00841	19.66	20.24	違うわ!	아니야!		不是！	needs_chinese_translation	False
+00842	20.54	22.96	仇やったら、とっとと稲沢さんかい!	원수라면, 진작에 이나자와 씨잖아!		要报仇就快点去找稻泽小姐！	needs_chinese_translation	False
+00843	24.22	25.56	何なの、この人。	뭐야, 이 사람.		这人什么啊。	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01732	0.0	2.9	通信で変な情報拾ったんだ。ちょっと見に来てくれる?	통신에서 이상한 정보를 주웠어. 잠깐 보러 와 줄래?		通信里捡到奇怪的情报。能来看看吗？	needs_chinese_translation	False

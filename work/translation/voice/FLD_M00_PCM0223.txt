@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00125	0.0	2.28	火の丸大丈夫か	히노마루, 괜찮나		日之丸，没事吧	needs_chinese_translation	False
+00126	2.28	4.2	兄貴こそ	형님이야말로		大哥你才是	needs_chinese_translation	False
+00127	4.2	6.18	ああとっさに離れた	아아, 순간적으로 당했지	하스피 지시(2026-10-25) — 떨어졌지→당했지	嗯，我及时躲开了	needs_chinese_translation	False
+00128	6.18	9.1	しかし娘は逃げたか	하지만 그 애는 도망쳤나		不过那姑娘跑了吗	needs_chinese_translation	False

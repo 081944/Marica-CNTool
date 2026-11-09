@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01123	0.0	0.9	マリカ!	마리카!		玛丽卡！	needs_chinese_translation	False
+01124	0.9	2.06	よかった	다행이다		太好了	needs_chinese_translation	False
+01125	2.06	2.92	神崎さん	칸자키 씨		神崎小姐	needs_chinese_translation	False

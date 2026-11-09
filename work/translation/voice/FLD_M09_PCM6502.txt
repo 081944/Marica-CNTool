@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04738	0.0	7.28	豚どもが真実の光を受けるがいい	돼지들이여, 진실의 빛을 받아라		猪们，接下真实之光吧	needs_chinese_translation	False

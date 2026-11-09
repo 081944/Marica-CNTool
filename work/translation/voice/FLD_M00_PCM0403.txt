@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00223	0.0	1.0	どうしたんだ!	무슨 일이야!		怎么了！	needs_chinese_translation	False
+00224	1.0	2.0	ママ!	엄마!		妈妈！	needs_chinese_translation	False
+00225	3.0	4.0	銃を持った人が!	총 든 사람이!		有人拿着枪！	needs_chinese_translation	False
+00226	5.0	6.0	銃?	총?		枪？	needs_chinese_translation	False
+00227	6.0	8.0	バンバーン?	빵야빵야?		砰砰？	needs_chinese_translation	False
+00228	8.0	11.0	さっきの霊柱では間違いない!	아까 그 영기는 틀림없어!		就是刚才那伙人没错！	needs_chinese_translation	False

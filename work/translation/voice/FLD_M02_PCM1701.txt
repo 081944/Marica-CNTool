@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01132	0.0	2.7	アウトサイダーたちの中にその少女はいた。	아웃사이더들 가운데 그 소녀가 있었다.		那个少女就在这些局外人之中。	needs_chinese_translation	False
+01133	3.94	6.82	周囲の人間たちと異なるその佇まいは、	주위 사람들과 다른 그 분위기는,		与周围人不同的身姿	needs_chinese_translation	False
+01134	7.66	10.1	慣れ合いを拒む高潔さが漂っていた。	어울려 지내기를 거부하는 고결함이 감돌았다.		散发着拒绝苟合的高洁。	needs_chinese_translation	False
+01135	11.82	14.06	少女の名は金本明。	소녀의 이름은 카네모토 아키라.		少女名叫金本明。	needs_chinese_translation	False
+01136	15.52	18.52	渋谷一帯の不良グループを束ねる長であり、	시부야 일대의 불량 그룹을 거느리는 우두머리이며,		是统领涩谷一带不良集团的头目	needs_chinese_translation	False
+01137	19.88	24.08	あなたを非日常へと導く二人目の媒体である。	당신을 비일상으로 이끄는 두 번째 매체이다.		是引领你步入非日常的第二位媒介。	needs_chinese_translation	False

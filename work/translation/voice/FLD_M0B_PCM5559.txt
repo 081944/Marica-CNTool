@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05576	0.0	3.3	マリカ、時間があらへん。行くで。	마리카, 시간 없다. 가자.		玛丽卡，没时间了。走。	needs_chinese_translation	False

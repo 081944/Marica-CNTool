@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04348	0.0	2.78	4階401号室をお使いください	4층 401호실을 사용하세요		请用四楼401号房	needs_chinese_translation	False

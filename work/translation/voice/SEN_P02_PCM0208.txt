@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05771	0.0	1.84	うまくいったわ	잘 됐어		成功了	needs_chinese_translation	False
+05772	1.84	4.18	傷つけてやったわ	상처 입혀줬어		伤到你了	needs_chinese_translation	False
+05773	4.18	6.18	そんなに差はないってこと	그렇게 차이 나지 않는다는 거지		就是说差距没那么大	needs_chinese_translation	False
+05774	6.18	9.74	私の体はトゥルーマンのもの	내 몸은 트루먼의 것		我的身体是楚门的	needs_chinese_translation	False
+05775	9.74	13.7	優しく殺してあげようと思っていたけど	편하게 죽여주려고 했는데		本来想温柔地杀了你	needs_chinese_translation	False
+05776	13.7	15.96	そうもいかないわね	그렇게는 안 되겠네		看来不行了	needs_chinese_translation	False

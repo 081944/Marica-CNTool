@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03416	0.0	2.38	サイキどもか	사이키들인가		超能力者那帮吗	needs_chinese_translation	False

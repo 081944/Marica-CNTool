@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02866	0.0	1.52	ホルモンをくれ	호르몬을 줘		给我荷尔蒙	needs_chinese_translation	False
+02867	1.52	4.44	完全に改造された俺の肉体は	완전히 개조된 내 육체는		被完全改造的我的身体	needs_chinese_translation	False
+02868	4.44	6.3	女のホルモンがなければ	여성 호르몬이 없으면		没有女人的荷尔蒙	needs_chinese_translation	False
+02869	6.3	7.54	2日とも待たないんだ	이틀도 못 버텨		撑不过两天	needs_chinese_translation	False
+02870	7.54	10.32	このままじゃ体が崩れて死んじまう	이대로면 몸이 무너져서 죽어		这样身体会崩坏死掉	needs_chinese_translation	False

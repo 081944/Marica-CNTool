@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02784	0.0	1.84	信長?	노부나가?		信长？	needs_chinese_translation	False
+02785	1.84	5.56	ここが明さんのこれまでだったんだよね	여기가 아키라 씨의 지금까지였던 거네		这里就是明的过去啊	needs_chinese_translation	False
+02786	5.56	8.02	ああ、そや	아, 맞아		嗯，是啊	needs_chinese_translation	False
+02787	8.02	11.76	これからはどうなんだろう	앞으로는 어떻게 될까		今后会怎样	needs_chinese_translation	False
+02788	11.76	14.54	分かれへん	모르겠어		不知道	needs_chinese_translation	False
+02789	14.54	17.14	戦いは多分明日で終わる	싸움은 아마 내일로 끝날 거야		战斗大概明天结束	needs_chinese_translation	False
+02790	17.14	19.34	明さんはどうするんだ?	아키라 씨는 어떡할 거야?		明要怎么办？	needs_chinese_translation	False
+02791	19.34	23.48	旅に出るのもええな	여행이나 떠나는 것도 괜찮겠네		去旅行也不错	needs_chinese_translation	False
+02792	23.48	28.06	マリカやカナメは帰る家がある境に	마리카랑 카나메는 돌아갈 집이 있는 이상		玛丽卡和卡娜美有家可回	needs_chinese_translation	False
+02793	28.06	32.68	でも、うちにはなんもあらへん。ひとりぼっちや。	근데, 나한텐 아무것도 없어. 혼자야.		可我什么都没有。孤零零一人。	needs_chinese_translation	False
+02794	34.38	39.52	僕はどうしよう。僕にも帰る家はない。	나는 어떡하지. 나한테도 돌아갈 집은 없어.		我怎么办。我也没有家。	needs_chinese_translation	False
+02795	41.06	42.32	自分で決めたらええ。	스스로 정하면 돼.		自己决定就好。	needs_chinese_translation	False
+02796	42.88	43.5	秋田さん。	아키타 씨.		秋田。	needs_chinese_translation	False
+02797	44.18	47.92	うちはずっとそうしてきた。自分もそうしたらええんや。	나는 계속 그렇게 해 왔어. 너도 그렇게 하면 돼.		我一直这样。你也这样就好。	needs_chinese_translation	False

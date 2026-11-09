@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04411	0.0	2.56	どうにも、こういうんは肩こるな。	아무래도 이런 건 어깨가 결려.		这种东西真让人肩膀发僵。	needs_chinese_translation	False
+04412	3.2	3.92	私も。	나도.		我也是。	needs_chinese_translation	False
+04413	4.16	8.42	でもでもすごいよね。僕こんなとこで朝飯食べるの初めてだよ。	그래도 그래도 대단하네. 나 이런 데서 아침 먹는 거 처음이야.		不过不过，真厉害啊。我还是第一次在这种地方吃早饭。	needs_chinese_translation	False

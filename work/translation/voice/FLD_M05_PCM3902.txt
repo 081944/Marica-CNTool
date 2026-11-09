@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03439	0.0	6.28	そうだ。要件を手短に伝える。娘の命。その値段は10億円だ。	그렇다. 용건만 짧게 전한다. 딸의 목숨. 그 값은 10억 엔이다.		没错。我就直说要求。你女儿的命，价钱是十亿日元。	needs_chinese_translation	False
+03440	7.22	11.44	明日正午ちょうど、新宿駅南口生産機の右下に用意しろ。	내일 정오 정각, 신주쿠역 남쪽 출구 정산기 오른쪽 아래에 준비해라.	받아쓰기 대조(2026-10-25 하스피 승인) — «生産機» = 精算機(せいさんき)	明天正午整，放在新宿站南口售票机的右下方。	needs_chinese_translation	False
+03441	11.78	13.7	そ、そんな、10億も…	그, 그런, 10억이나…		那、那怎么，十亿也……	needs_chinese_translation	False
+03442	13.7	20.7	いいか。10億は紙幣ではない。そう、貴様が所有するダイヤ、ナイルの雫だ。	잘 들어. 10억은 지폐가 아니다. 그래, 네가 소유한 다이아, 나일의 물방울이다.		听好。十亿不是纸币。对，就是你手上的那颗钻石，尼罗河之滴。	needs_chinese_translation	False
+03443	20.88	22.24	あ、あれは…	저, 저건…		那、那颗是……	needs_chinese_translation	False
+03444	22.24	29.62	正午ちょうどに置けばそれでいい。もし従わないのであれば、娘は無残なカバネとなって帰宅させる。	정오 정각에 두기만 하면 된다. 따르지 않는다면 딸은 처참한 시체가 되어 집으로 돌아갈 것이다.		正午整放好就行。要是不照办，就把你女儿变成一具惨不忍睹的尸骸送回家。	needs_chinese_translation	False
+03445	30.0	34.56	警察に知らせるのであれば、それはそれでいい	경찰에 알린다면 그건 그것대로 상관없다		要告诉警察，那也随你	needs_chinese_translation	False
+03446	34.56	36.02	お前たちは	너희는		你们	needs_chinese_translation	False
+03447	36.02	38.94	日本を破滅に導くと	일본을 파멸로 이끈다고		会把日本引向毁灭	needs_chinese_translation	False

@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01223	0.0	3.14	金本明	카네모토 아키라		金本明	needs_chinese_translation	False
+01224	3.14	6.58	そう時計男だ	그래, 시계남이다		没错，是钟表男	needs_chinese_translation	False
+01225	6.58	9.5	今お前は私に敗れ	지금 너는 나에게 패하고		现在你败给了我	needs_chinese_translation	False
+01226	9.5	12.22	そしてこの光景を目の当たりにし	그리고 이 광경을 눈앞에서 보고		并亲眼看到这景象	needs_chinese_translation	False
+01227	12.22	16.76	心も体も打ちのめされていることだろう	몸도 마음도 완전히 무너졌겠지		身心都该被击垮了吧	needs_chinese_translation	False
+01228	16.76	22.02	我々ファクト機関の活動を妨害する者は	우리 팩트 기관의 활동을 방해하는 자는		妨碍我们法克特机关活动的人	needs_chinese_translation	False
+01229	22.02	24.92	皆このような運命をたどる	모두 이런 운명을 맞게 된다		都会走上这样的命运	needs_chinese_translation	False
+01230	24.92	27.42	そうお前も同様にな	그래, 너도 마찬가지로		你也一样	needs_chinese_translation	False
+01231	27.42	31.3	国家権力を頼ろうとも無駄だ	국가권력에 의지해 봐야 소용없다		依靠国家权力也没用	needs_chinese_translation	False
+01232	31.3	33.64	そのようなことをすれば	그런 짓을 하면		那样做的话	needs_chinese_translation	False
+01233	33.64	38.6	疑われ逮捕されるのはお前自身なのだからな	의심받고 체포되는 건 너 자신이니까		被怀疑逮捕的就是你自己	needs_chinese_translation	False

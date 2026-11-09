@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04028	0.0	3.88	あ、あなたたちは、美女に出てきた女の子たち。	다, 당신들은, 미녀에 나왔던 여자애들.		你、你们是那时候出现的那些女孩。	needs_chinese_translation	False
+04029	4.4	8.66	力を使うのには精神集中が必要なんだろ。ちょっとでもやってみろ。	힘을 쓰려면 정신 집중이 필요하겠지. 조금이라도 해 봐.		用力量需要集中精神吧。你稍微试一下看看。	needs_chinese_translation	False
+04030	9.02	9.78	その時は。	그때는.		到那时候。	needs_chinese_translation	False
+04031	10.96	14.26	それにテルポーター、追ってきても同じ結果になるんだからね。	게다가 텔레포터를 써서 쫓아와도 결과는 똑같을 테니까.		还有，传送者，就算追来结果也一样。	needs_chinese_translation	False
+04032	14.78	15.84	く、くそ。	크, 젠장.		可、可恶。	needs_chinese_translation	False
+04033	16.7	18.32	あいつの隙を作らないと。	저 녀석의 틈을 만들어야 해.		得让他露出破绽。	needs_chinese_translation	False

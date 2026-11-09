@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02971	0.0	5.42	おいおい自分の娘のパーツを傷つけたりしちゃいかんぞ	이봐이봐, 자기 딸의 부품에 상처를 내면 안 되지		喂喂，可别弄坏自己女儿的部件啊	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05667	0.0	1.76	くらえウォッチボーム!	받아라 워치봄!		接招，守望炸弹！	needs_chinese_translation	False

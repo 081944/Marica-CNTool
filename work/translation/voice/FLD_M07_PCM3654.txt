@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03956	0.0	3.24	でも、それを飼っている人間は良くないわ。	근데, 그걸 키우는 인간은 별로지.		但养它们的人可不好。	needs_chinese_translation	False
+03957	4.46	6.76	自分の都合だけで動物と接する。	자기 사정만 생각해서 동물을 대하고.		只按自己的方便对待动物。	needs_chinese_translation	False
+03958	8.12	9.38	その子も捨て犬かしら?	그 애도 버려진 개일까?		这孩子也是被丢掉的狗吗？	needs_chinese_translation	False
+03959	9.9	10.9	ゴタゴタ抜かさんと!	시끄럽게 떠들지 말고!		少啰嗦！	needs_chinese_translation	False
+03960	11.72	12.32	ファクトやろ?	지금 팩트지?		是法克特吧？	needs_chinese_translation	False
+03961	13.3	14.7	今楽にしてあげるわ。	지금 편하게 해줄게.		现在就让你解脱。	needs_chinese_translation	False

@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03487	0.0	1.48	誘拐だって?	유괴라고?		绑架？	needs_chinese_translation	False
+03488	1.48	2.68	困ったな	곤란하네		麻烦了	needs_chinese_translation	False
+03489	2.68	3.92	助けないと!	도와야 해!		得去救她！	needs_chinese_translation	False
+03490	3.92	5.48	犯人は間違いない	범인은 틀림없어		犯人错不了	needs_chinese_translation	False
+03491	5.48	6.84	ファクトやな	팩트구나		是法克特	needs_chinese_translation	False
+03492	6.84	9.4	品川・新宿・上野の3カ所で	시나가와, 신주쿠, 우에노 세 곳에서		在品川、新宿、上野三处	needs_chinese_translation	False
+03493	9.4	12.48	10分から15分おきに身代金を	10분에서 15분 간격으로 몸값을		每隔十到十五分钟收赎金	needs_chinese_translation	False
+03494	12.48	14.88	ポリは複数犯やなんて抜かしてたで	경찰은 복수범이라고 지껄이던데		警察还说什么多人作案	needs_chinese_translation	False
+03495	14.88	15.6	そう	그래		是啊	needs_chinese_translation	False

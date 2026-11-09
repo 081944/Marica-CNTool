@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05409	0.0	1.52	薬は頂いたぞ!	약은 받아 갔다!		药我收下了！	needs_chinese_translation	False

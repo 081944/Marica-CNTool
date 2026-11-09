@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02325	0.0	1.8	何?この部屋は	뭐야? 이 방은		什么？这个房间	needs_chinese_translation	False
+02326	1.8	3.84	トゥルーマンの部屋だよ	트루먼의 방이야		是楚门的房间	needs_chinese_translation	False
+02327	3.84	4.64	ここは	여긴		这里	needs_chinese_translation	False

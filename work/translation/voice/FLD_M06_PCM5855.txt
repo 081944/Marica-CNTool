@@ -1,0 +1,23 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03729	0.0	4.5	わいの娘は、そないなことはせえへんで	우리 딸은, 그런 짓은 안 해		我女儿不会干那种事	needs_chinese_translation	False
+03730	4.5	7.5	な、なんだいあんたは!	뭐, 뭐야 당신은!		你、你是什么人！	needs_chinese_translation	False
+03731	7.5	9.5	この人お酒臭い!	이 사람 술 냄새 나!		这人一身酒味！	needs_chinese_translation	False
+03732	9.5	12.5	正直な嬢ちゃんやな	정직한 아가씨구먼		真是个直率的丫头	needs_chinese_translation	False
+03733	13.5	16.5	わいは金本女、明の父親や	나는 카네모토라는 사람인데, 아키라의 아버지다		我是金本明的爹。	needs_chinese_translation	False
+03734	17.5	18.5	金本?	카네모토?		金本？	needs_chinese_translation	False
+03735	18.5	23.5	ああ、明は昔っから人を巻き込むんが嫌いやった	아, 아키라는 예전부터 사람 끌어들이는 걸 싫어했어		是啊，明从小就不喜欢把别人卷进来	needs_chinese_translation	False
+03736	23.5	26.5	偉人になったらてこでも動かんかっきゃで	위인이 되면 무슨 수를 써도 안 움직일 녀석이었다고		一旦自己定了主意，就怎么都不肯改	needs_chinese_translation	False
+03737	26.5	30.0	貴様みたいな労務者の言うことを誰が信じるか	당신 같은 노무자의 말을 누가 믿는다는 거냐		谁会信你这种工人说的话	needs_chinese_translation	False
+03738	30.0	31.7	信じんでも構えへんけど	안 믿어도 상관없는데		不信也无所谓	needs_chinese_translation	False
+03739	31.7	35.68	今は親同士で揉めとる場合ちゃうんとちゃうか	지금은 부모끼리 다툴 때가 아니지 않나		现在不是当爹的互相争吵的时候吧	needs_chinese_translation	False
+03740	35.68	37.22	揉めておるのではない	다투는 게 아니다		我不是在争吵	needs_chinese_translation	False
+03741	37.22	39.56	責任を追求しているのだ	책임을 추궁하는 거지		我是在追究责任	needs_chinese_translation	False
+03742	39.56	42.16	ならワイは関係ないな	그럼 나랑은 상관없는 일이네		那我可没关系	needs_chinese_translation	False
+03743	42.16	46.3	アキラはワイを捨てて東京に行きよった	아키라는 날 버리고 도쿄로 가 버렸어		明丢下我跑去东京了	needs_chinese_translation	False
+03744	46.3	51.6	あんたみたいな親なら捨てられても仕方ないな	당신 같은 부모라면 버림받아도 어쩔 수 없겠네		有你这样的爹，被丢下也是活该	needs_chinese_translation	False
+03745	51.6	53.5	さよかさよか	그런가 그런가		是吗是吗	needs_chinese_translation	False
+03746	53.5	56.9	ま、そんな言われてもしゃあないな	뭐, 그런 말 들어도 할 말이 없긴 하지		嘛，被这么说也没办法	needs_chinese_translation	False
+03747	56.9	59.38	そやけどな、神崎は	근데 말이지, 카나자키는		不过啊，神崎	needs_chinese_translation	False
+03748	59.38	60.72	な、なんだ	뭐, 뭐냐		什、什么	needs_chinese_translation	False
+03749	60.72	64.62	超能力の話はほんまや	초능력 얘기는 진짜야		超能力的事是真的	needs_chinese_translation	False
+03750	64.62	68.74	これやから肩には困んねえ	이러니 어깨가 안 쑤실 수가 없지		所以说我从来不发愁	needs_chinese_translation	False

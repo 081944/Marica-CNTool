@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01262	0.0	2.94	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+01263	2.94	5.1	せや	그래		是啊	needs_chinese_translation	False
+01264	5.1	7.96	あんな下手れに構ってる暇ないんや	저런 겁쟁이한테 신경 쓸 시간 없어		没空理那种笨蛋	needs_chinese_translation	False

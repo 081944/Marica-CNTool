@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04548	0.0	6.18	ホテルの人、一度に一人しか出てこないと思ったら、全部同一人物だったってことね。	호텔 사람들, 한 번에 한 명씩만 나온다 싶더니, 전부 동일 인물이었다는 거네.		酒店的人一次只出来一个，原来全都是同一个人。	needs_chinese_translation	False
+04549	7.2	10.08	信長のバカたれ、どこにおるんや。	노부나가 바보 같은 녀석, 어디 있노.		信长这笨蛋，在哪啊。	needs_chinese_translation	False
+04550	10.94	11.64	神崎さん!	칸자키 씨!		神崎！	needs_chinese_translation	False

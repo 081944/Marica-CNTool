@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05511	0.0	3.1	リバイバードッグの唾液には	리바이벌 독의 침에는		复苏犬的唾液里	needs_chinese_translation	False
+05512	3.1	7.58	人間の中枢神経を麻痺させる猛毒が含まれているの	인간의 중추신경을 마비시키는 맹독이 들어 있어		含有能麻痹人类中枢神经的剧毒	needs_chinese_translation	False

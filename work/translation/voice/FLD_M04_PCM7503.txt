@@ -1,0 +1,23 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02814	0.0	1.38	あのさ、アキラさん。	저기, 아키라 씨.		那个，明。	needs_chinese_translation	False
+02815	2.24	2.6	なんや?	뭔데?		什么？	needs_chinese_translation	False
+02816	3.28	11.98	加藤さんってさ、アキラさんのグループがその後どうなったかとか、今アキラさんが何をしてるのかとか、今まで聞いてきた?	카토 씨 있잖아, 아키라 씨 그룹이 그 후 어떻게 됐는지라든가, 지금 아키라 씨가 뭘 하고 있는지라든가, 지금까지 물어본 적 있어?		加藤他，问过你集团后来怎样、你现在在做什么吗？	needs_chinese_translation	False
+02817	13.04	15.76	別に、そないな話はしてへんで。	딱히, 그런 얘긴 안 했는데.		没，没说过那种话。	needs_chinese_translation	False
+02818	16.9	17.78	おかしくないかな。	이상하지 않아?		不奇怪吗。	needs_chinese_translation	False
+02819	18.74	19.28	どこがや?	뭐가?		哪里？	needs_chinese_translation	False
+02820	19.4	25.7	だって、加藤さんはアキラさんのグループの前のリーダーだったんだろ?聞かないのは変だよ。	그야, 카토 씨는 아키라 씨 그룹의 전 리더였잖아? 안 묻는 게 이상해.		他是你集团的前头目吧？不问才怪。	needs_chinese_translation	False
+02821	26.2	27.42	何が言いたいんや?	뭘 말하고 싶은 건데?		你想说什么？	needs_chinese_translation	False
+02822	28.0	28.62	何って?	뭐긴?		说什么？	needs_chinese_translation	False
+02823	30.0	32.2	加藤さんはおかしいと思うんだ	카토 씨, 이상한 것 같아		我觉得加藤很奇怪	needs_chinese_translation	False
+02824	32.2	34.18	この店にいつまでもいること	이 가게에 계속 있는 것도		一直待在这店	needs_chinese_translation	False
+02825	34.18	36.96	明さんが今何をしてるのか聞いてこないこと	아키라 씨가 지금 뭘 하는지 안 묻는 것도		不问你现在做什么	needs_chinese_translation	False
+02826	36.96	40.4	それにファクトの話題が出ないこと	게다가 팩트 얘기가 안 나오는 것도		也不提法克特	needs_chinese_translation	False
+02827	40.4	43.74	加藤さんはファクトに関係がある	카토 씨, 팩트랑 관계있어		加藤和法克特有关	needs_chinese_translation	False
+02828	43.74	45.82	そう思うんだ	그렇게 생각해		我这么觉得	needs_chinese_translation	False
+02829	45.82	51.04	自分、元兄が連続殺人犯やっていたいんか	너, 내 형 같은 사람이 연쇄살인범이었으면 하는 거야?		你是说源哥是连环杀人犯？	needs_chinese_translation	False
+02830	51.04	52.48	それはわからないよ	그건 모르지만		那不知道	needs_chinese_translation	False
+02831	52.48	53.68	だけどおかしいだろ	근데 이상하잖아		但很奇怪吧	needs_chinese_translation	False
+02832	53.68	56.9	明さんだってうすうす勘づいてるはずだ	아키라 씨도 어렴풋이 눈치채고 있을 거야		明你也隐约察觉了吧	needs_chinese_translation	False
+02833	56.9	59.1	自分、調子に乗りすぎやで	너, 너무 까불어		你太得意忘形了	needs_chinese_translation	False
+02834	59.1	61.78	僕はアキラさんを心配して	나는 아키라 씨를 걱정해서		我是担心明	needs_chinese_translation	False
+02835	61.78	65.46	せやったらいい加減なこと吹き込まんとってや	그럼 어설픈 소리 좀 불어넣지 마		那就别乱灌些胡话	needs_chinese_translation	False

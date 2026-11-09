@@ -1,0 +1,35 @@
+{
+ "containers": 1215,
+ "resources": 5370,
+ "exported": 5370,
+ "errors": 0,
+ "by_ext": {
+  "CB": 1470,
+  "CS": 747,
+  "CSB": 80,
+  "DA": 145,
+  "DAT": 1,
+  "DT": 61,
+  "P1": 1396,
+  "PT": 1468,
+  "PTB": 2
+ },
+ "by_kind": {
+  "data": 2304,
+  "image-4bpp": 2,
+  "image-8bpp": 193,
+  "fill": 5,
+  "table": 2866
+ },
+ "by_palette_source": {
+  "nearest": 1854,
+  "verified": 311,
+  "single": 3197,
+  "coherence": 4,
+  "grayscale": 4
+ },
+ "verified_windows": 312,
+ "verified_windows_pixel_identical": 312,
+ "verified_windows_mismatched": 0,
+ "mismatch_samples": []
+}

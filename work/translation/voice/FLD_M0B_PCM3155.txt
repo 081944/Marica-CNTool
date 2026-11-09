@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05415	0.0	1.58	もう終わったの?	벌써 끝났어?		已经结束了？	needs_chinese_translation	False
+05416	1.94	2.14	うん	응		嗯	needs_chinese_translation	False
+05417	2.14	5.18	薬は十人ごと溶けたわ	약은 수인째로 녹아 버렸어	받아쓰기 대조(2026-10-25 하스피 승인) — «十人/獣神» = 獣人	药和那十个人一起化掉了	needs_chinese_translation	False

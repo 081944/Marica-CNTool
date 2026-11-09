@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04793	0.0	1.16	信長、どや?	노부나가, 어떻노?		信长，怎么样？	needs_chinese_translation	False
+04794	1.68	3.36	うーん、それが…	음, 그게…		嗯——，这个嘛……	needs_chinese_translation	False
+04795	3.36	4.04	どないしたんや?	와 그러노?		怎么了？	needs_chinese_translation	False
+04796	4.64	10.62	ここのコンピューターには今までの作戦データとこの工場を管理するためのデータしか入ってないみたいなんだ。	여기 컴퓨터에는 지금까지의 작전 데이터랑 이 공장을 관리하기 위한 데이터밖에 안 들어 있는 것 같아.		这儿的电脑里好像只有至今的作战数据和管理这座工厂的数据。	needs_chinese_translation	False
+04797	11.02	14.46	せやったら別の記憶媒体にアクセスすればええやんか。	그럼 다른 기억 매체에 접속하면 되는 거 아이가.		那就访问别的存储介质不就行了。	needs_chinese_translation	False
+04798	15.12	17.26	アキラさんは意外とコンピューターに詳しいんだな。	아키라 씨는 의외로 컴퓨터에 밝구나.		明对电脑意外地懂啊。	needs_chinese_translation	False
+04799	18.34	23.02	でもダメだよ。ここのコンピューターは互いにネットワーク化されていない。	하지만 안 돼. 여기 컴퓨터는 서로 네트워크로 연결되어 있지 않아.		但不行。这里的电脑之间没有联网。	needs_chinese_translation	False
+04800	23.9	26.06	10機あるマシンのどれもが個別で動いてるんだ。	10대 있는 머신 전부가 개별로 돌아가고 있어.		十台机器全都是各自独立运行的。	needs_chinese_translation	False
+04801	26.36	28.38	やったら全部調べたらいい。	그럼 전부 조사하면 되지 않노.		那就全查一遍。	needs_chinese_translation	False

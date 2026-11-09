@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03276	0.0	7.22	バリアをはらんでもあの量の弾丸や	배리어를 쳐도 저 양의 탄환이면		就算不张开屏障，那么多子弹	needs_chinese_translation	False
+03277	7.22	9.34	どの道やあいつらは	어차피 저 녀석들은		那些家伙反正也	needs_chinese_translation	False
+03278	9.34	9.98	だけど	하지만		可是	needs_chinese_translation	False
+03279	9.98	13.92	結局はお嬢さんかいな	결국은 아가씨였나		结果还是那位大小姐吗	needs_chinese_translation	False
+03280	13.92	15.48	き、君たちは	그, 그대들은		你、你们是	needs_chinese_translation	False
+03281	15.48	17.66	私は神崎マリカ	나는 칸자키 마리카		我是神崎玛丽卡	needs_chinese_translation	False
+03282	17.66	19.86	うちは金本アキラや	우리는 가네모토 아키라야		我是金本明	needs_chinese_translation	False
+03283	19.86	21.08	名前なんか聞いてない	이름 같은 건 안 물었어		没问你们名字	needs_chinese_translation	False
+03284	21.08	22.84	一体何がどうなってんだ	대체 어떻게 된 일이야		到底是怎么回事	needs_chinese_translation	False
+03285	22.84	25.68	マリカ説明してくれへんか	마리카, 설명해 주지 않을래		玛丽卡，能不能说明一下	needs_chinese_translation	False
+03286	25.68	27.8	うちは苦手やさかい	난 그런 거 못하니까		我不擅长这种	needs_chinese_translation	False
+03287	27.8	28.82	うん	응		嗯	needs_chinese_translation	False

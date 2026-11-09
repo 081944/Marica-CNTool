@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03163	0.0	4.56	神崎さん、茨博士が話があるそうなの。ちょっといいかしら。	칸자키 씨, 이바라 박사님이 할 얘기가 있대. 잠깐 괜찮을까.		神崎，茨博士说有话要谈。能借一步吗？	needs_chinese_translation	False
+03164	5.04	5.6	私に?	저한테요?		找我？	needs_chinese_translation	False
+03165	6.26	7.6	気をつけろよ、マリカ。	조심해, 마리카.		小心点，玛丽卡。	needs_chinese_translation	False

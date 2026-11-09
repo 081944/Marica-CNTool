@@ -1,0 +1,30 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02917	0.0	3.92	ごちそうさま	잘 먹었다		我吃好了	needs_chinese_translation	False
+02918	3.92	8.52	誰だ人の食事の最中にうるさいのは	누구야, 남 식사 중에 시끄럽게		谁啊，人家吃饭时吵什么	needs_chinese_translation	False
+02919	8.52	13.48	クリスバンガニアだな	크리스 방가니아구나		是克里斯·伯恩·加尼亚吧	needs_chinese_translation	False
+02920	13.48	16.08	そう名乗ったこともあるが	그렇게 이름 댄 적도 있지만		虽然也这样自称过	needs_chinese_translation	False
+02921	16.08	19.44	俺はファクションオブトゥルー	나는 팩션 오브 트루		我是真实派	needs_chinese_translation	False
+02922	19.44	21.48	食人鬼ラブフレストだ	식인귀 러브프레스트다		食人鬼拉布·弗雷斯特	needs_chinese_translation	False
+02923	21.48	26.66	カンザキマリカとカブラギとかいうやつか	칸자키 마리카랑 카부라기라던가 하는 녀석인가		神崎玛丽卡和叫镝木的家伙吗	needs_chinese_translation	False
+02924	26.66	29.82	嗅ぎつけるのが早いな	냄새 맡는 게 빠르네		追查得真快	needs_chinese_translation	False
+02925	29.82	30.86	ふざけやなって	까불지 마		别开玩笑了	needs_chinese_translation	False
+02926	30.86	35.72	あんたの神さんと娘はおいしくいただかせてもらったよ	네 엄마랑 딸, 맛있게 잘 먹었어		你的老婆和女儿我美味地享用了	needs_chinese_translation	False
+02927	35.72	39.94	ずいぶんと追い詰めるのに苦労したよ	꽤나 몰아붙이느라 고생했어		把她们逼到绝境可费了不少劲	needs_chinese_translation	False
+02928	39.94	43.02	だがな	하지만 말이지		不过	needs_chinese_translation	False
+02929	43.02	48.24	狩りの苦労は多いほど食事もうまいというものだ	사냥의 수고가 많을수록 식사도 맛있는 법이지		狩猎越辛苦饭越香	needs_chinese_translation	False
+02930	48.24	49.8	貴様	네놈		你这家伙	needs_chinese_translation	False
+02931	49.8	53.08	そんなに怒るなよ	그렇게 화내지 마		别那么生气	needs_chinese_translation	False
+02932	53.08	55.24	安心しろ	안심해		放心	needs_chinese_translation	False
+02933	55.24	58.62	神さんの方はババアでどうしようもなかったが	엄마 쪽은 할망구라 영 별로였지만		老婆那边是个老太婆，没法办	needs_chinese_translation	False
+02934	58.62	62.06	娘の方は体操美しくてな	딸 쪽은 몸매가 예쁘더라고		女儿这边呢，体操练得漂亮得很	needs_chinese_translation	False
+02935	62.06	67.5	へへへへ、そう、特に胸のあたりが最高だった	헤헤헤헤, 그래, 특히 가슴이 최고였어		嘿嘿嘿嘿，对，尤其是胸口那带最棒了	needs_chinese_translation	False
+02936	67.5	70.1	だからそこは食わなかった	그래서 거긴 안 먹었어		所以那地方我没吃	needs_chinese_translation	False
+02937	70.1	75.96	俺は女のホルモンを摂取しないと死んでしまう体なんだ	난 여성 호르몬을 섭취하지 않으면 죽는 몸이거든		我这身体，不摄取女人的荷尔蒙就会死	needs_chinese_translation	False
+02938	75.96	79.6	生体実験の失敗作ってやつよ	생체실험 실패작이라는 거지		就是生物实验的失败品	needs_chinese_translation	False
+02939	80.44	84.62	だがな、俺はそんな自分を決して悲観しなかった	하지만 말이야, 난 그런 나 자신을 절대 비관하지 않았어		不过啊，我从没为自己的样子悲观过	needs_chinese_translation	False
+02940	84.62	86.56	むしろ喜んでいる	오히려 기뻐하고 있지		反而还挺高兴的	needs_chinese_translation	False
+02941	86.56	88.48	なぜだと思う?	왜 그런지 알아?		你知道为什么吗？	needs_chinese_translation	False
+02942	89.46	91.98	そう、女はいい	그래, 여자는 좋아		对，女人好啊	needs_chinese_translation	False
+02943	91.98	95.74	特に10代の少女、それも日本人は	특히 10대 소녀, 그것도 일본인은	받아쓰기 대조(2026-10-25 하스피 승인) — 번역 칸이 비고 메모에 번역이 들어 있었음	尤其是十几岁的少女，而且是日本女孩	needs_chinese_translation	False
+02944	95.74	99.44	神がこの世に生み出した最高の造形傑作だ	신이 이 세상에 빚어낸 최고의 조형 걸작이지	받아쓰기 대조(2026-10-25 하스피 승인) — 번역 칸이 비고 메모에 번역이 들어 있었음	那是神在这世上造出的最高杰作	needs_chinese_translation	False
+02945	99.44	103.32	だからな、食うだけじゃもったいない	그러니까 먹기만 하는 건 아까워		所以啊，光吃掉太可惜了	needs_chinese_translation	False

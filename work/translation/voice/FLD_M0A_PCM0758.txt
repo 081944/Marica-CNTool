@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04845	0.0	1.2	どこに連れて行くの?	어디로 데려가는 거야?		要带我们去哪？	needs_chinese_translation	False
+04846	1.64	3.14	私たちの研究所よ。	우리 연구소야.		我们的研究所。	needs_chinese_translation	False
+04847	4.0	4.8	研究所?	연구소?		研究所？	needs_chinese_translation	False
+04848	5.2	10.22	安心して。別にあなたたちを研究材料にするつもりはないわ、東道さん。	안심해. 딱히 너희를 연구 재료로 삼을 생각은 없어, 토도 씨.		放心。没打算把你们当研究材料，东堂。	needs_chinese_translation	False

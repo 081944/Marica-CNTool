@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02910	0.0	5.94	あのねマリカちゃん	있잖아 마리카 양		那个，玛丽卡	needs_chinese_translation	False
+02911	5.94	8.82	自分が超能力者だったら面白いだろ	자기가 초능력자면 재밌겠지		自己有超能力应该很有趣吧	needs_chinese_translation	False
+02912	8.82	11.42	マリカちゃん大変だったね	마리카 양 힘들었겠네		玛丽卡真遭罪了	needs_chinese_translation	False
+02913	11.42	15.96	けいこねオーディション受けるんだ	케이코, 오디션 보는 거야		惠子要去参加选拔	needs_chinese_translation	False
+02914	15.96	17.52	ありがとう	고마워		谢谢	needs_chinese_translation	False
+02915	17.52	21.0	マリカちゃんにそう言ってもらえると嬉しい	마리카 양이 그렇게 말해 주니까 기뻐		玛丽卡这么说我很高兴	needs_chinese_translation	False

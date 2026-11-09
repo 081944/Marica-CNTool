@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00575	0.0	5.08	命を狙われている事実を、今さらながら自覚するマリカであった。	목숨을 노림받고 있다는 사실을, 이제 와서야 자각하는 마리카였다.		玛丽卡这才意识到自己被盯上性命的事实。	needs_chinese_translation	False
+00576	6.86	11.42	あいつ、今までの連中とは段取りがまるで違ってた。	그놈, 지금까지의 놈들이랑은 수법이 완전히 달랐어.		那家伙，和之前那些人手法完全不同。	needs_chinese_translation	False
+00577	12.48	13.9	それに組織って?	게다가 조직이라니?		还有组织是？	needs_chinese_translation	False
+00578	15.36	16.18	カブラギさん!	가부라기 씨!		镝木先生！	needs_chinese_translation	False
+00579	17.56	20.64	でも、私の力がバレて…	근데, 내 힘이 들통나서…		可我的力量暴露了……	needs_chinese_translation	False

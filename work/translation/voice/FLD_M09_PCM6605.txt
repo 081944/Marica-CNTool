@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04749	0.0	1.0	オルガ!	올가!		奥尔加！	needs_chinese_translation	False
+04750	1.6	3.3	ここにトゥルーマンはいないわ	여기에 트루먼은 없어		楚门不在这儿	needs_chinese_translation	False
+04751	4.0	5.0	コンザキさん	칸자키 씨		神崎小姐	needs_chinese_translation	False
+04752	5.2	7.5	うん、あいつはオルガ	응, 저 녀석은 올가		嗯，那家伙是奥尔加	needs_chinese_translation	False
+04753	7.8	10.5	ファクト機関の超能力者よ	팩트 기관의 초능력자야		法克特机关的超能力者	needs_chinese_translation	False
+04754	11.2	13.2	私たちと同じ	우리와 똑같아		和我们一样	needs_chinese_translation	True

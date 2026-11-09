@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05673	0.0	8.24	我は真実を求めたら、我の求める力、光の矢となり、追求を阻む者を打ち砕かん。	나는 진실을 추구하니, 내가 구하는 힘이여, 빛의 화살이 되어, 추구를 가로막는 자를 쳐부숴라.		我追求真实，我所求之力将化为光之箭，击碎阻碍追求者。	needs_chinese_translation	False

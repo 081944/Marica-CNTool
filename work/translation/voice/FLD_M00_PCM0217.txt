@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00111	0.0	2.88	一匹盗み出されたとガリーナ様から聞いていたが	한 마리 도난당했다고 갈리나 님께 들었는데		听加莉娜大人说有一只被偷走了	needs_chinese_translation	False

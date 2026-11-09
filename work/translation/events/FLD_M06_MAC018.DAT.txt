@@ -1,0 +1,8 @@
+# FLD/M06/MAC018.DAT | source_sha256=C14846ADC424EFD9892D96118BE87E0003E631264C55EAE686B2A3D03FC4B7C1 | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M06_MAC018.DAT.json
+
+[0000] @0x010404 len=10 kind=dialogue | 茨「ん？」 | 茨“嗯？”
+[0001] @0x01041e len=26 kind=dialogue | まりかは自宅に電話をかけた | 玛丽卡给家里打了电话
+[0002] @0x010444 len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0003] @0x01045e len=32 kind=dialogue | 真実の人の手から拳銃が消えた！！ | 真实之人手里的手枪消失了！！

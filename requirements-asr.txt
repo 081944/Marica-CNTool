@@ -1,0 +1,4 @@
+# Optional local CPU ASR environment, separate from the ROM tools.
+faster-whisper==1.2.1
+# Avoid the optional hf-xet downloader; use standard HTTP model downloads.
+huggingface-hub==0.25.2

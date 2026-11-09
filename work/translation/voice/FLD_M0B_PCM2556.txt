@@ -1,0 +1,26 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05248	0.0	2.36	カナメさん、どうだった?	카나메 씨, 어땠어?		卡娜美，怎么样？	needs_chinese_translation	False
+05249	2.36	11.54	彼が組織の人間だったら、私に握手なんてさせない。間違いないわ。あの人洗脳されている。それもかなり薄いレベルで。	그가 조직 사람이었다면, 나한테 악수 같은 건 시키지 않았을 거야. 틀림없어. 저 사람은 세뇌당했어. 그것도 꽤 약한 수준으로.		如果他是组织的人，就不会让我握手。错不了。他被洗脑了。而且是很浅的层次。	needs_chinese_translation	False
+05250	11.54	13.28	マリカちゃん、どうする?	마리카 쨩, 어떻게 할래?		玛丽卡，怎么办？	needs_chinese_translation	False
+05251	13.28	16.64	どうしてそんなことをするのか分からないけど…	왜 그런 짓을 하는지는 모르겠지만…		虽然不知道为什么要这么做……	needs_chinese_translation	False
+05252	16.64	18.76	カナメさん、あなたの力で…	카나메 씨, 당신의 힘으로…		卡娜美，用你的力量……	needs_chinese_translation	False
+05253	18.76	22.16	洗脳を解くことは可能よ。だけど無駄ね。	세뇌를 푸는 건 가능해. 하지만 소용없어.		解除洗脑是可能的。但没意义。	needs_chinese_translation	False
+05254	22.16	27.96	そやな。何人洗脳されてるか分からへんねや。全員を探すのも骨やし。	그러네. 몇 명이 세뇌당했는지 모르잖아. 전부 찾는 것도 일이고.		是啊。不知道有多少人被洗脑。全找出来也费劲。	needs_chinese_translation	False
+05255	27.96	32.56	ええ。それに洗脳されていない評論家たちも意見に大差がないわ。	그래. 게다가 세뇌당하지 않은 평론가들도 의견에 큰 차이가 없어.		嗯。而且没被洗脑的评论家们意见也差不多。	needs_chinese_translation	False
+05256	33.7	44.18	この作戦、多分そんなに影響力持たないし、仮に私たちがこれから行動を起こしても、洗脳された人間がテレビで喋ってしまった以上、手遅れだと思う。	이 작전, 아마 그렇게 영향력이 없을 거고, 설령 우리가 지금부터 행동에 나선다 해도, 세뇌당한 사람이 텔레비전에서 이미 말해 버린 이상, 늦었다고 생각해.		这个作战大概没多大影响力，就算我们之后采取行动，被洗脑的人已经在电视上说过话，我认为已经晚了。	needs_chinese_translation	False
+05257	44.36	49.4	でもさ、これから洗脳される人を守らないと取り返しのつかないことになっちゃうよ。	하지만 말이야, 앞으로 세뇌당할 사람들을 지키지 않으면 돌이킬 수 없는 일이 돼 버려.		可是，要是不保护之后被洗脑的人，会变成无法挽回的事。	needs_chinese_translation	False
+05258	49.76	50.46	どういう意味や?	무슨 뜻이야?		什么意思？	needs_chinese_translation	False
+05259	50.46	52.66	うまくは言えないんだけどさ	잘 설명은 못 하겠지만		我说不太好	needs_chinese_translation	False
+05260	52.66	54.3	今はいいよ	지금은 괜찮아		现在还好	needs_chinese_translation	False
+05261	54.3	57.62	まだ影響力の薄い人たちしか洗脳されてないみたいだし	아직 영향력이 약한 사람들만 세뇌당한 것 같으니까		好像被洗脑的还都是影响力小的人	needs_chinese_translation	False
+05262	57.62	59.94	でもこれからはどうだろう	하지만 앞으로는 어떨까		但以后会怎样呢	needs_chinese_translation	False
+05263	59.94	64.4	パソツーなんかでも普通の人が結構ファクトを支持し始めてるんだ	PC통신 같은 데서도 평범한 사람들이 꽤 팩트를 지지하기 시작했어		网络论坛上也有些普通人开始支持法克特了	needs_chinese_translation	False
+05264	64.4	68.58	例えばすごく有名な人があんな風に喋り出したら	예를 들어 아주 유명한 사람이 저렇게 말하기 시작하면		比如非常有名的开始那样讲话	needs_chinese_translation	False
+05265	68.58	70.48	どうなるかわからないよ	어떻게 될지 몰라		就不知道会怎样了	needs_chinese_translation	False
+05266	70.48	73.58	その有名人を特定できひんやろくんぽげ	그 유명인을 특정할 수 없잖아		可也确定不了那个名人是谁啊	needs_chinese_translation	False
+05267	73.58	74.86	それはそうだけど	그건 그렇지만		话是这么说	needs_chinese_translation	False
+05268	75.12	78.88	洗脳の方法とやったやつが誰なのかがわかれば	세뇌 방법과 한 놈이 누군지 알 수 있다면		要是知道洗脑的方法和是谁干的	needs_chinese_translation	False
+05269	78.88	80.26	素子の仕様もあるんだけど	손쓸 방도도 있을 텐데		还有元件的规格问题	needs_chinese_translation	False
+05270	80.26	81.36	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+05271	81.36	83.02	信長君の言う通り	노부나가 군 말대로야		信长说得对	needs_chinese_translation	False
+05272	83.02	85.06	このまま放ってはおけないわ	이대로 내버려 둘 수는 없어		不能就这么放着不管	needs_chinese_translation	False

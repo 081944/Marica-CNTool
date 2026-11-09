@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03412	0.0	3.12	僕には、あの子たちみたいに戦う力はない!	나한테는 저 애들처럼 싸울 힘이 없어!		我没有像那些女孩一样战斗的力量！	needs_chinese_translation	False
+03413	3.12	5.64	殺すなら、一思いにやってくれ!	죽일 거면 단숨에 해 줘!		要杀就一次了结我！	needs_chinese_translation	False
+03414	5.64	7.24	言われんでもな	말 안 해도 그럴 거다		不用你说	needs_chinese_translation	False
+03415	9.24	10.84	やっぱり死ぬのは嫌だ!	역시 죽는 건 싫어!		果然还是不想死！	needs_chinese_translation	False

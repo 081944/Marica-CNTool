@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02573	0.0	4.3	でおったな	나왔구나		出来了	needs_chinese_translation	False
+02574	4.3	5.36	時計男	시계남		钟表男	needs_chinese_translation	False
+02575	5.36	8.46	サイキを仲間につけたか	사이킥을 동료로 삼았나		把赛琪拉成同伴了	needs_chinese_translation	False
+02576	8.46	11.44	カンザキマリカ	칸자키 마리카		神崎玛丽卡	needs_chinese_translation	False
+02577	11.44	13.62	必然的なユニット	필연적인 유닛		必然的组合	needs_chinese_translation	False
+02578	13.62	14.64	というわけでな	그런 셈이지		就是这样	needs_chinese_translation	False
+02579	14.64	16.06	アホ抜かすな	헛소리 마라		别说蠢话	needs_chinese_translation	False
+02580	16.06	18.72	好きでつるんでるわけあらへん	좋아서 어울리는 거 아니야		不是喜欢才凑一起	needs_chinese_translation	False
+02581	18.72	21.06	うちがつるむんは	내가 어울리는 건		我凑一起的	needs_chinese_translation	False
+02582	21.06	22.66	はみだしもんだけやって	떨거지들뿐이거든		只有被排挤的人	needs_chinese_translation	False
+02583	22.66	25.08	まあええわい	뭐 됐어		算了	needs_chinese_translation	False
+02584	25.08	25.8	行くで	간다		上	needs_chinese_translation	False
+02585	25.8	29.96	聞こえるぞ	들린다		听得见	needs_chinese_translation	False
+02586	29.96	33.76	フギコの鼓動が貴様の動きを教えてくれる	후기코의 고동이 네놈의 움직임을 알려 주지		你的心跳会告诉我你的动作	needs_chinese_translation	False
+02587	33.76	36.66	私は時計男	나는 시계남		我是钟表男	needs_chinese_translation	False

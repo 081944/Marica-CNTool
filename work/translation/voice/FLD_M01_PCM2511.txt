@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00854	0.0	5.38	我は真実を求めたら、我の求める力、光の矢となり	나는 진실을 구하노니, 내가 바라는 힘이여, 빛의 화살이 되어라		我追求真实之时，所求之力化为光之箭	needs_chinese_translation	False
+00855	5.38	6.52	大きいのが来る!	큰 게 온다!		大的来了！	needs_chinese_translation	False

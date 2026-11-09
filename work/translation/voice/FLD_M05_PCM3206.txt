@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03336	0.0	2.0	何やってるんや!	뭐 하는 거야!		你在干什么！	needs_chinese_translation	False
+03337	2.0	3.0	痛いよ!	아파!		好痛！	needs_chinese_translation	False
+03338	3.0	6.0	砲弾くらいPKで軌道曲げや!	포탄 정도는 PK로 궤도를 휘어!		炮弹至少用念力把轨道掰弯啊！	needs_chinese_translation	False
+03339	8.0	9.0	くそったれ!	젠장!		混蛋！	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04083	0.0	9.08	太陽みたいなものが、落下して、こんなことできるのは博徳館!金本さん、手を貸して。	태양 같은 게 떨어져서, 이런 짓을 할 수 있는 건 팩트 기관! 카네모토 씨, 도와줘.	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «ファクト機関» · 이름 카네모토	像太阳一样的东西落下来，能做出这种事的只有法克特机关！金本，帮我一把。	needs_chinese_translation	False
+04084	9.58	10.28	あ、ああ。	아, 응.		啊，好。	needs_chinese_translation	False

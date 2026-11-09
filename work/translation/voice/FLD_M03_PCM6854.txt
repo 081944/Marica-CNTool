@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02386	0.0	3.3	とどめを。決着は最後までつけるわ。	마무리를. 결판은 끝까지 내겠어.		补刀。了断要做到最后。	needs_chinese_translation	False

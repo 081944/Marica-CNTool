@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04887	0.0	3.44	カナベさん、あの二人の心を読むことってできるかしら?	카나메 씨, 저 두 사람의 마음을 읽을 수 있을까?		卡娜美，能读那两个人的心吗？	needs_chinese_translation	False
+04888	4.04	8.64	できるけど、具体的な情報は引き出せないのよ。泡になるもの。	읽을 수는 있지만 구체적인 정보는 끌어낼 수 없어. 거품이 되니까.		能，但问不出具体情报。他们会变成泡沫。	needs_chinese_translation	False
+04889	9.18	10.06	そっか。	그렇구나.		这样啊。	needs_chinese_translation	False
+04890	11.06	12.48	私にいい考えがあるわ。	나한테 좋은 생각이 있어.		我有个好主意。	needs_chinese_translation	False

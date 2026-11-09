@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02373	0.0	3.8	私は日本人だ	나는 일본인이다		我是日本人	needs_chinese_translation	False
+02374	3.8	8.08	私はこの国の日常という奴が許せんのだ	나는 이 나라의 일상이라는 놈을 용납할 수 없다		我无法容忍这国家的日常	needs_chinese_translation	False
+02375	8.08	10.52	全て灰になってしまえばいい	전부 재가 되어버리면 그만이다		全都化为灰烬就好	needs_chinese_translation	False

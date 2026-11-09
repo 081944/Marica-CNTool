@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03166	0.0	1.92	ヤマキ君、悔しがってたわよ。	야마키 군, 분해하더라.		山木很不甘心呢。	needs_chinese_translation	False
+03167	2.56	3.34	そうですか。	그런가요.		是吗。	needs_chinese_translation	False
+03168	4.1	5.46	気持ちわかんなくないな。	마음은 이해가 안 가는 것도 아니야.		他的心情也不是不能理解。	needs_chinese_translation	False
+03169	6.46	10.44	私もね、両親がファクト機関の作戦に巻き込まれて。	나도 말이야, 부모님이 팩트 기관의 작전에 휘말려서.		我也是，父母被卷进了法克特机关的作战。	needs_chinese_translation	False
+03170	11.16	11.82	クミコさん。	쿠미코 씨.		久美子。	needs_chinese_translation	False
+03171	12.74	14.6	今は博士の助手をしているけど、	지금은 박사님의 조수를 하고 있지만,		现在虽然当着博士的助手，	needs_chinese_translation	False
+03172	15.32	18.28	もし私にあなたたちみたいな力があれば、	만약 나한테 너희 같은 힘이 있었다면		如果我有你们那样的力量，	needs_chinese_translation	False
+03173	18.82	20.2	間違いなく戦っていたわ。	틀림없이 싸웠을 거야.		我一定会去战斗的。	needs_chinese_translation	False
+03174	21.68	25.4	だからね、ヤマキ君が悔しいのもよくわかる。	그러니까 야마키 군이 분한 것도 잘 알아.		所以啊，山木的不甘心我很明白。	needs_chinese_translation	False
+03175	25.4	31.6	私知っている人が傷つくのをもう見たくないんです	저, 아는 사람이 다치는 걸 더는 보고 싶지 않아요		我不想再看到认识的人受伤了	needs_chinese_translation	False
+03176	31.6	35.42	ええあなたの判断は決して間違ってないわ	네, 당신의 판단은 결코 틀리지 않았어.		嗯，你的判断绝对没错	needs_chinese_translation	False

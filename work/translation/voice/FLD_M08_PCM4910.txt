@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04328	0.0	3.9	機密管理…心を読もうとしたら…	기밀 관리… 마음을 읽으려 했더니…		机密管理……刚想读心就……	needs_chinese_translation	False

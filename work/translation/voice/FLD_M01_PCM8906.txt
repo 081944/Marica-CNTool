@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01089	0.0	2.0	カブラギさん!	카부라기 씨!		镝木先生！	needs_chinese_translation	False
+01090	2.0	4.0	どうしたぜぇ	실수했다고.	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «どじったぜ»(どうした 아님)	怎么了	needs_chinese_translation	False
+01091	4.0	6.0	銃を抜こうとしたら、この有様だ	총을 뽑으려 했더니, 이 꼴이다		想拔枪就变成这样了	needs_chinese_translation	False
+01092	6.0	8.0	今、直しますから!	지금 고칠게요!		我马上治好！	needs_chinese_translation	False
+01093	8.0	10.0	直すって?	고친다니?		治好？	needs_chinese_translation	True

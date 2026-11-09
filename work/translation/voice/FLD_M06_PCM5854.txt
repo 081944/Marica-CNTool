@@ -1,0 +1,24 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03706	0.0	5.48	行進所の情報は、カナメの父、森高におぼろげな真実を示唆していた。	행진소의 정보는, 카나메의 아버지 모리타카에게 어렴풋한 진실을 시사하고 있었다.		那些情报向卡娜美的父亲森高暗示了一个模糊的真相。	needs_chinese_translation	False
+03707	6.8	11.32	彼の使用人林は、これまでの事情をヒロトたちに説明した。	그의 사용인 하야시는, 지금까지의 사정을 히로토 일행에게 설명했다.		他的佣人林把至今的经过向博人他们说明了。	needs_chinese_translation	False
+03708	12.4	15.14	マ、マリカが?テログループと?	마, 마리카가? 테러 그룹이랑?		玛、玛丽卡？跟恐怖组织？	needs_chinese_translation	False
+03709	15.54	21.56	はい。この林も、カナメお嬢様から詳しいことを聞いているわけではないので、	네. 이 하야시도, 카나메 아가씨한테서 자세한 걸 들은 건 아니라서,		是。我林也没有从卡娜美小姐那里听到详细情况，	needs_chinese_translation	False
+03710	22.14	25.06	はっきりとしたことは申し上げがたいのですが。	확실한 건 말씀드리기 어렵습니다만.		所以不好说得太确定。	needs_chinese_translation	False
+03711	25.06	30.84	つまりですな。オタクのお子さんが、うちの娘をそそのかしたと言いたいんですよ。	요컨대, 댁의 자제분이, 우리 딸을 꼬드겼다고 말씀하고 싶은 거겠지요.		也就是说，你是想说你家孩子教唆了我女儿。	needs_chinese_translation	False
+03712	31.4	34.62	ま、まさか。うちのマリカに限って。	서, 설마. 우리 마리카가 그럴 리가.		怎、怎么会。我家玛丽卡不可能。	needs_chinese_translation	False
+03713	34.84	37.94	そう来ると思ったが、そんな言葉に騙されんぞ。	그렇게 나올 줄 알았지만, 그런 말에는 안 속아.		就知道你会这么说，我可不会被这种话骗过去。	needs_chinese_translation	False
+03714	38.98	42.62	うちのカナメは、我が東道家の後取り娘なんだ。	우리 카나메는, 토도 가문의 후계자 딸이다.		我家卡娜美可是我东道家的继承人。	needs_chinese_translation	False
+03715	43.74	46.98	自分で勝手に、テログループなんぞ相手にするわけがない。	자기 멋대로, 테러 그룹을 상대할 리가 없지.		她不可能自作主张去跟什么恐怖组织作对。	needs_chinese_translation	False
+03716	48.04	51.96	あんたね、東道グループの偉いさんだがなんだか知らないけど、	당신 말이야, 토도 그룹의 높으신 분인지 뭔지 모르겠지만,		我说你啊，不管你是东道集团的什么大人物，	needs_chinese_translation	False
+03717	52.56	54.42	妙な言いがかりをつけるのはよしてくれ。	이상한 트집 잡는 건 그만둬 줘.		别乱扣帽子。	needs_chinese_translation	False
+03718	55.06	57.72	マリカは僕たちが真っ直ぐに育てた娘なんだ	마리카는 우리가 올곧게 키운 딸이야		玛丽卡是我们堂堂正正养大的女儿	needs_chinese_translation	False
+03719	57.72	60.68	だいたい何が超能力だ	애초에 초능력이 무슨 소리야		再说，什么超能力	needs_chinese_translation	False
+03720	60.68	62.88	馬鹿げたことを言わんでほしいね	말도 안 되는 소리 좀 하지 말아 줬으면 좋겠군		别说这种荒唐话	needs_chinese_translation	False
+03721	62.88	63.98	なんだと?	뭐라고?		你说什么？	needs_chinese_translation	False
+03722	64.8	68.44	たかな不動産屋ごときがこの私に立てつく気か	고작 부동산업자 주제에 이 몸한테 대들 셈이냐		区区一个不动产商，也敢跟我顶嘴？	needs_chinese_translation	False
+03723	68.44	72.64	今は親父同士の話だろう	지금은 아비들끼리의 얘기잖나		现在是当爹的之间在说话吧	needs_chinese_translation	False
+03724	72.64	76.46	だいたいあんたを見てると娘さんの性格も伺えるね	애초에 당신을 보고 있으면 딸의 성격도 알 만하군		再说，看你这样子，也能猜到女儿什么性格	needs_chinese_translation	False
+03725	76.46	79.84	外のかしたのはあんたの娘じゃないのか?	바람핀 건 당신 딸 아니냐?		在外面捅娄子的是你女儿吧？	needs_chinese_translation	False
+03726	79.9	80.28	貴様!	네 이놈!		你这混蛋！	needs_chinese_translation	False
+03727	80.72	83.02	ねえ、もう一人のアキラって人は?	저기, 또 한 명의 아키라라는 사람은?		喂，另一个叫明的人呢？	needs_chinese_translation	False
+03728	83.02	87.68	そうか、その可能性もあるな	그렇군, 그 가능성도 있겠어		是啊，也有那种可能	needs_chinese_translation	False

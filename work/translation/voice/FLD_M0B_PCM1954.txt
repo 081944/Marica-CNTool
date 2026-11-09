@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05142	0.0	3.14	マリカ、ええじいさんやな。	마리카, 좋은 할아버지네.		玛丽卡，你外公人真好。	needs_chinese_translation	False
+05143	3.78	4.0	うん。	응.		嗯。	needs_chinese_translation	False
+05144	4.92	7.58	ところで、この家に何の手がかりがあるの?	그런데, 이 집에 무슨 단서가 있어?		话说，这家里有什么线索？	needs_chinese_translation	False
+05145	8.32	14.14	茨博士が言っていたのが本当だったら、私のおばあちゃんについて調べてみようと思うの。	이바라 박사님이 한 말이 사실이라면, 내 할머니에 대해 조사해 보려고 해.		如果茨博士说的是真的，我想查查我外婆的事。	needs_chinese_translation	False
+05146	14.76	18.7	そういう場合、まずはナヤとかソウコから調べるのがセオリーね。	그런 경우엔 우선 헛간이나 창고부터 조사하는 게 정석이지.		那种情况，先从库房或仓库查起才是常理吧。	needs_chinese_translation	False
+05147	19.44	23.9	けったいな話やな。自分のじいさんの家をや探しすんのって。	묘한 얘기네. 자기 할아버지 집을 뒤진다니.		真是怪事。在自己外公家里翻东西。	needs_chinese_translation	False
+05148	24.42	27.7	だけど、おじいちゃんに事情は話せないよ。	하지만 할아버지한테 사정은 말할 수 없어.		可又不能跟外公说实情。	needs_chinese_translation	False

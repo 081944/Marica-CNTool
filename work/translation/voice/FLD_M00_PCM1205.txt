@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00493	0.0	2.9	やっぱり、隠し事してるわね。	역시, 뭔가 숨기고 있어.		果然，她在瞒着什么。	needs_chinese_translation	False

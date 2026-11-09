@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04015	0.0	1.0	カノメさん!	카나메 씨!	받아쓰기 오인식 カノメ→カナメ(다시 받아쓰기)	卡娜美！	needs_chinese_translation	False
+04016	1.0	1.76	あなた誰?	당신 누구야?		你是谁？	needs_chinese_translation	False
+04017	1.76	4.46	え?覚えてないのかい?	엥? 기억 안 나?		咦？不记得了？	needs_chinese_translation	False
+04018	4.46	6.0	とにかくここは危険だ!	아무튼 여기는 위험해!		总之这里危险！	needs_chinese_translation	False
+04019	6.0	7.46	安全な場所に逃げないと!	안전한 곳으로 도망쳐야 해!		得逃到安全的地方！	needs_chinese_translation	False
+04020	7.46	8.46	いやよ	싫어		不要	needs_chinese_translation	False
+04021	8.46	9.5	どうして?	왜?		为什么？	needs_chinese_translation	False
+04022	9.5	11.58	私の力がこの場所を教えたの	내 힘이 이 장소를 알려 줬어		是我的力量告诉我这个地方的	needs_chinese_translation	False

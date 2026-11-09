@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04739	0.0	7.68	豚の抵抗か。さすが失敗作。この程度の攻撃も持ちこたえられないのね。	돼지의 저항인가. 역시 실패작. 이 정도 공격도 버텨내지 못하는구나.		猪的抵抗吗。果然是失败品。连这点攻击都扛不住。	needs_chinese_translation	False

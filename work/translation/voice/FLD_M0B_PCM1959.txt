@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05174	0.0	1.6	マリカ?	마리카?		玛丽卡？	needs_chinese_translation	False
+05175	1.6	3.2	何?	응?		什么？	needs_chinese_translation	False
+05176	3.2	8.5	大した成果は上がらんかったけど、明日にはここ出たほうがいい	큰 성과는 못 올렸지만, 내일은 여기서 나가는 게 좋겠어		虽然没多大收获，明天还是离开这儿好	needs_chinese_translation	False
+05177	8.5	10.0	そうだね	그러게		是啊	needs_chinese_translation	False
+05178	10.0	16.5	じいさんに迷惑がかかるのもせやけど、ここは居心地が良すぎる	할아버지께 폐 끼치는 것도 그렇지만, 여긴 지내기가 너무 편해		给外公添麻烦是一个，这儿待着太舒服了	needs_chinese_translation	False
+05179	16.5	20.6	戦う気持ちが薄れてまう	싸울 마음이 옅어져 버려		战斗的心思会淡掉	needs_chinese_translation	False
+05180	20.6	24.0	アキラさん…	아키라 씨…		明……	needs_chinese_translation	False
+05181	24.0	27.4	マリカはええな、あないな身内がおって	마리카는 좋겠다, 저런 가족이 있어서		玛丽卡真好啊，有那样的亲人	needs_chinese_translation	False

@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05022	0.0	1.56	留守みたい	집에 없는 것 같아		好像不在家	needs_chinese_translation	False
+05023	1.56	3.24	出かけてるのかしら?	나가셨나?		是出门了吗？	needs_chinese_translation	False
+05024	3.24	4.62	うん	응		嗯	needs_chinese_translation	False
+05025	4.62	7.76	おじいちゃんよく温泉に行くのよね	할아버지 자주 온천에 가시거든		外公常去泡温泉	needs_chinese_translation	False
+05026	7.76	9.24	出直す?	다음에 다시 올까?		改天再来？	needs_chinese_translation	False
+05027	9.24	10.94	ここまで来てか?	여기까지 와서?		都到这儿了？	needs_chinese_translation	False
+05028	10.94	12.26	うちはややで	내는 싫다 아이가		我不想。	needs_chinese_translation	False
+05029	12.26	14.2	ならどこかで泊まりましょう	그럼 어디서 묵자		那就在哪儿住一晚吧	needs_chinese_translation	False
+05030	14.2	15.74	来る途中ホテルがあったでしょ	오는 길에 호텔이 있었잖아		来的路上有酒店吧	needs_chinese_translation	False

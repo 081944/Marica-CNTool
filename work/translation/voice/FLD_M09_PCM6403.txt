@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04730	0.0	4.36	特攻やと	특공이라고		要撞过来吗	needs_chinese_translation	False
+04731	4.36	6.76	アキラさん、あの太陽	아키라 씨, 저 태양		明，那个太阳	needs_chinese_translation	False
+04732	6.76	11.88	あかん、見えへん者の中にはテレポることはできん	안 된다 아이가, 안 보이는 곳 안으로는 텔레포트 못 한다		不行，看不见的东西没法瞬移进去	needs_chinese_translation	False

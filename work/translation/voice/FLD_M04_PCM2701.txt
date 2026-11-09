@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02596	0.0	2.2	この施設でCDが作られてる?	이 시설에서 CD가 만들어지고 있는 거야?		ＣＤ在这设施生产？	needs_chinese_translation	False
+02597	2.68	4.86	せや、ぶち壊したる	맞아, 박살 내 준다		是啊，砸了它	needs_chinese_translation	False

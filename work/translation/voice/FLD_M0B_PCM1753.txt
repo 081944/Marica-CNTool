@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05036	0.0	0.94	どこ行くの?	어디 가?		去哪？	needs_chinese_translation	False
+05037	0.94	2.06	風呂や	목욕이다		泡澡	needs_chinese_translation	False
+05038	2.06	3.06	マリカたちも行こう	마리카도 가자		玛丽卡她们也去吧	needs_chinese_translation	False

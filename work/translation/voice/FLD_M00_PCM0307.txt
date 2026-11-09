@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00147	0.0	3.38	爆破事故?おい、なんだ、近所じゃないか!	폭발 사고? 야, 뭐야, 이거 우리 동네잖아!		爆炸事故？喂，什么，不就在附近吗！	needs_chinese_translation	False
+00148	3.38	7.76	マリカが小さい頃よく遊んでた、あの工場跡ですよ、お父さん	마리카가 어릴 때 자주 놀던, 그 공장 터예요, 아빠		是玛丽卡小时候常去玩的那座工厂旧址啊，爸爸	needs_chinese_translation	False
+00149	7.76	9.06	ああ	아아		啊啊	needs_chinese_translation	False

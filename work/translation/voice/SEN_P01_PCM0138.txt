@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05723	0.0	2.0	お前たちなんて	너희들 따위		你们这种	needs_chinese_translation	False
+05724	2.0	4.0	死にまえ	죽어버려		去死吧	needs_chinese_translation	False

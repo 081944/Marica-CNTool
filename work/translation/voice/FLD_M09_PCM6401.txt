@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04721	0.0	3.08	やるな	제법이군		有两下子	needs_chinese_translation	False
+04722	3.08	7.84	だがな、今日は撤退するわけにはいかないのさ	하지만 말이야, 오늘은 철수할 수 없거든		不过今天可不能撤退	needs_chinese_translation	False
+04723	7.84	10.06	失敗が続きすぎたものね	실패가 너무 이어졌으니까		失败太多了	needs_chinese_translation	False
+04724	10.06	12.38	あなたの立場も危ういんでしょ	네 입장도 위태롭잖아		你的立场也不稳吧	needs_chinese_translation	False
+04725	12.38	13.94	それもあるな	그것도 있지		也有这个原因	needs_chinese_translation	False
+04726	13.94	16.28	部下がこれだけ死んだんだ	부하가 이렇게나 죽었으니		部下死了这么多	needs_chinese_translation	False
+04727	16.28	20.3	リーダーがおめおめと逃げ続けるわけにはいかない	리더가 뻔뻔하게 도망만 칠 수는 없다		首领总不能一直丢脸地逃下去	needs_chinese_translation	False
+04728	20.3	22.16	行くぞ	간다		上	needs_chinese_translation	False

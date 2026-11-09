@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02321	0.0	7.68	わ、私には仲間はいなかった	나, 나에게는 동료가 없었다		我、我没有同伴	needs_chinese_translation	False
+02322	7.68	13.02	私はあなたと	나는 당신과		我和你	needs_chinese_translation	False

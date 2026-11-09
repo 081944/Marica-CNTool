@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02727	0.0	1.0	子供!?	애들이라고!?		小孩！？	needs_chinese_translation	False
+02728	1.76	4.4	神崎マリカ、なぜここが…	칸자키 마리카, 어떻게 여길…		神崎玛丽卡，为什么这里……	needs_chinese_translation	False
+02729	4.7	6.8	部下をもっとよく選ぶことね	부하를 좀 더 잘 고르는 게 좋을걸		部下要挑好一点	needs_chinese_translation	False
+02730	6.9	9.0	野良猫にも注意することや	길고양이도 조심해야지		也要小心野猫	needs_chinese_translation	False
+02731	9.1	11.5	ドフラとマグラ、ちくじったか…	도구라랑 마구라, 당했나…		多格拉和马格拉，碎了吗……	needs_chinese_translation	False

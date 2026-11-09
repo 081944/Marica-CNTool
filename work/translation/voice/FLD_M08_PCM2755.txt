@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04165	0.0	1.0	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+04166	1.8	7.3	戦いが長引けばこういうのもあるってわかってるんだけどね	싸움이 길어지면 이런 일도 있다는 건 알고 있지만		我知道战斗拖久了也会有这种事	needs_chinese_translation	False
+04167	9.8	13.8	おばあちゃんだってきっとこんな気持ちを乗り越えて戦っていた	할머니도 분명 이런 마음을 이겨 내고 싸우셨을 거야		外婆一定也是跨过这种心情在战斗	needs_chinese_translation	False
+04168	14.9	17.1	いつまでも落ち込んでなんかいられないわ	언제까지고 풀 죽어 있을 수는 없어		不能一直消沉下去	needs_chinese_translation	False

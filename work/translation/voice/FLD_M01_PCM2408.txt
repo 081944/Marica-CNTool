@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00812	0.0	3.4	ファクション?それが、あんたたちの?	팩션? 그게, 너희들의?		派系？那就是你们的？	needs_chinese_translation	False
+00813	3.4	7.9	組織名よ。ファクト機関とも言うわ。	조직명이야. 팩트 기관이라고도 해.		组织名。也叫法克特机关。	needs_chinese_translation	False
+00814	7.9	11.3	日本を破滅に導くと。	일본을 파멸로 이끈다고.		引领日本走向毁灭。	needs_chinese_translation	False
+00815	11.3	14.5	悪の秘密結社ってことね。	악의 비밀결사란 거네.		就是邪恶秘密结社吧。	needs_chinese_translation	False
+00816	14.5	20.4	ううん。どうせ、あんたたちは自分のことは悪党だなんて思っていないでしょうけど。	아니. 어차피, 너희는 자기들이 악당이라고 생각 안 하겠지만.		不对。反正你们不会觉得自己是恶党吧。	needs_chinese_translation	False
+00817	20.4	26.4	ええ。私たちは善悪を超えた集団。真実を追求すると。	맞아. 우린 선악을 초월한 집단. 진실을 추구한다고.		对。我们是超越善恶的集团。追求真实。	needs_chinese_translation	False
+00818	26.4	31.9	真実の追求?それならどうして人を食べたりするのよ。おかしいわ。	진실의 추구? 그럼 왜 사람을 잡아먹고 그러는 건데. 이상하잖아.		追求真实？那为什么吃人？太荒谬了。	needs_chinese_translation	False
+00819	32.3	38.84	おかしくないわ。この国を破滅に導くためには、恐怖を持って追い詰めることが必要なの。	이상하지 않아. 이 나라를 파멸로 이끌려면, 공포로 몰아붙이는 게 필요해.		不荒谬。要让这个国家毁灭，就必须用恐惧把人逼到绝境。	needs_chinese_translation	False
+00820	39.84	43.36	食べられるという皮膚感覚は最も効果的。	잡아먹힌다는 피부 감각이 가장 효과적이거든.		被吃掉的切身之感最有效。	needs_chinese_translation	False
+00821	45.06	48.96	考えてもみなさい。この国は矛盾に満ちているわ。	생각해봐. 이 나라는 모순으로 가득해.		你想想。这个国家充满矛盾。	needs_chinese_translation	False
+00822	48.96	54.96	真実から目を背け一時の快楽のみを追求する政治家や官僚	진실에서 눈을 돌리고 한순간의 쾌락만을 추구하는 정치가나 관료		背对真实、只追求一时享乐的政客和官僚	needs_chinese_translation	False
+00823	54.96	60.24	そして彼らの悪行を浄化することのできない衆愚たち	그리고 그들의 악행을 정화하지 못하는 어리석은 대중들		还有无法净化他们恶行的愚民	needs_chinese_translation	False
+00824	60.24	64.88	世界真実の追求に日本人は邪魔なのよ	세계 진실의 추구에 일본인은 방해가 돼		对追求世界真实来说，日本人是阻碍	needs_chinese_translation	False
+00825	64.88	66.66	理屈なんて聞きたくないわ	그런 이론 따위 듣고 싶지 않아		我不想听这些道理	needs_chinese_translation	False

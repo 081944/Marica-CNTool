@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03847	0.0	3.12	ねえ、そういう信長くんはどうすんのよ。	저기, 그러는 노부나가 군은 어떻게 할 거야.		喂，那信长你打算怎么办？	needs_chinese_translation	False
+03848	3.5	4.04	僕かい?	나?		我？	needs_chinese_translation	False
+03849	4.42	4.62	うん。	응.		嗯。	needs_chinese_translation	False
+03850	6.7	7.7	旅にでも出るよ。	여행이라도 떠날까 해.		去旅行吧。	needs_chinese_translation	False
+03851	8.72	9.48	自分で決めたんだ。	내가 정한 거야.		我自己决定的。	needs_chinese_translation	False
+03852	10.3	12.9	しばらくこの国から離れてみようと思う。	잠시 이 나라를 떠나 보려고.		想离开这个国家一阵子。	needs_chinese_translation	False
+03853	13.8	14.44	そっか。	그렇구나.		这样啊。	needs_chinese_translation	False
+03854	15.54	18.72	トゥルーマンが言ってることのすべてが間違いじゃないと思うんだ。	트루먼이 하는 말이 전부 틀린 건 아니라고 생각해.		我觉得楚门说的话并非全都错。	needs_chinese_translation	False
+03855	20.18	22.9	僕は外からそれを確かめてみたい。	나는 밖에서 그걸 확인해 보고 싶어.		我想从外面去确认一下。	needs_chinese_translation	False
+03856	24.46	26.74	電話、ちょうだいね。	전화, 꼭 줘.		记得打电话给我。	needs_chinese_translation	False
+03857	28.1	29.02	手紙書くよ。	편지 쓸게.		我会写信的。	needs_chinese_translation	False

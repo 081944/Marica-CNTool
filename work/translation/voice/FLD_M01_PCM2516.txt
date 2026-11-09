@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00874	0.0	5.68	マリカとアキラ、二人のサイキは、互いに知っている情報を交換していた。	마리카와 아키라, 두 사이키는 서로 아는 정보를 교환했다.		玛丽卡和明，两个赛琪交换了彼此掌握的情报。	needs_chinese_translation	False
+00875	7.36	10.96	ファクト機関。オルガもその名前を言っていたわ。	팩트 기관. 올가도 그 이름을 말했었어.		法克特机关。奥尔加也说过这名字。	needs_chinese_translation	False
+00876	11.8	16.68	連中の組織名やろ。ポリの方も、要事情は勝てへんらしい。	그놈들 조직 이름이지. 짭새 쪽도 사정을 잘 모르는 모양이야.	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «よう事情わかってへん»	是那伙人的组织名。听说连警方也对付不了。	needs_chinese_translation	False
+00877	17.42	21.92	それにしても、新しいレーベルのCDにそんな秘密があったなんて。	그나저나, 새 레이블 CD에 그런 비밀이 있었다니.		话说回来，新厂牌的ＣＤ里居然有那种秘密。	needs_chinese_translation	False
+00878	22.7	24.54	洗脳CDやって言うてた。	세뇌 CD라고 하더라.		说是洗脑ＣＤ。	needs_chinese_translation	False

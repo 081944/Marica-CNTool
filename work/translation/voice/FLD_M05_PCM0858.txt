@@ -1,0 +1,19 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03057	0.0	2.68	俺は10年前、組織を脱走してな。	나는 10년 전에 조직을 탈주했네.		我十年前从组织里逃了出来。	needs_chinese_translation	False
+03058	3.76	7.12	それまでは、ファクト機関で兵器の開発をしておった。	그때까지는 팩트 기관에서 병기 개발을 하고 있었지.		在那之前，我一直在法克特机关开发兵器。	needs_chinese_translation	False
+03059	8.44	12.98	今、あやつらが使っておる武器にも、俺が設計したものがあるはずだ。	지금 그놈들이 쓰는 무기 중에도 내가 설계한 게 있을 걸세.		现在那帮人用的武器里，应该也有我设计的。	needs_chinese_translation	False
+03060	13.62	14.3	なんやと?	뭐라고?		你说什么？	needs_chinese_translation	False
+03061	15.56	16.8	反省しておるよ。	반성하고 있네.		我在反省了。	needs_chinese_translation	False
+03062	18.0	19.88	しかしあの頃は仕方がなかったんだ。	하지만 그때는 어쩔 수 없었어.		但那时候也是没办法。	needs_chinese_translation	False
+03063	20.42	21.9	そんな事情はどうでもいいわ。	그런 사정은 아무래도 상관없어.		那种事怎样都好。	needs_chinese_translation	False
+03064	22.5	24.4	そう言ってもらえると俺も助かる。	그렇게 말해 주니 나도 마음이 놓이는군.		你这么说，我也轻松些。	needs_chinese_translation	False
+03065	25.26	26.1	神崎君。	칸자키 군.		神崎。	needs_chinese_translation	False
+03066	26.62	26.98	はい。	네.		是。	needs_chinese_translation	False
+03067	26.98	30.2	君が力に目覚めたきっかけ	자네가 힘에 눈뜬 계기		你觉醒力量的契机	needs_chinese_translation	False
+03068	30.2	34.08	あの増幅バルブも俺が開発したものだ	그 증폭 밸브도 내가 개발한 것이네		那个增幅管也是我开发的	needs_chinese_translation	False
+03069	34.08	35.66	そのことなんですけど	그것 말인데요		就是这件事	needs_chinese_translation	False
+03070	35.66	39.98	影踏みって人から私バルブとディスクを預かっていたんです	카게후미라는 사람한테 제가 밸브와 디스크를 맡아 뒀었어요		有个叫影踏的人，把增幅管和光盘托付给了我	needs_chinese_translation	False
+03071	39.98	42.94	だけど両方とももう	그런데 둘 다 이미		但两样都已经……	needs_chinese_translation	False
+03072	42.94	44.02	ディスク?	디스크?		光盘？	needs_chinese_translation	False
+03073	45.36	47.44	おそらく作戦計画ファイルだろう	아마 작전 계획 파일이겠지		大概是作战计划文件吧	needs_chinese_translation	False
+03074	47.44	51.46	だが君たちがここにたどり着いただけで十分だ	하지만 자네들이 여기까지 도착한 것만으로 충분하네		不过你们能走到这里，就已经足够了	needs_chinese_translation	False

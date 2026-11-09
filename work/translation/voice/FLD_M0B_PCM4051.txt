@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05501	0.0	1.26	いけない泥棒さんね	못된 도둑님이네		真是个坏小偷	needs_chinese_translation	False

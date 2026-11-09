@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03557	0.0	3.3	手を握ってくれるのは嬉しいが、無駄じゃぞ。	손을 잡아 주는 건 고맙지만, 소용없다.		你愿意握我的手我很高兴，但没用。	needs_chinese_translation	False
+03558	3.92	5.08	あら、どうして?	어머, 왜?		哎呀，为什么？	needs_chinese_translation	False
+03559	6.06	10.7	あの組織にいた当時、俺は薄暗い研究室にこもりっきりじゃった。	그 조직에 있던 당시, 나는 어두컴컴한 연구실에 틀어박혀 있었다.		在组织那会儿，我一直窝在昏暗的研究室里。	needs_chinese_translation	False
+03560	11.7	16.12	自分の部屋と研究室の往復が、あの20年間の全てじゃ。	내 방과 연구실을 오간 게, 그 20년의 전부야.		自己房间和研究室来回，就是那二十年的全部。	needs_chinese_translation	False
+03561	17.28	20.04	トゥルーマンの部屋なぞ、入ったこともないわい。	트루먼의 방 같은 건, 들어가 본 적도 없다.		楚门的房间，我从来没进去过。	needs_chinese_translation	False

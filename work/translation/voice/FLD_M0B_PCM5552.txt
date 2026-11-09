@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05563	0.0	0.62	ここは?	여긴?		这里是？	needs_chinese_translation	False
+05564	1.1	4.76	自動操縦になってる。やっぱりエンジンを切り離さないと。	자동조종이 되어 있어. 역시 엔진을 분리해야겠어.		变成自动驾驶了。果然还是得切掉引擎。	needs_chinese_translation	False

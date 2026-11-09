@@ -1,0 +1,21 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02615	0.0	1.92	危なかったわ	위험했다		好险	needs_chinese_translation	False
+02616	1.92	3.42	さてと	자아		那么	needs_chinese_translation	False
+02617	3.42	4.46	円盤	원반		圆盘	needs_chinese_translation	False
+02618	4.46	6.24	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+02619	6.24	9.8	あんたこれからどないするつもりや	너 앞으로 어떡할 생각이야		你接下来打算怎么办	needs_chinese_translation	False
+02620	9.8	10.6	どうって	어떡하긴		什么怎么办	needs_chinese_translation	False
+02621	10.6	12.28	えっと	그게		那个	needs_chinese_translation	False
+02622	12.28	14.24	金本明や	카네모토 아키라야		我是金本明	needs_chinese_translation	False
+02623	14.24	15.34	ありがとう	고마워		谢谢	needs_chinese_translation	False
+02624	15.34	16.62	うん	응		嗯	needs_chinese_translation	False
+02625	16.62	18.98	明さんはどうするの	아키라 씨는 어떡할 거야		明你怎么办	needs_chinese_translation	False
+02626	18.98	21.06	さっき言うた通りや	아까 말한 대로야		就像刚才说的	needs_chinese_translation	False
+02627	21.06	23.7	片銀手借りるんは尺やけど	남 손 빌리는 건 쪽팔리지만		虽然不想借人手	needs_chinese_translation	False
+02628	23.7	25.04	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+02629	25.04	27.62	あんたと出会えたってことは	너랑 만났다는 건		能遇见你	needs_chinese_translation	False
+02630	27.62	28.96	他にもまだ	다른 데도 아직		说明还有别人	needs_chinese_translation	False
+02631	28.96	31.94	うちみたいな力を持った奴がおるってことや	나 같은 힘을 가진 놈이 있다는 거지		也有像我这样有力量的人	needs_chinese_translation	False
+02632	31.94	36.1	うちはそういうのを探し出して仲間にする	난 그런 애들을 찾아내서 동료로 만들 거야		我要找出他们做同伴	needs_chinese_translation	False
+02633	36.1	37.32	そうね	그렇네		是啊	needs_chinese_translation	False
+02634	37.32	40.98	二人の力だけじゃまだ不安だもんね	둘만의 힘으론 아직 불안하니까		只有两人的力量还不安	needs_chinese_translation	False

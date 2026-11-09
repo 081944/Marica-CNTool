@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00242	0.0	4.5	ソロモン、夕飯は後だ	솔로몬, 저녁은 나중이다		所罗门，晚饭待会儿再说	needs_chinese_translation	False
+00243	4.5	8.32	あの小娘はれ、ディスクとバルブごと破壊しろ	저 계집애는, 디스크랑 밸브째로 부숴 버려라		那小丫头，连光盘和阀一起毁掉	needs_chinese_translation	False
+00244	8.32	11.34	俺に命令すんだ	나한테 명령하지 마		你敢命令我	needs_chinese_translation	False
+00245	11.34	12.9	くそ	젠장		可恶	needs_chinese_translation	False

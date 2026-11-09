@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05325	0.0	1.14	あれは…	저건…		那是……	needs_chinese_translation	False
+05326	1.14	4.52	国民諸君、立ち上がれきは近いぞ。	국민 제군, 일어나라, 때가 가깝다.		国民们，站起来的时刻近了。	needs_chinese_translation	False
+05327	5.28	12.04	君たちを守るはずの国家権力は未だに私を検挙することはおろか、居場所をつかむこともできない。	너희를 지켜야 할 국가 권력은 아직도 나를 검거하기는커녕, 있는 곳을 파악하지도 못한다.		本该保护你们的国家权力，至今别说逮捕我，连我的所在都掌握不了。	needs_chinese_translation	False
+05328	12.86	16.06	次に殺されるのは君の番かもしれないぞ。	다음에 죽는 것은 네 차례일지도 모른다.		下一个被杀的也许就是你。	needs_chinese_translation	False
+05329	17.24	20.02	自分の身は自分で守るしかないのだ。	자기 몸은 자기가 지킬 수밖에 없다.		只能自己保护自己。	needs_chinese_translation	False
+05330	20.8	26.66	我々に抵抗するもよし、ふぬけた現行政府に実力行使するもよし。	우리에게 저항해도 좋고, 얼빠진 현 정부에 실력 행사를 해도 좋다.		抵抗我们也好，对软弱的现政府行使实力也好。	needs_chinese_translation	False
+05331	26.66	30.34	ああやってアジテートするあたりはさすがね	저렇게 선동하는 건 과연 대단하네		那样煽动，真有两下子	needs_chinese_translation	False
+05332	30.34	31.24	カナメさん	카나메 씨		卡娜美	needs_chinese_translation	False
+05333	31.24	32.9	急いだ方が良さそうね	서두르는 게 좋겠네		看来得快点	needs_chinese_translation	False
+05334	32.9	36.18	さっきのテレパスで洗脳された場所のビジョンは掴めたわ	아까 텔레파시로 세뇌당한 장소의 비전은 잡았어		刚才用读心，抓到了被洗脑地点的影像	needs_chinese_translation	False

@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05227	0.0	1.14	信長!	노부나가!		信长！	needs_chinese_translation	False
+05228	1.14	2.26	アキラさん…	아키라 씨…		明……	needs_chinese_translation	False
+05229	4.26	9.0	僕も、久美子さんに頼んで、あいつらと戦う武器を手に入れたんだ!	나도 구미코 씨에게 부탁해서 그놈들과 싸울 무기를 손에 넣었어!		我也拜托久美子，拿到了能跟那帮人战斗的武器！	needs_chinese_translation	False
+05230	9.0	13.52	頼む!僕も連れてってくれ!パパやママの敵を討ちたいんだ!	부탁해! 나도 데려가 줘! 아빠랑 엄마의 원수를 갚고 싶어!		拜托！也带我去！我要为爸妈报仇！	needs_chinese_translation	False
+05231	13.52	18.48	でないと、僕はこの戦いが終わっても、いじけたままになっちまう!	그러지 않으면, 나는 이 싸움이 끝나도 삐뚤어진 채로 남고 말 거야!		不然就算这场战斗结束，我也还是个窝囊废！	needs_chinese_translation	False
+05232	19.48	21.72	ウチからも頼む。	나도 부탁할게.		我也拜托你。	needs_chinese_translation	False
+05233	21.72	23.32	アキラさん…	아키라 씨…		明……	needs_chinese_translation	False
+05234	23.32	26.46	自分、覚悟はできてるんやろ?	너, 각오는 돼 있는 거지?		你做好觉悟了吧？	needs_chinese_translation	False
+05235	26.46	27.56	もちろんだ。	물론이야.		当然。	needs_chinese_translation	True

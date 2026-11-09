@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05887	0.0	4.84	外国の人がどう思うと、今までの私たちの生活を否定なんてさせない。	외국 사람이 어떻게 생각하든, 지금까지의 우리 생활을 부정하게 두지 않아.		不管外国人怎么想，绝不让你们否定我们至今的生活。	needs_chinese_translation	False
+05888	5.68	8.66	この国の責任は私たちが取っていけばいいんだから。	이 나라의 책임은 우리가 져나가면 되는 거니까.		这个国家的责任由我们来承担就行。	needs_chinese_translation	False
+05889	9.4	11.7	それには導くきっかけが必要なの。	그러려면 이끌어줄 계기가 필요해.		为此需要一个引导的契机。	needs_chinese_translation	False
+05890	12.64	14.92	でもあなたたちはそれを拒んだ。	근데 너희들은 그걸 거부했어.		但你们拒绝了。	needs_chinese_translation	False
+05891	15.24	16.0	備えな理屈!	궤변 같은 논리야!		歪理！	needs_chinese_translation	False

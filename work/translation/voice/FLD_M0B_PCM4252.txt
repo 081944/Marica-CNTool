@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05550	0.0	2.0	な、なんや?	뭐, 뭐야?		什、什么？	needs_chinese_translation	False
+05551	2.0	4.0	あ、あきらさん	아, 아키라 씨		明、明	needs_chinese_translation	False
+05552	4.0	6.0	信長、どないしたんや?	노부나가, 무슨 일이야?		信长，怎么了？	needs_chinese_translation	False
+05553	6.0	10.0	あはは、今回は役に立てたみたいだね	아하하, 이번엔 도움이 된 것 같네		啊哈哈，这次好像派上用场了	needs_chinese_translation	False
+05554	10.0	16.0	正直言って、レーザー砲のバッテリーが切れた時は、もうダメかと思ったよ	솔직히 말해서, 레이저포 배터리가 떨어졌을 때는, 이제 끝인가 싶었어		说实话，激光炮电池用完的时候，我以为不行了	needs_chinese_translation	False
+05555	16.0	18.0	信長…	노부나가…		信长……	needs_chinese_translation	False
+05556	19.0	23.0	おきに、助かったで、ほんま	아무튼, 살았데이, 참말로		谢了，真帮大忙了	needs_chinese_translation	False
+05557	24.0	25.0	あきらさん…	아키라 씨…		明……	needs_chinese_translation	False

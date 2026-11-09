@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02902	0.0	4.18	かぶやきさんには悪いけど、クリスって人、違っててほしい!	카부라기 씨한테는 미안하지만, 크리스라는 사람, 아니었으면 좋겠어!	받아쓰기 오인식 かぶやき→カブラギ(다시 받아쓰기 2026-10-25)	对镝木先生不好意思，但希望克里斯不是那个人！	needs_chinese_translation	False

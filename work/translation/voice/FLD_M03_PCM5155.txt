@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02119	0.0	3.46	一方的すぎるわ。あの人は成果だって上げている。	너무 일방적이야. 그 사람은 성과도 내고 있잖아.		太单方面了。他也有成果。	needs_chinese_translation	False
+02120	4.14	8.84	現にこの国の政治経済は、賢人同盟が望むように混乱し、弱体化したわ。	실제로 이 나라의 정치 경제는, 현인동맹이 바라던 대로 혼란에 빠져 약체화됐어.		实际上这国的政治经济正如贤人同盟所愿混乱弱化了。	needs_chinese_translation	False

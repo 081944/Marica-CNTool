@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03349	0.0	1.06	アキラさん	아키라 씨		明	needs_chinese_translation	False
+03350	1.06	2.3	なんや?	왜?		什么？	needs_chinese_translation	False
+03351	2.3	5.9	私が気を失ってからどのぐらい経ったの?	내가 정신을 잃고 나서 얼마나 지났어?		我昏过去之后过了多久？	needs_chinese_translation	False
+03352	5.9	9.94	そうやなぁ、5、6時間ってとこやな	글쎄, 5, 6시간쯤 됐겠네		这个嘛，大概五六个小时吧	needs_chinese_translation	False
+03353	9.94	13.28	なら、もう間に合わないかもしれない	그럼, 이미 늦었을지도 몰라		那或许已经来不及了	needs_chinese_translation	False
+03354	13.28	19.02	カオスっていう新しい敵、普通の人たちを巻き込むのに何のためらいもなかった	카오스라는 새 적, 평범한 사람들을 끌어들이는 데 아무 망설임도 없었어		那个叫混沌的新敌人，把普通人卷进来毫不迟疑	needs_chinese_translation	False
+03355	19.02	21.66	ああ、そうかもしれへんな	그래, 그럴지도 모르겠네		啊，或许是那样	needs_chinese_translation	False

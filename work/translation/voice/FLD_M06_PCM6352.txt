@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03821	0.0	2.4	ねえねえ、信長くん	저기 저기, 노부나가 군		喂喂，信长	needs_chinese_translation	False
+03822	2.4	3.82	ん?なんだい、マリカちゃん	응? 왜, 마리카짱		嗯？什么事，玛丽卡	needs_chinese_translation	False
+03823	3.82	7.86	実際、アキラさんとはどこまで行ったのよ	실제로, 아키라 씨랑은 어디까지 간 거야		说真的，你跟明到哪一步了？	needs_chinese_translation	False
+03824	7.86	8.62	はあ?	하아?		啊？	needs_chinese_translation	False
+03825	9.3	10.98	な、何言い出すんだ急に	무, 무슨 소릴 갑자기 꺼내는 거야		你、你突然说什么	needs_chinese_translation	False
+03826	10.98	13.3	別に何もなってないよ	딱히 아무 일도 없었어		什么都没发生	needs_chinese_translation	False
+03827	13.3	16.16	ふーん、つまんないよ	흐응, 재미없네		哼——真没意思	needs_chinese_translation	False
+03828	16.16	19.28	僕が結論を出さないと	내가 결론을 내지 않으면		得我自己下结论才行	needs_chinese_translation	False
+03829	19.28	23.02	これが終わったら僕は生まれ変わるんだ	이 일이 끝나면 나는 다시 태어날 거야		等这一切结束，我要重新活一次	needs_chinese_translation	False
+03830	23.02	24.58	そしたら	그러면		到那时候	needs_chinese_translation	False
+03831	24.58	26.92	飛ぶで!みんな気をつけて	난다! 다들 조심해		跳了！大家小心	needs_chinese_translation	False

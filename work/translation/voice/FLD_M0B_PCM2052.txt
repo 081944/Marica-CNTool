@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05200	0.0	2.34	おばあちゃん、ほんと可愛かったんだ。	할머니, 정말 귀여웠구나.		外婆真的好可爱。	needs_chinese_translation	False
+05201	3.28	4.22	日記の方はどうや?	일기 쪽은 어때?		日记怎么样？	needs_chinese_translation	False
+05202	4.74	4.94	うん。	응.		嗯。	needs_chinese_translation	False
+05203	6.02	8.02	マリカは祖母の日記を読んだ。	마리카는 할머니의 일기를 읽었다.		玛丽卡读了外婆的日记。	needs_chinese_translation	False
+05204	9.02	15.6	そこには、激動の大戦時から戦後の動乱期の様子が国名に記されていた。	거기에는 격동의 대전 시기부터 전후 동란기의 모습이 상세히 적혀 있었다.		里面详细记着从动荡的大战时期到战后动乱期的情况。	needs_chinese_translation	False
+05205	16.68	20.48	力については、特に書いてないな。	힘에 대해서는 특별히 적혀 있지 않네.		关于力量，倒没特别写。	needs_chinese_translation	False

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04692	0.0	2.0	マリカちゃん、これからどうするんだい?	마리카, 이제 어떻게 할 거야?		玛丽卡，接下来怎么办？	needs_chinese_translation	False
+04693	2.68	9.12	うーん、カナメさんが予知した対応、この村の人たちから何か聞き出せるといいんだけど。	음, 카나메 씨가 예지한 태양, 이 마을 사람들한테서 뭔가 알아낼 수 있으면 좋겠는데.	받아쓰기 대조(2026-10-25 하스피 승인) — 재작업 확정 «予知した太陽»(対応 아님) — 04083 태양	嗯，要是能从村里人那儿问出卡娜美预知到的那件事就好了。	needs_chinese_translation	False
+04694	10.96	13.44	ここの2階、民宿になってるんやな。	여기 2층, 민박이네.		这里二楼是民宿啊。	needs_chinese_translation	False
+04696	15.18	17.34	聞き込みするんなら、宿は必要やろ。	탐문하려면 숙소가 필요하다 아이가.		要打听，就得有住处吧。	needs_chinese_translation	False
+04697	17.94	19.82	またウサギ小屋に逆戻りか。	또 토끼장 신세로 돌아가는 건가.		又要回到兔窝了。	needs_chinese_translation	False

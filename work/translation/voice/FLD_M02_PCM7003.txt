@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01588	0.0	8.5	へぇ、君の名前はアキラちゃんっていうのかい。前々から気になってたんだ。ねえ、君どこの子?	호오, 네 이름은 아키라구나. 전부터 궁금했어. 저기, 너 어디 사는 애야?		哦，你叫明啊。我早就注意你了。呐，你是哪家的孩子？	needs_chinese_translation	False
+01589	9.32	12.2	汚い手。どけんかい。	더러운 손. 치우지 못하겠나.		脏手。拿开。	needs_chinese_translation	False
+01590	12.72	14.4	な、なに!?	뭐, 뭐야!?		什、什么！？	needs_chinese_translation	False
+01591	14.4	15.48	手どけんや!	손 치우라 안 카나!		把手拿开！	needs_chinese_translation	False

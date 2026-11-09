@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02804	0.0	2.0	連続殺人犯ね	연쇄 살인범이네		连环杀人犯啊	needs_chinese_translation	False
+02805	2.5	3.5	そうなんや	그렇다니까		是啊	needs_chinese_translation	False
+02806	4.3	7.0	ウチも今日、その現場見に行ってきたんやで	나도 오늘, 그 현장 보고 왔어		我今天也去看了现场	needs_chinese_translation	False
+02807	7.6	9.2	恐ろしい話だな	무서운 얘기네		真可怕	needs_chinese_translation	False
+02808	9.7	11.0	人間が干からびるなんて	사람이 바싹 말라비틀어지다니		人居然会干瘪	needs_chinese_translation	False
+02809	11.1	12.0	そうやろ	그렇지		是啊	needs_chinese_translation	False
+02810	12.4	13.6	アキラも気をつけないと	아키라도 조심해야 돼		明也要小心	needs_chinese_translation	False
+02811	15.0	16.8	心配せんでもええて	걱정 안 해도 돼		不用担心	needs_chinese_translation	False
+02812	17.0	19.0	ウチには力があるさかいに	나한텐 힘이 있으니까		我有力量	needs_chinese_translation	True

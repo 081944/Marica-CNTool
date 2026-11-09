@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00378	0.0	2.0	動く	움직인다		动了	needs_chinese_translation	False
+00379	2.22	3.78	夢じゃない	꿈이 아니야		不是梦	needs_chinese_translation	False
+00380	3.78	5.78	手も触れずに物を動かせる	손도 안 대고 물건을 움직일 수 있어		不用手也能让东西动	needs_chinese_translation	False
+00381	6.46	10.02	これって、ケイコの言ってた超能力ってやつよね	이거, 케이코가 말했던 초능력이란 거지		这就是惠子说的超能力吧	needs_chinese_translation	False
+00382	11.28	13.28	すごいわ!	대단해!		好厉害！	needs_chinese_translation	False
+00383	15.0	19.48	でも、考えすぎちゃうから頭が痛くなるんだ、きっと	근데, 너무 생각하면 머리가 아파지는 것 같아, 분명		不过想太多会头疼的，一定是这样	needs_chinese_translation	False

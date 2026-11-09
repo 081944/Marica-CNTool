@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04834	0.0	3.3	数に圧倒されて逃げるなんて情けない	수에 압도되어 도망치다니 한심하군		被数量压住就逃，太丢人了	needs_chinese_translation	False
+04835	3.3	5.36	ラン、追撃戦に移るわよ	란, 추격전으로 들어가자		兰，转入追击战	needs_chinese_translation	False
+04836	5.36	7.38	あいつらがこの施設の所在を知っている以上	저 녀석들이 이 시설의 소재를 알고 있는 이상		既然那帮人知道了这设施的所在	needs_chinese_translation	False
+04837	7.38	9.26	いつ仕掛けてくるかわからないから	언제 공격해 올지 모르니까		不知道什么时候会打过来	needs_chinese_translation	False

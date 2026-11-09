@@ -1,0 +1,13 @@
+{
+ "checked": 1,
+ "issues": 0,
+ "notes": 1,
+ "mapped": 1,
+ "details": [
+  {
+   "phase": "palette-note",
+   "path": "work\\imageedit\\face\\FLD\\FACE\\FACE081.DAT\\S50_01T.png",
+   "reason": "2102 pixels use off-palette colours, max distance 36"
+  }
+ ]
+}

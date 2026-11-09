@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00374	0.0	2.98	ここで犯人の足取りが途絶えた。	여기서 범인의 행방이 끊겼다.		犯人的踪迹在这里断了。	needs_chinese_translation	False
+00375	3.9	7.84	しかし、神崎マリッカは明らかに虚言をしている。	하지만, 간자키 마리카는 분명히 거짓말을 하고 있다.		但神崎玛丽卡显然在说谎。	needs_chinese_translation	False
+00376	8.84	11.02	だが、どうにもわからんな。	하지만, 도무지 모르겠군.		可怎么也想不通。	needs_chinese_translation	False
+00377	12.4	16.6	あの娘、F資本とどんな結びつきがあるんだ?	그 아이, F자본과 무슨 연결이 있는 거지?		那女孩和Ｆ资本有什么关联？	needs_chinese_translation	False

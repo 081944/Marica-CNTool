@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01733	0.0	6.56	首筋から太い針のようなものを刺されて、被害者はみんなミイラのようになって死んだ。	목덜미에 굵은 바늘 같은 것이 찔려서 피해자는 모두 미라처럼 되어 죽었어.		被粗针状的东西刺入脖筋，被害者都像木乃伊一样死去。	needs_chinese_translation	False
+01734	7.56	8.18	ファクトや。	팩트다.		是法克特。	needs_chinese_translation	False
+01735	9.18	10.74	だけど、変じゃないかな。	그런데 좀 이상하지 않아?		可有点奇怪吧。	needs_chinese_translation	False
+01736	11.24	11.72	なんでや?	와?		为什么？	needs_chinese_translation	False
+01737	12.34	17.44	あいつらにしちゃ、証拠を残しすぎだし、目的が不明瞭だ。	그 녀석들치곤 증거를 너무 남겼고 목적도 불분명해.		对他们来说证据留太多了，目的也不明确。	needs_chinese_translation	False
+01738	18.34	18.92	そやな。	그렇네.		是啊。	needs_chinese_translation	False
+01739	20.3	24.86	そやけど、あいつら家庭、いつも完璧な仕事をするとは限れへん。	그란데 그 녀석들이라 캐도 항상 완벽하게 일한다는 보장은 없다.		不过他们也不一定每次都做得完美。	needs_chinese_translation	False
+01740	25.4	25.68	うん。	응.		嗯。	needs_chinese_translation	False
+01741	26.3	27.64	とにかく出直しや。	아무튼 처음부터 다시다.		总之重新来。	needs_chinese_translation	False
+01742	27.64	30.5	このままやったら拉致があけへん	이대로면 일이 진척이 안 된다		这样下去没进展	needs_chinese_translation	False

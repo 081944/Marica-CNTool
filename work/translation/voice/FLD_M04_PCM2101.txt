@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02495	0.0	5.24	あのカードの情報がお前やったら、ここにCDの製造工場があるはずや	저 카드 정보가 맞다면, 여기에 CD 제조 공장이 있을 거야		那卡的情报是你给的，这里应该有ＣＤ工厂	needs_chinese_translation	False

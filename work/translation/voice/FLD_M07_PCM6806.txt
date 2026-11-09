@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04126	0.0	2.8	や、やめてくれ! 殺さないでくれ!	그, 그만해! 죽이지 마!		住、住手！别杀我！	needs_chinese_translation	False
+04127	2.8	8.44	やかましいわい! うちは殺しとれへん! 自分らが勝手に淡いなってるだけやないか!	시끄러워! 난 죽이지 않았어! 너희가 멋대로 거품이 되는 것뿐이잖아!		吵死了！我才不杀人！明明是你们自己先变淡的！	needs_chinese_translation	False
+04128	8.44	11.72	あ、そんな! 俺は日が浅いんだ!	아, 그런! 난 들어온 지 얼마 안 됐어!		啊，怎么这样！我才刚入伙不久！	needs_chinese_translation	False
+04129	11.72	12.92	これがなんや?	이게 뭐 어쨌다는 거야?		这算什么？	needs_chinese_translation	False
+04130	12.92	20.16	ちょっとしたストレスの発散だったんだ! 俺の工場は日本人に乗っ取られて、復讐ができると聞いて!	그냥 약간의 스트레스 해소였어! 내 공장은 일본인에게 빼앗겼고, 복수할 수 있다고 들어서!		只是稍微发泄一下压力！我的工厂被日本人抢走了，听说能复仇才来的！	needs_chinese_translation	False

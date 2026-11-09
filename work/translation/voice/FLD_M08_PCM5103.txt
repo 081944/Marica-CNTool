@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04333	0.0	2.82	とりあえず入り口まで行ってみようか	일단 입구까지 가 볼까		总之先去门口看看吧	needs_chinese_translation	False

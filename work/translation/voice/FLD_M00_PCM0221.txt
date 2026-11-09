@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00115	0.0	5.3	ファクトは間違っている! 外からの力では何も解決せんのだ!	팩트가 틀렸다! 외부의 힘으로는 아무것도 해결 못 한다!		法克特错了！靠外力什么都解决不了！	needs_chinese_translation	False
+00116	5.3	7.3	つまらん討論に興味はない!	시시한 토론에는 관심 없다!		我对无聊的争论没兴趣！	needs_chinese_translation	False
+00117	8.2	11.9	それに貴様、この国への恨みを忘れたのか!	게다가 네놈, 이 나라에 대한 원한을 잊었나!		而且你这家伙，忘了对这个国家的仇恨吗！	needs_chinese_translation	False
+00118	12.2	13.5	娘、これを!	얘, 이걸!		姑娘，拿着这个！	needs_chinese_translation	False
+00119	13.8	14.8	うわ、しまった!	으앗, 이런!		哇，糟了！	needs_chinese_translation	False
+00120	15.0	15.6	えぇ!?	에엑!?		诶诶！？	needs_chinese_translation	False

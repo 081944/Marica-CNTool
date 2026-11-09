@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04330	0.0	1.76	泊まる場所を探しましょう	묵을 곳을 찾아봐요		找个住的地方吧	needs_chinese_translation	False
+04331	1.76	4.72	信長君の怪我を治さないといけないし	노부나가 군의 상처도 치료해야 하니까		还得治信长的伤	needs_chinese_translation	False
+04332	4.72	5.88	ならそこがいいわ	그럼 저기가 좋겠어		那去那里好	needs_chinese_translation	False

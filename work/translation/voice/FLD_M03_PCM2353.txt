@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02006	0.0	2.06	-ガリーナ!-はい	―갈리나!―네		加莉娜！——是	needs_chinese_translation	False
+02007	2.06	5.46	お前が実行するのはゾンビ家畜作戦だ	네가 실행할 건 좀비 가축 작전이다		你执行僵尸家畜作战	needs_chinese_translation	False
+02008	5.46	9.6	お前が最も得意とするタイプの計画だが	네가 가장 자신 있어 하는 유형의 계획이다만		虽是你最擅长的类型	needs_chinese_translation	False
+02009	9.6	11.56	気を抜いてはいかんぞ	방심해서는 안 된다		但不能松懈	needs_chinese_translation	False

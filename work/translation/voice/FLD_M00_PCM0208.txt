@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00075	0.0	2.52	救急車、呼びます?	구급차, 부를까요?		要叫救护车吗？	needs_chinese_translation	False
+00076	4.26	9.04	それには追えば、どうせ持たんのだ	그걸로 쫓으면, 어차피 못 버틴다		不用了，反正我也撑不久	needs_chinese_translation	False
+00077	9.04	9.7	え?	네?		诶？	needs_chinese_translation	False
+00078	11.06	13.9	何なの?普通じゃないよ、これ	뭔데 이거, 보통이 아니잖아		什么啊？这可不对劲	needs_chinese_translation	False
+00079	13.9	16.92	頼みがある	부탁이 있다		有个请求	needs_chinese_translation	False
+00080	16.92	19.0	これを	이걸		把这个	needs_chinese_translation	False

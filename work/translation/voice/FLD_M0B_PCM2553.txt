@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05238	0.0	5.18	番組はこのところ世間を騒がせているファクト絡みの事件を紹介していた	프로그램은 요즘 세간을 떠들썩하게 하고 있는 팩트 관련 사건을 소개하고 있었다		节目在介绍近来搅动世间的法克特相关事件	needs_chinese_translation	False
+05239	5.18	8.26	退屈な番組やな	지루한 프로그램이네		真无聊的节目	needs_chinese_translation	False
+05240	8.26	11.22	あんな作りでも視聴率は取れるらしいわ	저런 구성으로도 시청률은 나온다더라		听说那种做法也能拿到收视率	needs_chinese_translation	False
+05241	11.22	15.54	最近はファクト、ファクションオブトゥルーって言葉をつけるだけで	요즘은 팩트, 팩션 오브 트루스라는 말을 붙이기만 해도		最近只要加上法克特、真实派这些词	needs_chinese_translation	False
+05242	15.54	19.2	テレビの視聴率も雑誌の発行部数もまるで変わるそうじゃない	텔레비전 시청률도 잡지 발행 부수도 완전히 달라진다잖아		电视收视率和杂志销量好像就完全不一样	needs_chinese_translation	False
+05243	19.2	23.62	自分に関係ないうちはみんなの関心も無責任だしな	자기와 상관없는 동안에는 다들 관심도 무책임하니까		跟自己无关的时候，大家的关心也很不负责任	needs_chinese_translation	False

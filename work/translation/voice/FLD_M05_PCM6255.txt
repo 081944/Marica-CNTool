@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03639	0.0	1.56	明日で全てが終わる	내일로 모든 게 끝난다		明天一切就结束了	needs_chinese_translation	False
+03640	1.56	3.48	明日で	내일로		明天	needs_chinese_translation	False

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05760	0.0	1.5	な、なんやて!	뭐, 뭐라꼬!		什、什么！	needs_chinese_translation	False
+05761	1.5	3.5	聞こえるぞ。	들린다고.		听得见哦。	needs_chinese_translation	False
+05762	3.5	7.9	フリコの振動がお前の動きを教えてくれる。	추의 진동이 네 움직임을 알려주지.		地面的振动会告诉我你的动作。	needs_chinese_translation	False
+05763	7.9	10.8	私は時計男。	나는 시계남자다.		我是钟表男。	needs_chinese_translation	False
+05764	10.8	13.5	今日と明日は手に取るまま。	오늘과 내일은 손에 잡힐 듯 훤하다.		今天与明日皆在掌中。	needs_chinese_translation	False

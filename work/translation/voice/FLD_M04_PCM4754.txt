@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02736	0.0	1.92	さあ、あとはあなた一人よ。	자, 이제 너 하나 남았어.		好了，就剩你一个。	needs_chinese_translation	False
+02737	2.56	5.68	うちらガキは相手にせえへん。とっとといねや!	우린 꼬맹이들 상대 안 해. 빨리 꺼져라!		我们不对付小鬼。快滚！	needs_chinese_translation	False
+02738	6.16	10.84	バカにするなよ!あたしだって戦えるんだ!人殺しだって怖くないもの!	바보 취급하지 마! 나도 싸울 수 있어! 사람 죽이는 것도 안 무서워!		别小看我！我也能战！杀人我也不怕！	needs_chinese_translation	False

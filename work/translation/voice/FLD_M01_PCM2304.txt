@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00677	0.0	1.38	エッジブット、エッジブット!	에지부트, 에지부트!		埃及埃及！	needs_chinese_translation	False
+00678	1.38	2.58	ほら、アルミ!	봐봐, 아루미!		喂，阿露美！	needs_chinese_translation	False
+00679	3.58	5.02	父さん、母さん	아빠, 엄마		爸爸，妈妈	needs_chinese_translation	False
+00680	5.22	5.72	ん?	응?		嗯？	needs_chinese_translation	False
+00681	5.72	6.22	何?	왜?		什么？	needs_chinese_translation	False
+00682	7.08	9.4	私、決めたの	나, 결심했어		我决定了	needs_chinese_translation	False
+00683	10.52	13.42	私、大学、T大を受けるわ	나, 대학, T대를 볼 거야		我要考大学，考Ｔ大	needs_chinese_translation	False
+00684	14.14	14.64	え?	뭐?		诶？	needs_chinese_translation	False
+00685	14.86	15.68	T大?	T대?		Ｔ大？	needs_chinese_translation	False
+00686	15.68	16.44	分かってる	알아		我知道	needs_chinese_translation	False
+00687	16.92	20.14	今の私じゃ、T大受けるのが無茶だってことぐらい	지금 내 실력으로 T대 보는 게 무리라는 것 정도는		现在的我考Ｔ大太勉强	needs_chinese_translation	False
+00688	20.8	24.9	でも、まだ1年生だし、これから頑張れば何とかなると思うの	근데, 아직 1학년이고, 앞으로 열심히 하면 어떻게든 될 것 같아		可我才一年级，之后努力总会有办法	needs_chinese_translation	False
+00689	25.48	26.56	だけど、どうして?	근데, 왜?		可是为什么？	needs_chinese_translation	False
+00690	27.1	29.56	マリカは短大を受けるって言ってたじゃないか	마리카는 전문대 본다고 했었잖아		玛丽卡不是说要考短期大学吗	needs_chinese_translation	False
+00691	29.56	43.14	うん。今まではそれでいいと思ってたんだけど、それじゃダメだって。私、打ち込んでることも何もないし、このままじゃただなんとなく大人になっちゃうんじゃないかなって、そう思って。	응. 지금까지는 그걸로 됐다고 생각했었는데, 그러면 안 되겠더라고. 나, 몰두하는 것도 아무것도 없고, 이대로면 그냥 어영부영 어른이 돼버릴 것 같아서, 그런 생각이 들었어.		嗯。以前觉得那样就好，可那样不行。我没什么投入的事，这样下去只会稀里糊涂变成大人。	needs_chinese_translation	False

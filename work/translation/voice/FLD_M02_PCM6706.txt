@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01514	0.0	4.7	この辺りも人通りが減ったよ。街はまるでゴーストタウンさ。	이 근처도 인적이 줄었어. 거리가 마치 유령 도시 같아.		这一带人流量也少了。街上像鬼城。	needs_chinese_translation	False
+01515	5.68	7.9	ポリの締め付けがきつうなってるんやろ?	짭새 단속이 빡세졌제?		是警察管得严了吧？	needs_chinese_translation	False
+01516	8.74	14.72	いや、それだけじゃない。東京での爆破発砲事件、味方村での騒動。	아니, 그것만이 아니야. 도쿄에서의 폭파 발포 사건, 미카타무라에서의 소동.		不，不止这样。东京的爆炸枪击案、味方村的骚动。	needs_chinese_translation	False
+01517	15.92	19.28	仕事はともかく、遊び歩くのは危険すぎるからね。	일은 그렇다 쳐도 놀러 돌아다니는 건 너무 위험하니까.		工作另说，到处逛太危险了。	needs_chinese_translation	False
+01518	23.24	26.5	アキラちゃん、これからどうするつもりだい?	아키라, 앞으로 어쩔 생각이야?		明，接下来打算怎么办？	needs_chinese_translation	False
+01519	27.12	27.84	アキラさん!	아키라 씨!		明！	needs_chinese_translation	False

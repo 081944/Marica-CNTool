@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03982	0.0	2.44	あのおっさん、東堂要のおとんや	저 아저씨, 토도 카나메의 아버지야		那大叔是东堂卡娜美的老爹	needs_chinese_translation	False

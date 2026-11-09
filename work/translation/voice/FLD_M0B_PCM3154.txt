@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05412	0.0	1.28	トゥルーマンの薬?	트루먼의 약?		楚门的药？	needs_chinese_translation	False
+05413	1.82	2.58	どういうこと?	무슨 소리야?		怎么回事？	needs_chinese_translation	False
+05414	5.5	6.02	マリカ!	마리카!		玛丽卡！	needs_chinese_translation	False

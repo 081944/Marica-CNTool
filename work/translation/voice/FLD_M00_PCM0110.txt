@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00060	0.0	4.0	超能力ね、今どき流行んないわよ	초능력이라, 요즘 유행 안 해		超能力啊，现在可不流行了	needs_chinese_translation	False

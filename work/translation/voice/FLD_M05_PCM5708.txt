@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03581	0.0	2.66	はい。もしもし、カブラギですが。	네, 여보세요, 카부라기입니다.		喂，我是镝木。	needs_chinese_translation	False
+03582	3.48	5.4	何?ファクト機関?	뭐? 팩트 기관?		什么？法克特机关？	needs_chinese_translation	False
+03583	6.5	7.76	エフシオンのことだな。	에프시온 얘기로군.		是说埃布西翁的事吧。	needs_chinese_translation	False
+03584	8.86	10.72	品川インペリアルホテルだと?	시나가와 임페리얼 호텔이라고?		品川帝国酒店？	needs_chinese_translation	False
+03585	11.32	12.42	お、おい、あんたは?	저, 저기, 당신은?		喂、喂，你是？	needs_chinese_translation	False

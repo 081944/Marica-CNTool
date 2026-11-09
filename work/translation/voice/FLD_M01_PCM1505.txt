@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00628	0.0	0.82	ちょっとそこの君!	잠깐 거기 너!		喂，那边的你！	needs_chinese_translation	False

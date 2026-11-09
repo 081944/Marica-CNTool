@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02798	0.0	1.0	これなんだけど	이건데		这个	needs_chinese_translation	False
+02799	1.0	5.14	渋谷で連続猟奇殺人事件が発生	시부야에서 연쇄 엽기 살인 사건 발생		涩谷发生连环猎奇杀人案	needs_chinese_translation	False
+02800	5.14	7.3	新聞の記事やな	신문 기사네		报纸报道啊	needs_chinese_translation	False

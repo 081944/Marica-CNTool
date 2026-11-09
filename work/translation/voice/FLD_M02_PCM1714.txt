@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01160	0.0	0.9	トゥルーワールド?	트루 월드?		真实世界？	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02163	0.0	9.24	そして、我は真実を見つめ続け、ついには真実そのものとなった。	그리고, 나는 진실을 계속 응시하여, 마침내 진실 그 자체가 되었다.		而我持续凝视真实，最终成为了真实本身。	needs_chinese_translation	False
+02164	10.42	13.38	ふぅ、ここからが重要だ。	후, 여기서부터가 중요하다.		呼，接下来才重要。	needs_chinese_translation	False
+02165	14.52	15.16	トゥルーマン。	트루먼.		楚门。	needs_chinese_translation	False

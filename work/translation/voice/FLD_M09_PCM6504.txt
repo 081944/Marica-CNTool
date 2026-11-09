@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04740	0.0	1.36	墜落?	추락?		坠落？	needs_chinese_translation	False
+04741	1.36	2.36	行きましょう!	가자!		走吧！	needs_chinese_translation	True

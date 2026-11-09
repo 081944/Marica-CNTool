@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03116	0.0	1.72	疲れた	피곤해		好累	needs_chinese_translation	False
+03117	1.72	4.24	今日は戦いっぱなしだったものね	오늘은 내내 싸우기만 했으니까		今天一直在打呢	needs_chinese_translation	False
+03118	4.24	7.54	そやけど、あないな奴がおったとはな	그래도 그런 놈이 있었다니		不过啊，没想到还有那种家伙	needs_chinese_translation	False
+03119	7.54	13.38	茨博士?そうね、ちょっとエロなところがあるけど信用できるわ	이바라 박사? 그래, 좀 밝히는 구석은 있지만 믿을 수 있어		茨博士？是啊，虽然有点色，但信得过	needs_chinese_translation	False
+03120	13.38	16.9	そやな、で、どないする?	그러게, 그래서 어떻게 할래?		是啊。那，怎么办？	needs_chinese_translation	False
+03121	16.9	20.7	準備を整えたら、あのキッチンにもう一度行ってみよう	준비를 마치면 그 키친에 한 번 더 가 보자		准备好之后，再去一次那个厨房吧	needs_chinese_translation	False

@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03131	0.0	1.6	ここまで来ちゃったんだね	여기까지 와 버렸구나		已经走到这一步了啊	needs_chinese_translation	False
+03132	1.6	5.5	戒厳令が出されるのも時間の問題だわ	계엄령이 내려지는 것도 시간문제야		发布戒严令也只是时间问题	needs_chinese_translation	False
+03133	5.5	8.38	なんや?その戒厳令って	뭐야? 그 계엄령이란 게		什么？那个戒严令是啥	needs_chinese_translation	False
+03134	8.38	10.4	外出禁止令みたいなものよ	외출 금지령 같은 거야		类似禁止外出的命令	needs_chinese_translation	False
+03135	10.4	12.72	それってかえって助かるね	그건 오히려 잘됐네		那反而帮了我们	needs_chinese_translation	False
+03136	12.72	15.98	ええ、民間人の被害も少なくなるし	그래, 민간인 피해도 줄어들 거고		是啊，平民的伤亡也会减少	needs_chinese_translation	False
+03137	15.98	19.64	でも私たちが検挙される可能性も出てくるわ	하지만 우리가 검거될 가능성도 생겨		但我们被逮捕的可能性也出来了	needs_chinese_translation	False
+03138	19.64	21.62	用心した方がええな	조심하는 게 좋겠네		还是小心点好	needs_chinese_translation	False
+03139	21.62	26.26	このゴタゴタが収まってもポリに嗅ぎつけられんのは勘弁や	이 소동이 가라앉아도 폴리한테 냄새 맡히는 건 사양이야		就算这阵乱子平息了，被警察嗅到也受不了	needs_chinese_translation	False
+03140	26.26	26.9	うん	응		嗯	needs_chinese_translation	False

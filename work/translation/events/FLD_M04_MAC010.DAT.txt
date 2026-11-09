@@ -1,0 +1,171 @@
+# FLD/M04/MAC010.DAT | source_sha256=29425F498922F1EF6A2CA5E2A6D08C35F5702ABFE21D12D98AAC6339618DC8E9 | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M04_MAC010.DAT.json
+
+[0000] @0x01040c len=36 kind=dialogue | フロント「お客様！　勝手に上がっては | 前台“客人！擅自上楼的话
+[0001] @0x010434 len=28 kind=dialogue | 　　　　　私が困ります！！」 | 　　　　　我会很为难！！”
+[0002] @0x010460 len=30 kind=dialogue | まりかは戦意をみなぎらせた！！ | 玛丽卡燃起了斗志！！
+[0003] @0x01048a len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0004] @0x0104a4 len=32 kind=dialogue | あきらは火薬の臭いを察知した！！ | 明察觉到了火药味！！
+[0005] @0x0104d0 len=12 kind=dialogue | 会社員の様だ | 像是职员
+[0006] @0x0104e8 len=34 kind=dialogue | 会社員「この街も再開発でにぎやかに | 职员“这城市经过改造，
+[0007] @0x01050e len=18 kind=dialogue | 　　　　なったよ」 | 　　　　也热闹起来了”
+[0008] @0x01052c len=18 kind=dialogue | 会社員「ＣＤ工場？ | 职员“ＣＤ厂？
+[0009] @0x010542 len=38 kind=dialogue | 　　　　右下のはずれの方にあったなぁ」 | 　　　　好像在右下角郊外”
+[0010] @0x010574 len=24 kind=dialogue | 会社員「すごい格好だねぇ | 职员“这身打扮真够劲
+[0011] @0x010590 len=26 kind=dialogue | 　　　　いやぁ　いいねぇ」 | 　　　　哎呀，真好呢”
+[0012] @0x0105b6 len=32 kind=dialogue | 会社員「この辺にビジネスホテルが | 职员“这一带应该有家
+[0013] @0x0105da len=34 kind=dialogue | 　　　　あったはずなんだけどなぁ」 | 　　　　商务饭店才对呀……”
+[0014] @0x010608 len=38 kind=dialogue | 会社員「テロ騒ぎがまた起こったらしいね | 职员“听说又出恐怖袭击了，
+[0015] @0x010632 len=34 kind=dialogue | 　　　　警察はなにやってんだろう」 | 　　　　警察都在干什么呢”
+[0016] @0x010660 len=30 kind=dialogue | 会社員「ＣＤ工場？　確か近所に | 职员“ＣＤ厂？我记得
+[0017] @0x010682 len=26 kind=dialogue | 　　　　あったはずだが…」 | 　　　　就在附近才对……”
+[0018] @0x0106a8 len=22 kind=dialogue | 会社員「テロリストか… | 职员“恐怖分子啊…
+[0019] @0x0106c2 len=30 kind=dialogue | 　　　　わたしも若い頃は改革を | 　　　　我年轻时也梦想过
+[0020] @0x0106e4 len=26 kind=dialogue | 　　　　夢みたものだが…」 | 　　　　改革什么的……”
+[0021] @0x01070a len=36 kind=dialogue | 会社員「忙しい　それにしても忙しい」 | 职员“忙啊，真是忙得要命”
+[0022] @0x01073a len=36 kind=dialogue | 会社員「テロリストに会社を爆破されて | 职员“公司被恐怖分子炸毁，
+[0023] @0x010762 len=36 kind=dialogue | 　　　　しまった…　わしはどうすれば | 　　　　我一个老头子往后
+[0024] @0x01078a len=26 kind=dialogue | 　　　　いいのだろうか…」 | 　　　　该怎么办才好……”
+[0025] @0x0107b0 len=40 kind=dialogue | 主婦「夕飯のおかず　なににしようかしら」 | 主妇“晚饭做点什么菜好呢”
+[0026] @0x0107e4 len=34 kind=dialogue | 主婦「うちは旦那に息子に娘にネコも | 主妇“家里丈夫、儿子、女儿
+[0027] @0x01080a len=36 kind=dialogue | 　　　いるから　買い物も大変なのよ」 | 　　　连猫都有，买东西可累人呢”
+[0028] @0x01083a len=32 kind=dialogue | 主婦「あらあんたすごい格好ねぇ」 | 主妇“哎呀你这身打扮真够瞧的”
+[0029] @0x010866 len=32 kind=dialogue | 主婦「あー　晩ごはんのこんだてが | 主妇“唉，晚饭的菜单
+[0030] @0x01088a len=20 kind=dialogue | 　　　きまらないわ」 | 　　　还定不下来”
+[0031] @0x0108aa len=34 kind=dialogue | 主婦「うちの亭主　警察官なんだけど | 主妇“我丈夫是个警察，
+[0032] @0x0108d0 len=30 kind=dialogue | 　　　最近のテロ騒ぎですっかり | 　　　最近这一连串恐怖袭击
+[0033] @0x0108f2 len=22 kind=dialogue | 　　　落ち込んでるわ」 | 　　　让他消沉透了”
+[0034] @0x010914 len=38 kind=dialogue | 主婦「この街は平和よぉ　テロ騒ぎなんか | 主妇“这城市太平了，
+[0035] @0x01093e len=28 kind=dialogue | 　　　ほんっと　縁がないわ」 | 　　　恐怖袭击跟我们真没缘”
+[0036] @0x010966 len=16 kind=dialogue | 青年「ＣＤ工場？ | 青年“ＣＤ厂？
+[0037] @0x01097a len=26 kind=dialogue | 　　　僕は知らないなぁ…」 | 　　　我可不清楚……”
+[0038] @0x0109a0 len=26 kind=dialogue | 青年「バスはいつになったら | 青年“公交车到底什么时候
+[0039] @0x0109be len=22 kind=dialogue | 　　　来るのかなぁ…」 | 　　　才来呢……”
+[0040] @0x0109e0 len=28 kind=dialogue | 青年「テロリストは外国人かも | 青年“恐怖分子说不定
+[0041] @0x010a00 len=18 kind=dialogue | 　　　知れないね」 | 　　　是外国人呢”
+[0042] @0x010a1e len=36 kind=dialogue | 女性「今日はなにしてヒマ潰そうかな」 | 女性“今天干点什么打发时间呢”
+[0043] @0x010a4e len=26 kind=dialogue | 女性「なに？　なんか用？」 | 女性“怎么？找我有事？”
+[0044] @0x010a74 len=28 kind=dialogue | 女性「この辺にテロリスト達の | 女性“传说这一带
+[0045] @0x010a94 len=34 kind=dialogue | 　　　アジトがあるってうわさだけど | 　　　有恐怖分子的据点，
+[0046] @0x010aba len=26 kind=dialogue | 　　　どこにあるのかなぁ」 | 　　　到底在哪儿呢……”
+[0047] @0x010ae0 len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0048] @0x010b52 len=32 kind=dialogue | マスター「あきらちゃん　あんまり | 老板“小明，危险的事
+[0049] @0x010b76 len=38 kind=dialogue | 　　　　　危ないことに　首つっこまない | 　　　　　还是别太掺和
+[0050] @0x010ba0 len=24 kind=dialogue | 　　　　　ほうがいいよ」 | 　　　　　为好哦”
+[0051] @0x010bc4 len=26 kind=dialogue | マスター「あきらちゃん…」 | 老板“小明……”
+[0052] @0x010bea len=30 kind=dialogue | マスター「いつまでこんなことが | 老板“这种事要持续
+[0053] @0x010c0c len=28 kind=dialogue | 　　　　　続くんだろうね…」 | 　　　　　到什么时候呢……”
+[0054] @0x010c3c len=36 kind=dialogue | あきらは加藤に連続殺人事件の話をした | 明跟加藤说了连环杀人案的事
+[0055] @0x010c64 len=20 kind=dialogue | あまり詳細は語らずに | 没细说细节
+[0056] @0x010c88 len=18 kind=dialogue | 加藤「恐ろしいよな | 加藤“真吓人啊，
+[0057] @0x010c9e len=30 kind=dialogue | 　　　人間がひからびるなんて」 | 　　　人居然会干瘪掉”
+[0058] @0x010cd0 len=10 kind=dialogue | 信長「…」 | 信长“…”
+[0059] @0x010ce4 len=32 kind=dialogue | 信長は何か考えごとをしている様だ | 信长像是在想什么心事
+[0060] @0x010d10 len=20 kind=dialogue | 信長「あきらさん…」 | 信长“明先生……”
+[0061] @0x010d30 len=10 kind=dialogue | 加藤「…」 | 加藤“…”
+[0062] @0x010d4a len=26 kind=dialogue | まりかは意識を集中した！！ | 玛丽卡集中了精神！！
+[0063] @0x010d70 len=30 kind=dialogue | 信長はオペレーションシステムを | 信长操作了
+[0064] @0x010d92 len=8 kind=dialogue | 操作した | 操作系统
+[0065] @0x010da6 len=26 kind=dialogue | 画面には真実の徒の作戦計画 | 屏幕上显示出真实之徒
+[0066] @0x010dc4 len=16 kind=dialogue | 情報が表示された | 的作战计划情报
+[0067] @0x010de8 len=24 kind=dialogue | 警官「今日もスピーカーが | 警察“今天又要来装
+[0068] @0x010e04 len=32 kind=dialogue | 　　　取り付けられるんだろーな」 | 　　　喇叭了吧”
+[0069] @0x010e30 len=34 kind=dialogue | 警官「怪音波？　スピーカーだったら | 警察“怪音波？要是喇叭，
+[0070] @0x010e56 len=32 kind=dialogue | 　　　いま本官たちが撤去したぞ」 | 　　　刚被我们拆走了”
+[0071] @0x010e8e len=26 kind=dialogue | 警官「まったく次から次へと | 警察“真是一茬接一茬，
+[0072] @0x010eac len=38 kind=dialogue | 　　　真実の徒の勤勉さには感心するよ」 | 　　　真实之徒的勤快真让人佩服”
+[0073] @0x010ede len=32 kind=dialogue | 警官「ちょうどいま　スピーカーを | 警察“就在刚才，
+[0074] @0x010f02 len=34 kind=dialogue | 　　　取り付けようとしたテロリスト | 　　　正要装喇叭的恐怖分子
+[0075] @0x010f28 len=28 kind=dialogue | 　　　共を逮捕したばかりだ」 | 　　　被我们逮了个正着”
+[0076] @0x010f58 len=36 kind=dialogue | 警官「ほらほらパトロールの邪魔だ！」 | 警察“喂喂，别妨碍巡逻！”
+[0077] @0x010f88 len=36 kind=dialogue | 警官「はっはっはっ！　大手柄だ！！」 | 警察“哈哈哈！立大功了！！”
+[0078] @0x010fc0 len=36 kind=dialogue | 主婦「すごいわよねぇ　誰もいなくって | 主妇“真夸张啊，一个人都没有，
+[0079] @0x010fe8 len=34 kind=dialogue | 　　　ゴーストタウンみたいよねぇ」 | 　　　像座鬼城似的”
+[0080] @0x011016 len=30 kind=dialogue | 主婦「おしかったわねぇ　すごい | 主妇“可惜你没赶上，
+[0081] @0x011038 len=24 kind=dialogue | 　　　捕り物があったのよ | 　　　刚才好大一场
+[0082] @0x011054 len=32 kind=dialogue | 　　　刑事ドラマみたい　ほんと」 | 　　　抓捕，跟刑侦剧似的”
+[0083] @0x011088 len=36 kind=dialogue | 子供「ぼくのがっこうもおやすみなんだ | 小孩“我们学校也放假了，
+[0084] @0x0110b0 len=24 kind=dialogue | 　　　テロでよかった！」 | 　　　多亏恐怖袭击！”
+[0085] @0x0110d4 len=30 kind=dialogue | 子供「いまね　テロのひとたちが | 小孩“刚才那些搞恐怖袭击的人
+[0086] @0x0110f6 len=36 kind=dialogue | 　　　スピーカーをもってきたの　でも | 　　　扛着喇叭过来，结果
+[0087] @0x01111e len=36 kind=dialogue | 　　　おまわりさんがつかまえたんだ」 | 　　　被警察叔叔抓走啦”
+[0088] @0x01114e len=34 kind=dialogue | まりかはマスターに怪音波についての | 玛丽卡向老板打听怪音波
+[0089] @0x011174 len=14 kind=dialogue | 情報をたずねた | 的消息
+[0090] @0x01118e len=26 kind=dialogue | まりかは意識を集中した！！ | 玛丽卡集中了精神！！
+[0091] @0x0111b4 len=26 kind=dialogue | 警官達は拳銃を乱射した！！ | 警察们胡乱开起枪来！！
+[0092] @0x0111da len=26 kind=dialogue | ライトバンの上部には大型の | 厢型车顶上装着
+[0093] @0x0111f8 len=30 kind=dialogue | スピーカーが取り付けられてある | 一台大型喇叭
+[0094] @0x011222 len=28 kind=dialogue | 信長はパソコン通信を利用して | 信长通过电脑通讯
+[0095] @0x011242 len=26 kind=dialogue | 真実の徒の情報を集めていた | 搜集真实之徒的情报
+[0096] @0x011268 len=10 kind=dialogue | 警官「こら | 警察“喂，现在
+[0097] @0x011276 len=32 kind=dialogue | 　　　いまは非常警戒中だ民間人が | 　　　正在紧急警戒，
+[0098] @0x01129a len=28 kind=dialogue | 　　　うろうろしちゃいかん」 | 　　　老百姓别乱转”
+[0099] @0x0112c2 len=36 kind=dialogue | 警官「このあたりで怪しいライトバンを | 警察“有人报案说这一带
+[0100] @0x0112ea len=36 kind=dialogue | 　　　見たとの通報があったのだが…」 | 　　　有辆可疑厢型车……”
+[0101] @0x01131a len=28 kind=dialogue | 警官「このあたりは危険なんだ | 警察“这一带很危险，
+[0102] @0x01133a len=36 kind=dialogue | 　　　民間人は早く家に帰るんだ！！」 | 　　　老百姓赶紧回家去！！”
+[0103] @0x011372 len=16 kind=dialogue | ネコ「みゃーん」 | 猫“喵——”
+[0104] @0x011392 len=22 kind=dialogue | ネコ「うみゃみゃーん」 | 猫“呜喵喵——”
+[0105] @0x0113bc len=28 kind=dialogue | 音楽事務所の扉は警察によって | 音乐事务所的门
+[0106] @0x0113dc len=14 kind=dialogue | 封鎖されている | 已被警方封锁
+[0107] @0x0113fa len=18 kind=dialogue | まりか「野良猫…」 | 玛丽卡“野猫……”
+[0108] @0x011416 len=22 kind=dialogue | まりかはかなめを促した | 玛丽卡催了催卡娜美
+[0109] @0x01143c len=26 kind=dialogue | かなめはネコの精神を覗いた | 卡娜美窥探了猫的心
+[0110] @0x011462 len=24 kind=dialogue | かなめ「ここが発進口よ」 | 卡娜美“这里就是出发口”
+[0111] @0x011486 len=14 kind=dialogue | まりかのみです | 仅玛丽卡
+[0112] @0x0114a4 len=14 kind=dialogue | あきらのみです | 仅明
+[0113] @0x0114c2 len=14 kind=dialogue | かなめのみです | 仅卡娜美
+[0114] @0x0114e0 len=22 kind=dialogue | まりかとあきらのみです | 仅玛丽卡和明
+[0115] @0x011506 len=22 kind=dialogue | まりかとかなめのみです | 仅玛丽卡和卡娜美
+[0116] @0x01152c len=18 kind=dialogue | 信憑性の高い情報… | 可信度高的情报…
+[0117] @0x011542 len=26 kind=dialogue | ＴＶに出演している評論家に | 上电视的评论家里，
+[0118] @0x011560 len=28 kind=dialogue | ファクト機関を擁護する意見が | 替法克特机关说话的意见
+[0119] @0x011586 len=20 kind=dialogue | 目立ちはじめている… | 开始多起来了…
+[0120] @0x01159e len=26 kind=dialogue | まりか達はまずこの情報から | 玛丽卡他们决定先
+[0121] @0x0115bc len=22 kind=dialogue | 当たってみることにした | 从这条情报查起
+[0122] @0x0115de len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0123] @0x011602 len=32 kind=dialogue | あきら「あかん　ここは出直しや」 | 明“不行，这儿得改天再来”
+[0124] @0x01162e len=26 kind=dialogue | ロッカーには#1真実の薬#0が | 储物柜里
+[0125] @0x01164c len=10 kind=dialogue | 入っていた | 放着#1真实之药#0
+[0126] @0x011666 len=34 kind=dialogue | ロッカーには#1真実のジャケット#0が | 储物柜里
+[0127] @0x01168c len=10 kind=dialogue | 入っていた | 放着#1真实外套#0
+[0128] @0x0116a6 len=24 kind=dialogue | ロッカーには#1作業着#0が | 储物柜里
+[0129] @0x0116c2 len=10 kind=dialogue | 入っていた | 放着#1工作服#0
+[0130] @0x0116dc len=26 kind=dialogue | ロッカーには#1スカーフ#0が | 储物柜里
+[0131] @0x0116fa len=10 kind=dialogue | 入っていた | 放着#1围巾#0
+[0132] @0x011714 len=30 kind=dialogue | ロッカーには#1真実の特効薬#0が | 储物柜里
+[0133] @0x011736 len=10 kind=dialogue | 入っていた | 放着#1真实特效药#0
+[0134] @0x011750 len=32 kind=dialogue | ロッカーには#1フィシュツリー#0が | 储物柜里
+[0135] @0x011774 len=10 kind=dialogue | 入っていた | 放着#1鱼树#0
+[0136] @0x01178e len=32 kind=dialogue | ロッカーには#1真実のアーマー#0が | 储物柜里
+[0137] @0x0117b2 len=10 kind=dialogue | 入っていた | 放着#1真实护甲#0
+[0138] @0x0117cc len=26 kind=dialogue | ランチャーには#1手榴弾#0が | 发射器里
+[0139] @0x0117ea len=10 kind=dialogue | 入っていた | 放着#1手榴弹#0
+[0140] @0x011804 len=26 kind=dialogue | キャリアーには#1手榴弾#0が | 携行具里
+[0141] @0x011822 len=10 kind=dialogue | 入っていた | 放着#1手榴弹#0
+[0142] @0x01183c len=14 kind=dialogue | ダンボールには | 纸箱里
+[0143] @0x01184e len=18 kind=dialogue | #1リボンキット#0が | #1丝带套件#0
+[0144] @0x011864 len=10 kind=dialogue | 入っていた | 就在里面
+[0145] @0x01187e len=32 kind=dialogue | ロッカーには#1真実のアーマー#0が | 储物柜里
+[0146] @0x0118a2 len=10 kind=dialogue | 入っていた | 放着#1真实护甲#0
+[0147] @0x0118bc len=26 kind=dialogue | ロッカーには#1真実の薬#0が | 储物柜里
+[0148] @0x0118da len=10 kind=dialogue | 入っていた | 放着#1真实之药#0
+[0149] @0x0118f4 len=28 kind=dialogue | ロッカーには#1ダイヤの釘#0が | 储物柜里
+[0150] @0x011914 len=10 kind=dialogue | 入っていた | 放着#1钻石钉#0
+[0151] @0x01192e len=28 kind=dialogue | マスター「イベント戦闘だよ」 | 老板“是剧情战斗哦”
+[0152] @0x01195a len=34 kind=dialogue | 魔女っ娘「あたし物売りの魔女っ娘！ | 魔女少女“我是卖货的魔女少女！
+[0153] @0x011980 len=24 kind=dialogue | 　　　　　アイテム買って | 　　　　　来买点道具吧，
+[0154] @0x01199c len=26 kind=dialogue | 　　　　　くださいな！！」 | 　　　　　好不好嘛！！”
+[0155] @0x0119c6 len=34 kind=dialogue | まりか達はテレポートで武器の素材を | 玛丽卡他们传送走
+[0156] @0x0119ec len=30 kind=dialogue | 送った後　通信での情報をもとに | 武器素材，再按通讯情报
+[0157] @0x011a0e len=24 kind=dialogue | 渋谷までやってきていた」 | 来到了涩谷”
+[0158] @0x011a32 len=20 kind=dialogue | 身体にかみ傷がある… | 身上有咬痕……
+[0159] @0x011a4a len=22 kind=dialogue | 獣にかまれた様な傷が… | 像是被野兽咬的伤……
+[0160] @0x011a7c len=12 kind=dialogue | 西徳デパート | 西德百货
+[0161] @0x011a8c len=24 kind=dialogue | しかし買い物なら冬木堂の | 不过买东西的话，
+[0162] @0x011aa8 len=14 kind=dialogue | 方がいいだろう | 冬木堂更好
+[0163] @0x011ace len=12 kind=dialogue | 西徳デパート | 西德百货
+[0164] @0x011ade len=20 kind=dialogue | 現在閉店しております | 现在暂停营业
+[0165] @0x010b08 len=12 kind=choice | 身体を休める | 休息一下
+[0166] @0x010b18 len=14 kind=choice | 身体を休めない | 暂不休息

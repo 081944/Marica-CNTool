@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05049	0.0	2.72	お嬢さん方は、観光ですか?	아가씨들은 관광인가요?		几位小姐是来观光的？	needs_chinese_translation	False
+05050	3.18	4.66	う、うん。	으, 응.		嗯、嗯。	needs_chinese_translation	False
+05051	5.32	10.72	日本の温泉はいいですな。世界に誇れる数少ないものだ。	일본 온천은 좋군요. 세계에 자랑할 수 있는 몇 안 되는 것이지요.		日本温泉真好啊。是少数能向世界夸耀的东西。	needs_chinese_translation	False
+05052	11.28	11.76	そうですね。	그렇네요.		是啊。	needs_chinese_translation	False
+05053	12.8	16.88	マリカ、いいんじゃなくって?敵ってわけでもなさそうだし。	마리카, 괜찮지 않아? 적인 것 같지도 않고.		玛丽卡，不是挺好嘛？看起来也不像敌人。	needs_chinese_translation	False

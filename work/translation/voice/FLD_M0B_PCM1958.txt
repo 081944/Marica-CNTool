@@ -1,0 +1,20 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05155	0.0	4.48	でな、その時か、こんなでっかいサメが出てな	그래서 말이다, 그때 이렇게 커다란 상어가 나타났단다		然后啊，那时候，出来一条这么大的鲨鱼	needs_chinese_translation	False
+05156	4.48	5.58	うそー	거짓말~		骗人——	needs_chinese_translation	False
+05157	5.58	6.54	ほんまか?	진짜예요?		真的？	needs_chinese_translation	False
+05158	6.76	8.06	新聞にも出たんじゃ	신문에도 났단다		报纸上也登了	needs_chinese_translation	False
+05159	8.06	11.08	村の漁師が三人も食われてな	마을 어부가 세 명이나 잡아먹혔지		村里的渔夫被吃了三个	needs_chinese_translation	False
+05160	11.08	14.4	しかし漁をやめるわけにもいかん	하지만 고기잡이를 그만둘 수도 없었어		但也不能不打鱼	needs_chinese_translation	False
+05161	14.4	16.48	おじいさまはどうしたんですの?	할아버님은 어떻게 하셨나요?		老爷子您怎么办的？	needs_chinese_translation	False
+05162	16.48	20.66	ああ、サメはわしらの飯種も食いよるからな	상어는 우리 밥벌이 고기까지 먹어 치우거든		啊，那鲨鱼还吃我们的鱼	needs_chinese_translation	False
+05163	20.66	24.74	みんなで団結してサメ退治に出ることになったんじゃ	다 같이 단결해서 상어 퇴치에 나서게 되었단다		大家就团结起来去打鲨鱼	needs_chinese_translation	False
+05164	24.74	25.96	へー	와~		哦——	needs_chinese_translation	False
+05165	25.96	30.26	しかしこの話のオチは実にあっけないもんじゃった	그런데 이 이야기의 결말은 정말 싱거웠단다		但这故事的结局实在扫兴	needs_chinese_translation	False
+05166	30.26	35.82	結局夜通し探し回ったがサメは見つからなかったのじゃ	결국 밤새 찾아다녔지만 상어는 찾지 못했지		结果找了一整夜也没找到鲨鱼	needs_chinese_translation	False
+05167	35.82	38.36	あらら逃げたんですか	어머나, 도망쳤나요?		哎呀，它跑了吗	needs_chinese_translation	False
+05168	38.36	42.0	浜辺に打ち上がっておった	해변에 떠밀려 올라와 있었단다		它被冲上海滩了	needs_chinese_translation	False
+05169	42.0	45.38	腹からこう引き裂かれておってな	배가 이렇게 찢겨 있었지		肚子这样被撕开了	needs_chinese_translation	False
+05170	45.38	47.22	誰にやられたんや	누가 그랬대요?		是谁干的	needs_chinese_translation	False
+05171	47.22	49.04	それがわからんのじゃ	그걸 모르겠단다		那就是不知道啊	needs_chinese_translation	False
+05172	49.04	52.86	あんなことできるのは海にはおらんし	그런 짓을 할 수 있는 건 바다에는 없고		海里没有能做那种事的东西	needs_chinese_translation	False
+05173	52.86	57.42	人間がやったとしても大勢でやらんとできん仕事じゃ	사람이 했다 해도 여럿이 아니면 못 할 일이야		就算是人干的，也不是一大群人就做不到的事	needs_chinese_translation	False

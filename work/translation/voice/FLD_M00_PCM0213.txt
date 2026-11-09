@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00091	0.0	3.0	同じようで…違う…	비슷한데…다르다…		看起来一样……不对……	needs_chinese_translation	False
+00092	3.0	4.8	こら!暴れるな!	야! 날뛰지 마!		喂！别乱动！	needs_chinese_translation	False
+00093	4.8	7.7	そこだ!関わったお前に運がないんだよ	거기다! 엮인 네가 운이 없는 거야		就在那！跟这事扯上算你运气不好	needs_chinese_translation	False

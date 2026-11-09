@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03408	0.0	2.0	巡船!?	총소리!?	받아쓰기 대조(2026-10-25 하스피 승인) — B «銃声» — 비명 직후	巡船！？	needs_chinese_translation	False
+03409	2.0	4.0	カオス、急ぎましょう!	카오스, 서두르죠!		混沌，快走吧！	needs_chinese_translation	True

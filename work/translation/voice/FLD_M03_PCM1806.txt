@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01926	0.0	5.74	だがな、キラーゼロとて敗れたのだ。より確実な手を打つ必要がある。	하지만 말이다, 킬러제로조차 패배했다. 더 확실한 수를 써야 한다.		可连杀手零都败了。必须采取更可靠的手段。	needs_chinese_translation	False

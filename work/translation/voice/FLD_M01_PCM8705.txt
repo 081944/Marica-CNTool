@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01015	0.0	3.8	ファクト期間、やり口が派手になってきてるな	팩트 기관, 수법이 점점 대담해지고 있군		法克特最近手法越来越张扬了	needs_chinese_translation	False

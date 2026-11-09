@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01237	0.0	2.0	本で、情報収集?	책으로 정보 수집?		用书收集情报？	needs_chinese_translation	False
+01238	2.0	3.0	うん。	응.		嗯。	needs_chinese_translation	False
+01239	3.0	5.0	オカルト雑誌ってあるでしょ?	오컬트 잡지 있잖아?		有神秘学杂志吧？	needs_chinese_translation	False
+01240	5.0	8.0	超能力者の記事も載ってると思うの。	초능력자 기사도 실려 있을 것 같아.		我觉得上面有超能力者的报道。	needs_chinese_translation	False
+01241	8.0	11.0	インチキも行さん書いてあるけどな。	사기도 잔뜩 쓰여 있지만.		不过假货也写得不少。	needs_chinese_translation	True

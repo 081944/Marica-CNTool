@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04622	0.0	4.6	坊や、可愛いわね。ちょっとお姉さんに手を見せてくれる?	꼬마야, 귀엽네. 잠깐 누나한테 손 좀 보여줄래?		小朋友，真可爱。给姐姐看看你的手好吗？	needs_chinese_translation	False

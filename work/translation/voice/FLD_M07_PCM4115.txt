@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04006	0.0	1.54	勝った?	이겼나?		赢了？	needs_chinese_translation	False
+04007	1.54	4.24	私の装甲は機関銃をも跳ね返す	내 장갑은 기관총도 튕겨내		我的装甲连机枪都能弹开	needs_chinese_translation	False
+04008	4.24	6.5	そんな攻撃なんて通じないよ	그런 공격 따위 안 통해		那种攻击没用	needs_chinese_translation	False
+04009	6.5	9.36	しっかし次から次へと	그나저나 차례차례		不过真是一个接一个	needs_chinese_translation	False
+04010	9.36	10.24	アキラさん!	아키라 씨!		明！	needs_chinese_translation	False

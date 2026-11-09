@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04679	0.0	1.74	これといった情報はないね。	이렇다 할 정보는 없네.		没什么像样的情报。	needs_chinese_translation	False
+04680	2.42	6.02	せやろな。敵が簡単に尻尾出すとは思えへん。	그렇겠지. 적이 쉽게 꼬리를 드러낼 것 같지는 않다 아이가.		是啊。不觉得敌人会轻易露尾巴。	needs_chinese_translation	False
+04681	6.46	8.58	だけど、ここは余地で見た場所よ。	하지만 여기는 예지에서 본 장소야.		但这里是预知里看到的地方。	needs_chinese_translation	False
+04682	9.78	10.4	せやな。	그렇네.		是啊。	needs_chinese_translation	False
+04683	10.92	11.58	どうするんだい?	어떻게 할 거야?		怎么办？	needs_chinese_translation	False
+04684	12.12	16.52	敵がここで何かをするのは分かってるんだし、時が来るのを待ちましょう。	적이 여기서 뭔가를 할 거라는 건 알고 있으니까, 때가 오기를 기다리자.		既然知道敌人会在这里做什么，就等时机吧。	needs_chinese_translation	False

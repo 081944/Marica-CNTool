@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01076	0.0	0.5	こいつだ	이놈이다		就是这个	needs_chinese_translation	False
+01077	0.5	2.14	外国人?	외국인?		外国人？	needs_chinese_translation	False
+01078	2.52	4.66	名前はクリス・バーン・ガニア	이름은 크리스 번 가니아		名字是克里斯·伯恩·加尼亚	needs_chinese_translation	False
+01079	4.66	7.32	最初の事件の通報者だ	첫 사건의 신고자다		第一起案件的报案人	needs_chinese_translation	False
+01080	7.32	7.78	はい	네		是	needs_chinese_translation	False
+01081	7.78	11.22	おそらくこいつが犯人だと俺は踏んでいる	아마 이놈이 범인이라고 나는 보고 있다		我估计他就是犯人	needs_chinese_translation	False
+01082	11.22	12.32	どうしてです?	어째서죠?		为什么？	needs_chinese_translation	False
+01083	13.08	17.66	まず連続して起こっている犯行の全てにおいてアリバイがない	우선 연속으로 일어난 범행 전부에서 알리바이가 없어		首先所有连环案件他都没有不在场证明	needs_chinese_translation	False
+01084	17.66	21.5	それと調べたところ身元があやふやでな	게다가 조사해 보니 신원이 모호해서 말이야		而且查下来身份很模糊	needs_chinese_translation	False
+01085	21.5	27.56	そして俺の勘がこいつが犯人だと知らせている	그리고 내 감이 이놈이 범인이라고 알려주고 있어		还有我的直觉告诉我他是犯人	needs_chinese_translation	False
+01086	27.56	29.18	ガブラギさん	카부라기 씨		镝木先生	needs_chinese_translation	False

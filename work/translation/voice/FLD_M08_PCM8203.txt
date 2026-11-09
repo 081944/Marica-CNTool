@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04658	0.0	3.46	か、カナメ王女様	카, 카나메 왕녀님		卡、卡娜美公主殿下	needs_chinese_translation	False
+04659	3.46	9.02	私はあの日以来こいつらと戦っていたの	나는 그날 이후 이 녀석들과 싸우고 있었어		我从那天起就在跟这些家伙战斗	needs_chinese_translation	False
+04660	9.02	12.14	もうやめようかと思っていたけど	이제 그만둘까 생각했지만		本来想过要不要停了	needs_chinese_translation	False
+04661	12.14	14.76	やっぱりダメね	역시 안 되겠네		果然还是不行	needs_chinese_translation	False

@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00460	0.0	3.74	この間とは違う連中ね	지난번이랑은 다른 놈들이네		和上次那伙人不一样	needs_chinese_translation	False
+00461	3.74	6.48	探したぜ、神崎マリカ	찾았다, 간자키 마리카		找到你了，神崎玛丽卡	needs_chinese_translation	False
+00462	6.48	7.62	うん	응		嗯	needs_chinese_translation	False
+00463	7.62	10.72	ディスクとバルブを返してもらうぞ	디스크랑 밸브 돌려받으러 왔다		把光盘和阀还回来	needs_chinese_translation	False
+00464	10.72	14.22	ディスクはともかく、バルブは壊れたわ	디스크는 몰라도, 밸브는 부서졌어		光盘另说，阀已经坏了	needs_chinese_translation	False
+00465	14.22	17.6	そいつは手間が省ける	그건 수고를 덜었군		那倒省事了	needs_chinese_translation	False
+00466	17.6	21.78	ディスクを渡したら、私を殺して食べるんでしょう	디스크를 넘기면, 날 죽이고 먹어치울 거잖아		交了光盘，你们就要杀我吃掉吧	needs_chinese_translation	False
+00467	21.78	23.26	物分かりがいいな	이해가 빠르군		挺明白事理嘛	needs_chinese_translation	False
+00468	23.26	28.72	そうだ、俺たち組織と関わった民間人には死んでもらう	맞아, 우리 조직과 엮인 민간인은 죽어줘야 하지		对，跟我们组织扯上关系的平民都得死	needs_chinese_translation	False

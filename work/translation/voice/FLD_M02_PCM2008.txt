@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01216	0.0	4.16	うち、ごっつ危険な事件に巻き込まれたみたいやな	난 엄청 위험한 사건에 휘말린 모양이네		我好像卷进超危险的事件了	needs_chinese_translation	False

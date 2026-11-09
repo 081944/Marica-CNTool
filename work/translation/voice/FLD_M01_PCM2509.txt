@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00849	0.0	3.06	何や?何やて?	뭐야? 뭐라고?		什么？你说什么？	needs_chinese_translation	False
+00850	3.78	4.94	あ、あんたも?	어, 너도?		你、你也是？	needs_chinese_translation	False
+00851	5.34	5.84	そうよ!	맞아!		对！	needs_chinese_translation	False

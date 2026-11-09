@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05221	0.0	0.58	オルガン!	올가!		奥尔加！	needs_chinese_translation	False
+05222	1.74	10.0	不本意だけど、あなたたちを仕留めなければならない私の気持ち、分かってほしいとは言わない。	본의는 아니지만, 너희를 처치해야만 하는 내 마음을 알아 달라고는 하지 않겠어.		虽然不情愿，但我必须了结你们。我的心境，我不指望你们理解。	needs_chinese_translation	False
+05223	11.72	12.86	力が上がっている!	힘이 올라가고 있어!		力量在增强！	needs_chinese_translation	False
+05224	14.46	16.26	私は不本意なんかじゃないわ。	나는 본의가 아닌 게 아니야.		我可不是不情愿。	needs_chinese_translation	False
+05225	17.36	22.32	私たちの友達を、罪もない人々の命を持て遊んだお前たちを!	우리 친구를, 죄 없는 사람들의 목숨을 가지고 논 너희를!		你们玩弄我们的朋友、玩弄无辜者的性命！	needs_chinese_translation	False

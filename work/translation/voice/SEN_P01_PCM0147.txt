@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05734	0.0	2.56	その力	그 힘		那份力量	needs_chinese_translation	False
+05735	2.56	4.5	その力	그 힘		那份力量	needs_chinese_translation	False
+05736	4.5	9.82	私が敗れるというのか	내가 패한다는 거냐		我竟然会败吗	needs_chinese_translation	False
+05737	9.82	11.66	認めるぞ	인정한다		我承认	needs_chinese_translation	False
+05738	11.66	13.46	認める	인정하마		我承认	needs_chinese_translation	False

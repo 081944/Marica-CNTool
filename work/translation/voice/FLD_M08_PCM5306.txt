@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04478	0.0	3.04	外には出ていないはずだけど	밖에는 나가지 않았을 텐데		他应该没出去	needs_chinese_translation	False

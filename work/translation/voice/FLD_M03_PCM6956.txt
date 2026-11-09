@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02423	0.0	1.0	カナメさん!	카나메 씨!		卡娜美！	needs_chinese_translation	False
+02424	2.76	5.08	カナメさんは、時間を稼いでくれてるんだ	카나메 씨는, 시간을 벌어주고 있는 거야		卡娜美在为我们争取时间	needs_chinese_translation	False
+02425	5.08	6.12	だ、だけど!	그, 그래도!		可、可是！	needs_chinese_translation	False
+02426	6.12	6.8	僕も!	나도!		我也！	needs_chinese_translation	False
+02427	7.6	8.64	アキラさん!	아키라 씨!		明！	needs_chinese_translation	False
+02428	8.64	11.0	お前も、逃げるんや	너도 도망가		你也逃	needs_chinese_translation	False
+02429	12.0	15.28	うちの力は、二人分しか飛ばすことができへん	내 힘은 두 명분밖에 못 날려		我的力量只能送两个人	needs_chinese_translation	False
+02430	15.28	15.76	おい!	이봐!		喂！	needs_chinese_translation	False
+02431	15.76	16.68	生きるんや!	살아남아!		要活下去！	needs_chinese_translation	False
+02432	17.68	19.28	うちやカナメの分まで	나랑 카나메 몫까지		连我和卡娜美的份	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00856	0.0	3.0	追求を阻む者を打ち砕かん!	추구를 가로막는 자를 쳐부수리라!		击碎阻碍追求者！	needs_chinese_translation	False

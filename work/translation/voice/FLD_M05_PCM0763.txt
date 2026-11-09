@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03012	0.0	4.88	なんやあいつ。リキはああ見えても腕のいい医者よ。安心して。	뭐야, 저 녀석. 리키는 저래 보여도 실력 좋은 의사야. 안심해.		那家伙怎么回事。理奇看着那样，其实是个本事不错的医生。放心吧。	needs_chinese_translation	False

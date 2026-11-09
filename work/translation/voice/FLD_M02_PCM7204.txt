@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01681	0.0	1.24	なにやってるんや?	뭐 하노?		在干什么？	needs_chinese_translation	False
+01682	1.76	5.24	パソコン通信で、連中についての噂を集めてるんだ	PC 통신으로 그 녀석들에 대한 소문을 모으고 있어		用电脑通信收集那伙人的传闻	needs_chinese_translation	False
+01683	6.1	9.48	自分、その手で、うちに情報を…	니, 그렇게 해서 내한테 정보를…		你就用这个给我情报……	needs_chinese_translation	False
+01684	10.36	12.04	今までずっとそうしてきたんだ	지금까지 쭉 그렇게 해 왔어		一直以来都是这样	needs_chinese_translation	False
+01685	12.78	16.58	一番新しい情報は、西孫女だ	가장 최신 정보는 니시마고메다		最新的情报是西新宿	needs_chinese_translation	False
+01686	17.02	18.12	多分工作員がいる	아마 공작원이 있어		大概有工作员	needs_chinese_translation	False

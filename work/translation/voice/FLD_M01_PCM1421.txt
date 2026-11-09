@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00617	0.0	6.74	サッカーボールごときで私を倒せると	축구공 따위로 날 쓰러뜨릴 수 있다니		以为凭个足球就能打倒我	needs_chinese_translation	False
+00618	6.74	9.18	浅はかだな	얕보는군		太浅薄了	needs_chinese_translation	False
+00619	9.18	15.42	無駄な力を使ってしまったようだな	쓸데없는 힘을 써버린 것 같군		看来你白费力气了	needs_chinese_translation	False

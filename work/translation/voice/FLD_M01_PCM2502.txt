@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00829	0.0	1.16	これでとどめよ。	이걸로 끝이야.		这就是最后一击。	needs_chinese_translation	False
+00830	2.46	8.22	あなたにやられた私たちの仲間も、きっとそんな恐怖を味わったんでしょうね。	너한테 당한 우리 동료도, 분명 그런 공포를 맛봤겠지.		被你杀掉的我同伴，一定也尝过这种恐惧吧。	needs_chinese_translation	False
+00831	10.36	15.64	殺される!私の力じゃ、こいつには、勝てない!	죽는다! 내 힘으론, 이놈한텐, 못 이겨!		要死了！凭我的力量赢不了这家伙！	needs_chinese_translation	False

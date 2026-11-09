@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04959	0.0	4.5	ビジョンの中で聞こえた単語。西馬込の地下鉄駅。	비전 속에서 들린 단어. 니시마고메의 지하철역.		影像里听到的词。西马込的地铁站。	needs_chinese_translation	False
+04960	5.26	8.76	しかし、どういうことでございましょうか。	그런데, 어떻게 된 걸까요.		但那到底是什么意思呢。	needs_chinese_translation	False
+04961	9.58	12.16	うん。とりあえず行ってみましょう。	응. 일단 가 보자.		嗯。总之先去看看吧。	needs_chinese_translation	False
+04962	12.72	12.98	はい。	네.		是。	needs_chinese_translation	False

@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02391	0.0	1.0	戦いは終わったんだ	싸움은 끝난 거다		战斗结束了	needs_chinese_translation	False
+02392	1.0	4.06	さあ帰ろう	자, 돌아가자		走吧，回去	needs_chinese_translation	False
+02393	4.06	6.26	そうね	그러네		是啊	needs_chinese_translation	False
+02394	6.26	10.06	そやけど全員でテレポレへんで	그치만 전원이서 텔레포트는 못 해		可没法带全员传送	needs_chinese_translation	False
+02395	10.06	13.1	うちも限界やん	나도 한계인걸		我也到极限了	needs_chinese_translation	False
+02396	13.1	16.4	休まへんと力が回復せえへん	쉬지 않으면 힘이 회복이 안 돼		不休息力量恢复不了	needs_chinese_translation	False
+02397	16.4	16.66	うん	응		嗯	needs_chinese_translation	False
+02398	16.66	21.02	薬も道具もさっきの戦いで粉々にされちゃったし	약도 도구도 아까 싸움에서 산산조각 나버렸고		药和道具刚才都碎了	needs_chinese_translation	False
+02399	21.02	24.38	ならこの基地で休んでいこうよ	그럼 이 기지에서 쉬었다 가자		那就在这基地休息吧	needs_chinese_translation	False
+02400	24.38	25.74	医療施設だってあるんだ	의료 시설도 있잖아		还有医疗设施	needs_chinese_translation	False
+02401	25.74	26.68	そやな	그러네		是啊	needs_chinese_translation	False

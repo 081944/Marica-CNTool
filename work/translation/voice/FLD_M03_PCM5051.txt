@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02069	0.0	2.38	な、なんだと!?	뭐, 뭐라고!?		什、什么！？	needs_chinese_translation	False
+02070	2.38	8.24	エックスデイに向けての準備作戦は、すべてカンザキマリカの手により失敗に終わりました。	X데이를 향한 준비 작전은, 전부 칸자키 마리카의 손에 의해 실패로 끝났습니다.		为X日准备的作战全被神崎玛丽卡破坏。	needs_chinese_translation	False
+02071	10.16	22.38	もう終わりだ。洗脳も失敗、補強戦力のビーストも失敗、ソドムの柱の生産も失敗、暴動も失敗、何なのだ!?私が一体何をしたというのだ!?	이제 끝이다. 세뇌도 실패, 보강 전력인 비스트도 실패, 소돔의 기둥 생산도 실패, 폭동도 실패, 대체 뭐란 말이냐!? 내가 대체 뭘 했다는 거냐!?		完了。洗脑失败、增强战力的野兽失败、索多玛之柱生产失败、暴动失败，什么啊！？我到底做错了什么！？	needs_chinese_translation	False
+02072	22.38	26.86	トゥルーマン、我々が取れる行動は二つに一つです。	트루먼, 저희가 취할 수 있는 행동은 둘 중 하나입니다.		楚门，我们能采取的行动只有两个之一。	needs_chinese_translation	False
+02073	28.58	33.28	重要な作戦こそ失敗しましたが、この国は十分混乱しています。	중요한 작전은 실패했지만, 이 나라는 충분히 혼란스러운 상태입니다.		重要作战虽失败，但这国家已足够混乱。	needs_chinese_translation	False
+02074	34.62	39.74	もう一度戦力を立て直し、再度首都襲撃計画を練り直すか。	다시 한번 전력을 재정비해, 수도 습격 계획을 재구성할 것인가.		要么重整战力，重新制定首都袭击计划。	needs_chinese_translation	False
+02075	41.08	45.4	幸い、ソドムの柱はまだ試作品の二発があります。	다행히, 소돔의 기둥은 아직 시제품 두 발이 남아 있습니다.		幸好索多玛之柱还有两发试作品。	needs_chinese_translation	False
+02076	46.6	49.0	一発はこの本部で保管するとして、	한 발은 이 본부에서 보관한다 치고,		一发留在这本部	needs_chinese_translation	False
+02077	49.0	51.68	残りの一発を搭載し	남은 한 발을 탑재해서		剩下的一发搭载	needs_chinese_translation	False
+02078	51.68	54.96	それで首都爆撃を完工するかです	그걸로 수도 폭격을 완수할 것인가입니다		以此完成首都轰炸	needs_chinese_translation	False
+02079	54.96	57.32	まだ手は残っておる	아직 수는 남아 있다		还有办法	needs_chinese_translation	False
+02080	57.32	58.84	フランソワズ君	프랑소와즈 군		弗朗索瓦兹	needs_chinese_translation	False
+02081	58.84	60.5	オルガをここへ呼べ	올가를 이리 불러라		叫奥尔加来	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00603	0.0	1.7	まさか今夜襲ってくるなんて	설마 오늘 밤 습격해 올 줄이야		没想到今晚就来袭击	needs_chinese_translation	False
+00604	1.7	3.74	予想が当たったからいいけど	예상이 맞아서 다행이지만		还好猜中了	needs_chinese_translation	False
+00605	3.74	5.98	うまく引っかかってくれたかしら	잘 걸려들었으려나		希望能顺利上钩	needs_chinese_translation	False

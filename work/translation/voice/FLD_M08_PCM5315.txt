@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04487	0.0	0.76	どうしたの?	왜 그래?		怎么了？	needs_chinese_translation	False
+04488	0.76	3.76	今、誰かがうちの首を絞めたんや!	방금 누가 내 목을 졸랐어!		刚才有人掐我的脖子！	needs_chinese_translation	False
+04489	3.76	4.84	何ですって?	뭐라고?		什么？	needs_chinese_translation	False

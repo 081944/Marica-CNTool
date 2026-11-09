@@ -1,0 +1,24 @@
+# SEN.BIN | source_sha256=D58A86AB8311CCD609254F24A63B328F4ED9BEA07D74AF484E0B35A86DD4FEE1 | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/SEN.BIN.json
+
+[0000] @0x033dcc len=2 kind=fixed_text | 円 | 元
+[0001] @0x033e42 len=2 kind=fixed_text | 個 | 个
+[0002] @0x033e4e len=2 kind=fixed_text | 円 | 元
+[0003] @0x034025 len=20 kind=fixed_text | なにもおぼえていない | 什么都没记住
+[0004] @0x03403c len=18 kind=fixed_text | なにも持っていない | 什么都没带
+[0005] @0x034051 len=34 kind=fixed_text | 戦闘中に使える道具を持っていない！ | 没有能在战斗中使用的道具！
+[0006] @0x034076 len=16 kind=fixed_text | ＳＰが足りない！ | SP不足！
+[0007] @0x063d08 len=12 kind=fixed_text | テレポるで！ | 传送咯！
+[0008] @0x063d20 len=10 kind=fixed_text | ついたで！ | 到啦！
+[0009] @0x063d90 len=49 kind=fixed_text | まりかLV12　あきらLV12　かなめLV12　            % | 玛丽卡LV12　明LV12　　　卡娜美LV12　　　　　　　%
+[0010] @0x063df0 len=126 kind=fixed_text | #0 未   使   用     #01999.12.31-23:12  #1   壊れている 　　#1 使  用  不  可   #1セーブに失敗しました  #1ロードに失敗しました | #0 未使用           #01999.12.31-23:12  #1   已损坏         #1 无法使用         #1存档失败              #1读档失败            
+[0011] @0x06400a len=18 kind=fixed_text | このようになります | 将会变成这样，
+[0012] @0x06401e len=18 kind=fixed_text | がよろしいですか？ | 可以吗？
+[0013] @0x064034 len=14 kind=fixed_text | はい　　いいえ | 是　　否
+[0014] @0x0640a6 len=18 kind=fixed_text | 自動で整頓します。 | 将自动整理。
+[0015] @0x0640ba len=34 kind=fixed_text | よろしいですか？　　　 はい いいえ | 可以吗？　　　 是 否
+[0016] @0x0640de len=31 kind=fixed_text | 合体超能力は使えません。  12/34 | 无法使用合体超能力。  12/34
+[0017] @0x0654b4 len=6 kind=fixed_text | まりか | 玛丽卡
+[0018] @0x0654ba len=6 kind=fixed_text | あきら | 明
+[0019] @0x0654c0 len=6 kind=fixed_text | かなめ | 卡娜美

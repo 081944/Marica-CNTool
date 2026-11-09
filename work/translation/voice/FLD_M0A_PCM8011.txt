@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04951	0.0	3.38	お嬢様に帰られては我々のメンツというものが	아가씨께서 돌아가시면 저희 체면이		小姐要是走了，我们的面子可就	needs_chinese_translation	False
+04952	3.38	8.36	ちょっと待ちきれねえからって帰ることねえだろうがこのガキ	좀 못 기다리겠다고 돌아가는 법이 어디 있냐 이 꼬맹이가		等不及一会儿也不至于走吧，你这小鬼	needs_chinese_translation	False
+04953	8.36	10.7	お嬢様	아가씨		小姐	needs_chinese_translation	False

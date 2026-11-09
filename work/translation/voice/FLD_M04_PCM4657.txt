@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02721	0.0	3.86	間違いないわね。ライトバンド発射口をはっきり見ているわ。	틀림없어. 라이트밴드 발사구를 똑똑히 보고 있어.		没错。清楚看到光带发射口了。	needs_chinese_translation	False
+02722	4.36	5.02	この猫が?	이 고양이가?		这只猫？	needs_chinese_translation	False
+02723	5.38	5.58	ええ。	응.		嗯。	needs_chinese_translation	False

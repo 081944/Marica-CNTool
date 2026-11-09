@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01620	0.0	2.5	ウチは、源兄の世話になったんや。	내는 겐 오빠한테 신세를 졌다.		我受了源哥的照顾。	needs_chinese_translation	False
+01621	4.0	6.7	当時は敵対グループも凝さんおってな。	당시엔 적대 그룹도 억수로 많았데이.		当时敌对集团也不少。	needs_chinese_translation	False
+01622	8.0	9.9	餅、飽くたればっかや。	정말 못돼 먹은 놈들뿐이었데이.		每天都挨打。	needs_chinese_translation	False
+01623	10.7	14.0	で、ウチもそないな連中とやりようてるうちに、	그래서 내도 그런 놈들이랑 붙다 보니		我跟那些家伙对着干的时候	needs_chinese_translation	False
+01624	14.5	18.0	喧嘩も覚えて、今の力にも目覚めて。	싸움도 익히고 지금의 힘에도 눈을 떴다.		学会了打架，也觉醒了现在的力量。	needs_chinese_translation	False
+01625	18.0	21.3	なら、加藤さんて、晶さんの恩人?	그럼 가토 씨는 아키라 씨의 은인?		那加藤是明的恩人？	needs_chinese_translation	False
+01626	22.4	23.3	それ以上や。	그 이상이다.		不止。	needs_chinese_translation	False
+01627	24.4	26.7	優しゅうて、つおうて。	다정하고 강했데이.		又温柔又强。	needs_chinese_translation	False
+01628	26.7	31.24	ほんま、うちにとって憧れやった	정말로 내한테는 동경의 대상이었다		对我来说真是憧憬	needs_chinese_translation	False
+01629	31.24	36.84	せやけどな、げんにんは高校生やった	근데 말이다, 겐니는 고등학생이었다		不过源哥当时是高中生	needs_chinese_translation	False
+01630	36.84	41.88	こないな世界から足洗う日がついに来たんや	이런 세계에서 발을 씻는 날이 마침내 온 기라		终于到了脱离这种世界的日子	needs_chinese_translation	False

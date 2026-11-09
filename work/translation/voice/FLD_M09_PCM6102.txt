@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04675	0.0	3.04	これでお店、まるで掘ったて小屋ね。	이래서야 가게가 꼭 오두막 같네.		这店简直像工棚。	needs_chinese_translation	False
+04676	3.58	5.96	田舎なんだから仕方ないよ、カナメさん。	시골이니까 어쩔 수 없잖아, 카나메 씨.		乡下地方，没办法啊，卡娜美。	needs_chinese_translation	False
+04677	7.18	9.88	それに、私好きだよ、こういうのも。	게다가 난 좋아해, 이런 것도.		而且我挺喜欢这种的。	needs_chinese_translation	False
+04678	10.92	12.4	育ちが違うのよね。	자란 환경이 다르네.		成长环境不一样啊。	needs_chinese_translation	False

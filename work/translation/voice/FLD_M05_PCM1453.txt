@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03190	0.0	16.0	そうか。せっちゃんは俺の初恋の人でな。本当に綺麗な娘じゃった。心も素直で優しくてのう。あんな男と一緒になるとは、実にもったいない。	그런가. 셋짱은 내 첫사랑이었네. 정말 예쁜 아가씨였지. 마음도 곱고 상냥했고 말이야. 그런 남자랑 함께하다니, 참으로 아까운 일이야.		这样啊。小节是我的初恋。真是个漂亮的姑娘。心性也纯真温柔。居然跟那种男人在一起，实在太可惜了。	needs_chinese_translation	False
+03191	16.72	19.46	あんな男って、おじいちゃんのこと?	그런 남자라니, 할아버지 말이에요?		那种男人，是说外公？	needs_chinese_translation	False
+03192	20.18	27.42	そうなるな。それでな、せっちゃんも君と同様、超能力者じゃった。	그렇게 되겠군. 그건 그렇고, 셋짱도 자네처럼 초능력자였다네.		算是吧。然后啊，小节也和你一样，是超能力者。	needs_chinese_translation	False
+03193	28.08	28.26	え?	네?		咦？	needs_chinese_translation	False
+03194	28.26	31.5	強力な粘土力者でな	강력한 염동력자였지		是个很强的念动力者	needs_chinese_translation	False
+03195	31.5	34.54	今の君も大したもんじゃが	지금의 자네도 대단하지만		现在的你也很了不起	needs_chinese_translation	False
+03196	34.54	37.84	前世紀のせっちゃんとは比べようもない	지난 세기의 셋짱과는 비교도 안 되지		但跟上世纪的小节没法比	needs_chinese_translation	False
+03197	37.84	39.64	おばあちゃんが?	할머니가요?		外婆她？	needs_chinese_translation	False
+03198	40.62	42.26	君が知らなかったとはな	자네가 몰랐을 줄이야		你居然不知道啊	needs_chinese_translation	False
+03199	42.26	45.0	しかし血は争えんの	하지만 피는 못 속이는군		可血脉这东西骗不了人	needs_chinese_translation	False
+03200	45.0	49.66	せっちゃんも君のようにある組織と戦っておったんじゃ	셋짱도 자네처럼 어떤 조직과 싸우고 있었네		小节也像你一样，在和某个组织战斗	needs_chinese_translation	False
+03201	52.18	57.26	当時この国はあの愚かな大戦の準備をしておってな	당시 이 나라는 그 어리석은 대전 준비를 하고 있었지		当时这个国家正在准备那场愚蠢的大战	needs_chinese_translation	False
+03202	57.26	62.92	その情報を狙って外国からのスパイが大勢おった	그 정보를 노리고 외국에서 온 스파이가 많이 있었네		盯着那些情报的外国间谍有很多	needs_chinese_translation	False
+03203	62.92	69.26	せっちゃんの両親はその情報活動の巻き添えを食って	셋짱의 부모는 그 정보 활동에 휘말려서		小节的父母被那场情报活动牵连	needs_chinese_translation	False
+03204	69.26	69.98	そんな	그런		怎么会	needs_chinese_translation	False

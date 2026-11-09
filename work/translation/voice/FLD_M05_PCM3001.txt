@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03250	0.0	1.84	いつ帰ってくんねやろか	언제 돌아올까		什么时候才回来啊	needs_chinese_translation	False
+03251	1.84	5.44	そうね、今4時でしょ?	글쎄, 지금 4시지?		是啊，现在4点吧？	needs_chinese_translation	False
+03252	5.44	7.72	もうそろそろだと思うけど	이제 슬슬 올 때가 됐다고 생각하는데		我觉得快了吧	needs_chinese_translation	False
+03253	7.72	11.04	信長君が姿見せたら早速仕掛けんで	노부나가 군이 모습을 보이면 바로 시험해 볼 거야		信长一露面就马上动手	needs_chinese_translation	False
+03254	11.04	12.52	仕掛けるって?	시험한다니?		动手？	needs_chinese_translation	False
+03255	12.52	16.0	再起やったら、うちらの攻撃をしのげるやろ?	사이키라면 우리 공격 정도는 막아낼 수 있겠지?		重启的话，应该能扛住我们的攻击吧？	needs_chinese_translation	False
+03256	16.0	18.5	ま、軽くでいいんや	뭐, 가볍게 하면 돼		嘛，轻一点就行	needs_chinese_translation	False
+03257	18.5	21.38	それで、テストしてみて合格やったら	그래서 테스트해 보고 합격이면		然后试一下，要是合格了	needs_chinese_translation	False
+03258	21.38	24.26	条件面での話し合いっちゅやつや	조건 면에서 협상하는 거지		再谈条件那些事	needs_chinese_translation	False
+03259	24.26	26.72	やっぱそうするしかないよな	역시 그렇게 할 수밖에 없겠지		果然只能这么做了	needs_chinese_translation	False

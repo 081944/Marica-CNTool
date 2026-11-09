@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03141	0.0	2.8	おかえりなさい。信長君の意識が戻ったわ。	어서 와. 노부나가 군의 의식이 돌아왔어.		你们回来了。信长恢复意识了。	needs_chinese_translation	False

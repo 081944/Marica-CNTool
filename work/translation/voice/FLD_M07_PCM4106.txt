@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03989	0.0	3.44	ナイルの雫はいただいた。さらばだ、黄色い豚ども。	나일의 눈물은 가져가겠다. 잘 있거라, 노란 돼지들아.		尼罗河之滴我收下了。永别了，黄皮猪们。	needs_chinese_translation	False

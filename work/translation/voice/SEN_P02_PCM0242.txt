@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05874	0.0	5.88	祖父の無念はこの私が晴らす	할아버지의 한은 이 내가 풀어주마		祖父的遗恨由我来洗清	needs_chinese_translation	False

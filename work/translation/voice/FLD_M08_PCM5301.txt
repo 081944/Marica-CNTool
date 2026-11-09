@@ -1,0 +1,23 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04414	0.0	2.0	ここにいつまで泊まろうか	여기서 언제까지 묵을까		要在这儿住到什么时候	needs_chinese_translation	False
+04415	2.0	3.4	そやな	글쎄		是啊	needs_chinese_translation	False
+04416	3.4	7.32	カオスがここを見つけるのは時間の問題や	카오스가 여기를 찾아내는 건 시간 문제야		混沌找到这里只是时间问题	needs_chinese_translation	False
+04417	7.32	11.32	迷惑かける前に出て行った方が良さそうやな	폐 끼치기 전에 나가는 게 좋겠어		最好在给人家添麻烦之前离开	needs_chinese_translation	False
+04418	11.32	12.5	そうかしら	그럴까		是吗	needs_chinese_translation	False
+04419	12.5	16.88	カオスにしても警察の目から逃げながら動き回っているはずよ	카오스도 경찰의 눈을 피해 움직이고 있을 거야		混沌也一样，应该是边躲警察边行动的	needs_chinese_translation	False
+04420	16.88	21.42	ここでじっとしていれば外に出るより時間は稼げると思うわ	여기서 가만히 있으면 밖에 나가는 것보다 시간을 벌 수 있다고 생각해		我觉得待在这儿不动，比出去更能争取时间	needs_chinese_translation	False
+04421	21.42	26.18	ならこれからどうするかを話し合おうよ	그럼 앞으로 어떻게 할지 의논하자		那就商量接下来怎么办吧	needs_chinese_translation	False
+04422	26.18	26.68	そうね	그래		是啊	needs_chinese_translation	False
+04423	26.68	30.24	まず私たちが命を狙われないようにするには	먼저 우리가 목숨을 노려지지 않으려면		首先，要让我们不被盯上性命	needs_chinese_translation	False
+04424	30.24	32.3	3つの方法があると思うわ	세 가지 방법이 있다고 생각해		我想有三个办法	needs_chinese_translation	False
+04425	32.3	33.2	3つ?	세 가지?		三个？	needs_chinese_translation	False
+04426	33.92	37.54	1つは敵の手が届かないような場所に逃げる	하나는 적의 손이 닿지 않는 곳으로 도망치는 것		一是逃到敌人手伸不到的地方	needs_chinese_translation	False
+04427	37.54	43.7	1つはファクト機関と交渉して私たちから手を引いてもらう	하나는 팩트 기관과 협상해서 우리에게서 손을 떼게 하는 것		一是跟法克特机关谈，让他们放手	needs_chinese_translation	False
+04428	43.7	48.04	最後の1つは敵のリーダートゥルーマンを追い詰めて	마지막 하나는 적의 리더 트루먼을 궁지에 몰아넣어서		最后一个，是把敌方首领楚门逼到绝境	needs_chinese_translation	False
+04429	48.04	49.6	手が出せないようにする	손을 못 쓰게 만드는 것		让他们动不了手	needs_chinese_translation	False
+04430	49.6	53.44	2つ目と3つ目は重なる部分が多いね	두 번째와 세 번째는 겹치는 부분이 많네		第二个和第三个重叠的部分很多	needs_chinese_translation	False
+04431	53.44	57.44	簡単に言うなら、脅して手を引かせるってわけやな。	간단히 말하면, 협박해서 손 떼게 한다는 거네.		简单说，就是威胁他们放手	needs_chinese_translation	False
+04432	57.44	58.44	ええ。	응.		是。	needs_chinese_translation	False
+04433	58.44	64.44	そやけど、簡単には行けへんで。情報を引き出すだけで消されるような組織や。	하지만, 쉽게는 안 돼. 정보를 캐내기만 해도 지워지는 조직이야.		可没那么容易。对方可是光打听情报就会被消掉的组织。	needs_chinese_translation	False
+04434	64.44	68.44	トゥルーマンって奴に直接仕掛けんと手を引かせんのは難しいわ。	트루먼이라는 녀석에게 직접 덤비지 않으면 손 떼게 하기는 어려워.		不直接对楚门那家伙下手，很难让他们收手。	needs_chinese_translation	False
+04435	68.44	70.44	そうだね。	그러네.		是啊。	needs_chinese_translation	False

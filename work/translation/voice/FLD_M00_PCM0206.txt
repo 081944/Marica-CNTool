@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00068	0.0	2.9	うちの夕飯なの! 返してください!	우리 저녁거리예요! 돌려주세요!		那是我们家的晚饭！还给我！	needs_chinese_translation	False
+00069	3.1	5.4	あ、ああ…	아, 아아…		啊、啊啊……	needs_chinese_translation	False

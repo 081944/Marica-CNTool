@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02758	0.0	3.86	あなたは自分のやったことを全然理解していない	넌 네가 한 짓을 전혀 이해 못 하고 있어		你完全不懂自己做了什么	needs_chinese_translation	False
+02759	3.86	8.1	音に惑わされて暴動の被害者になった人の中には	소리에 휘둘려서 폭동 피해자가 된 사람들 중엔		被声音迷惑成为暴动受害者的人里	needs_chinese_translation	False
+02760	8.1	11.96	あなたと同じくらいの子供だっていっぱいいたんだから	너랑 비슷한 나이의 아이도 잔뜩 있었단 말이야		也有很多和你一样大的孩子	needs_chinese_translation	False

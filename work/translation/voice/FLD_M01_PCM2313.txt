@@ -1,0 +1,28 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00738	0.0	5.76	そうか。父さんは反対はしないが、だけどな、マリカ。	그래. 아빠는 반대는 안 하지만, 그래도, 마리카.		这样啊。爸爸不反对，不过啊，玛丽卡。	needs_chinese_translation	False
+00739	6.32	6.6	うん。	응.		嗯。	needs_chinese_translation	False
+00740	7.46	12.86	T代は今も昔も難関中の難関だ。生半可な覚悟じゃ受からんぞ。	T대는 예나 지금이나 난관 중의 난관이야. 어설픈 각오로는 못 붙어.		Ｔ大无论何时都是难关中的难关。半吊子的决心考不上。	needs_chinese_translation	False
+00741	13.44	19.54	そうだよね。だから私、この夏休み使っていっぱい勉強する。	맞아. 그러니까 나, 이 여름방학 써서 엄청 공부할 거야.		是啊。所以我要用这个暑假好好学。	needs_chinese_translation	False
+00742	19.54	20.06	ああ。	그래.		嗯。	needs_chinese_translation	False
+00743	21.2	28.58	マリカは嘘をついていない。娘の真剣なる眼差しを父ヒロトはそう判断した。	마리카는 거짓말을 하지 않고 있다. 딸의 진지한 눈빛을 아버지 히로토는 그렇게 판단했다.		玛丽卡没有说谎。父亲博人从女儿认真的眼神中这样判断。	needs_chinese_translation	False
+00744	30.0	32.78	マリカがそこまで本気になった姿を父さんは知らん	마리카가 그렇게까지 진심이 된 모습을 아빠는 모르겠구나		爸爸还没见过玛丽卡这么认真	needs_chinese_translation	False
+00745	32.78	34.98	全面的に協力するぞ	전면적으로 협력할게		我全面支持你	needs_chinese_translation	False
+00746	34.98	35.8	父さん	아빠		爸爸	needs_chinese_translation	False
+00747	35.8	38.02	予備校なんかも早く選ばないとな	입시학원 같은 것도 빨리 골라야겠구나		补习班也得早点选	needs_chinese_translation	False
+00748	38.02	38.52	うん	응		嗯	needs_chinese_translation	False
+00749	38.52	39.76	それと	그리고		还有	needs_chinese_translation	False
+00750	39.76	41.78	あ、そうだな	아, 맞다		啊，对了	needs_chinese_translation	False
+00751	41.78	45.16	エジプト旅行は中止しないとな	이집트 여행은 취소해야겠구나		埃及旅行得取消	needs_chinese_translation	False
+00752	45.16	45.46	え?	뭐?		诶？	needs_chinese_translation	False
+00753	46.02	48.08	あ、それはいいの	아, 그건 괜찮아		啊，那个不用	needs_chinese_translation	False
+00754	48.08	50.44	私留守番して勉強してるから	나 집 보면서 공부할 거니까		我留下来学习	needs_chinese_translation	False
+00755	50.44	53.28	父さんやアルミたちで行ってきていいんだよ	아빠랑 아루미 일행끼리 다녀와도 돼		爸爸和阿露美他们去就好	needs_chinese_translation	False
+00756	53.28	54.3	でもな	그래도		可是	needs_chinese_translation	False
+00757	54.3	56.54	もう飛行機とか全部取っちゃったんでしょ	이미 비행기도 다 예약해뒀잖아		机票什么都订好了吧	needs_chinese_translation	False
+00758	56.54	58.98	アルミも楽しみにしてたのに	아루미도 기대하고 있었는데		阿露美也很期待	needs_chinese_translation	False
+00759	58.98	61.72	ね、行ってきていいんだよ	응, 다녀와도 돼		呐，你们去吧	needs_chinese_translation	False
+00760	61.72	63.52	そ、そうか?	그, 그런가?		是、是吗？	needs_chinese_translation	False
+00761	63.8	64.08	うん	응		嗯	needs_chinese_translation	False
+00762	64.08	67.52	だけどな、勉強しても無理だったからって	근데 말이야, 공부해도 안 됐다고 해서		不过啊，就算学了也不行的话	needs_chinese_translation	False
+00763	67.52	69.74	その時にはわがままを言うんじゃないぞ	그때 가서 투정 부리면 안 된다		到时候可别耍任性	needs_chinese_translation	False
+00764	69.74	71.3	言わない言わない	안 해 안 해		不会不会	needs_chinese_translation	False

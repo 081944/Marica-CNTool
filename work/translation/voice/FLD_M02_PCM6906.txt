@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01578	0.0	2.74	長い話になるけど、かまへんか?	긴 얘기가 될 건데 괜찮나?		会是长话，行吗？	needs_chinese_translation	False

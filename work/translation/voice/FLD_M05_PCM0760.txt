@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03001	0.0	1.22	製薬工場?	제약 공장?		制药工厂？	needs_chinese_translation	False
+03002	1.96	4.68	ええ、ここが私たちの研究所	네, 여기가 우리 연구소야		是的，这里就是我们的研究所	needs_chinese_translation	False

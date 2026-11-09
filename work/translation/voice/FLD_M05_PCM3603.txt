@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03395	0.0	1.0	どうしたんだ!	왜 그래!		怎么了！	needs_chinese_translation	False
+03396	1.76	2.76	ケイチ…	케이치…		刑警……	needs_chinese_translation	False
+03397	3.94	4.94	そうか…	그런가…		这样啊……	needs_chinese_translation	False
+03398	5.36	6.94	どうしたんだ、ヤマイケ君!	왜 그래, 야마키 군!		怎么了，山木！	needs_chinese_translation	False
+03399	8.0	9.0	あいつらが…	그놈들이…		他们……	needs_chinese_translation	False
+03400	9.4	10.4	あいつら?	그놈들?		他们？	needs_chinese_translation	False
+03401	10.6	12.1	あいつらが来るんだ!	그놈들이 온다고!		他们要来了！	needs_chinese_translation	False
+03402	12.1	13.2	僕も殺される!	나도 죽을 거야!		我也会被杀！	needs_chinese_translation	False
+03403	13.2	14.1	誰なんだ!	누구야!		是谁！	needs_chinese_translation	False
+03404	14.1	15.4	あいつらって誰なんだ!	그놈들이 누군데!		他们到底是谁！	needs_chinese_translation	False

@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03391	0.0	1.56	閉じ込められた?	갇혔어?		被关起来了？	needs_chinese_translation	False
+03392	1.56	3.0	僕は捕まったのか?	내가 붙잡힌 건가?		我被抓了吗？	needs_chinese_translation	False
+03393	3.0	4.14	だ、出してくれ!	내, 내보내 줘!		放、放我出去！	needs_chinese_translation	False
+03394	4.14	5.5	ここから出してくれ!	여기서 내보내 줘!		放我出去！	needs_chinese_translation	False

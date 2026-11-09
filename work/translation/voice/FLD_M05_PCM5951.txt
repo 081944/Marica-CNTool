@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03587	0.0	2.7	最近、連中の動きも無いわね。	요즘, 놈들 움직임도 없네.		最近那帮人也没动静了。	needs_chinese_translation	False
+03588	3.1	3.9	そやな。	그러게.		是啊。	needs_chinese_translation	False
+03589	4.7	7.0	あんだけでかい爆撃機が落とされたんや。	그만큼 큰 폭격기가 격추됐잖아.		那么大的轰炸机都被打下来了。	needs_chinese_translation	False
+03590	7.6	9.2	しばらく撃つ手が無いんやろ。	당분간 손쓸 방법이 없겠지.		暂时没别的招了吧。	needs_chinese_translation	False
+03591	9.5	10.5	それもそうね。	그것도 그렇네.		也是。	needs_chinese_translation	False

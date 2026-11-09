@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01814	0.0	2.56	暗殺プロフェッショナル キラーゼロ	암살 프로페셔널 킬러 제로		暗杀专家　杀手零	needs_chinese_translation	False
+01815	2.56	4.16	参上いたしました	대령했습니다		前来报到	needs_chinese_translation	False
+01816	4.16	4.74	うん	음		嗯	needs_chinese_translation	False
+01817	4.74	7.2	で トゥルーマン	그래서, 트루먼		那么，楚门	needs_chinese_translation	False
+01818	7.2	10.1	今回のターゲットはいかなる人物で	이번 표적은 어떤 인물입니까		这次的目标是什么人	needs_chinese_translation	False
+01819	10.1	11.36	こいつだ	이 녀석이다		这个	needs_chinese_translation	False

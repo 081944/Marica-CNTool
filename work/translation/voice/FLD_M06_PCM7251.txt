@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03864	0.0	1.56	トゥルーマンは追い詰められていた。	트루먼은 궁지에 몰려 있었다.		楚门被逼到了绝境。	needs_chinese_translation	False
+03865	2.38	6.08	彼の武器はアメリカ製のリボルバー式拳銃が一丁。	그의 무기는 미국제 리볼버식 권총 한 자루.		他的武器只有一把美制左轮手枪。	needs_chinese_translation	False
+03866	7.14	8.62	部下も側近もいなかった。	부하도 측근도 없었다.		既没有部下也没有亲信。	needs_chinese_translation	False
+03867	9.78	12.42	そこは茨製薬の工場跡。	그곳은 이바라 제약 공장 터.		那里是茨制药的工厂旧址。	needs_chinese_translation	False
+03868	13.56	16.3	マリカが事件に関わる発端となった場所である。	마리카가 사건에 휘말린 발단이 된 장소다.		也是玛丽卡被卷入事件的开端之地。	needs_chinese_translation	False

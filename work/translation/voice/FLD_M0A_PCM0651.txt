@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04821	0.0	1.84	まるで罠にかかったネズミだね	마치 덫에 걸린 쥐네		简直像掉进陷阱的老鼠	needs_chinese_translation	False
+04822	1.84	3.8	中央公園以来だな	중앙 공원 이후로 처음이군		自中央公园以来啊	needs_chinese_translation	False
+04823	3.8	5.4	私は蘭の姉	나는 란의 언니		我是兰的姐姐	needs_chinese_translation	False
+04824	5.4	6.84	総工姉妹 凛	난 란의 언니, 장갑 자매 린	받아쓰기 대조(2026-10-25 하스피 승인) — C «蘭の姉、装甲姉妹リン»	总工姐妹，凛	needs_chinese_translation	False
+04825	6.84	10.16	神崎さん どうする?	칸자키 씨, 어떻게 할래?		神崎，怎么办？	needs_chinese_translation	False
+04826	10.84	11.98	敵が多すぎるわ	적이 너무 많아		敌人太多了	needs_chinese_translation	False
+04827	11.98	13.06	明さん	아키라 씨		明	needs_chinese_translation	False
+04828	13.06	14.78	どっかにテレポルシカ	어디로든 텔레포트하는 수밖에 없겠네	받아쓰기 대조(2026-10-25 하스피 승인) — C «テレポるしかあらへん»	想瞬移也没处可去	needs_chinese_translation	False
+04829	14.78	15.72	あらへんな	없다 아이가		确实没有	needs_chinese_translation	False
+04830	15.72	17.0	逃げるつもり?	도망칠 생각이야?		想逃？	needs_chinese_translation	False
+04831	17.46	20.1	お前たちの欲しい情報はすぐそこにあるのだぞ	너희가 원하는 정보는 바로 저기에 있다		你们想要的情报就在眼前	needs_chinese_translation	False

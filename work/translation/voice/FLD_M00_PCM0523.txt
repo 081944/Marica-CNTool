@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00327	0.0	4.42	マリカの問いに答えられる者は、だが、ここにはいなかった。	마리카의 물음에 답할 수 있는 자는, 하지만, 이곳에는 없었다.		然而，能回答玛丽卡疑问的人，并不在这里。	needs_chinese_translation	False
+00328	6.02	10.9	バルブが読み覚ました超能力、それは、選ばれた力。	밸브가 일깨운 초능력, 그것은, 선택받은 힘.		增幅阀唤醒的超能力，那是被选中的力量。	needs_chinese_translation	False

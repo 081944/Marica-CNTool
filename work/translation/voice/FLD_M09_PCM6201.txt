@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04698	0.0	2.7	この気配って	이 기척은		这气息是	needs_chinese_translation	False
+04699	2.7	4.42	知ってる	알고 있어		我知道	needs_chinese_translation	False
+04700	4.42	6.46	一度感じた気配	한 번 느꼈던 기척		感觉过的气息	needs_chinese_translation	False

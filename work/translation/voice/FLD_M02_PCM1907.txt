@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01181	0.0	1.42	脱出成功っと。	탈출 성공.		脱出成功。	needs_chinese_translation	False
+01182	2.72	4.1	金本明の力。	카네모토 아키라의 힘.		金本明的力量。	needs_chinese_translation	False
+01183	5.1	9.54	それは、自由に空間を移動することができる空間跳躍。	그것은 자유롭게 공간을 이동할 수 있는 공간 도약.		那是能自由在空间移动的空间跳跃。	needs_chinese_translation	False
+01184	10.44	12.96	すなわち、テレポーテーションである。	즉, 텔레포테이션이다.		也就是传送。	needs_chinese_translation	False

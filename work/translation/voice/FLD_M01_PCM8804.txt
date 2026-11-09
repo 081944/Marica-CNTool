@@ -1,0 +1,31 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01037	0.0	2.0	あのね、マリカちゃん	있잖아, 마리카		那个，玛丽卡	needs_chinese_translation	False
+01038	2.0	3.0	ん?	응?		嗯？	needs_chinese_translation	False
+01039	3.0	4.0	なに?	뭐?		什么？	needs_chinese_translation	False
+01040	4.0	8.0	けいこね、明日すごいことするんだよ	케이코 말이야, 내일 굉장한 걸 한다?		惠子明天要做件厉害的事	needs_chinese_translation	False
+01041	8.0	9.0	すごいこと?	굉장한 거?		厉害的事？	needs_chinese_translation	False
+01042	9.0	11.0	ふふ、あっててごらん	후후, 맞춰봐		呵呵，猜猜看	needs_chinese_translation	False
+01043	14.0	16.0	え、もしかして	어, 혹시		诶，难道	needs_chinese_translation	False
+01044	16.0	19.0	やだ!そっち方面じゃないよ!	싫어! 그쪽 방면 아니야!		讨厌！不是那方面！	needs_chinese_translation	False
+01045	19.0	23.0	もう、うーん、けいこね、オーディション受けるんだ	참, 음~, 케이코 오디션 볼 거야		真是的，嗯，惠子要去参加选拔	needs_chinese_translation	False
+01046	23.0	26.0	オーディション?なの?	오디션? 정말?		选拔？你吗？	needs_chinese_translation	False
+01047	26.0	28.0	新しくできた芸能プロダクションの	새로 생긴 연예 기획사의		新成立的演艺公司	needs_chinese_translation	False
+01048	28.0	29.0	すごいでしょ!	대단하지!		厉害吧！	needs_chinese_translation	False
+01049	29.0	31.0	うん、すごい!	응, 대단해!		嗯，厉害！	needs_chinese_translation	False
+01050	31.0	36.0	でさ、もしマリカちゃんがよければついてきてくれないかなーって	그래서 말인데, 마리카만 괜찮으면 같이 가주지 않을까 해서		所以，玛丽卡愿意的话能陪我去吗	needs_chinese_translation	False
+01051	36.0	38.0	いくいく!	갈래 갈래!		去去！	needs_chinese_translation	False
+01052	38.0	40.0	と、だめだ	아, 안 되겠다		不、不行	needs_chinese_translation	False
+01053	40.0	42.0	え?どうして?	어? 왜?		诶？为什么？	needs_chinese_translation	False
+01054	42.0	47.0	明日は大切な電話が来るの、時間もわからないんだ	내일은 중요한 전화가 오는데, 시간도 몰라		明天有重要的电话，不知道几点	needs_chinese_translation	False
+01055	47.0	49.0	そっかー	그렇구나~		这样啊	needs_chinese_translation	False
+01056	49.0	52.0	でも、結果はすぐ出るんでしょ?教えて	그래도 결과는 바로 나오지? 알려줘		不过结果很快出来吧？告诉我	needs_chinese_translation	False
+01057	52.0	55.0	うん、マリカちゃんにだったらいいよ	응, 마리카한테라면 괜찮아		嗯，是玛丽卡的话可以	needs_chinese_translation	False
+01058	55.0	58.0	でも、もし起きたらいっぱい愚痴聞かせちゃうぞ	하지만 만약 떨어지면 푸념 잔뜩 들려줄 거야		可要是我落选了，你可要听我大吐苦水	needs_chinese_translation	False
+01059	59.0	61.54	ケーコなら大丈夫だよ	케이코라면 괜찮아		惠子的话没问题	needs_chinese_translation	False
+01060	61.54	64.52	だって可愛いし明るいもん	귀엽고 밝잖아		因为又可爱又开朗	needs_chinese_translation	False
+01061	64.52	67.44	何よ	뭐야 그게		什么啊	needs_chinese_translation	False
+01062	67.44	69.06	ありがとう	고마워		谢谢	needs_chinese_translation	False
+01063	69.06	72.2	やっぱり不安だもん	역시 불안하거든		还是会不安嘛	needs_chinese_translation	False
+01064	72.2	74.82	マリカちゃんにそう言ってもらえると嬉しい	마리카가 그렇게 말해주니 기뻐		玛丽卡这么说我很高兴	needs_chinese_translation	False
+01065	74.82	76.0	ケーコ	케이코		惠子	needs_chinese_translation	False
+01066	76.0	77.84	じゃあねー	그럼 안녕~		再见～	needs_chinese_translation	False

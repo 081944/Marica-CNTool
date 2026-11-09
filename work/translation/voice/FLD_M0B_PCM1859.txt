@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05090	0.0	2.84	ウチは、ファクトはおもろいと思うで。	난 팩트는 재밌다고 생각해.		我觉得法克特挺有意思的。	needs_chinese_translation	False
+05091	3.24	4.02	アキラさん。	아키라 씨.		明。	needs_chinese_translation	False
+05092	4.7	7.2	ウチは汚い大人やポリが嫌いや。	난 더러운 어른이랑 경찰이 싫어.		我讨厌肮脏的大人和警察。	needs_chinese_translation	False
+05093	8.38	10.74	マリカやカナメにしてもそういう部分はあるやろ。	마리카랑 카나메도 그런 면은 있잖아.		玛丽卡和卡娜美也有这种部分吧。	needs_chinese_translation	False
+05094	11.38	12.98	うーん、まあね。	으음, 뭐 그렇지.		嗯，算是吧。	needs_chinese_translation	False
+05095	13.6	15.34	そんな連中に牙を剥く。	그런 놈들에게 송곳니를 드러내지.		对那种家伙龇牙。	needs_chinese_translation	False
+05096	16.34	18.94	ファクトは賞味の話、おもろいと思う。	팩트는 솔직히 말해서, 재밌다고 생각해.		法克特嘛，说实话我觉得有意思。	needs_chinese_translation	False
+05097	19.32	20.1	ほうほう。	호오 호오.		哦哦。	needs_chinese_translation	False
+05098	20.56	21.38	せやけどな。	근데 말이야.		不过啊。	needs_chinese_translation	False
+05099	21.98	26.4	連中のやり方は、カナメが言うてる通り無差別や。	놈들의 방식은 카나메가 말한 대로 무차별이야.		那帮人的做法，就像卡娜美说的，是不分对象的。	needs_chinese_translation	False
+05100	27.44	28.46	ウチはそこがすか。	난 그게 싫어.		我就受不了这点	needs_chinese_translation	False
+05101	28.46	29.74	なるほど	과연		原来如此	needs_chinese_translation	False
+05102	29.74	33.94	ですが誰かがそれをやらなければならない	하지만 누군가는 그것을 해야 합니다		但总得有人去做	needs_chinese_translation	False
+05103	33.94	37.72	でなければこの国はいつか膨張の末破裂する	그렇지 않으면 이 나라는 언젠가 팽창 끝에 파열할 겁니다		否则这个国家迟早会在膨胀之后破裂	needs_chinese_translation	False
+05104	37.72	39.68	なんやあんた	뭐야 당신		什么啊你这人	needs_chinese_translation	False

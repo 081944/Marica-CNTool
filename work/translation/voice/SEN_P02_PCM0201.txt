@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05744	0.0	1.58	これは偶然なのか?	이건 우연인가?		这是偶然吗？	needs_chinese_translation	False
+05745	1.72	2.64	それとも必然?	아니면 필연?		还是必然？	needs_chinese_translation	False
+05746	3.56	6.36	バルブがこの娘の力を目覚めさせたのか?	밸브가 이 소녀의 힘을 깨운 건가?		是增幅管让这女孩的力量觉醒了吗？	needs_chinese_translation	False
+05747	7.28	10.04	バルブは弾が当たる前に破裂した	밸브는 탄환이 맞기 전에 파열했다		增幅管在子弹击中前就破裂了	needs_chinese_translation	False
+05748	10.04	14.84	あいつのポテンシャルが増幅量を超えていたのかよ	저놈의 포텐셜이 증폭량을 초과했던 거냐		那家伙的潜力超过了增幅量吗	needs_chinese_translation	False
+05749	14.84	19.24	バカな!あのバルブは999SPまで対応しているはずだ	말도 안 돼! 그 밸브는 999SP까지 대응할 텐데		不可能！那增幅管应该能撑到999SP	needs_chinese_translation	False
+05750	19.24	22.7	しかしここで帰ったら俺たちが殺されてしまう	하지만 여기서 돌아가면 우리가 죽임당하고 만다		但要是就这么回去，我们会被杀的	needs_chinese_translation	False

@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00199	0.0	1.66	外国なんて行けないよ	외국 같은 거 못 가		哪能去国外啊	needs_chinese_translation	False
+00200	1.66	6.12	あの事件警察に届けたらきっとゴタゴタするんだから	그 사건 경찰에 신고하면 분명 복잡해질 테니까		那件事报警的话肯定一堆麻烦	needs_chinese_translation	False
+00201	6.12	8.72	二人組がすぐ捕まればいいんだけど	그 두 명이 빨리 잡히면 좋겠는데		那两个人能马上被抓就好了	needs_chinese_translation	False
+00202	8.72	10.76	もし逃げてたら	만약 도망쳤다면		要是跑了的话	needs_chinese_translation	False

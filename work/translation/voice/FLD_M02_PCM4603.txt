@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01418	1.9	3.8	つくづくワンパターンやな	정말 매번 똑같네		真是老一套啊	needs_chinese_translation	False
+01419	3.8	5.8	仕方ないよ、アキラさん	어쩔 수 없잖아, 아키라 씨		没办法啊，明	needs_chinese_translation	False
+01420	5.8	7.6	分かってるて、マリカ	알고 있다 아이가, 마리카		我知道，玛丽卡	needs_chinese_translation	False
+01421	7.6	10.3	ほな、こいつを回収して退散や	그럼 이 녀석을 회수하고 튀자		那就收拾这家伙走人	needs_chinese_translation	False

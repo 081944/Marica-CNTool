@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05802	0.0	7.0	一人じゃダメ。二人の力を合わせないと使えない。PKバスターってとこかしら?	혼자선 안 돼. 둘의 힘을 합쳐야만 쓸 수 있어. PK 버스터 정도 되려나?		一个人不行。得两人合力才能用。大概叫念力爆击吧？	needs_chinese_translation	False
+05803	7.0	11.0	戦ってる最中に気づく。なんちやちゃ、こいつ。	싸우는 도중에 눈치챘어. 뭐 이런 녀석이 다 있어.		打的时候才发现。这家伙什么玩意儿。	needs_chinese_translation	False

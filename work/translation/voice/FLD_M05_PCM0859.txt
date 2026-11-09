@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03075	0.0	3.14	博士、ファクト機関のことを教えてもらえないかしら?	박사님, 팩트 기관에 대해 가르쳐 주실 수 있을까요?		博士，能不能给我们讲讲法克特机关的事？	needs_chinese_translation	False
+03076	4.02	6.42	そうだな。ファクト機関。	그래. 팩트 기관 말이지.		好啊。法克特机关啊。	needs_chinese_translation	False
+03077	7.52	12.48	ファクション・オブ・ツルーは、様々な外国の資本によって作られた秘密結社だ。	팩션 오브 트루스는 여러 외국 자본이 만든 비밀결사일세.		真实派是由各国资本建立的秘密结社。	needs_chinese_translation	False
+03078	13.74	16.76	その目的は、世界真実の実現。	그 목적은 세계 진실의 실현.		其目的是实现世界的真实。	needs_chinese_translation	False
+03079	18.2	23.8	本来、日本政府の脅迫や組織に邪魔な要人を暗殺、誘拐することにあった。	원래는 일본 정부를 협박하거나 조직에 방해되는 요인을 암살, 유괴하는 것이 목적이었지.		本来是为了威胁日本政府，暗杀、绑架对组织碍事的要人。	needs_chinese_translation	False
+03080	25.5	29.3	俺もあの当時は、日本政府に恨みを持っていたんだな。	나도 그 당시엔 일본 정부에 원한을 품고 있었다네.		我那时候也恨着日本政府。	needs_chinese_translation	False
+03081	30.0	34.82	しかしあの男が二代目のトゥルーマンに収まった時期から	하지만 그 남자가 2대 트루먼 자리에 앉은 시기부터		但从那男人坐上第二代楚门的位置开始	needs_chinese_translation	False
+03082	34.82	38.58	組織の目的は演出を始めた	조직의 목적이 변질되기 시작했네		组织的目的就开始变成一出戏了	needs_chinese_translation	False
+03083	38.58	39.46	二代目?	2대?		第二代？	needs_chinese_translation	False
+03084	40.28	43.5	あの男は弁説でスポンサーたちに取り入り	그 남자는 말솜씨로 스폰서들에게 파고들어		那男人凭一张巧嘴讨好了赞助者们	needs_chinese_translation	False
+03085	43.5	44.82	組織を私物化した	조직을 사유화했지		把组织变成了私人物品	needs_chinese_translation	False
+03086	44.82	47.64	今のファクトは	지금의 팩트는		现在的法克特	needs_chinese_translation	False
+03087	47.64	50.78	あの子男のストレスを発散するための	그 쩨쩨한 사내의 스트레스를 풀기 위한		只是那小男人发泄压力的	needs_chinese_translation	False
+03088	50.78	52.12	歪な集団でしかない	뒤틀린 집단일 뿐이야		扭曲集团罢了	needs_chinese_translation	False

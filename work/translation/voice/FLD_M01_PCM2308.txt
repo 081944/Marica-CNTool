@@ -1,0 +1,20 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00702	0.0	3.38	ねえ、マリカ。T代の話、本当なの?	있잖아, 마리카. T대 얘기, 진짜야?		呐玛丽卡。Ｔ大的事是真的吗？	needs_chinese_translation	False
+00703	3.68	4.64	もちろんよ。	당연하지.		当然。	needs_chinese_translation	False
+00704	5.94	11.66	父さんは浮ついてるけど、母さんまだわからないわ。マリカがどうしてそんなこと言い出すのか。	아빠는 들떠 있지만, 엄마는 아직 모르겠어. 마리카가 왜 갑자기 그런 말을 하는 건지.		爸爸飘了，可妈妈还不明白。玛丽卡为什么突然说这种话。	needs_chinese_translation	False
+00705	12.08	15.84	言ったでしょ。私、自分の力を試してみたいの。	말했잖아. 나, 내 힘을 시험해보고 싶어.		说过了吧。我想试试自己的力量。	needs_chinese_translation	False
+00706	17.66	18.28	マリカ。	마리카.		玛丽卡。	needs_chinese_translation	False
+00707	18.8	18.98	え?	어?		诶？	needs_chinese_translation	False
+00708	19.84	21.5	母さんたちがいない間だけど。	엄마들 없는 동안인데.		我们不在的这段时间。	needs_chinese_translation	False
+00709	22.02	24.86	ご飯とかなら平気だよ。自分でできるから。	밥 같은 건 괜찮아. 혼자 할 수 있으니까.		吃饭什么的没问题。我自己能做。	needs_chinese_translation	False
+00710	25.14	29.36	ええ。父さんに頼んでお金は置いていくから。でね。	응. 아빠한테 부탁해서 돈은 두고 갈 테니까. 그리고.		嗯。我会让爸爸留些钱。还有。	needs_chinese_translation	False
+00711	29.36	30.06	うん	응		嗯	needs_chinese_translation	False
+00712	30.06	32.78	調子のおじいちゃんに電話しておくから	조시의 할아버지한테 전화해둘 테니까		我会给调子的外公打电话	needs_chinese_translation	False
+00713	32.78	34.52	いつでも遊びに行きなさい	언제든 놀러 가렴		随时去玩	needs_chinese_translation	False
+00714	34.52	35.84	調子の?	조시의?		调子的？	needs_chinese_translation	False
+00715	36.42	37.28	お盆もあるし	오봉도 있고		正好有盂兰盆节	needs_chinese_translation	False
+00716	37.28	40.36	おばあちゃんにお線香の一つでもあげてきなさい	할머니한테 향 하나라도 올리고 오렴		去给外婆上炷香	needs_chinese_translation	False
+00717	40.36	43.96	それに静かだから勉強もはかどるでしょ	게다가 조용하니까 공부도 잘될 거야		而且那里安静，学习也有效率	needs_chinese_translation	False
+00718	43.96	45.32	母さん	엄마		妈妈	needs_chinese_translation	False
+00719	45.32	48.12	いろいろと大変でしょうけど	여러모로 힘들겠지만		会有很多难处	needs_chinese_translation	False
+00720	48.12	49.66	頑張るのよ	힘내렴		要加油	needs_chinese_translation	False

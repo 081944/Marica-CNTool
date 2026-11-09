@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00203	0.0	2.8	おばあちゃん、マリカを守ってください。	할머니, 마리카를 지켜 주세요.		外婆，请保佑玛丽卡。	needs_chinese_translation	False
+00204	4.56	7.88	おばあちゃんの守り持ってなかったからあんなのに巻き込まれちゃったんだ。	할머니가 주신 부적을 안 갖고 있어서 그런 일에 휘말린 거야.		因为没带外婆的护身符，才会被那种事卷进去。	needs_chinese_translation	False
+00205	8.76	10.08	ごめんね、おばあちゃん。	미안해, 할머니.		对不起，外婆。	needs_chinese_translation	False

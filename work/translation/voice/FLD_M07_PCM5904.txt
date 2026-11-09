@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04085	0.0	4.58	具体的なことはよくわからないけど、太陽のようなものが落下してきて。	구체적인 건 잘 모르겠지만, 태양 같은 게 떨어져 와서.		具体的不太清楚，但像太阳一样的东西掉下来了。	needs_chinese_translation	False
+04086	5.84	8.92	これまでとは比べ物にならない大規模な作戦ね。	지금까지와는 비교도 안 되는 대규모 작전이네.		是跟以往没法比的大规模作战。	needs_chinese_translation	False
+04087	9.94	10.46	行ってみよう!	가 보자!		去看看吧！	needs_chinese_translation	False

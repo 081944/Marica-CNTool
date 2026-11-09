@@ -1,0 +1,29 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00391	0.0	0.58	おはよう	잘 잤어		早上好	needs_chinese_translation	False
+00392	0.58	1.9	おはようマリカ	잘 잤어, 마리카		早上好，玛丽卡	needs_chinese_translation	False
+00393	1.9	2.98	おはよう	잘 잤어		早上好	needs_chinese_translation	False
+00394	2.98	4.94	大工さん来てるんだ	목수 아저씨 오셨어		木匠来了啊	needs_chinese_translation	False
+00395	4.94	9.32	ああ保険が降りるのを待ってたらお客さんを呼べないからな	아, 보험금 나오는 거 기다렸다간 손님을 못 부르니까		嗯，等保险下来再修就没法招待客人了	needs_chinese_translation	False
+00396	9.32	12.36	昨日のは一体何だったんでしょうね	어제 있었던 일, 대체 뭐였을까요		昨天那到底是什么呢	needs_chinese_translation	False
+00397	12.36	16.18	カブラギさんが言ってたよ例のテロリストじゃないかって	가부라기 씨 말로는 그 테러리스트 아니냐더라		镝木先生说可能就是那伙恐怖分子	needs_chinese_translation	False
+00398	16.18	21.02	でも私煙くじゃらでとても人間には見えなかったわ	근데 난 연기투성이라 도저히 사람으로는 안 보였는데		可我看着一团烟雾，根本不像人	needs_chinese_translation	False
+00399	21.02	24.58	僕は見てないからわからないけど	난 못 봐서 모르겠지만		我没看到所以不知道	needs_chinese_translation	False
+00400	24.58	26.74	あ新聞にも出てるぞ	아, 신문에도 났어		啊，报纸上也登了	needs_chinese_translation	False
+00401	26.74	27.26	見せて	보여줘		给我看看	needs_chinese_translation	False
+00402	27.26	31.44	連続爆破テロ民家を襲撃	연속 폭파 테러, 민가 습격		连续爆炸袭击　袭击民宅	needs_chinese_translation	False
+00403	31.44	34.02	渋谷区代々木神崎さん	시부야구 요요기, 간자키 씨		涩谷区代代木神崎女士	needs_chinese_translation	False
+00404	34.02	36.54	うちのことだね	우리 집 얘기네		说的是我们家	needs_chinese_translation	False
+00405	36.54	40.76	こんなので新聞に載るのは嫌だけどね	이런 걸로 신문에 나는 건 싫은데		这种事上报纸真讨厌	needs_chinese_translation	False
+00406	40.76	43.66	現在犯人は逃走中であり	현재 범인은 도주 중이며		目前犯人正在逃窜	needs_chinese_translation	False
+00407	43.66	46.32	懸命の捜査が続けられている	필사적인 수사가 계속되고 있다		警方正在全力搜捕	needs_chinese_translation	False
+00408	46.32	48.48	なんでうちを襲ったのかしら	왜 우리 집을 습격한 걸까		为什么要袭击我们家	needs_chinese_translation	False
+00409	48.48	49.34	さてな	글쎄		谁知道呢	needs_chinese_translation	False
+00410	49.34	52.1	犯人はうちって	범인이 우리 집인데		犯人问我们家	needs_chinese_translation	False
+00411	52.1	53.9	神崎さんですかって尋ねたもの	간자키 씨 맞냐고 물어봤거든		是问是不是神崎家	needs_chinese_translation	False
+00412	53.9	55.14	そうか	그렇구나		这样啊	needs_chinese_translation	False
+00413	55.14	58.86	あ、僕に心当たりはないんだけどな	아, 난 짚이는 거 없는데		啊，我这边没什么线索	needs_chinese_translation	False
+00414	58.86	60.3	そりゃそうでしょ	그야 그렇겠지		那当然吧	needs_chinese_translation	False
+00415	60.3	62.74	テロリストに恨みを買うような仕事	테러리스트한테 원한 살 만한 일		会招恐怖分子恨的工作	needs_chinese_translation	False
+00416	62.74	64.14	あなたしてないでしょ	당신 안 했잖아		你没在做吧	needs_chinese_translation	False
+00417	64.14	65.86	あ、まあね	아, 뭐 그렇지		啊，算是吧	needs_chinese_translation	False
+00418	65.86	69.52	まあ、やっつけたから安心だけど	뭐, 해치웠으니까 안심이지만		不过都打倒了，也算安心	needs_chinese_translation	False

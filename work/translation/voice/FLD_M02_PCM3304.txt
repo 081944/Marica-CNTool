@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01265	0.0	1.8	今日は休みだよ	오늘은 쉬는 날이야		今天休息	needs_chinese_translation	False
+01266	1.8	3.1	マスター	마스터		老板	needs_chinese_translation	False
+01267	3.1	4.6	アキラちゃん?	아키라?		明？	needs_chinese_translation	False
+01268	4.6	7.1	事情は後で話すさかい	사정은 나중에 말할 테니까		事情待会儿说	needs_chinese_translation	False
+01269	7.1	8.8	二階貸してくれへんか	2층 좀 빌려줄 수 있어?		二楼能借我们用吗	needs_chinese_translation	False
+01270	8.8	10.8	お、おう	어, 어		哦、哦	needs_chinese_translation	False
+01271	10.8	11.6	お気に	고마워		挺中意嘛	needs_chinese_translation	False

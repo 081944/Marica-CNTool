@@ -1,0 +1,40 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02124	0.0	0.66	ムハマド!	무하마드!		穆罕默德！	needs_chinese_translation	False
+02125	1.56	1.74	は?	예?		是？	needs_chinese_translation	False
+02126	2.52	5.88	最終作戦、サンダーボルトの前哨戦だ!	최종 작전, 선더볼트의 전초전이다!		最终作战“雷霆”的前哨战！	needs_chinese_translation	False
+02127	6.72	8.7	君にコンドルの指揮を任せる。	자네에게 콘도르 지휘를 맡기겠다.		康多尔交给你指挥。	needs_chinese_translation	False
+02128	9.5	10.94	4日間の時間を稼げ!	나흘간 시간을 벌어라!		争取四天时间！	needs_chinese_translation	False
+02129	11.84	12.7	よろしいのですか?	괜찮으신가요?		可以吗？	needs_chinese_translation	False
+02130	13.88	17.26	実行隊長である私が本部を開けてしまっても。	실행대장인 제가 본부를 비워도요.		身为执行队长的我要离开本部。	needs_chinese_translation	False
+02131	17.8	21.94	しかしこの困難な状況でコンドルを運用できるのは君しかおらんのだ。	하지만 이 곤란한 상황에서 콘도르를 운용할 수 있는 건 자네뿐이다.		但在这种困境下能运用康多尔的只有你。	needs_chinese_translation	False
+02132	22.6	26.66	黄色い豚どもの使徒に真実の塊を打ち込んでくれ!	노란 돼지놈들의 사도에게 진실의 덩어리를 박아 넣어줘라!		把真实之块打进黄皮猪的使徒！	needs_chinese_translation	False
+02133	27.4	29.64	成功すれば政府中枢は麻痺!	성공하면 정부 중추는 마비된다!		成功的话政府中枢将麻痹！	needs_chinese_translation	False
+02134	30.0	33.84	混乱に乗じ工作員2000名をテレポートさせることができる	혼란을 틈타 공작원 2000명을 텔레포트시킬 수 있다		趁混乱传送2000名工作员	needs_chinese_translation	False
+02135	33.84	36.94	私が一つ懸念するのは	제가 한 가지 걱정되는 건		我有一点担心	needs_chinese_translation	False
+02136	36.94	40.32	神崎マリカたちの動向です	칸자키 마리카 일행의 동향입니다		神崎玛丽卡她们的动向	needs_chinese_translation	False
+02137	40.32	44.2	当然この機内にテレポートしてくるでしょう	당연히 이 기내로 텔레포트해 올 겁니다		她们当然会传送到这里	needs_chinese_translation	False
+02138	44.2	50.46	あやつらの力はオルガ様でも引き分けるほどと聞きます	그놈들의 힘은 올가 님조차 무승부에 그칠 정도라고 들었습니다		听说她们的力量连奥尔加大人只能打平	needs_chinese_translation	False
+02139	50.46	56.2	その上イバラとの協調もあるのなら侮れません	게다가 이바라와의 협력까지 있다면 얕볼 수 없습니다		再加上与茨合作就不可小看	needs_chinese_translation	False
+02140	56.2	62.52	君の部下をもってしても食い止めるのが難しいと言いたいのだな	자네 부하들로도 막아내기 어렵다는 말을 하고 싶은 거군		你是说就算你的部下也难挡住	needs_chinese_translation	False
+02141	62.52	63.06	はい	네		是	needs_chinese_translation	False
+02142	63.06	67.6	またソドムの柱を打ち込めたとしても	또한 소돔의 기둥을 박아 넣는다 해도		就算打进了索多玛之柱	needs_chinese_translation	False
+02143	67.6	69.7	その段階で我々が全滅したら	그 단계에서 저희가 전멸한다면		那时我们全灭的话	needs_chinese_translation	False
+02144	69.7	72.3	誰がトゥルーマンをお守りするのですか	누가 트루먼을 지켜드립니까		谁来保护楚门	needs_chinese_translation	False
+02145	72.3	74.1	親衛隊もおる	친위대도 있다		还有亲卫队	needs_chinese_translation	False
+02146	74.1	77.42	それにサイキどもがこの本拠地に来たのなら	게다가 사이키놈들이 이 본거지에 온다면		而且赛琪们要是来了这根据地	needs_chinese_translation	False
+02147	77.42	79.94	その段階で我々は破滅だ	그 단계에서 우리는 파멸이다		那时我们就完了	needs_chinese_translation	False
+02148	79.94	82.3	そういう論法になるだろう	그런 논리가 되겠지		就会变成这种论调	needs_chinese_translation	False
+02149	82.3	83.46	なるほど	과연		原来如此	needs_chinese_translation	False
+02150	83.46	87.42	もうあの化け物どもに対抗できる戦力などありはせんのだ	이제 그 괴물들에게 대항할 전력 따위는 없는 것이다		已经没有能对抗那些怪物的战力	needs_chinese_translation	False
+02151	87.42	90.62	であればこの国を滅ぼし	그렇다면 이 나라를 멸망시키고		那就毁灭这国家	needs_chinese_translation	False
+02152	90.62	95.92	我々の制圧下に置くことで勝利を収める他に生き延びる方法はない	우리 제압 아래 두어 승리를 거두는 것 외에는 살아남을 방법이 없다		置于我们统治下取胜，别无生路	needs_chinese_translation	False
+02153	95.92	96.96	はい	네		是	needs_chinese_translation	False
+02154	96.96	98.96	実を言うとな	실은 말이다		说实话	needs_chinese_translation	False
+02155	98.96	102.96	賢人同盟の動向も気になるのだ	현인동맹의 동향도 신경 쓰인다		我也在意贤人同盟的动向	needs_chinese_translation	False
+02156	102.96	106.24	戦果を上げておかなければ	전과를 올려두지 않으면		不取得战果的话	needs_chinese_translation	False
+02157	106.24	108.56	仮に私が解任になった後	만일 내가 해임된 후		万一我被解任后	needs_chinese_translation	False
+02158	108.56	111.1	君たちの立場も弱くなる	너희 입지도 약해진다		你们的立场也会变弱	needs_chinese_translation	False
+02159	111.1	113.68	トゥルーマン そのようなことを	트루먼, 그런 말씀을		楚门，那种事	needs_chinese_translation	False
+02160	113.68	119.06	私は傲慢な男ではない ここまでの失敗は謙虚に受け止めている	나는 오만한 남자가 아니다. 여기까지의 실패는 겸허히 받아들이고 있다		我不是傲慢的男人。至今的失败我虚心接受。	needs_chinese_translation	False
+02161	119.06	126.14	勇者ムハマドよ これからのファクションオブトゥルーは 君の手腕にかかっているのだ	용자 무하마드여, 앞으로의 팩션 오브 트루는 자네의 수완에 달려 있다		勇者穆罕默德，今后的真实派就靠你的手腕了	needs_chinese_translation	False
+02162	126.14	133.7	もったいないお言葉 このムハマド 必ずやソドムの柱を使徒に打ち込んでみせましょうぞ	과분한 말씀입니다. 이 무하마드, 반드시 소돔의 기둥을 사도에게 박아 넣어 보이겠습니다		不敢当。我穆罕默德一定把索多玛之柱打进使徒！	needs_chinese_translation	False

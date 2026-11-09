@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05790	0.0	6.4	オルガ様ですら仕留め損ねた才気を俺が	올가 님조차 처치하지 못한 사이키를 내가	받아쓰기 오인식 才気→サイキ(다시 받아쓰기)	连奥尔加大人都没能了结的超能力者，就由我	needs_chinese_translation	False
+05791	6.4	9.56	ご誠意か	후회하는 거냐		是吗	needs_chinese_translation	False
+05792	9.56	12.96	マリカすまん	마리카 미안하다		玛丽卡，对不起	needs_chinese_translation	False
+05793	12.96	14.66	うちが巻き込んだばっかりに	내가 끌어들인 탓에		都怪我把你卷进来	needs_chinese_translation	False
+05794	14.66	16.66	あんただけでも逃げてや	너만이라도 도망가라		至少你一个人逃吧	needs_chinese_translation	False
+05795	16.66	17.8	いいえ	아니		不	needs_chinese_translation	False
+05796	17.8	21.42	諦めるのはまだ早いわ	포기하기엔 아직 일러		放弃还太早	needs_chinese_translation	False
+05797	21.42	22.76	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+05798	22.76	25.3	明日を信じる少女	내일을 믿는 소녀		相信明天的少女	needs_chinese_translation	False
+05799	25.3	29.96	シナリオとしては美しいが	시나리오로서는 아름답지만		作为剧本很美	needs_chinese_translation	False
+05800	29.96	33.34	演じるのが黄色い小豚ではな	연기하는 게 노란 새끼돼지라서야		但演的是黄皮小猪就不行	needs_chinese_translation	False
+05801	33.34	36.14	貴様たちに明日はない	네놈들에게 내일은 없다		你们没有明天	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04841	0.0	5.46	大した怪我じゃないからこれで平気だと思うけど	대단한 상처는 아니니까 이거면 괜찮을 것 같은데		不是什么大伤，这样应该就行了	needs_chinese_translation	False

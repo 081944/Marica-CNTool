@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03949	0.0	2.4	さてと、どれから探す?	자, 어디부터 찾을까?		那么，先从哪个找？	needs_chinese_translation	False

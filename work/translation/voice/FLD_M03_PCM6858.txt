@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02390	0.0	4.9	この人はもう戦えない。私にはもうこれ以上できない。	이 사람은 더 이상 못 싸워. 나는 이제 더는 못 하겠어.		这人已经打不了。我做不到更多了。	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05236	0.0	2.92	カナメ、報道番組はジュースタジオでやってるそうや。	카나메, 보도 프로그램은 J 스튜디오에서 한대.		卡娜美，听说报道节目是在果汁演播室做的。	needs_chinese_translation	False
+05237	3.28	7.22	わかったわ。収録が終わってスタジオから出てくるときに心を読んでみる。	알겠어. 녹화가 끝나고 스튜디오에서 나올 때 마음을 읽어 볼게.		知道了。收录结束、他从演播室出来时我试着读心。	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05335	0.0	2.34	筑波って、初めて来るなぁ。	쓰쿠바는 처음 와 보네.		筑波，还是第一次来。	needs_chinese_translation	False
+05336	2.78	6.98	情報を額面通りに信じるなら、連中は薬品を狙ってるんでしょ?	정보를 액면 그대로 믿는다면, 놈들은 약품을 노리고 있는 거지?		要是照字面信情报，那帮人是盯上药品了吧？	needs_chinese_translation	False
+05337	7.3	7.56	ああ。	응.		嗯。	needs_chinese_translation	False

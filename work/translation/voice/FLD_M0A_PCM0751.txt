@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04838	0.0	9.72	神崎さん、ここに敵はいないみたい	칸자키 씨, 여기 적은 없는 것 같아		神崎，这里好像没有敌人	needs_chinese_translation	False
+04839	9.72	10.9	治療を	치료를		治疗	needs_chinese_translation	False
+04840	10.9	11.78	わかったわ	알았어		知道了	needs_chinese_translation	False

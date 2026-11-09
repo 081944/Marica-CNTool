@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04064	0.0	2.0	ウチの出番やな	내 차례군		该我出场了	needs_chinese_translation	False

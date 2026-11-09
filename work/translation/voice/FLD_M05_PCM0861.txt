@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03105	0.0	4.52	でだ。君たち、今、いくら持ってる?	그래서 말인데. 자네들, 지금 돈이 얼마나 있나?		那么。你们现在手上有多少钱？	needs_chinese_translation	False
+03106	5.22	6.6	お金取るの!?	돈을 받는다고요!?		还要收钱！？	needs_chinese_translation	False
+03107	6.6	7.88	がめついやっちゃなぁ。	지독한 구두쇠네.		真贪啊。	needs_chinese_translation	False
+03108	7.88	12.04	当たり前だ。それを開発するのにも金がかかっとるんだ。	당연하지. 그걸 개발하는 데도 돈이 들었으니까.		当然。开发那些也要花钱。	needs_chinese_translation	False
+03109	12.68	14.62	タダでくれてやるわけはないだろう。	공짜로 줄 리가 없잖나.		总不能白送你们吧。	needs_chinese_translation	False
+03110	15.02	17.28	お金を取るほうがかえって信用できるわ。	돈을 받는 쪽이 오히려 믿을 수 있어.		收钱反而更让人信得过。	needs_chinese_translation	False
+03111	18.0	19.76	貸し借りのない関係ってやつね。	주고받을 게 없는 깔끔한 관계라는 거지.		就是那种两不相欠的关系。	needs_chinese_translation	False
+03112	20.14	24.42	おお、そうか。東道君は話がわかるね。	오오, 그런가. 도도 군은 말이 통하는군.		哦，是吗。东堂真是明事理。	needs_chinese_translation	False
+03113	24.42	32.58	そうそうこのグローブはもうちょっときつめにつけたほうがいいぞ	그리고 이 장갑은 좀 더 꽉 끼게 끼는 편이 좋네		对了对了，这手套还是绑紧一点好	needs_chinese_translation	False
+03114	32.58	38.22	このエロジジイ調子に乗るな	이 변태 영감탱이가 우쭐대지 마		你这色老头，别得寸进尺	needs_chinese_translation	False

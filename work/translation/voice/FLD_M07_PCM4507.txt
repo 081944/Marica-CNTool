@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04065	0.0	4.1	あかん。事務所には何もあらへん。とんづらこかれたようやで。	안 되겠네. 사무실엔 아무것도 없어. 튀어 버린 모양이야.		不行。事务所里什么都没有。似乎被他们溜了。	needs_chinese_translation	False
+04066	4.96	6.46	金本さん、いいかしら?	가나모토 씨, 괜찮을까?		金本，可以吗？	needs_chinese_translation	False

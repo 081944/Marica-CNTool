@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01171	0.0	4.0	トゥルーワールド聞いた奴の何人かが、頭おかしゅうなってる。	트루 월드를 들은 녀석들 몇몇이 머리가 이상해졌어.		听过《真实世界》的有几个人脑袋出了问题。	needs_chinese_translation	False
+01172	5.0	7.0	ツヨシもその一人って話や。	츠요시도 그중 한 명이라는 얘기야.		听说强也是其中一个。	needs_chinese_translation	False
+01173	8.5	10.0	それがホンマやったら、	그게 진짜라면,		要是真的	needs_chinese_translation	False
+01174	11.0	12.5	許せへんで。	용서 못 해.		可不能饶。	needs_chinese_translation	False
+01175	13.0	16.5	やったる!売ってるCD、みんな叩き割ったる!	해주지! 팔고 있는 CD, 전부 박살내 주겠어!		干了！店里卖的ＣＤ全砸了！	needs_chinese_translation	False
+01176	17.5	18.5	CDやや!	CD다!		是ＣＤ！	needs_chinese_translation	False

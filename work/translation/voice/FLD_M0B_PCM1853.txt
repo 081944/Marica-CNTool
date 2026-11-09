@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05046	0.0	3.54	ほう、先客はお嬢様方かね。	호오, 먼저 온 손님은 아가씨들인가.		哦，先来的客人是几位小姐啊。	needs_chinese_translation	False
+05047	4.6	6.06	気にしなくていいですよ。	신경 쓰지 않아도 돼요.		不必在意。	needs_chinese_translation	False
+05048	6.84	11.46	私の歳になるともう娘の体を見てもどうということはないですから。	내 나이쯤 되면 이제 딸의 몸을 봐도 아무렇지도 않거든요.		到了我这年纪，看到小姑娘的身子也没什么感觉了。	needs_chinese_translation	False

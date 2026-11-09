@@ -1,0 +1,21 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02699	0.0	2.0	ドグラ、マグラ	도구라, 마구라		多格拉、马格拉	needs_chinese_translation	False
+02700	2.0	6.0	ロネット様、何でございましょうか	로네트 님, 무슨 일이신지요		罗内特大人，有何吩咐	needs_chinese_translation	False
+02701	6.0	10.0	ブレイクプラスの非作戦の決行を明日にするよ	브레이크 플러스 비(非)작전 결행을 내일로 한다		破坏加强作战改到明天执行	needs_chinese_translation	False
+02702	12.0	15.0	お任せくだされロネット様	맡겨 주십쇼, 로네트 님		交给我们，罗内特大人	needs_chinese_translation	False
+02703	15.0	20.0	全車両の最終整備も終わっております	전 차량 최종 정비도 끝났습니다		全车辆最终整备已完成	needs_chinese_translation	False
+02704	20.0	21.0	そうなんだ	그렇구나		是吗	needs_chinese_translation	False
+02705	21.0	25.0	なら二人には別の仕事をしてもらおうかしら	그럼 너희 둘한텐 다른 일을 맡길까		那给你们两人别的工作	needs_chinese_translation	False
+02706	26.0	29.0	何なりとお申し付けくだされ	뭐든 명해 주십쇼		尽管吩咐	needs_chinese_translation	False
+02707	29.0	34.16	我ら兄弟はロネット様の忠実なる下僕	저희 형제는 로네트 님의 충실한 종입니다		我们兄弟是罗内特大人的忠实仆从	needs_chinese_translation	False
+02708	34.16	39.38	命じられればどのような仕事でもこなしてみせましょう	명령만 내리시면 어떤 일이든 해내 보이겠습니다		任何工作都能完成	needs_chinese_translation	False
+02709	39.38	43.84	神崎マリカとその一等が私の計画に勘づいたみたい	칸자키 마리카랑 그 일당이 내 계획을 눈치챈 것 같아		神崎玛丽卡她们好像察觉了我的计划	needs_chinese_translation	False
+02710	43.84	47.2	あんたたち二人でうまくかくらんしてちょうだい	너희 둘이서 잘 교란시켜 줘		你们俩去搅乱她们	needs_chinese_translation	False
+02711	47.2	52.1	明日の三時まであいつらの動きを封じてほしいの	내일 3시까지 걔네 움직임을 막아 줬으면 해		到明天三点前封住她们行动	needs_chinese_translation	False
+02712	52.1	53.82	どこでもいいわ	어디든 상관없어		哪里都行	needs_chinese_translation	False
+02713	53.82	55.86	適当な場所に釘付けにしておいて	적당한 데 발이 묶이게 해 둬		把她们钉在某个地方	needs_chinese_translation	False
+02714	55.86	58.14	ロネット様	로네트 님		罗内特大人	needs_chinese_translation	False
+02715	58.14	64.62	僕たちでやっつけられそうならやっちゃってもいいんですか	저희가 해치울 수 있을 것 같으면 해치워도 되나요		我们能干掉的话可以干掉吗	needs_chinese_translation	False
+02716	64.62	69.42	無理だろうけどいいよ動きさえ止められるなら好きにしな	무리겠지만 뭐 좋아, 움직임만 멈출 수 있으면 맘대로 해		大概不行，但只要能拖住随你们	needs_chinese_translation	False
+02717	69.42	76.7	褒美はいつもの倍に弾むから絶対足止めするんだよ	보상은 평소 두 배로 쳐줄 테니까 무조건 발 묶어야 돼		奖赏加倍，一定要拖住	needs_chinese_translation	False
+02718	76.7	77.24	わい	예		好	needs_chinese_translation	False

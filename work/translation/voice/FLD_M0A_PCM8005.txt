@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04932	0.0	1.72	大人たちの様子は妙であった。	어른들의 모습은 이상했다.		大人们的样子很奇怪。	needs_chinese_translation	False
+04933	2.68	4.62	カナメに気づかれまいとしているものの、	카나메에게 들키지 않으려고 하고 있었지만,		虽然努力不让卡娜美察觉，	needs_chinese_translation	False
+04934	5.44	8.94	勘のいい彼女にとって、その努力は無駄であった。	눈치 빠른 그녀에게 그 노력은 헛수고였다.		但对感觉敏锐的她来说，那份努力是白费的。	needs_chinese_translation	False
+04935	10.46	10.86	林?	하야시?		林？	needs_chinese_translation	False
+04936	11.74	13.62	はい、カナメお嬢様。	네, 카나메 아가씨.		是，卡娜美小姐。	needs_chinese_translation	False

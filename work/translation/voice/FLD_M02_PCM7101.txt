@@ -1,0 +1,20 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01631	0.0	2.3	アキラ、これでお別れだ	아키라, 이걸로 이별이다		明，就此告别了	needs_chinese_translation	False
+01632	3.3	4.1	ゲンニー	겐니		源哥	needs_chinese_translation	False
+01633	4.7	6.6	中華料理屋の職が決まったんだ	중화요리집에 취직이 정해졌어		我定下了中餐馆的工作	needs_chinese_translation	False
+01634	7.6	8.8	高校も卒業だしな	고등학교도 졸업이고		高中也毕业了	needs_chinese_translation	False
+01635	9.8	10.3	うん	응		嗯	needs_chinese_translation	False
+01636	11.3	13.0	もうマモルには話をつけてやる	마모루한테는 내가 얘기를 끝내 놓을게		守那边我已经说好了	needs_chinese_translation	False
+01637	13.8	15.1	グループはお前が引き継ぎ	그룹은 네가 이어받아		集团由你接手	needs_chinese_translation	False
+01638	16.1	16.6	うん	응		嗯	needs_chinese_translation	False
+01639	17.4	18.1	だけどな	그런데 말이야		不过啊	needs_chinese_translation	False
+01640	20.3	22.8	ウチも足洗え言いたんやろ?	내보고도 발 씻으라 하고 싶은 거제?		你也想让我洗手不干吧？	needs_chinese_translation	False
+01641	23.4	23.9	ああ	그래		嗯	needs_chinese_translation	False
+01642	24.9	26.1	せやけど無駄や	그래도 소용없데이		可那是白费	needs_chinese_translation	False
+01643	26.9	29.3	ウチは変な力持ってるさかいに	내는 이상한 힘을 갖고 있으이		我有奇怪的力量	needs_chinese_translation	False
+01644	30.0	32.16	まともな世界では生きられへんもん	정상적인 세상에선 못 산다 아이가		在正常的世界活不下去	needs_chinese_translation	False
+01645	33.28	34.6	いつか迎えに来る	언젠가 데리러 올게		总有一天会来接你	needs_chinese_translation	False
+01646	36.38	38.0	俺が料理で身を立てて	내가 요리로 자리 잡고		等我靠料理立足	needs_chinese_translation	False
+01647	38.38	39.76	それでちゃんとなったら	그래서 제대로 되면		好好安定下来	needs_chinese_translation	False
+01648	40.14	41.9	きっとお前を迎えに来る	반드시 널 데리러 올게		一定来接你	needs_chinese_translation	False
+01649	42.8	43.8	ゲニー	겐니		源哥	needs_chinese_translation	True

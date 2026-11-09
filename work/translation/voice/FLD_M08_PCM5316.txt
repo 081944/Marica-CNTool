@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04490	0.0	6.76	新しい生活でもええんや。それに、うちらが敵と戦うんは、身を守るためだけやない。	새로운 생활이어도 좋아. 그리고, 우리가 적과 싸우는 건 몸을 지키기 위해서만이 아니야.		重新开始生活也行。而且我们跟敌人打，不只是为了自保。	needs_chinese_translation	False
+04491	7.48	12.02	復讐、かしら?あなたは仲間がやられたものね。	복수인가? 너는 동료가 당했으니까.		是复仇吧？你的同伴被干掉了。	needs_chinese_translation	False
+04492	12.5	14.72	せや、それのどこが悪い。	그래, 그게 뭐가 나빠.		对，那有什么不好。	needs_chinese_translation	False
+04493	15.12	19.64	別に復讐心を抱くのが悪いとは思わないわ。だけどヤマキ君は。	복수심을 품는 게 나쁘다고는 생각 안 해. 하지만 야마키 군은.		我不觉得怀有复仇心有什么不好。可山木他……	needs_chinese_translation	False

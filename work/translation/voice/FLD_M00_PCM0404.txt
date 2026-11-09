@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00229	0.0	2.1	どこだ?きっと奥だ!	어디지? 분명 안쪽이다!		在哪？一定在里面！	needs_chinese_translation	False
+00230	2.76	4.56	私を殺すためにやってきたんだ	날 죽이려고 온 거야		他们是来杀我的	needs_chinese_translation	False
+00231	4.56	5.96	このままじゃ	이대로라면		这样下去	needs_chinese_translation	False

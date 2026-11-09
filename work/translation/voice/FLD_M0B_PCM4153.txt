@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05535	0.0	1.6	神崎マリカ	간자키 마리카		神崎玛丽卡	needs_chinese_translation	False
+05536	1.6	4.3	あれだけいたあの子たち	그렇게나 많던 그 아이들		刚才还那么多的那些女孩	needs_chinese_translation	False
+05537	4.3	5.18	そんな	그럴 수가		怎么会	needs_chinese_translation	False

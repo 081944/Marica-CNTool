@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04334	0.0	3.5	ここって、新しいホテルね	여기, 새 호텔이네		这里是新开的酒店呢	needs_chinese_translation	False
+04335	3.5	5.0	ええ、そうよ	응, 맞아		是啊	needs_chinese_translation	False
+04336	5.0	9.5	そやけど、垂れ幕には来週からオープンって書いてあるで	근데, 현수막에는 다음 주부터 오픈이라고 쓰여 있는데		不过横幅上写着下周开业	needs_chinese_translation	False
+04337	9.5	11.5	あ、ほんとだ	아, 진짜네		啊，真的	needs_chinese_translation	True

@@ -1,0 +1,17 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00293	0.0	2.96	光が強くなってる	빛이 강해지고 있어		光变强了	needs_chinese_translation	False
+00294	2.96	6.04	バルブリアクションケース9	밸브 리액션 케이스9		增幅阀反应盒9	needs_chinese_translation	False
+00295	6.04	8.18	レベルGへ移行	레벨G로 이행		转入等级G	needs_chinese_translation	False
+00296	8.18	11.02	対応限界レベル	대응 한계 레벨		应对极限等级	needs_chinese_translation	False
+00297	11.02	11.78	警告	경고		警告	needs_chinese_translation	False
+00298	11.78	13.08	警告	경고		警告	needs_chinese_translation	False
+00299	13.08	15.84	バルブが	밸브가		阀……	needs_chinese_translation	False
+00300	15.84	19.06	オルガ様でも使いこなせなかったバルブが	올가 님조차 다루지 못했던 밸브가		连奥尔加大人都没能驾驭的阀	needs_chinese_translation	False
+00301	19.06	22.02	こんな小娘に反応するだと	이런 꼬맹이한테 반응한다고?		竟然对这么个小姑娘有反应	needs_chinese_translation	False
+00302	22.02	24.44	バルブ増幅	밸브 증폭		阀增幅	needs_chinese_translation	False
+00303	24.44	26.2	こいつ	이 녀석		这家伙	needs_chinese_translation	False
+00304	26.2	28.22	能力者だ	능력자다		是能力者	needs_chinese_translation	False
+00305	28.22	29.12	アレギー	앨러지		这股力量	needs_chinese_translation	False
+00306	29.12	30.5	選ばれた力	선택받은 힘		被选中的力量	needs_chinese_translation	False
+00307	30.5	33.34	だが目覚めてはいないようだ	하지만 각성하지는 않은 것 같군		但似乎还没觉醒	needs_chinese_translation	False
+00308	33.34	33.9	ソロモン	솔로몬		所罗门	needs_chinese_translation	False

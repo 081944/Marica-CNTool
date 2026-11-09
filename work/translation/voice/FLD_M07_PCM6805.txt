@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04122	0.0	1.56	死ぬんは自分らや!	죽는 건 너희다!		要死的是你们！	needs_chinese_translation	False
+04123	1.56	2.34	なにっ!?	뭐!?		什么！？	needs_chinese_translation	False
+04124	3.84	5.14	まずいなぁ…	큰일이네…		糟了……	needs_chinese_translation	False
+04125	5.68	7.58	こっちから行かせてもらうで!	이쪽에서 가겠다!		那我们就不客气了！	needs_chinese_translation	False

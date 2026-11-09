@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04832	0.0	1.34	く、数が多すぎる!	크, 수가 너무 많아!		数、数量太多了！	needs_chinese_translation	False
+04833	1.8	3.32	やっぱり逃げたほうがいいわ。	역시 도망치는 게 좋겠어.		还是逃比较好。	needs_chinese_translation	False

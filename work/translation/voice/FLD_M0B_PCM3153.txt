@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05411	0.0	10.06	ドゥルマン、あなた様の薬、手に入れることができない我が無能、お許しを。	트루먼 님, 당신의 약을 손에 넣지 못한 저의 무능을, 용서하소서.		楚门，没能拿到您的药，是我的无能，请宽恕。	needs_chinese_translation	False

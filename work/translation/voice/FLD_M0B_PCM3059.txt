@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05375	0.0	0.44	トイレか?	화장실이야?		上厕所？	needs_chinese_translation	False
+05376	0.82	2.4	いや、寝つけなくって。	아니, 잠이 안 와서.		不，睡不着。	needs_chinese_translation	False
+05377	3.1	4.58	休めるときに休んだほうがええで。	쉴 수 있을 때 쉬는 게 좋아.		能休息的时候就该休息。	needs_chinese_translation	False
+05378	5.12	5.34	ああ。	응.		嗯。	needs_chinese_translation	False
+05379	7.14	8.16	さっきはごめん。	아까는 미안.		刚才抱歉。	needs_chinese_translation	False
+05380	8.94	11.04	加藤さんのこと、引き合いに出したりして。	가토 씨 얘기를 꺼내 버려서.		把加藤先生的事拿出来说。	needs_chinese_translation	False
+05381	11.58	14.14	話の流れや。気にすることあらへん。	얘기 흐름상이었잖아. 신경 쓸 거 없어.		话赶话而已。不用在意。	needs_chinese_translation	False
+05382	14.76	16.12	そう言ってくれると助かるよ。	그렇게 말해 주면 도움이 돼.		你这么说我就轻松了。	needs_chinese_translation	False
+05383	16.94	18.14	現実は受け止めとる。	현실은 받아들이고 있어.		现实我接受了。	needs_chinese_translation	False
+05384	19.14	21.64	せやけど、こだわってもおられへん。	그래도, 마냥 얽매여 있을 수는 없지.		但也不能一直纠结。	needs_chinese_translation	False
+05385	22.84	23.98	明さんは強いな。	아키라 씨는 강하구나.		明真坚强。	needs_chinese_translation	False
+05386	23.98	26.24	ほんまは。	사실은.		其实啊。	needs_chinese_translation	False
+05387	26.88	27.08	え?	응?		咦？	needs_chinese_translation	False

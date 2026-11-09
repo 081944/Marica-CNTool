@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00494	0.0	2.0	父さんの仕事場は渋谷。	아빠 일터는 시부야.		爸爸的工作地点在涩谷。	needs_chinese_translation	False
+00495	2.0	5.0	そうだ、けいこが言ってたな。	맞다, 케이코가 말했었지.		对了，惠子说过。	needs_chinese_translation	False
+00496	5.0	7.0	新しいレーベルができるって。	새로운 레이블이 생긴다고.		说要成立新厂牌。	needs_chinese_translation	False
+00497	8.0	11.0	もうCDは発売されてるのかな?	벌써 CD는 발매된 건가?		ＣＤ已经发售了吗？	needs_chinese_translation	True

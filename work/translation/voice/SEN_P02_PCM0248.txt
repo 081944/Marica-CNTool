@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05884	0.0	4.5	予想外だったよ。こうも手際よくエンジンを切り離されるとはな。	예상 밖이었어. 이렇게나 솜씨 좋게 엔진을 분리시킬 줄이야.		出乎意料。没想到引擎被这么利落地切掉。	needs_chinese_translation	False
+05885	5.58	6.64	茨の入れじえか!	누가 머리를 굴려줬나!		是茨给出的主意吗！	needs_chinese_translation	False
+05886	6.88	8.1	せやったらどないするんや!	그라모 우짜라는 기고!		那要怎么办！	needs_chinese_translation	False

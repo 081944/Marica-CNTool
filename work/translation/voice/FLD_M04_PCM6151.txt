@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02782	0.0	4.5	みんな、明日、仇が討てるね	다들, 내일이면 원수 갚을 수 있겠네		大家，明天就能报仇了	needs_chinese_translation	False

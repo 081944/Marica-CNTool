@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00094	0.0	1.94	こんなガキがねえ	이런 꼬맹이가 말이지		就这种小丫头	needs_chinese_translation	False
+00095	1.94	4.4	ま、待て!その娘は関係…	자, 잠깐! 그 애는 상관…		等、等等！那女孩跟这事没关……	needs_chinese_translation	False
+00096	4.4	5.4	仲ねえよ	상관없어		不算同伙	needs_chinese_translation	False
+00097	5.4	6.72	どうする兄貴	어떻게 할까요 형님		怎么办，大哥	needs_chinese_translation	False
+00098	6.72	9.94	どうするってやるに決まってんだろ	어떻게 하긴 해치우는 거지		什么怎么办，当然动手	needs_chinese_translation	False
+00099	9.94	11.82	ソロモンに食わせるか	솔로몬한테 먹일까요		喂给所罗门吗	needs_chinese_translation	False
+00100	11.82	15.58	それもいいがこの場で俺が始末する	그것도 좋지만 이 자리에서 내가 처리하지		那也行，不过就在这由我解决	needs_chinese_translation	False
+00101	15.58	16.48	早がけ!	하야가케!		疾驰！	needs_chinese_translation	False
+00102	16.82	18.9	俺に指図はできんはずだ影文	나한테 지시는 못 할 텐데, 카게부미		你可没资格指使我，影文	needs_chinese_translation	False
+00103	18.9	22.86	いや工作員55号	아니, 공작원 55호		不，工作员55号	needs_chinese_translation	False
+00104	22.86	24.9	裏切った理由は問わんさ	배신한 이유는 안 묻겠다		背叛的理由我就不问了	needs_chinese_translation	False
+00105	24.9	27.74	どうせ理解できるわけがねえ	어차피 이해 못 할 테니까		反正你也理解不了	needs_chinese_translation	False
+00106	27.74	32.12	しかしこの小娘に才気の素養があるとは思えんがな	하지만 이런 계집애한테 사이키의 소양이 있다고는 생각 안 되는데	받아쓰기 오인식 才気→サイキ(게임 글은 サイキ 만 씀)	不过这小姑娘看不出有超能力的资质	needs_chinese_translation	False

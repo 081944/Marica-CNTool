@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01862	0.0	5.88	キラーゼロ、殺しに飢えた狼の本性を見せぬ男よ	킬러 제로, 살인에 굶주린 늑대의 본성을 드러내지 않는 사내여		杀手零，不露嗜杀狼性的男人	needs_chinese_translation	False
+01863	5.88	15.0	フランソワズ君、キラーゼロを動かした以上、この事態、正式な計画とする	프랑수아즈 군, 킬러 제로를 움직인 이상 이 사태를 정식 계획으로 삼겠다		弗朗索瓦兹，既然动了杀手零，此事就作为正式计划	needs_chinese_translation	False
+01864	15.0	22.38	作戦名はそうだ、第一次カンザキマリカ暗殺作戦とでもしておいてくれ	작전명은 그래, 제1차 간자키 마리카 암살 작전이라고 해 두게		作战名就叫第一次神崎玛丽卡暗杀作战	needs_chinese_translation	False
+01865	22.38	24.46	第一次ですか?	제1차입니까?		第一次？	needs_chinese_translation	False
+01866	24.82	28.78	ああ、そうだ、賢人同盟にもその名で報告しておいてくれ	그래, 그 이름으로 현인 동맹에도 보고해 두게		嗯，对，也用这名字向贤人同盟报告	needs_chinese_translation	False
+01867	28.78	31.24	了解しました、トゥルーマン	알겠습니다, 트루먼		明白，楚门	needs_chinese_translation	False

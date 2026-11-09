@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04735	0.0	4.2	ロナルド、軍人らしい最後だったわ。	로널드, 군인다운 최후였어.		罗纳德，真是像个军人的结局。	needs_chinese_translation	False
+04736	5.7	7.36	あなたの死を無駄にはしない。	네 죽음을 헛되게 하지 않겠어.		不会让你的死白费。	needs_chinese_translation	False
+04737	8.9	9.84	このホワイトで。	이 화이트로.		就用这“白色”。	needs_chinese_translation	False

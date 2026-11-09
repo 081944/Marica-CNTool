@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02412	0.0	1.0	マリカ!	마리카!		玛丽卡！	needs_chinese_translation	False
+02413	1.0	2.5	爆弾を取り除くのね	폭탄을 제거하는 거구나		要拆弹吗	needs_chinese_translation	False
+02414	2.5	5.8	いや、そんな余裕はあらへん	아니, 그럴 여유는 없어		不，没那余裕	needs_chinese_translation	False
+02415	5.8	8.5	ウチが最後の力を使う	내가 마지막 힘을 쓸게		我用最后的力量	needs_chinese_translation	False
+02416	8.5	11.5	マリカ、お前だけでも東京に戻るんや	마리카, 너만이라도 도쿄로 돌아가		玛丽卡，至少你回东京	needs_chinese_translation	False
+02417	11.5	12.5	え!?	뭐!?		诶！？	needs_chinese_translation	False
+02418	12.5	15.2	金本さんの言葉に従いなさい	카네모토 씨 말대로 해		听金本的话	needs_chinese_translation	False
+02419	15.2	17.8	あなたには帰るうちがある	당신한텐 돌아갈 집이 있잖아		你有要回的家	needs_chinese_translation	False
+02420	17.8	19.3	カナメさん!	카나메 씨!		卡娜美！	needs_chinese_translation	False
+02421	19.3	22.3	辛いこともあったけど、楽しかったわ	힘든 일도 있었지만, 즐거웠어		虽然也有苦，但很开心	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02692	0.0	4.98	神崎さん、こうなってしまっては私たちに手の内容もないわ。一旦退却しましょう。	칸자키 씨, 이렇게 된 이상 우리한텐 다른 수가 없어. 일단 퇴각하자.		神崎，这样我们也没办法。先撤退吧。	needs_chinese_translation	False
+02693	5.8	6.12	うん。	응.		嗯。	needs_chinese_translation	False

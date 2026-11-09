@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05054	0.0	5.28	あ、すみません。十代の娘さんたちに説教などしてしまって。	아, 죄송합니다. 십 대 아가씨들에게 설교 같은 걸 해 버렸군요.		啊，抱歉。对十几岁的姑娘们说教了。	needs_chinese_translation	False
+05055	6.54	11.8	しかしあなたたちはすごい。その若さで私の話を理解できるのですか?	그런데 아가씨들 대단하군요. 그 나이에 제 이야기를 이해할 수 있습니까?		不过你们真了不起。这么年轻就能听懂我的话？	needs_chinese_translation	False
+05056	12.9	13.46	おじさん。	아저씨.		大叔。	needs_chinese_translation	False
+05057	14.04	14.34	はい?	네?		嗯？	needs_chinese_translation	False
+05058	15.72	19.06	難しい話は私にはよくわかりませんけど、	어려운 이야기는 저는 잘 모르겠지만,		难懂的话我不太明白，	needs_chinese_translation	False
+05059	20.42	24.6	ファクト機関が正しいか、それに抵抗する人たちが正しいか、	팩트 기관이 옳은지, 그에 저항하는 사람들이 옳은지,		法克特机关是对的，还是抵抗他们的人是对的，	needs_chinese_translation	False
+05060	24.6	28.34	全ては戦いの結果次第だと思います。	모든 건 싸움의 결과에 달려 있다고 생각해요.		我觉得全看战斗的结果。	needs_chinese_translation	False
+05061	28.34	29.56	うーん	으음		嗯——	needs_chinese_translation	False

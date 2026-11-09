@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00503	0.0	2.82	お前	너		你	needs_chinese_translation	False
+00504	2.82	3.9	お前たちが	너희들이		你们	needs_chinese_translation	False
+00505	3.9	7.9	お前たちが来なければこんなことにならなかったんだ	너희들이 안 왔으면 이런 일 안 벌어졌는데		你们不来就不会变成这样	needs_chinese_translation	False
+00506	7.9	9.4	お前たちが	너희들이		你们	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01213	0.0	7.4	洗脳ブレーク波を含んだトゥルーワールドをダミー会社を通じ安価販売し日本国民を洗脳する	세뇌 브레이크파를 담은 트루 월드를 페이퍼 컴퍼니를 통해 싸게 판매해 일본 국민을 세뇌한다		通过空壳公司低价销售含洗脑破坏波的《真实世界》，洗脑日本国民	needs_chinese_translation	False
+01214	7.4	16.9	このブレーク波には日本人を凶暴化させる効力があり連続74分以上効くことによりその効果を発揮する	이 브레이크파에는 일본인을 흉포화시키는 효력이 있으며 연속 74분 이상 들을 때 그 효과를 발휘한다		这种破坏波能让日本人凶暴化，连续作用74分钟以上才发挥效果	needs_chinese_translation	False
+01215	16.9	21.36	製造工場は墨田区錦糸町	제조 공장은 스미다구 킨시초		制造工厂在墨田区锦丝町	needs_chinese_translation	False

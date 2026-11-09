@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01333	0.0	3.02	何すんねやこのガキ	뭐 하는 거야, 이 꼬맹이가		干什么啊你这小鬼	needs_chinese_translation	False
+01334	3.02	7.0	あなたがさっき私を見殺しにするって	당신이 아까 나를 못 본 척 죽게 내버려 두겠다고		你刚才见死不救	needs_chinese_translation	False
+01335	7.0	8.42	そうね	그래		是啊	needs_chinese_translation	False
+01336	8.42	11.78	多分私でも同じような行動をとるでしょうけど	아마 나라도 비슷하게 행동했겠지만		换我也许也会那么做	needs_chinese_translation	False
+01337	11.78	14.6	こうでもしないと気が収まらないわ	이렇게라도 안 하면 분이 안 풀려		不这样我咽不下气	needs_chinese_translation	False
+01338	14.6	18.32	その気持ちわかるわ	그 기분 알겠어		我懂这心情	needs_chinese_translation	False

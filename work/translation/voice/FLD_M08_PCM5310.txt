@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04483	0.0	2.78	今確かに光ったような気が	방금 분명 빛난 것 같은데		刚才好像确实闪了一下	needs_chinese_translation	False

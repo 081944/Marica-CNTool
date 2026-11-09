@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04172	0.0	0.68	カナメさん。	카나메 씨.		卡娜美。	needs_chinese_translation	False
+04173	1.42	4.14	え?犬の心を読めって?	엥? 개의 마음을 읽으라고?		咦？让我读狗的心？	needs_chinese_translation	False
+04174	5.04	5.44	うん。	응.		嗯。	needs_chinese_translation	False
+04175	6.2	8.62	わかったわよ。やってみるわよ。	알았어. 해 볼게.		知道了。我试试。	needs_chinese_translation	False
+04176	9.18	11.14	泥棒の顔覚えてるって言いたいんでしょ?	도둑 얼굴을 기억하고 있다고 말하고 싶은 거지?		你想说它记得小偷的脸吧？	needs_chinese_translation	False

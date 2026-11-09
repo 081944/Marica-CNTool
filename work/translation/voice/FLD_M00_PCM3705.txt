@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00528	2.0	5.0	バケモンにゴミぶつけられた気分はどや?	괴물한테 쓰레기 맞은 기분이 어때?		被怪物扔垃圾的滋味如何？	needs_chinese_translation	False
+00529	5.0	7.0	せやけどな	그래도 말이야		不过啊	needs_chinese_translation	False
+00530	7.0	9.0	ウチらがバケモンなら	우리가 괴물이라면		我们要是怪物	needs_chinese_translation	False
+00531	9.0	11.0	自分はゴミや!	너는 쓰레기야!		你就是垃圾！	needs_chinese_translation	False
+00532	11.0	13.0	く、くそ!	크, 젠장!		可、可恶！	needs_chinese_translation	False
+00533	13.0	17.0	鉄砲を向けた勇気は認めたる	총을 겨눈 용기는 인정해줄게		你举枪的勇气我认了	needs_chinese_translation	False
+00534	17.0	20.0	あとは相手を考えるだけや	나머진 상대를 생각할 일뿐이지		接下来就该想想对手是谁了	needs_chinese_translation	False
+00535	20.0	22.0	ちくしょう!	젠장!		可恶！	needs_chinese_translation	False
+00536	22.0	25.0	巻き込まれ始めてる	휘말리기 시작했어		开始被卷进来了	needs_chinese_translation	False
+00537	25.0	27.0	いろんな人が	온갖 사람들이		各种各样的人	needs_chinese_translation	False
+00538	27.0	29.0	私たちが	우리 때문에		我们	needs_chinese_translation	True

@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00469	0.0	7.18	これで安心するなよ	이걸로 안심하지 마라		别以为这样就安心了	needs_chinese_translation	False
+00470	7.18	10.1	組織はお前を追求する	조직은 널 끝까지 추적한다		组织会追查你	needs_chinese_translation	False
+00471	10.1	12.5	どこまでもだ	끝까지		追到天涯海角	needs_chinese_translation	False
+00472	12.5	15.6	こ、こちら工作員	여, 여기는 공작원		这、这里是工作员	needs_chinese_translation	False
+00473	15.6	17.2	209号	209호		209号	needs_chinese_translation	False
+00474	17.2	19.72	ターゲットはサイキ	타깃은 사이키		目标是赛琪	needs_chinese_translation	False
+00475	19.72	22.72	ターゲットはサイキ	타깃은 사이키		目标是赛琪	needs_chinese_translation	False

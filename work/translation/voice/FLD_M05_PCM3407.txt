@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03356	0.0	1.0	マリカ?	마리카?		玛丽卡？	needs_chinese_translation	False
+03357	1.8	3.3	私たちのせいだよ	우리 탓이야		是我们的错	needs_chinese_translation	False
+03358	3.3	4.8	せやけどな	그치만		可是啊	needs_chinese_translation	False
+03359	6.9	9.6	過ぎたことグダグダ抜かしてもしゃあないやろ?	지난 일 질질 끌어 봤자 소용없잖아?		已经过去的事，抱怨也没用吧？	needs_chinese_translation	False
+03360	10.1	14.3	それより今は、信長くんを警察署から連れ出すのが先決やん	그것보다 지금은 노부나가 군을 경찰서에서 데리고 나오는 게 먼저야		现在更该先把信长从警察局带出来	needs_chinese_translation	False
+03361	14.9	17.1	信長くんがうちらのことを謳ってみ	노부나가 군이 우리에 대해 불어 버릴 수도 있잖아		要是信长把我们的事说出去	needs_chinese_translation	False
+03362	18.8	20.8	うん、そうだよね	응, 그렇네		嗯，是啊	needs_chinese_translation	False
+03363	21.3	25.3	それに、ファクトが信長くんのことを諦めるとは思えへん	게다가 팩트가 노부나가 군을 포기할 거라곤 생각 안 해		而且我不觉得法克特会放过信长	needs_chinese_translation	False
+03364	26.1	27.1	助けなあかん	구해야 해		得去救他	needs_chinese_translation	False
+03365	27.8	28.8	わかったわ	알았어		明白了	needs_chinese_translation	True

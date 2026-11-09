@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00206	0.0	2.0	マリカ、ちょっといい?	마리카, 잠깐 괜찮아?		玛丽卡，能过来一下吗？	needs_chinese_translation	False
+00207	2.0	4.0	母さん!	엄마!		妈妈！	needs_chinese_translation	False
+00208	4.0	6.0	どうしたの、マリカ?	무슨 일이야, 마리카?		怎么了，玛丽卡？	needs_chinese_translation	False
+00209	6.0	8.0	うん…	응…		嗯……	needs_chinese_translation	False
+00210	8.0	11.0	どう言えば分かってもらえるんだろう…	어떻게 말하면 이해해 줄까…		要怎么说她才能明白呢……	needs_chinese_translation	False
+00211	11.0	14.0	学校で何かあったんでしょ?	학교에서 무슨 일 있었지?		学校里出了什么事吧？	needs_chinese_translation	False
+00212	16.0	19.0	あのね、今日お使いの帰りに…	있잖아, 오늘 심부름 갔다 오는 길에…		那个，今天跑腿回来的路上……	needs_chinese_translation	False

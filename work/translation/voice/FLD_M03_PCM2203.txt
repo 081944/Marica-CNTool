@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01939	0.0	2.9	オルガ! 怪我するな!	올가! 다치지 마!		奥尔加！别受伤！	needs_chinese_translation	False
+01940	2.9	4.34	ありがとう	고마워		谢谢	needs_chinese_translation	False
+01941	4.34	5.34	オルガ!	올가!		奥尔加！	needs_chinese_translation	False
+01942	7.4	10.28	神崎マリカ	칸자키 마리카		神崎玛丽卡	needs_chinese_translation	False
+01943	10.28	13.98	私の資質を上回る少女	내 자질을 능가하는 소녀		资质超过我的少女	needs_chinese_translation	False
+01944	13.98	17.46	念動力を操るサンキン	염동력을 다루는 사이키	받아쓰기 오인식 サンキン→サイキ(다시 받아쓰기)	操纵念动力的赛琪	needs_chinese_translation	False

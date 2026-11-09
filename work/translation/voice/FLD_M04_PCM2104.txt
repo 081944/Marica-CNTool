@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02498	0.0	5.42	俺たちファクト機関の手にかかれば、貴様一人の心情を調査するなど造作もない。	우리 팩트 기관의 손에 걸리면, 네놈 하나의 신상을 조사하는 것쯤은 일도 아니다.		落到我们法克特手里，调查你一人易如反掌。	needs_chinese_translation	False
+02499	6.72	12.18	金本明、十七歳。不良グループの主会にして、再起!	카네모토 아키라, 17세. 불량 그룹의 수령이자, 사이키!	받아쓰기 오인식 再起→サイキ(다시 받아쓰기 «主会にして、サイキ»)	金本明，十七岁。不良集团的首领，也是赛琪！	needs_chinese_translation	False
+02500	12.84	13.38	再起?	사이키?	받아쓰기 오인식 再起→サイキ(다시 받아쓰기)	赛琪？	needs_chinese_translation	False
+02501	14.06	14.6	死ね!	죽어라!		去死！	needs_chinese_translation	False
+02502	15.2	16.74	雑魚がなんぼのもんかい!	잡졸들이 뭐라고!		杂鱼算什么东西！	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03429	0.0	3.68	よっしゃ、うちが様子を見に行くよって。ここで待っとき。	좋아, 내가 상황을 보러 갈 테니까. 여기서 기다려.		好，我去看看情况。你在这儿等着。	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03987	0.0	2.96	エフシオンだな。人質はどこだ?	에프시온이로군. 인질은 어디 있지?		是埃布西翁吧。人质在哪？	needs_chinese_translation	False
+03988	2.96	3.76	これだ!	여기 있다!		在这儿！	needs_chinese_translation	False

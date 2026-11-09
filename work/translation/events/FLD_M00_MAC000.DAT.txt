@@ -1,0 +1,168 @@
+# FLD/M00/MAC000.DAT | source_sha256=290882A9D0C52E96E981CB16F81BD2E51FC88289141BA6A43A28763B4616FFB8 | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M00_MAC000.DAT.json
+
+[0000] @0x01040c len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0001] @0x01042a len=22 kind=dialogue | まりか「シチューに使う | 玛丽卡“麻烦给我一些
+[0002] @0x010444 len=24 kind=dialogue | 　　　　牛肉ください！」 | 　　　　炖菜用的牛肉！”
+[0003] @0x010466 len=14 kind=dialogue | 店主「あいよ」 | 店主“好嘞”
+[0004] @0x01047e len=28 kind=dialogue | まりかは#1牛肉#0を受け取った | 玛丽卡收下了#1牛肉#0
+[0005] @0x0104aa len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0006] @0x0104de len=28 kind=dialogue | まりかは#1牛肉#0を奪われた！ | 玛丽卡的#1牛肉#0被抢走了！
+[0007] @0x0104fe len=20 kind=dialogue | 夕飯の#1牛肉#0を！！ | 那可是晚饭要用的#1牛肉#0！！
+[0008] @0x010522 len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0009] @0x010544 len=12 kind=dialogue | もと国営鉄道 | 原国营铁路
+[0010] @0x010554 len=8 kind=dialogue | 代々木駅 | 代代木站
+[0011] @0x01056c len=32 kind=dialogue | まりかは#1牛肉#0を返してもらった | 玛丽卡把#1牛肉#0要了回来
+[0012] @0x010598 len=44 kind=dialogue | まりかはベックから#1二つの物体#0を受け取った | 玛丽卡从贝克手中接过#1两件物品#0
+[0013] @0x0105d0 len=44 kind=dialogue | まりかは#1ディスク#0と#1バルブ#0を奪われた！ | 玛丽卡的#1光盘#0和#1阀门#0被抢走了！
+[0014] @0x010608 len=44 kind=dialogue | まりかは#1ディスク#0と#1バルブ#0を受け取った | 玛丽卡拿到了#1光盘#0和#1阀门#0
+[0015] @0x010650 len=30 kind=dialogue | まりかは母に#1牛肉#0を手渡した | 玛丽卡把#1牛肉#0交给了妈妈
+[0016] @0x01067e len=28 kind=dialogue | 永美「夕飯ができるまで部屋で | 永美“晚饭做好之前，
+[0017] @0x01069e len=18 kind=dialogue | 　　　まっててね」 | 　　　就在屋里等着哦”
+[0018] @0x0106bc len=24 kind=dialogue | 永美「おかえり　まりか」 | 永美“回来啦，玛丽卡”
+[0019] @0x0106de len=30 kind=dialogue | 永美「そういえば…　あの工場跡 | 永美“说起来……那座旧工厂
+[0020] @0x010700 len=30 kind=dialogue | 　　　全焼したのかしらねぇ…」 | 　　　是不是全烧光了……”
+[0021] @0x01072a len=36 kind=dialogue | まりかは影踏みから渡されたディスクを | 玛丽卡把影踏给她的光盘
+[0022] @0x010752 len=22 kind=dialogue | 父のパソコンに挿入した | 插进了父亲的电脑
+[0023] @0x010772 len=32 kind=dialogue | しかしディスクは認識されなかった | 可电脑读不出这张光盘
+[0024] @0x01079e len=32 kind=dialogue | まりかは本棚から「超能力の世紀」 | 玛丽卡从书架上抽出
+[0025] @0x0107c2 len=20 kind=dialogue | という本を取り出した | 《超能力的世纪》这本书
+[0026] @0x0107e2 len=38 kind=dialogue | まりかは母から#1父の書類#0を受け取った | 玛丽卡从妈妈那里接过#1父亲的文件#0
+[0027] @0x010814 len=22 kind=dialogue | まりかは殺気を感じた！ | 玛丽卡察觉到了杀气！
+[0028] @0x01083a len=36 kind=dialogue | まりかは#1祖母の御守り#0を取り出した | 玛丽卡取出#1祖母的护身符#0
+[0029] @0x01086a len=22 kind=dialogue | バルブと祖母の御守りが | 阀门和祖母的护身符
+[0030] @0x010884 len=34 kind=dialogue | 互いに共鳴するように光りだした！！ | 仿佛共鸣般亮了起来！！
+[0031] @0x0108ba len=30 kind=dialogue | まりか「連中がまだいるかも…」 | 玛丽卡“那伙人可能还在……”
+[0032] @0x0108f0 len=18 kind=dialogue | 不気味な工場跡だ… | 阴森的旧工厂……
+[0033] @0x01091a len=36 kind=dialogue | まりか「かあさん達は巻き込めない…」 | 玛丽卡“不能把妈妈他们卷进来……”
+[0034] @0x010956 len=10 kind=dialogue | まりかの家 | 玛丽卡家
+[0035] @0x010964 len=16 kind=dialogue | だが留守のようだ | 可家里好像没人
+[0036] @0x010978 len=14 kind=dialogue | 中には入れない | 进不去
+[0037] @0x010996 len=24 kind=dialogue | 信長は混乱している…！！ | 信长陷入了混乱……！！
+[0038] @0x010a58 len=24 kind=dialogue | 会社員「その制服はここの | 职员“那身制服，
+[0039] @0x010a74 len=32 kind=dialogue | 　　　　地元高校のだね　変な店に | 　　　　是本地高中的吧，
+[0040] @0x010a98 len=32 kind=dialogue | 　　　　売ったりしちゃ駄目だよ」 | 　　　　别往奇怪的店里卖哦”
+[0041] @0x010ac4 len=22 kind=dialogue | 会社員「夏とは言っても | 职员“虽说是夏天，
+[0042] @0x010ade len=30 kind=dialogue | 　　　　その格好はすごいなぁ」 | 　　　　这身打扮也够猛的”
+[0043] @0x010b08 len=28 kind=dialogue | 会社員「ロッカーや棚なんかに | 职员“储物柜和架子里，
+[0044] @0x010b28 len=28 kind=dialogue | 　　　　アイテムが入っている | 　　　　有时会放着道具，
+[0045] @0x010b48 len=20 kind=dialogue | 　　　　場合がある」 | 　　　　多翻翻看”
+[0046] @0x010b66 len=28 kind=dialogue | 会社員「勝手に持っていくのは | 职员“不过随便拿走的话，
+[0047] @0x010b86 len=22 kind=dialogue | 　　　　泥棒だけどね」 | 　　　　可就是偷东西了”
+[0048] @0x010ba8 len=30 kind=dialogue | 会社員「信号機が青にならないと | 职员“信号灯不变绿，
+[0049] @0x010bca len=30 kind=dialogue | 　　　　横断歩道は渡れないよ」 | 　　　　就过不了马路哦”
+[0050] @0x010bf4 len=40 kind=dialogue | 会社員「冬木堂は質のいいものを売ってるね | 职员“冬木堂卖的东西质量好，
+[0051] @0x010c20 len=36 kind=dialogue | 　　　　おまけにいらなくなったものを | 　　　　而且不要的东西，
+[0052] @0x010c48 len=26 kind=dialogue | 　　　　買い取ってくれる」 | 　　　　他们还会回收”
+[0053] @0x010c86 len=40 kind=dialogue | 会社員「ここは昔　製薬工場だったそうだ」 | 职员“听说这里以前是制药厂”
+[0054] @0x010cba len=38 kind=dialogue | 会社員「怪しい犬？　だったらこの工場に | 职员“可疑的狗？
+[0055] @0x010ce4 len=24 kind=dialogue | 　　　　入っていったぞ」 | 　　　　它跑进这座工厂里了”
+[0056] @0x010d08 len=36 kind=dialogue | 会社員「最近この工場に怪しいやつらが | 职员“最近总有些可疑的家伙
+[0057] @0x010d30 len=30 kind=dialogue | 　　　　出入りしているらしい」 | 　　　　在这工厂里进进出出”
+[0058] @0x010d5a len=22 kind=dialogue | 子供「つまんないなー」 | 小孩“好无聊啊——”
+[0059] @0x010d7c len=20 kind=dialogue | 子供「ん？　なに？」 | 小孩“嗯？什么事？”
+[0060] @0x010da4 len=20 kind=dialogue | 子供「ここってぶきみ | 小孩“这地方，
+[0061] @0x010dbc len=20 kind=dialogue | 　　　なんかでそう」 | 　　　总觉得有点瘆人”
+[0062] @0x010ddc len=36 kind=dialogue | 子供「ぼくみたんだ　このこうじょうに | 小孩“我看见啦，有个怪叔叔
+[0063] @0x010e04 len=40 kind=dialogue | 　　　へんなおじさんがはいっていくのを」 | 　　　走进这座工厂里了”
+[0064] @0x010e38 len=34 kind=dialogue | 予備校生「冬木堂はよく新製品を入荷 | 补习生“冬木堂经常
+[0065] @0x010e5e len=20 kind=dialogue | 　　　　　するんだ」 | 　　　　　进新货哦”
+[0066] @0x010e7c len=34 kind=dialogue | 予備校生「同じ店舗でも時間が経って | 补习生“同一家店，
+[0067] @0x010ea2 len=38 kind=dialogue | 　　　　　から行くと　違う物を売ってる | 　　　　　隔段时间再去，
+[0068] @0x010ecc len=26 kind=dialogue | 　　　　　こともあるんだ」 | 　　　　　卖的东西也会变”
+[0069] @0x010ef2 len=14 kind=dialogue | 予備校生の様だ | 像是补习生
+[0070] @0x010f0c len=26 kind=dialogue | 予備校生「必死に勉強して… | 补习生“拼命读书……
+[0071] @0x010f2a len=28 kind=dialogue | 　　　　　それが何になるって | 　　　　　可那又能换来
+[0072] @0x010f4a len=22 kind=dialogue | 　　　　　いうんだ…」 | 　　　　　什么呢……”
+[0073] @0x010f7c len=38 kind=dialogue | 予備校生「代々木って予備校が多いのよね | 补习生“代代木一带补习班多，
+[0074] @0x010fa6 len=36 kind=dialogue | 　　　　　地元の子だったら受験勉強も | 　　　　　本地孩子备考
+[0075] @0x010fce len=24 kind=dialogue | 　　　　　ラクよねー！」 | 　　　　　也轻松多了！”
+[0076] @0x010ff2 len=36 kind=dialogue | 予備校生「渋谷？　だったらこの駅から | 补习生“涩谷？
+[0077] @0x01101a len=30 kind=dialogue | 　　　　　行けるんじゃない？」 | 　　　　　从这站就能去吧？”
+[0078] @0x011044 len=30 kind=dialogue | 予備校生「冬木堂はチェーン系の | 补习生“冬木堂是连锁
+[0079] @0x011066 len=32 kind=dialogue | 　　　　　ディスカウントショップ | 　　　　　折扣商店，
+[0080] @0x01108a len=40 kind=dialogue | 　　　　　あちこちの街にあるんですって」 | 　　　　　到处都有呢”
+[0081] @0x0110be len=38 kind=dialogue | 予備校「冬木堂ならここを左にまーっすぐ | 补习班“冬木堂啊，从这里
+[0082] @0x0110e8 len=26 kind=dialogue | 　　　　いったとこだよ！」 | 　　　　左转一直走就到！”
+[0083] @0x011126 len=38 kind=dialogue | 警官「冬木堂？　ここのすぐとなりだよ」 | 警察“冬木堂？就在旁边”
+[0084] @0x011158 len=32 kind=dialogue | 警官「交番襲撃犯は必ず逮捕する！ | 警察“袭击派出所的凶手，我们
+[0085] @0x01117c len=26 kind=dialogue | 　　　町川巡査のかたき…！ | 　　　一定抓住！替町川巡警报仇！”
+[0086] @0x0111a2 len=28 kind=dialogue | 警官「交番襲撃犯の手掛かりが | 警察“袭击案的线索，
+[0087] @0x0111c2 len=18 kind=dialogue | 　　　掴めん…！」 | 　　　还一点头绪都没有……！”
+[0088] @0x0111e0 len=30 kind=dialogue | 警官「火事のあった製薬工場跡に | 警察“起火的那座制药厂旧址里
+[0089] @0x011202 len=22 kind=dialogue | 　　　テロリストが…」 | 　　　有恐怖分子……”
+[0090] @0x011222 len=30 kind=dialogue | 警官「いかんいかん　これ以上は | 警察“不行不行，
+[0091] @0x011244 len=18 kind=dialogue | 　　　機密事項だ」 | 　　　往下就是机密”
+[0092] @0x01129a len=28 kind=dialogue | 主婦「冬木堂？　ならこの道を | 主妇“冬木堂？沿这条路
+[0093] @0x0112ba len=38 kind=dialogue | 　　　左にまっすぐ行って　つきあたりを | 　　　往左一直走，到尽头
+[0094] @0x0112e4 len=34 kind=dialogue | 　　　上に行ったところにあるわよ」 | 　　　再往上走就是”
+[0095] @0x011312 len=36 kind=dialogue | 主婦「変な犬？　ここをまっすぐ行って | 主妇“怪狗？从这儿直走，
+[0096] @0x01133a len=36 kind=dialogue | 　　　四つ目の角を下に曲がって行った | 　　　在第四个路口往下拐，
+[0097] @0x011362 len=12 kind=dialogue | 　　　わよ」 | 　　　就到了”
+[0098] @0x01137a len=40 kind=dialogue | 主婦「あら　神崎さんとこのまりかちゃん」 | 主妇“哎呀，是神崎家的玛丽卡呀”
+[0099] @0x0113ae len=32 kind=dialogue | 主婦「神崎さんとこのまりかちゃん | 主妇“神崎家的玛丽卡，
+[0100] @0x0113d2 len=28 kind=dialogue | 　　　最近　姿見ないわねぇ」 | 　　　最近都没见着人呢”
+[0101] @0x0113fa len=26 kind=dialogue | 主婦「火事のあった工場跡に | 主妇“听说失火的旧工厂那边，
+[0102] @0x011418 len=28 kind=dialogue | 　　　テロリストらしい連中が | 　　　常有像恐怖分子的人
+[0103] @0x011438 len=26 kind=dialogue | 　　　出入りしてるそーね」 | 　　　进进出出呢”
+[0104] @0x01145e len=32 kind=dialogue | 主婦「代々木って　大きな商店街が | 主妇“代代木没有大商店街，
+[0105] @0x011482 len=26 kind=dialogue | 　　　ないから不便よねぇ」 | 　　　住着真不方便呢”
+[0106] @0x0114c0 len=18 kind=dialogue | はるみ「まりか姉！ | 晴美“玛丽卡姐！
+[0107] @0x0114d6 len=30 kind=dialogue | 　　　　お使いごくろーさん！」 | 　　　　跑腿辛苦啦！”
+[0108] @0x011500 len=30 kind=dialogue | はるみ「ママならぎゅうにゅうが | 晴美“妈妈说牛奶不够了……
+[0109] @0x011522 len=22 kind=dialogue | 　　　　たりないって… | 　　　　就出门
+[0110] @0x01153c len=26 kind=dialogue | 　　　　かいにいったよ！」 | 　　　　买去了！”
+[0111] @0x011560 len=32 kind=dialogue | まりか「そう？　まいったなぁ…」 | 玛丽卡“是吗？真伤脑筋……”
+[0112] @0x01158c len=32 kind=dialogue | はるみ「ママはだいどころだよ！」 | 晴美“妈妈在厨房哦！”
+[0113] @0x0115b8 len=34 kind=dialogue | はるみ「おかえり　まりかねぇ！！」 | 晴美“欢迎回来，玛丽卡姐！！”
+[0114] @0x0115e6 len=40 kind=dialogue | 永美「冬木堂は駅前よ　早く買ってきてね」 | 永美“冬木堂就在站前，快去买回来哦”
+[0115] @0x01164a len=36 kind=dialogue | 主婦「今日の夕飯は何にしようかしら」 | 主妇“今天晚饭吃什么呢”
+[0116] @0x01167a len=36 kind=dialogue | 主婦「今日の夕飯は何にしようかしら… | 主妇“今天晚饭吃什么呢……
+[0117] @0x0116a2 len=36 kind=dialogue | 　　　あらやだ　もうこんな時間！？」 | 　　　哎呀不好，都这个点了！？”
+[0118] @0x0116da len=26 kind=dialogue | 会社員「かったるいなぁ…」 | 职员“真没劲啊……”
+[0119] @0x011700 len=20 kind=dialogue | 会社員「暑いなぁ…」 | 职员“好热啊……”
+[0120] @0x011720 len=32 kind=dialogue | 子供「おねーちゃん　あそぼーよ」 | 小孩“姐姐，陪我玩嘛”
+[0121] @0x01174c len=28 kind=dialogue | 子供「こうえんであそんでても | 小孩“就算在公园玩，
+[0122] @0x01176c len=20 kind=dialogue | 　　　つまんないや」 | 　　　也没什么意思”
+[0123] @0x01178c len=32 kind=dialogue | 博人「まりかはエジプト嫌いか？」 | 博人“玛丽卡讨厌埃及吗？”
+[0124] @0x0117b8 len=38 kind=dialogue | はるみ「エッジプト　エッジプトー！！」 | 晴美“埃及，埃及——！！”
+[0125] @0x0117ea len=34 kind=dialogue | 永美「渋谷には駅から行くといいわ」 | 永美“去涩谷从车站走就行”
+[0126] @0x011818 len=32 kind=dialogue | 店主「用があるならカウンターから | 店主“有事的话，
+[0127] @0x01183c len=22 kind=dialogue | 　　　話しかけてくれ」 | 　　　到柜台说一声”
+[0128] @0x011866 len=28 kind=dialogue | まりか「家じゃ戦えない…！」 | 玛丽卡“在家里没法打……！”
+[0129] @0x011892 len=22 kind=dialogue | 顔窓テスト　いきますよ | 表情窗口测试，开始咯
+[0130] @0x0118bc len=18 kind=dialogue | もう家には帰れない | 已经回不了家了
+[0131] @0x0118d2 len=30 kind=dialogue | ファクトの陰謀を叩き潰すまでは | 在粉碎法克特的阴谋之前，
+[0132] @0x0118f4 len=24 kind=dialogue | 家族に迷惑はかけられない | 不能连累家人
+[0133] @0x01191c len=28 kind=dialogue | 工作員「死んでもらうぞ！！」 | 特工“去死吧！！”
+[0134] @0x011944 len=28 kind=dialogue | ダンボール箱には#1回復薬#0が | 纸箱里
+[0135] @0x011964 len=10 kind=dialogue | 入っていた | 放着#1恢复药#0
+[0136] @0x01197e len=28 kind=dialogue | ダンボール箱には#1回復薬#0が | 纸箱里
+[0137] @0x01199e len=10 kind=dialogue | 入っていた | 放着#1恢复药#0
+[0138] @0x0119b8 len=20 kind=dialogue | 棚には#1気付け薬#0が | 架子上
+[0139] @0x0119d0 len=10 kind=dialogue | 入っていた | 放着#1提神药#0
+[0140] @0x0119ea len=18 kind=dialogue | 棚には#1濃硫酸#0が | 架子上
+[0141] @0x011a00 len=10 kind=dialogue | 入っていた | 放着#1浓硫酸#0
+[0142] @0x011a1a len=20 kind=dialogue | 台所には#1肉包丁#0が | 厨房里
+[0143] @0x011a32 len=10 kind=dialogue | 入っていた | 放着#1切肉刀#0
+[0144] @0x011a4c len=18 kind=dialogue | 冷蔵庫には#1水#0が | 冰箱里
+[0145] @0x011a62 len=10 kind=dialogue | 入っていた | 放着#1水#0
+[0146] @0x011a84 len=10 kind=dialogue | 押し入れ… | 壁橱……
+[0147] @0x011a92 len=24 kind=dialogue | 今のところ役に立つものは | 看来暂时
+[0148] @0x011aae len=10 kind=dialogue | なさそうだ | 没什么有用的东西
+[0149] @0x011ac4 len=32 kind=dialogue | 押し入れには#1母さんのリボン#0が | 壁橱里
+[0150] @0x011ae8 len=10 kind=dialogue | 入っていた | 放着#1妈妈的丝带#0
+[0151] @0x011b02 len=14 kind=dialogue | サッカーボール | 足球
+[0152] @0x011b14 len=24 kind=dialogue | 昔　父が部活で使っていた | 好像是父亲当年
+[0153] @0x011b30 len=10 kind=dialogue | ものらしい | 社团活动用过的
+[0154] @0x011b46 len=32 kind=dialogue | ゴミ箱には#1お気に入りの制服#0が | 垃圾桶里
+[0155] @0x011b6a len=10 kind=dialogue | 入っていた | 放着#1心爱的制服#0
+[0156] @0x011b8c len=34 kind=dialogue | 交番は銃撃によって破壊されている… | 派出所已被枪击摧毁……
+[0157] @0x011bbe len=18 kind=dialogue | もう家には帰れない | 已经回不了家了
+[0158] @0x011bd4 len=30 kind=dialogue | ファクトの陰謀を叩き潰すまでは | 在粉碎法克特的阴谋之前，
+[0159] @0x011bf6 len=24 kind=dialogue | 家族に迷惑はかけられない | 不能连累家人
+[0160] @0x0109ba len=16 kind=choice | まりかが対処する | 玛丽卡来应付
+[0161] @0x0109ce len=16 kind=choice | あきらが対処する | 明来应付
+[0162] @0x0109fe len=12 kind=choice | 身体を休める | 休息一下
+[0163] @0x010a0e len=14 kind=choice | 身体を休めない | 不休息

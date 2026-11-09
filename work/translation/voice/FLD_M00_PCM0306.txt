@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00146	0.0	3.86	食堂のテレビには夕方のニュースが映し出されていた。	식당 TV에는 저녁 뉴스가 나오고 있었다.		食堂的电视上正播着傍晚的新闻。	needs_chinese_translation	False

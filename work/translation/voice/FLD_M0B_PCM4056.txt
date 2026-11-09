@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05518	0.0	4.82	アキラさん、苦しそうだ	아키라 씨, 괴로워 보여		明好像很痛苦	needs_chinese_translation	False
+05519	4.82	10.56	ガリーナってやつ、笛を使って犬たちをコントロールしていた	갈리나라는 녀석, 피리를 써서 개들을 조종하고 있었어		那个叫嘉莉娜的，用笛子控制狗	needs_chinese_translation	False
+05520	10.56	15.02	笛は音、音は空気の振動	피리는 소리, 소리는 공기의 진동		笛子是声音，声音是空气的振动	needs_chinese_translation	False
+05521	15.02	17.08	ヤマキ君	야마키 군		山木	needs_chinese_translation	False
+05522	17.08	18.4	なんだい、カナメさん	왜, 카나메 씨		什么事，卡娜美	needs_chinese_translation	False
+05523	18.4	22.34	金本さんの面倒は任せるわ、神崎さん	카네모토 씨 돌보는 건 맡길게, 칸자키 씨	받아쓰기 대조(2026-10-25 하스피 승인) — 이름 표기 카네모토·칸자키	金本就交给你照顾，神崎	needs_chinese_translation	False
+05524	22.34	25.96	うん、あの犬使い、必ずここに来るわね	응, 그 개 조련사, 반드시 여기 올 거야		嗯，那个使狗的，一定会来这儿	needs_chinese_translation	False
+05525	25.96	27.26	どうするんだい	어떻게 할 거야		怎么办	needs_chinese_translation	False
+05526	27.26	29.04	逃げ回っていても仕方がないわ	도망 다녀 봤자 소용없어		到处逃也没用	needs_chinese_translation	False
+05527	29.04	30.48	こっちから仕掛けましょう	이쪽에서 먼저 공격하자		我们从这边出手吧	needs_chinese_translation	False

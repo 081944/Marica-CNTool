@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04987	0.0	1.9	今日はお姉さんも来ないみたいね	오늘은 언니도 안 온 것 같네		今天姐姐好像没来	needs_chinese_translation	False
+04988	1.9	3.96	く、くっそー!	크, 젠장!		可、可恶！	needs_chinese_translation	False
+04989	4.1	6.7	貴様なんかにやられるわけにはいかないんだ!	네놈 따위한테 당할 수는 없다!		我怎么可能败给你这种东西！	needs_chinese_translation	False

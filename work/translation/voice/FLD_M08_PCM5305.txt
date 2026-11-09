@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04477	0.0	2.78	信長君が足手まといとは思わないけど	노부나가 군이 짐이라고는 생각 안 하지만		我不觉得信长是累赘	needs_chinese_translation	False

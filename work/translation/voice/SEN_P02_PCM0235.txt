@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05855	0.0	2.92	今日はPK使いもテレポーターもいないんだな	오늘은 PK 사용자도 텔레포터도 없는 모양이군		今天没有念力使也没有传送者啊	needs_chinese_translation	False
+05856	2.92	6.78	あんたなんか、私一人で十分よ	너 따위, 나 혼자로 충분해		对付你，我一个人就够	needs_chinese_translation	False

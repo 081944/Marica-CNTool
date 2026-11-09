@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02489	0.0	3.4	我々ファクションオブトゥルーの目的は真実の追求	우리 팩션 오브 트루의 목적은 진실의 추구		我们真实派的目的就是追求真实	needs_chinese_translation	False
+02490	3.4	7.04	この日本という危険的国家を再生することだ	이 일본이라는 위험한 국가를 재생하는 거다		是重建日本这个危险的国家	needs_chinese_translation	False

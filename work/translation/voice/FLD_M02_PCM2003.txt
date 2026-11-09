@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01198	0.0	3.0	おっさん、あんたら一体なんや?	아저씨, 당신들 대체 뭐야?		大叔，你们到底是什么？	needs_chinese_translation	False
+01199	3.5	7.0	に、日本を破滅に導くと!	니, 일본을 파멸로 이끌려고!		引、引领日本走向毁灭！	needs_chinese_translation	False
+01200	7.5	8.5	破滅?	파멸?		毁灭？	needs_chinese_translation	False
+01201	9.0	12.5	き、貴様、才気だな	너, 네놈, 사이키로군		你、你是赛琪吧	needs_chinese_translation	False
+01202	13.0	15.5	才気?なんなんや?	사이키? 그게 뭐야?		赛琪？什么啊？	needs_chinese_translation	False
+01203	16.0	21.0	こ、これではっきりしたぞ、我々に敵対する力	이, 이걸로 분명해졌다, 우리에게 적대하는 힘		这、这下清楚了，与我们敌对的力量	needs_chinese_translation	False

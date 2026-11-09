@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02726	0.0	4.38	この作戦が成功したら、あんたたち全員にトゥルーマンから報奨金が出るよ!	이 작전이 성공하면, 너희 전원한테 트루먼한테서 포상금이 나와!		这作战成功的话，楚门会给全员奖金！	needs_chinese_translation	False

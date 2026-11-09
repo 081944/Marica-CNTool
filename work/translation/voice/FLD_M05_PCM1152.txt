@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03142	0.0	1.06	マリカちゃん	마리카		玛丽卡	needs_chinese_translation	False
+03143	1.06	3.44	あの施設は壊したよ	그 시설은 부쉈어		那座设施已经毁掉了	needs_chinese_translation	False
+03144	3.44	5.86	だけど情報は	하지만 정보는		但情报……	needs_chinese_translation	False
+03145	5.86	8.16	そうなんだ	그렇구나		这样啊	needs_chinese_translation	False
+03146	8.16	10.02	クミコさんから聞いたんだけど	쿠미코 씨한테 들었는데		听久美子说	needs_chinese_translation	False
+03147	10.02	11.94	トゥルーマンが演説したんだって	트루먼이 연설했대		楚门发表了演说	needs_chinese_translation	False
+03148	11.94	13.22	うん	응		嗯	needs_chinese_translation	False
+03149	13.22	15.98	これからは厳しくなるし	앞으로는 힘들어질 테고		往后会越来越难	needs_chinese_translation	False
+03150	15.98	16.88	クミコさん	쿠미코 씨		久美子	needs_chinese_translation	False
+03151	16.88	18.34	何?	왜?		什么？	needs_chinese_translation	False
+03152	18.34	21.24	信長君をここで預かってもらえないでしょうか	노부나가 군을 여기서 맡아 주실 수 없을까요		能不能让信长留在这里？	needs_chinese_translation	False
+03153	21.24	22.14	マリカ	마리카		玛丽卡	needs_chinese_translation	False

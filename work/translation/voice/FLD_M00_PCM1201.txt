@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00477	0.0	5.5	やっぱり 内容を確かめることはできないなぁ	역시 내용은 확인할 수 없나 보네		果然还是没法确认内容啊	needs_chinese_translation	True

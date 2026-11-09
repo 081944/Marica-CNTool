@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02054	0.0	2.96	トライアングル誘拐作戦は失敗に終わった!	트라이앵글 유괴 작전은 실패로 끝났다!		三角绑架作战以失败告终！	needs_chinese_translation	False
+02055	3.44	7.26	トゥルーマン、今回の失敗は仕方がありません。	트루먼, 이번 실패는 어쩔 수 없습니다.		楚门，这次失败也是没办法。	needs_chinese_translation	False
+02056	8.26	12.32	三人目のターゲット、東道カナメガサイキとは誤算でした。	세 번째 타깃, 토도 카나메가 사이키였다는 건 오산이었습니다.		第三个目标东堂卡娜美是赛琪，这是误算。	needs_chinese_translation	False
+02057	12.56	17.18	運が悪いというのか!運?運命?そんなもの私は認めんぞ!	운이 나빴다는 거냐! 운? 운명? 그딴 걸 난 인정 못 한다!		你说运气不好！运气？命运？我不承认那种东西！	needs_chinese_translation	False
+02058	17.56	23.36	何がサイキだ!黄色い小猿ごときが、なぜ私の計画をことごとく妨害できる!	뭐가 사이키냐! 노란 원숭이 새끼들이, 어째서 내 계획을 하나같이 방해할 수 있단 말이냐!		什么赛琪！黄皮小猴凭什么屡屡妨碍我的计划！	needs_chinese_translation	False
+02059	23.36	27.84	3人のサイキは敵対勢力として侮れませんが	세 사이키는 적대 세력으로서 얕볼 수 없지만		三个赛琪作为敌对势力不可小看	needs_chinese_translation	False
+02060	27.84	31.48	我々の計画を停滞させる要因にはなり得ません	저희 계획을 정체시키는 요인은 될 수 없습니다		但不足以让我们的计划停滞	needs_chinese_translation	False
+02061	31.48	35.58	トゥルーマン、次なる計画を実行に移しましょう	트루먼, 다음 계획을 실행에 옮기시죠		楚门，执行下一个计划吧	needs_chinese_translation	False
+02062	35.58	40.6	そうだな、こうなれば競争だ、キャツラと我々の	그렇군, 이렇게 된 이상 경쟁이다, 그놈들과 우리의		是啊，这样就是竞争了，他们和我们	needs_chinese_translation	False
+02063	40.6	41.24	はい	네		是	needs_chinese_translation	False
+02064	41.24	43.82	で、フランソワズ君、例の作戦	그래서, 프랑소와즈 군, 그 작전		那么弗朗索瓦兹，那个作战	needs_chinese_translation	False
+02065	43.82	47.32	起業家セミナーエレグイ作戦の進行状況はどうなのだ	창업가 세미나 입질 작전의 진행 상황은 어떤가		企业家研讨会“埃雷吉”作战进展如何	needs_chinese_translation	False
+02066	47.32	51.38	準備は万全、あとは実行あるのみです	준비는 완벽합니다, 이제 실행만 남았습니다		准备万全，只待执行	needs_chinese_translation	False
+02067	51.38	57.52	そうか、半世紀にわたる矛盾の代償を支払う時が来たのだ	그런가, 반세기에 걸친 모순의 대가를 치를 때가 왔구나		是吗，付出半世纪矛盾代价的时候到了	needs_chinese_translation	False
+02068	57.52	61.1	黄色い猿どもめ、覚悟しておけよ	노란 원숭이 놈들, 각오해두거라		黄皮猴子们，做好准备	needs_chinese_translation	False

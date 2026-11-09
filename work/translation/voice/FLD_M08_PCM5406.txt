@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04515	0.0	2.3	メーバーみたいなの、形を変えて!	아메바 같은 게, 모양을 바꾸고 있어!		变形虫一样的东西在变形！	needs_chinese_translation	False

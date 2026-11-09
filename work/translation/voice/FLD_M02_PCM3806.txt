@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01312	0.0	5.38	カナメちゃんは人の心が読めたんだ。それに予知能力みたいなものもあったんだ。	카나메는 사람 마음을 읽을 수 있었어. 게다가 예지 능력 같은 것도 있었고.		卡娜美能读人心。还有类似预知的能力。	needs_chinese_translation	False
+01313	5.98	6.46	予知?	예지?		预知？	needs_chinese_translation	False
+01314	6.82	10.62	うん。次の日のナイターの結果とか、ズバリと言い当てるんだよ。	응. 다음 날 야간 경기 결과 같은 걸 딱 맞히곤 했어.		嗯。第二天的夜赛结果，她都能一口说中。	needs_chinese_translation	False
+01315	10.9	11.62	はぁー。	허어.		哦～	needs_chinese_translation	False
+01316	12.32	13.92	僕は彼女に憧れてて。	난 그 애를 동경했어.		我很仰慕她。	needs_chinese_translation	False
+01317	14.1	15.12	インチキに走ったんやろ?	그래서 사기에 손댄 거지?		所以才去搞骗术吧？	needs_chinese_translation	False
+01318	15.56	15.78	うん。	응.		嗯。	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01222	0.0	2.56	な、なんや、なんかあったんや	뭐, 뭐야, 무슨 일이 있었던 거야		什、什么，出事了	needs_chinese_translation	False

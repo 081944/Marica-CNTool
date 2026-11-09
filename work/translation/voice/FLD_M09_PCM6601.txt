@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04745	0.0	2.0	すごいメカだな	대단한 메카네		好厉害的机械	needs_chinese_translation	False
+04746	2.0	5.0	多分、コントロールする場所があるはず	아마 컨트롤하는 장소가 있을 거야		应该有控制的地方	needs_chinese_translation	False
+04747	5.0	8.0	それを壊して、この鉄球を爆発させるわ	그걸 부수고 이 철구를 폭발시킬 거야		破坏那里，让这个铁球爆炸	needs_chinese_translation	False
+04748	8.0	13.0	それに、トゥルーマンがいるんなら、ここでケリをつけましょう	게다가 트루먼이 있다면 여기서 결판을 내자		而且楚门要是在这儿，就在这儿了结	needs_chinese_translation	True

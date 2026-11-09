@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04147	0.0	3.94	戦うぞ	싸운다		要战。	needs_chinese_translation	False
+04148	3.94	7.6	祖父の恨みが私に力を与える	할아버지의 원한이 나에게 힘을 준다		祖父的怨恨给我力量	needs_chinese_translation	False
+04149	7.6	11.28	それすなわち血の魔力なり	그것이 곧 피의 마력이니라		那正是血之魔力	needs_chinese_translation	False

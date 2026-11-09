@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00312	0.0	4.5	これって… 機関銃の弾? 浮いてるの?	이거… 기관총 탄알? 떠 있는 거야?		这是……机枪子弹？浮起来了？	needs_chinese_translation	False
+00313	5.24	8.0	バルブが破裂しただと?	밸브가 파열됐다고?		阀破裂了？	needs_chinese_translation	False
+00314	8.8	11.6	内なる意識が外なる力に…	내면의 의식이 외부의 힘으로…		内在意识化为外在之力……	needs_chinese_translation	False
+00315	12.3	13.5	サイコギネス!	사이코기네시스!		念动力！	needs_chinese_translation	False
+00316	14.44	16.8	何かの能力を増幅するボール…	뭔가의 능력을 증폭시키는 구슬…		能增幅某种能力的球……	needs_chinese_translation	False
+00317	17.8	19.8	ケイコが言っていた超能力…	케이코가 말했던 초능력…		惠子说过的超能力……	needs_chinese_translation	False
+00318	20.24	21.24	私が?	내가?		我？	needs_chinese_translation	False

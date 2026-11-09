@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04701	0.0	2.6	会いたかったわ、神崎マリカ	보고 싶었어, 칸자키 마리카		我一直想见你，神崎玛丽卡	needs_chinese_translation	False
+04702	2.6	9.0	この間は取り逃したけど、ごめんね	지난번엔 놓쳤지만, 미안해		上次让你跑了，抱歉	needs_chinese_translation	False

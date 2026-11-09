@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01415	0.0	3.64	俺に金を与えろー!	나한테 돈을 내놔라!		给我钱！	needs_chinese_translation	False
+01416	4.44	7.12	あんの下手れ、懲りへんやっちゃな	저 한심한 놈, 정신을 못 차리네		那笨蛋，真不长记性	needs_chinese_translation	False

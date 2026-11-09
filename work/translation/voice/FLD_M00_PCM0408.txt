@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00234	0.0	6.7	俺の名はソロモン	내 이름은 솔로몬		我叫所罗门	needs_chinese_translation	False
+00235	6.7	8.86	人喰いソロモン	식인 솔로몬		食人所罗门	needs_chinese_translation	False

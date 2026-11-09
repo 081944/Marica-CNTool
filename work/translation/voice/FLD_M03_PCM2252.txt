@@ -1,0 +1,31 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01958	0.0	2.0	トゥルーマン…	트루먼…		楚门……	needs_chinese_translation	False
+01959	3.0	6.0	オルガ! 気がついたか!	올가! 정신이 들었나!		奥尔加！你醒了！	needs_chinese_translation	False
+01960	6.0	8.0	トゥルーマン…	트루먼…		楚门……	needs_chinese_translation	False
+01961	8.0	12.0	今あなたが本部を開けてはダメ。	지금 당신이 본부를 비우면 안 돼요.		现在你不能离开本部。	needs_chinese_translation	False
+01962	12.0	18.0	それに、神崎マリカの血筋がサイキの家系であることが判明した。	게다가, 칸자키 마리카의 혈통이 사이키 가문이라는 게 밝혀졌어요.		而且已查明神崎玛丽卡的血统属于赛琪家系。	needs_chinese_translation	False
+01963	18.0	23.0	下手に手出しをすれば、敵を目覚めさせる一方よ。	섣불리 손을 대면, 적을 각성시킬 뿐이에요.		贸然动手只会让敌人觉醒。	needs_chinese_translation	False
+01964	23.0	27.0	神崎マリカの家族にサイキがいるということか。	칸자키 마리카의 가족 중에 사이키가 있다는 건가.		是说神崎玛丽卡的家人里有赛琪？	needs_chinese_translation	False
+01965	27.0	29.18	その可能性があるということ	그럴 가능성이 있다는 거예요		是有这种可能	needs_chinese_translation	False
+01966	29.18	32.16	ドゥルーマン	트루먼		楚门	needs_chinese_translation	False
+01967	32.16	34.42	私の怪我は大したことないわ	제 상처는 별거 아니에요		我的伤不碍事	needs_chinese_translation	False
+01968	34.42	37.8	今は本来の目的の達成が先よ	지금은 원래 목적을 달성하는 게 먼저예요		现在先达成原本的目的	needs_chinese_translation	False
+01969	37.8	40.0	そうかそうかよしわかったぞ	그런가 그런가, 좋아 알겠다		是吗是吗，好，我明白了	needs_chinese_translation	False
+01970	40.0	42.36	お前の受けた苦しみを	네가 받은 고통을		你受的苦	needs_chinese_translation	False
+01971	42.36	45.86	そのまま黄色い豚ども全てに味合わせてやる	그대로 저 노란 돼지놈들 전부에게 맛보게 해주마		要让那些黄皮猪全部尝尝	needs_chinese_translation	False
+01972	45.86	47.4	フランスフォアズ君	프랑소와즈 군		弗朗索瓦兹	needs_chinese_translation	False
+01973	47.4	47.9	はい	네		是	needs_chinese_translation	False
+01974	47.9	50.18	これからは総力戦だ	이제부턴 총력전이다		接下来是总力战	needs_chinese_translation	False
+01975	50.18	53.04	作戦の出し惜しみはなしにするぞ	작전을 아껴두는 일은 없을 거다		作战不再留手	needs_chinese_translation	False
+01976	53.04	53.84	では	그럼		那么	needs_chinese_translation	False
+01978	54.24	56.64	評論家洗脳作戦	평론가 세뇌 작전		评论家洗脑作战	needs_chinese_translation	False
+01979	56.64	58.14	ゾンビ家畜作戦	좀비 가축 작전		僵尸家畜作战	needs_chinese_translation	False
+01980	58.14	60.42	そしてブレイクプラスの非作戦	그리고 브레이크 플러스 비(非) 작전		以及破坏加强作战	needs_chinese_translation	False
+01981	60.42	63.3	以上の3作戦を同時に発動する	이상 세 작전을 동시에 발동한다		以上三作战同时发动	needs_chinese_translation	False
+01982	63.3	65.44	はいトゥルーマン	네 트루먼		是，楚门	needs_chinese_translation	False
+01983	65.44	67.96	ですが進行状況と結果に	하지만 진행 상황과 결과에		但进度与结果	needs_chinese_translation	False
+01984	67.96	70.08	いくらかのズレが生じますが	다소 차질이 생길 수 있습니다만		会有一些偏差	needs_chinese_translation	False
+01985	70.08	71.28	よろしいのですか	괜찮으시겠습니까		可以吗	needs_chinese_translation	False
+01986	71.28	72.68	かまわん	상관없다		无妨	needs_chinese_translation	False
+01987	72.68	76.56	それとあの忌々しいサイキどもへの追及は緩めるなよ	그리고 그 지긋지긋한 사이키놈들에 대한 추궁은 늦추지 마라		还有对那可恶的赛琪们的追查别放松	needs_chinese_translation	False
+01988	76.56	77.32	はい	네		是	needs_chinese_translation	False

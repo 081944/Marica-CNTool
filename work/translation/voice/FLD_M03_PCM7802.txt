@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02447	0.0	5.86	私は十二人目の選手、つまりはサポーターというわけだ。	나는 열두 번째 선수, 즉 서포터라는 거지.		我是第十二名球员，也就是支持者。	needs_chinese_translation	False
+02448	6.5	6.72	はい。	네.		是。	needs_chinese_translation	False
+02449	7.54	9.46	作戦準備はどこまで進んでおる?	작전 준비는 어디까지 진행됐나?		作战准备到哪了？	needs_chinese_translation	False
+02450	9.96	15.2	はい。誘拐対象となるクラブチームの選定はすでに終了しました。	네. 납치 대상이 될 클럽 팀 선정은 이미 끝났습니다.		是。绑架对象的俱乐部球队已选定。	needs_chinese_translation	False
+02451	16.28	20.62	無論計画も順調に進んでおり、あとは実行を待つばかりです。	물론 계획도 순조롭게 진행 중이며, 이제 실행만 기다리고 있습니다.		计划也顺利，只待执行。	needs_chinese_translation	False
+02452	20.94	23.88	そうか。では作戦スタートだ。	그런가. 그럼 작전 개시다.		是吗。那作战开始。	needs_chinese_translation	False
+02453	24.86	28.74	黄色い豚どもに真実のプロスポーツの姿を教えてやる。	노란 돼지들에게 진정한 프로 스포츠의 모습을 가르쳐 주마.		让黄皮猪们见识真实的职业体育。	needs_chinese_translation	False
+02454	28.74	31.16	キックオフ	킥오프		开球	needs_chinese_translation	False

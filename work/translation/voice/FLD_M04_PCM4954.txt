@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02777	1.0	3.0	博士の無線機から?	박사님 무전기에서?		博士的无线电？	needs_chinese_translation	False
+02778	4.0	6.0	久美子さんですか?	쿠미코 씨예요?		久美子小姐？	needs_chinese_translation	False
+02779	6.0	10.0	ええ。今ちょうど最後の武器の作成が終わったわ。	맞아. 지금 막 마지막 무기 제작이 끝났어.		嗯。最后一件武器刚做好。	needs_chinese_translation	False
+02780	10.0	13.0	重要な道具だから、研究所まで取りに来て。	중요한 도구니까, 연구소로 가지러 와.		是重要道具，来研究所取。	needs_chinese_translation	False
+02781	13.0	14.0	はい。	네.		好。	needs_chinese_translation	True

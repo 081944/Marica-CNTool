@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05218	0.0	3.54	敵も宣戦布告をした	적도 선전포고를 했다		敌人也宣战了	needs_chinese_translation	False
+05219	3.54	7.14	これからは厳しい戦いになるわね	앞으로는 힘든 싸움이 되겠네		接下来会是苦战	needs_chinese_translation	False
+05220	7.14	7.5	うん	응		嗯	needs_chinese_translation	False

@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01094	0.0	2.0	こ、こいつは…	이, 이건…		这、这是……	needs_chinese_translation	False
+01095	2.0	5.0	粘土売り機って、こういう使い方もできるんです	염동력은 이런 식으로도 쓸 수 있거든요		念动力也能这样用。	needs_chinese_translation	False
+01096	6.0	9.0	行きましょう。ここにいても、あいつらが来るだけです	가요. 여기 있어 봤자 그놈들이 올 뿐이에요		走吧。留在这只会等他们来。	needs_chinese_translation	False
+01097	9.0	11.0	そ、そうだな…	그, 그렇군…		是、是啊……	needs_chinese_translation	True

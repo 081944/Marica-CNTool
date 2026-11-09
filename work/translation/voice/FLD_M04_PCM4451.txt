@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02661	0.0	1.2	やあ、マリカちゃん	여어, 마리카 양		哟，玛丽卡	needs_chinese_translation	False
+02662	1.2	2.68	こんにちは、マスター	안녕하세요, 마스터		你好，老板	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05840	0.0	2.48	水でバリアを	물로 방벽을		用水做屏障	needs_chinese_translation	False
+05841	2.48	7.78	神崎マリカは確実にその力を使いこなしつつある	칸자키 마리카는 확실히 그 힘을 다루는 데 익숙해지고 있다		神崎玛丽卡正在确实地掌握那股力量	needs_chinese_translation	False
+05842	7.78	9.3	このままでは	이대로는		这样下去	needs_chinese_translation	False

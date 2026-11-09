@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01217	0.0	1.0	帰ったで!	나 왔어!		我回来了！	needs_chinese_translation	False
+01218	2.6	4.0	誰もいてへんのんか?	아무도 없어?		没人在吗？	needs_chinese_translation	False
+01219	6.0	7.3	なんやこの匂いは?	뭐야 이 냄새는?		这什么味道？	needs_chinese_translation	False
+01220	8.0	9.3	電灯のスイッチは?	전등 스위치는?		电灯开关呢？	needs_chinese_translation	False

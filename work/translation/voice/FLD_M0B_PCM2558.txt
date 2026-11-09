@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05291	0.0	1.88	そんなこと大した問題じゃありませんよ。	그런 건 큰 문제가 아닙니다.		那不是什么大问题。	needs_chinese_translation	False
+05292	2.4	9.06	いいですか?僕たち、いやむしろもっと下の年代は、今の日本の閉塞的状況に絶望しか見出していないんです。	들어 보세요. 저희, 아니 오히려 더 아래 세대는, 지금 일본의 폐쇄적인 상황에서 절망밖에 찾아내지 못하고 있습니다.		听我说。我们，不，更年轻的世代，在如今日本的闭塞状况里只看到绝望。	needs_chinese_translation	False
+05293	9.96	17.66	そんな子たちからすれば、ファクションオブトゥルーの漫画地味な行動は、状況に風穴を開ける痛快な集団と認識させる。僕はそう思いますよ。	그런 아이들 입장에서는, 팩션 오브 트루스의 만화 같은 행동은, 상황에 숨통을 틔워 주는 통쾌한 집단으로 인식됩니다. 저는 그렇게 생각합니다.		对那些孩子来说，真实派那种漫画式的行动，会被认为是能给局面开个洞的痛快集团。我是这么想的。	needs_chinese_translation	False
+05294	18.38	23.22	だいたいあなたたちの世代が革命に失敗しなければ、こんな状況にはならなかったはずです。	애초에 당신들 세대가 혁명에 실패하지 않았다면, 이런 상황은 되지 않았을 겁니다.		再说要不是你们那一代革命失败，也不会变成这样。	needs_chinese_translation	False
+05295	23.22	26.24	こんな論争は不毛ですよ	이런 논쟁은 무의미합니다		这种争论没有意义	needs_chinese_translation	False
+05296	26.24	28.76	ファクションオブトゥルーの団体制のことを	팩션 오브 트루스의 조직 체제를		真实派的体制问题	needs_chinese_translation	False
+05297	28.76	31.86	僕たちがテレビなんかで討論しても始まらないんです	저희가 텔레비전 같은 데서 토론해 봤자 아무것도 시작되지 않습니다		我们在电视上讨论也没用	needs_chinese_translation	False
+05298	31.86	34.2	あなたたちは何も分かっちゃいない	당신들은 아무것도 모르고 있어요		你们什么都不懂	needs_chinese_translation	False
+05299	34.2	36.94	じゃあ君は何が分かってるって言いたいんだ	그럼 자네는 뭘 알고 있다는 건가		那你是想说懂什么	needs_chinese_translation	False
+05300	36.94	40.28	国家も警察もファクションオブトゥルーの捜査に	국가도 경찰도 팩션 오브 트루스 수사에서		国家和警察对真实派的搜查	needs_chinese_translation	False
+05301	40.28	42.04	何ら成果をあげていないんです	아무런 성과도 올리지 못하고 있습니다		都没取得任何成果	needs_chinese_translation	False
+05302	42.04	45.58	であれば僕たちはファクションオブトゥルーと	그렇다면 저희는 팩션 오브 트루스와		既然如此，我们跟真实派	needs_chinese_translation	False
+05303	45.58	47.66	これからどう付き合っていくか	앞으로 어떻게 지내 나갈지		今后该怎么相处	needs_chinese_translation	False
+05304	47.66	50.24	そこを考えるべきじゃないんですか	그걸 생각해야 하는 거 아닙니까		不该考虑这个吗	needs_chinese_translation	False
+05305	50.24	50.62	は?	응?		啊？	needs_chinese_translation	False

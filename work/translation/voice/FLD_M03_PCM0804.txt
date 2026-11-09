@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01750	0.0	5.3	私は破壊しても構わんと指示を出したのだ。それなのになぜ報告が入らんのだ?	나는 파괴해도 상관없다고 지시를 내렸다. 그런데 왜 보고가 안 들어오는 거냐?		我已指示可以破坏。那为什么没有报告？	needs_chinese_translation	False
+01751	5.52	14.4	はっ、作戦遂行の任についておりました工作員2名、そして従人1名は、依然連絡が途絶えたままであります、トゥルーマン。	네, 작전 수행 임무에 있던 공작원 2명, 그리고 수인 1명은 여전히 연락이 끊긴 상태입니다, 트루먼.	받아쓰기 오인식 従人→獣人(다시 받아쓰기)	是，执行作战的2名工作员和1名随从，至今仍失去联络，楚门。	needs_chinese_translation	False
+01752	14.9	19.1	脱走者も工作員であろう?何を手こずっているのだ?	탈주자도 공작원일 텐데? 뭘 애먹고 있는 거냐?		逃亡者也是工作员吧？在费什么事？	needs_chinese_translation	False
+01753	20.5	26.16	捜索を続けろ。ディスクがイバラの手に渡ると我々の作戦もやりづらくなる。	수색을 계속해라. 디스크가 이바라의 손에 넘어가면 우리 작전도 하기 어려워진다.		继续搜索。光盘落到茨手里，我们的作战就难办了。	needs_chinese_translation	False
+01754	26.5	26.82	はっ!	넵!		是！	needs_chinese_translation	False

@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05807	0.0	2.88	下手に見えるってのは厄介なもんだな	만만해 보인다는 게 성가신 거군		看着弱反而更难对付	needs_chinese_translation	False
+05808	2.88	6.12	ファクト機関の素晴らしい技術で	팩트 기관의 훌륭한 기술로		靠法克特机关的出色技术	needs_chinese_translation	False
+05809	6.12	11.06	俺は自分の体を何にでも変化させることができる	난 내 몸을 뭐든지 변화시킬 수 있다		我能把身体变成任何东西	needs_chinese_translation	False
+05810	11.06	14.2	貴様らに勝ち目はないさ	네놈들에게 승산은 없다고		你们没有胜算	needs_chinese_translation	False

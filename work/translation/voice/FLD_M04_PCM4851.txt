@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02739	0.0	3.66	ロネット様	로네트 님		罗内特大人	needs_chinese_translation	False
+02740	3.66	5.8	申し訳ない	죄송합니다		抱歉	needs_chinese_translation	False
+02741	5.8	7.28	お仕置きは後だ	벌은 나중에 받겠습니다		惩罚之后再说	needs_chinese_translation	False
+02742	7.28	8.66	ドグランマグラン	도구란 마구란		多格兰马格兰	needs_chinese_translation	False
+02743	8.66	9.72	私に手を貸して	나 좀 도와줘		帮我一把	needs_chinese_translation	False
+02744	9.72	10.1	はい	네		好	needs_chinese_translation	False
+02745	10.1	14.7	綺麗な足だな	예쁜 다리네		漂亮的腿	needs_chinese_translation	False
+02746	14.7	17.62	オラ綺麗なものが大好きだ	우린 예쁜 걸 아주 좋아해		俺最喜欢漂亮东西	needs_chinese_translation	False
+02747	17.62	19.64	ずるいぞドグラン	치사해 도구란		太狡猾了多格兰	needs_chinese_translation	False
+02748	19.64	22.66	ロネット様	로네트 님		罗内特大人	needs_chinese_translation	False
+02749	22.66	25.26	こいつ俺たちのコレクションに	이거 우리 컬렉션에		这家伙能加进我们的	needs_chinese_translation	False
+02750	25.26	26.54	加えてもいいかな	추가해도 될까		收藏吗	needs_chinese_translation	False
+02751	26.54	28.12	こいつ	이 녀석		这家伙	needs_chinese_translation	False

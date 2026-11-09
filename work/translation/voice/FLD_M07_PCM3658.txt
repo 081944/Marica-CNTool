@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03967	0.0	3.62	この計画を知ったとき、私は不安だったわ。	이 계획을 알았을 때, 나는 불안했어.		知道这个计划时，我还有些不安。	needs_chinese_translation	False
+03968	4.86	6.28	だけど今は違う。	근데 지금은 달라.		但现在不一样了。	needs_chinese_translation	False
+03969	7.66	9.96	こんなにたくさんの野良がいたなんてね。	이렇게나 많은 들개들이 있었다니.		没想到有这么多野狗。	needs_chinese_translation	False
+03970	12.02	14.08	この街の人間がわがままってことよ。	이 거리의 인간들이 제멋대로라는 뜻이야.		说明这城市的人有多自私。	needs_chinese_translation	False
+03971	15.04	17.78	飼った動物の責任も取れない愚かな人間ども。	키우던 동물을 책임도 안 지는 어리석은 인간들.		连养过的动物都不负责的愚蠢人类。	needs_chinese_translation	False
+03972	19.04	22.1	私が復讐の手伝いをしてあげるわ。	내가 복수를 도와줄게.		我来帮你们复仇。	needs_chinese_translation	False

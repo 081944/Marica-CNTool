@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00144	0.0	2.24	ご飯食べたら母さんに事情を話そう	밥 먹고 엄마한테 사정을 얘기하자		吃完饭就跟妈妈说明情况吧	needs_chinese_translation	False
+00145	2.24	4.92	父さんは帰ってきてるのかしら	아빠는 돌아왔으려나		爸爸回来了吗	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00992	0.0	3.64	猟奇殺人。今度は渋谷で連続して発生。	엽기 살인. 이번엔 시부야에서 연속으로 발생.		猎奇杀人案。这次在涩谷接连发生。	needs_chinese_translation	False
+00993	4.18	7.92	だがな、そいつは俺が追っているのとは別の犯人だ。	하지만 그건 내가 쫓는 놈과는 다른 범인이야.		不过，那和我追的不是同一个犯人。	needs_chinese_translation	False
+00994	8.44	9.26	カブラギさん。	카부라기 씨.		镝木先生。	needs_chinese_translation	False

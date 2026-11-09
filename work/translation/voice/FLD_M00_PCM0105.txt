@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00017	0.0	3.42	シチューの命は煮込む時間。早く帰らないとね。	스튜의 생명은 끓이는 시간. 빨리 안 돌아가면 안 돼.		炖菜的关键是炖的时间。得早点回去。	needs_chinese_translation	False

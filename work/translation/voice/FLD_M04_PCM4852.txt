@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02753	0.0	4.58	あなたたちが何を言っているのか、私にはわからないし、わかりたくもない。	너희가 무슨 소릴 하는 건지, 나는 모르겠고, 알고 싶지도 않아.		你们说什么我不懂，也不想懂。	needs_chinese_translation	False
+02754	5.6	7.5	だけど、好きにはさせない!	근데, 맘대로는 못 하게 해!		但不会让你们为所欲为！	needs_chinese_translation	False

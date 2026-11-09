@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05120	0.0	1.56	おー、マリカか。	오, 마리카냐.		哦，是玛丽卡啊。	needs_chinese_translation	False
+05121	1.88	2.64	おじいちゃん。	할아버지.		外公。	needs_chinese_translation	False
+05122	3.36	4.38	あなた方は?	이분들은?		你们是？	needs_chinese_translation	False
+05123	4.48	5.56	私の友達よ。	내 친구들이야.		我的朋友。	needs_chinese_translation	False
+05124	5.92	6.6	はじめまして。	처음 뵙겠습니다.		初次见面。	needs_chinese_translation	False
+05125	7.38	10.02	エイミーから何度も何度も連絡があったぞ。	에이미한테서 몇 번이고 몇 번이고 연락이 왔었다.		艾米联系了好多次。	needs_chinese_translation	False
+05126	10.74	11.9	一体どうしたんじゃ?	대체 무슨 일이냐?		到底怎么了？	needs_chinese_translation	False
+05127	12.8	15.5	うーん、ちょっといろいろあって。	음, 좀 여러 일이 있어서.		嗯，有点各种事情。	needs_chinese_translation	False
+05128	16.06	16.66	ま、いい。	뭐, 됐다.		算了，也好。	needs_chinese_translation	False
+05129	17.58	18.68	中に入りなさい。	안으로 들어오렴.		进来吧。	needs_chinese_translation	False
+05130	19.42	21.46	何にしても久しぶりじゃからの。	어쨌든 오랜만이니까.		不管怎样，好久没见了。	needs_chinese_translation	False

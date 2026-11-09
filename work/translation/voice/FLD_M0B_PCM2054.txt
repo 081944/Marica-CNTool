@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05213	0.0	0.88	お世話になりました。	신세 많이 졌습니다.		多谢照顾。	needs_chinese_translation	False
+05214	1.38	4.36	おお、またいつでも遊びに来なさい。	오오, 또 언제든 놀러 오렴.		哦，随时再来玩。	needs_chinese_translation	False
+05215	4.86	6.02	じいさんも元気でな。	할아버지도 건강하세요.		老爷子也保重。	needs_chinese_translation	False
+05216	7.18	9.3	今度は、はるみも一緒にな。	다음엔 하루미도 같이 오렴.		下次把晴美也带上。	needs_chinese_translation	False
+05217	10.2	10.42	うん。	응.		嗯。	needs_chinese_translation	False

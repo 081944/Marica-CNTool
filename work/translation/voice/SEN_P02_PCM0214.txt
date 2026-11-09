@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05804	0.0	3.32	データと違うよ。こいつらレベルが上がってる。	데이터랑 다르잖아. 이 녀석들 레벨이 올랐어.		跟数据不一样。这些家伙等级提升了。	needs_chinese_translation	False

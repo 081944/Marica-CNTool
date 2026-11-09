@@ -1,0 +1,23 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03668	0.0	5.2	お嬢様、僭越ですが、ご忠告申し上げたいことがございます。	아가씨, 외람되지만, 한 말씀 드리고 싶은 게 있습니다.		小姐，冒昧了，有件事我想劝您一句。	needs_chinese_translation	False
+03669	7.08	10.18	あれから何があったのか、存じ上げませんが。	그 뒤로 무슨 일이 있으셨는지는, 알지 못합니다만.		那之后发生了什么，我并不清楚。	needs_chinese_translation	False
+03670	10.56	13.76	お父様と仲良くしろ。そう言いたいのでしょ?	아버지랑 사이좋게 지내라. 그 말을 하고 싶은 거지?		想让我跟父亲好好相处，是吧？	needs_chinese_translation	False
+03671	14.4	14.8	はい。	네.		是。	needs_chinese_translation	False
+03672	15.92	17.08	できればそうしたいわ。	할 수만 있다면 그렇게 하고 싶어.		能的话我也想那样。	needs_chinese_translation	False
+03673	17.86	23.46	でもね、あの人はやっぱりアダってことを、私、今更ながら思い知ったのよ。	근데 말이야, 그 사람은 역시 아다라는 걸, 나, 이제야 뼈저리게 깨달았어.		可是啊，我到现在才真正明白，那人终究是我的仇人。	needs_chinese_translation	False
+03674	24.62	28.58	娘の命よりダイヤの方が、あの人には大切なのよ。	딸의 목숨보다 다이아몬드가, 그 사람한테는 소중한 거야.		比起女儿的命，钻石对那个人更重要。	needs_chinese_translation	False
+03675	28.58	30.84	そ、それは…	그, 그건…		那、那是……	needs_chinese_translation	False
+03676	30.84	32.6	だけど私はまだ子供なの	근데 나는 아직 어린애야		可我还是个孩子	needs_chinese_translation	False
+03677	32.6	35.1	この家から出て行くこともできない	이 집에서 나갈 수도 없어		也没法离开这个家	needs_chinese_translation	False
+03678	35.1	37.74	だったらああするより他にないでしょ	그러면 그렇게 하는 수밖에 없잖아		那就只能那样了	needs_chinese_translation	False
+03679	37.74	42.8	ですが、亡くなられた奥様はいつも…	하지만, 돌아가신 사모님께서는 항상…		可是，已故的夫人总是说……	needs_chinese_translation	False
+03680	42.8	44.48	明るく楽しくっていう遺言?	밝고 즐겁게 지내라는 유언?		要开朗快乐的那句遗言？	needs_chinese_translation	False
+03681	45.36	46.46	あの人にそうするには	그 사람한테 그러려면		要对他那样做的话	needs_chinese_translation	False
+03682	46.46	49.58	私がお母様みたいに大人にならなくちゃいけないわ	내가 어머니처럼 어른이 되어야 해		我就得变成母亲那样的大人	needs_chinese_translation	False
+03683	49.58	53.18	だけどそうしたらこんな家、いる必要ないもの	근데 그렇게 되면 이런 집, 있을 필요 없잖아		可要真变成那样，这种家就没必要待了	needs_chinese_translation	False
+03684	53.18	54.98	かなめお嬢様	카나메 아가씨		卡娜美小姐	needs_chinese_translation	False
+03685	54.98	57.44	お母様の死に際にも	어머니가 돌아가실 때도		母亲临终的时候	needs_chinese_translation	False
+03686	57.44	59.2	あの人は来なかった	그 사람은 오지 않았어		那人都没来	needs_chinese_translation	False
+03687	59.2	62.88	だけどそんなこと少しも気にせずに	근데 그런 건 조금도 신경 안 쓰고		可他一点都不在意	needs_chinese_translation	False
+03688	62.88	66.62	私お母様みたいになれないし	난 어머니처럼은 될 수 없고		我成不了母亲那样	needs_chinese_translation	False
+03689	66.62	68.32	なりたくもないわ	되고 싶지도 않아		也不想成为那样	needs_chinese_translation	False

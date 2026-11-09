@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05515	0.0	1.0	アキラさん!	아키라 씨!		明！	needs_chinese_translation	False
+05516	1.54	5.0	馬鹿たれ。来るのが遅すぎるで。	바보야. 오는 게 너무 늦잖아.		笨蛋。来得太晚了。	needs_chinese_translation	False
+05517	5.5	6.5	アキラさん!	아키라 씨!		明！	needs_chinese_translation	True

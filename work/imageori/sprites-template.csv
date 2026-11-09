@@ -1,0 +1,2 @@
+﻿name,offset,width,height,bpp,color_bank,palette_offset,transparent_index
+dialog_bg_left,0x10B40,320,64,8,0,0,0

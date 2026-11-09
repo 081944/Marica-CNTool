@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04766	0.0	1.64	あなたは3人目のサイキン?	넌 세 번째 사이키?		你是第三个超能力者？	needs_chinese_translation	False
+04767	2.1	5.32	気をつけて!あいつはとてつもなく強い!	조심해! 저 녀석은 터무니없이 강해!		小心！那家伙强得离谱！	needs_chinese_translation	False
+04768	5.62	7.74	せやけど、こっちは3人や	하지만 이쪽은 셋이다 아이가		可是我们这边有三个人	needs_chinese_translation	False
+04769	7.74	11.58	あん時の決着、つけさせてもらうで!	그때의 결판을 내겠다 아이가!		那时候的账，今天来清！	needs_chinese_translation	False

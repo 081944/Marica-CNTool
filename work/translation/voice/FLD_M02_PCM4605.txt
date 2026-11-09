@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01423	0.0	4.58	あいつ、生きとったんかいな	저 자식, 살아 있었나		那家伙还活着啊	needs_chinese_translation	False
+01424	4.58	11.08	スレイブの足取りを終えば、貴様たちを捕捉できると思っていたが、こうも早くとはな	슬레이브의 행적을 쫓으면 네놈들을 포착할 수 있을 줄 알았지만, 이렇게 빠를 줄이야		以为跟着那奴隶的踪迹就能抓到你们，没想到这么快	needs_chinese_translation	False
+01425	11.08	14.82	人の命を、なんだと思ってるのよ	사람 목숨을 대체 뭐라고 생각하는 거야		你把人的命当什么了	needs_chinese_translation	False
+01426	14.82	19.12	これが俺の仕事なんでな、避難は力でしてもらおうか	이게 내 일이라서 말이야. 불만은 힘으로 말해 보시지	받아쓰기 대조(2026-10-25 하스피 승인) — C «非難»	这就是我的工作，你就用力量去避难吧	needs_chinese_translation	False

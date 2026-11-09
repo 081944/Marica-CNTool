@@ -1,0 +1,18 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00879	0.0	1.6	どこ行くの?	어디 가?		去哪？	needs_chinese_translation	False
+00880	1.6	5.24	CDを作ってる時計王とこっちゅう奴に	CD를 만드는 시계남이라는 놈한테		去制作ＣＤ的钟表王那儿	needs_chinese_translation	False
+00881	5.24	9.1	うちの仲間は皆殺しにされたんや	우리 동료들은 몰살당했어		我的同伴全被杀了	needs_chinese_translation	False
+00882	9.1	11.26	ファクトをぶっ潰す	팩트를 박살낼 거야		我要摧毁法克特	needs_chinese_translation	False
+00883	11.26	14.98	うちがちょっかい出したばっかりに	내가 괜히 건드린 바람에		都怪我多管闲事	needs_chinese_translation	False
+00884	14.98	17.86	工場に行くのなら、私も一緒に	공장에 가는 거라면, 나도 같이		要去工厂的话，我也一起	needs_chinese_translation	False
+00885	17.86	19.34	あんたは関係あらへん?	넌 상관없잖아?		跟你没关系吧？	needs_chinese_translation	False
+00886	19.34	21.16	そんなことない!	그렇지 않아!		才不是！	needs_chinese_translation	False
+00887	21.16	23.74	私もあいつらには命を狙われてる	나도 저놈들한테 목숨을 노려지고 있어		我也被他们盯上性命	needs_chinese_translation	False
+00888	23.74	26.66	一人より二人がいいに決まってる	혼자보다 둘이 낫다는 건 당연하잖아		两个总比一个强	needs_chinese_translation	False
+00889	26.66	29.6	だから、あなたもグループを率いていたんでしょ?	너도 그룹을 이끌었다며?		所以你也是带团队的？	needs_chinese_translation	False
+00890	30.42	31.12	あんた…	너…		你……	needs_chinese_translation	False
+00891	31.4	31.9	ね?	응?		对吧？	needs_chinese_translation	False
+00892	33.2	34.36	勝手にさらせ!	맘대로 해!		随你便！	needs_chinese_translation	False
+00893	35.24	40.38	そやけど、うちはあんたみたいなええとこのお嬢に指図されるつもりはないで	그래도 난 너 같은 부잣집 아가씨한테 지시받을 생각 없어		不过我可不打算被你这种大小姐指使	needs_chinese_translation	False
+00894	41.48	45.76	テレポルデ!しっかり手握ってや!円盤頭!	텔레포르데! 손 꽉 잡아! 원반머리!		传送啦！抓紧手！圆盘头！	needs_chinese_translation	False
+00895	46.7	47.82	円盤…?	원반…?		圆盘……？	needs_chinese_translation	False

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01428	0.0	4.14	カナメ、頼むで。心を読めばいいのね。	카나메, 부탁한데이. 마음을 읽으면 되는 거지.		卡娜美，拜托了。读心就行吧。	needs_chinese_translation	False
+01429	4.92	9.14	シェア、セミナーやってる記憶が引き出せればテレポレル境に。	그래, 세미나하는 기억을 끌어낼 수 있으면 텔레포트할 수 있으니까.		能引出研讨会那个记忆就能传送。	needs_chinese_translation	False
+01430	10.6	11.96	できるだけ詳しいに。	가능한 한 자세히.		越详细越好。	needs_chinese_translation	False
+01431	12.94	13.58	やってみるわ。	해 볼게.		试试看。	needs_chinese_translation	False
+01432	16.16	24.14	見えるわ。事務所で手続きをして、20万円の入会金と40万円の保証金を支払って。	보여. 사무소에서 수속을 하고, 20만 엔의 입회금과 40만 엔의 보증금을 내고.		看到了。在事务所办手续，付20万入会费和40万保证金。	needs_chinese_translation	False

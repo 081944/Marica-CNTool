@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03997	0.0	0.8	なに!?	뭐!?		什么！？	needs_chinese_translation	False
+03998	1.9	3.3	金本明か!	카네모토 아키라냐!		金本明！	needs_chinese_translation	False
+03999	3.7	6.0	せや!ダイヤは頂くで!	맞아! 다이아몬드는 가져간다!		没错！钻石我收下了！	needs_chinese_translation	False

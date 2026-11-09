@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03978	0.0	2.22	あ、見える	아, 보인다		啊，看见了	needs_chinese_translation	False
+03979	2.22	6.38	二人の女の子が私を助けてくれる	두 여자아이가 나를 도와줘		两个女孩会来救我	needs_chinese_translation	False
+03980	6.38	11.58	この場所は新宿中央公園ね	이곳은 신주쿠 중앙공원이네		这地方是新宿中央公园	needs_chinese_translation	False

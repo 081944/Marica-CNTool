@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04024	0.0	4.56	あ、動くな!あなた、私を誘拐した犯人ね	앗, 움직이지 마! 당신, 날 유괴한 범인이지		啊，别动！你就是绑架我的犯人吧	needs_chinese_translation	False
+04025	4.56	9.2	サイキども、私に力を使ってみろ!こいつの命はないよ	사이키 놈들, 나한테 힘을 써 봐! 이 녀석 목숨은 없을 줄 알아		超能力者们，对我用力量试试！这家伙就没命了	needs_chinese_translation	False
+04026	9.2	10.04	カラメさん!	카나메 씨!	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «カナメ»(카노메 아님)	卡娜美！	needs_chinese_translation	False
+04027	10.88	12.06	チッ、マリカ	칫, 마리카		啧，玛丽卡	needs_chinese_translation	False

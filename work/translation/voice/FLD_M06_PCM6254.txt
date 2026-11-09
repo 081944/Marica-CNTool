@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03807	0.0	0.76	神崎君	카나자키 군		神崎	needs_chinese_translation	False
+03808	0.76	1.72	はい	네		是	needs_chinese_translation	False
+03809	1.72	3.7	今のはお母さんか	방금 그건 어머니셨나		刚才是你母亲？	needs_chinese_translation	False
+03810	3.7	4.76	ええ	네		是	needs_chinese_translation	False
+03811	4.76	6.12	そうか	그런가		这样啊	needs_chinese_translation	False
+03812	6.12	10.76	きっとせっちゃんや君のように美しい人なんだろうな	분명 셋짱이나 자네처럼 아름다운 분이겠지		一定是个像小节、像你一样美的人吧	needs_chinese_translation	False
+03813	10.76	13.14	これが終わったら	이 일이 끝나면		等这一切结束	needs_chinese_translation	False
+03814	13.14	13.38	ん?	응?		嗯？	needs_chinese_translation	False
+03815	14.74	16.76	私の家に招待します	우리 집에 초대할게요		我请你们来我家	needs_chinese_translation	False
+03816	16.76	22.1	久美子さんも力さんも母のシチューを食べに来てください	쿠미코 씨도 치카라 씨도 어머니의 스튜 드시러 와 주세요		久美子和理奇也来吃我妈妈做的炖菜吧	needs_chinese_translation	False
+03817	22.1	23.68	神崎君	카나자키 군		神崎	needs_chinese_translation	False

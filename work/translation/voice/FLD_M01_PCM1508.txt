@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00633	0.0	6.0	ここなら誰も来ない。暗殺者のあんたにとって、こんなに都合がいい場所はないでしょ?	여기라면 아무도 안 와. 암살자인 당신한테는, 이렇게 딱 좋은 장소는 없겠지?		这里没人来。对杀手来说没有比这更方便的地方了吧？	needs_chinese_translation	False
+00634	6.0	14.0	そのとおり。闇こそ暗殺の舞台。小娘かと思えば、どうしてどうして。	그 말대로. 어둠이야말로 암살의 무대. 꼬맹이인 줄 알았더니, 제법이군.		说得对。黑暗才是暗杀的舞台。以为是小姑娘，还真不简单。	needs_chinese_translation	False

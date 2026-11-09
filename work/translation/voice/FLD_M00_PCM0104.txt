@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00006	0.0	1.06	悪いんだけど	미안한데		不好意思啊	needs_chinese_translation	False
+00007	1.06	2.5	お使い?	심부름 좀?		去跑个腿？	needs_chinese_translation	False
+00008	3.2	5.4	勘のいい娘を持って幸せだわ	눈치 빠른 딸을 둬서 행복하네		有个机灵的女儿真幸福	needs_chinese_translation	False
+00009	5.4	6.88	夕飯のおかずでしょう	저녁 반찬이지?		是晚饭要用的菜吧	needs_chinese_translation	False
+00010	6.88	8.38	卵、お米?	계란, 쌀?		鸡蛋、米？	needs_chinese_translation	False
+00011	8.84	11.38	駅前の冬木堂で牛肉を買ってきてほしいの	역 앞 후유키도에서 소고기 좀 사다 줬으면 하는데		想让你去站前的冬木堂买牛肉	needs_chinese_translation	False
+00012	11.38	15.42	今日の夕飯はマリカの大好きなシチューよ	오늘 저녁은 마리카가 좋아하는 스튜야		今晚吃玛丽卡最爱的炖菜哦	needs_chinese_translation	False
+00013	15.42	16.9	かったるいな	귀찮은데		好麻烦啊	needs_chinese_translation	False
+00014	16.9	19.34	嬉しさ半分ってとこね	기쁜 마음 반쯤이라는 거네		也就一半高兴吧	needs_chinese_translation	False
+00015	19.34	22.08	年寄りじゃないんだから早く行ってきてね	늙은이도 아니고 빨리 다녀와		妈又不是老人家，快去快回	needs_chinese_translation	False
+00016	22.08	22.76	はーい	네—		好～	needs_chinese_translation	False

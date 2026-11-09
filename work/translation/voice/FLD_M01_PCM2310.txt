@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00722	0.0	2.4	マリカ、お金は分けて使うのよ。	마리카, 돈은 나눠서 써.		玛丽卡，钱要分开用。	needs_chinese_translation	False
+00723	2.74	5.72	うん。マリカ姉にお土産買ってきてあげるね。	응. 마리카 언니한테 선물 사다 줄게.		嗯。我会给玛丽卡姐姐买伴手礼。	needs_chinese_translation	False
+00724	5.98	7.18	うん。お願いね。	응. 부탁해.		嗯。拜托了。	needs_chinese_translation	False
+00725	7.94	11.78	調子のおじいちゃんには連絡しておいたから、行くときには電話してくのよ。	조시의 할아버지한테는 연락해뒀으니까, 갈 때는 전화하고 가.		我已经跟调子的外公说过了，去的时候要打电话。	needs_chinese_translation	False
+00726	11.96	12.54	わかってる。	알고 있어.		我知道。	needs_chinese_translation	False
+00727	12.9	13.3	マリカ。	마리카.		玛丽卡。	needs_chinese_translation	False
+00728	13.6	14.42	何、父さん。	왜, 아빠.		什么，爸爸。	needs_chinese_translation	False
+00729	15.28	19.18	父さんたちも気をつけるけど、マリカも危ない奴には用心しろ。	아빠도 조심하겠지만, 마리카도 위험한 녀석들 조심해라.		我们也会小心，玛丽卡也要提防危险的家伙。	needs_chinese_translation	False
+00730	19.92	23.78	この間みたいのが来たら、警察かカブラギさんに連絡するんだ。	지난번 같은 녀석들이 오면, 경찰이나 가부라기 씨한테 연락하는 거다.		像上次那种人来了，就联系警察或镝木先生。	needs_chinese_translation	False
+00731	24.1	24.88	大丈夫だよ。	괜찮아.		放心吧。	needs_chinese_translation	False
+00732	24.88	28.82	あ、そうか。じゃあ、そろそろ行くか?	아, 맞다. 그럼, 슬슬 갈까?		啊，这样。那就差不多出发吧？	needs_chinese_translation	False
+00733	29.1	29.28	え。	어.		诶。	needs_chinese_translation	False

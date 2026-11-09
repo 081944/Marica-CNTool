@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05426	0.0	1.72	とうとうこの目	토도 카나메!	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «東堂カナメ»	终于这双眼睛	needs_chinese_translation	False
+05427	1.72	3.72	運がなかったわね	운이 없었네		运气不好啊	needs_chinese_translation	False

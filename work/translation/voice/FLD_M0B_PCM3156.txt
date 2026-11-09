@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05418	0.0	2.24	か、金本明!	가, 가네모토 아키라!		金、金本明！	needs_chinese_translation	False
+05419	2.24	4.0	獣の泥棒さんかい!	짐승 도둑이냐!		是野兽小偷吗！	needs_chinese_translation	False
+05420	4.0	5.1	タチ悪いで!	질이 나쁘네!		真难缠！	needs_chinese_translation	False

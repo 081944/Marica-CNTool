@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03775	0.0	1.56	おう、何の用かな?	오, 무슨 일이지?		哦，什么事？	needs_chinese_translation	False
+03776	2.42	4.4	電話を貸してほしいんですけど。	전화를 좀 빌리고 싶은데요.		能借我打个电话吗。	needs_chinese_translation	False
+03777	4.98	6.1	家にかけるんじゃな?	집에 거는 거냐?		打回家吧？	needs_chinese_translation	False
+03778	6.74	7.14	はい。	네.		是。	needs_chinese_translation	False

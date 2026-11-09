@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01598	0.0	3.08	結局ガキじゃねえか	결국 애새끼잖아		到底还是个小鬼	needs_chinese_translation	False
+01599	3.08	6.72	お前が悪いんだ	네가 잘못한 거야		是你不好	needs_chinese_translation	False
+01600	6.72	9.2	大人をバカにしやがって	어른을 우습게 보고		竟敢小看大人	needs_chinese_translation	False
+01601	9.2	11.74	やめかこのボケ	그만두라 이 멍청아		住手你这蠢货	needs_chinese_translation	False
+01602	11.74	13.54	くそ	젠장		可恶	needs_chinese_translation	False

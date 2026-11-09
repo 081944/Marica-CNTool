@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05719	0.0	2.0	やったー!	해냈다ー!		太好了！	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00660	0.0	8.04	キラーゼロを倒してから2ヶ月後、1学期の修行式を終えたマリカは、ケイコと共に帰宅の戸に着いていた。	킬러 제로를 쓰러뜨린 지 2개월 후, 1학기 종업식을 마친 마리카는, 케이코와 함께 집으로 가는 길에 있었다.		打倒杀手零两个月后，结束第一学期结业式的玛丽卡和惠子一起走到了家门口。	needs_chinese_translation	False

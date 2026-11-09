@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01204	0.0	1.36	な、なんやと?	뭐, 뭐라고?		什、什么？	needs_chinese_translation	False

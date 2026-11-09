@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03122	0.0	1.56	あ、テレビだ。	아, 텔레비전이다.		啊，电视。	needs_chinese_translation	False
+03123	2.94	7.5	テレビでは、どのチャンネルでも昼間のテロ騒ぎを報じていた。	텔레비전에서는 어느 채널이든 낮의 테러 소동을 보도하고 있었다.		电视上不管哪个频道都在报道白天的恐怖骚乱。	needs_chinese_translation	False
+03124	9.66	22.92	どの番組も一貫して報道しているのは、政府が緊急対策本部を作ったこと、交換の弁明、そしてテログループの正体を未だつかめていないことであった。	어느 프로그램이나 한결같이 보도하는 것은 정부가 긴급대책본부를 꾸렸다는 것, 고관의 해명, 그리고 테러 그룹의 정체를 아직 파악하지 못했다는 것이었다.		各节目一致报道的是：政府成立了紧急对策本部、政府的辩解，以及至今仍未查明恐怖组织的真面目。	needs_chinese_translation	False
+03125	24.14	28.1	なんが対策や。ポリがファクトを逮捕できるわけあらへん。	뭐가 대책이야. 폴리가 팩트를 체포할 수 있을 리 없잖아.		什么对策。警察哪可能抓得了法克特。	needs_chinese_translation	False

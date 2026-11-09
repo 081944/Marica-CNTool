@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05313	0.0	8.3	ファクション・オブ・トゥルーがこの国を戦後に戻すというのなら、僕たちはその世界でどう生きていくかを考えなければいけません。	팩션 오브 트루스가 이 나라를 전후로 되돌린다고 한다면, 우리는 그 세계에서 어떻게 살아갈지를 생각해야 합니다.		如果真实派要把这国家带回战后，我们就得考虑在那个世界怎么活。	needs_chinese_translation	False
+05314	8.86	13.04	そういう討論なら、公共の電波を使う価値があると思いますよ。	그런 토론이라면, 공공 전파를 쓸 가치가 있다고 생각합니다.		那种讨论，才值得用公共电波。	needs_chinese_translation	False
+05315	13.58	17.84	あいつらの目的が達成された後のことを考えろと言いたいのか?	그놈들의 목적이 달성된 뒤의 일을 생각하라고 말하고 싶은 건가?		你是说要考虑他们目的达成之后的事？	needs_chinese_translation	False
+05316	18.1	18.42	はい。	네.		是。	needs_chinese_translation	False
+05317	21.18	23.54	くだらん、くだらなすぎる。	시시하군, 너무나 시시해.		无聊，太无聊了。	needs_chinese_translation	False
+05318	24.14	28.3	連中が目的を果たすのには、戦争を仕掛けなければならないのだぞ。	놈들이 목적을 이루려면, 전쟁을 일으켜야 한단 말이다.		那帮人要达成目的，就得发动战争。	needs_chinese_translation	False
+05319	28.3	31.54	それほどの武力があるとでも思っているのかね	그 정도의 무력이 있다고 생각하는 건가		你以为他们有那种武力吗	needs_chinese_translation	False
+05320	31.54	34.18	えー議論が白熱しておりますが	으음, 논의가 뜨겁게 달아오르고 있습니다만		呃，讨论很热烈，不过	needs_chinese_translation	False
+05321	34.18	36.9	番組もそろそろお別れの時間となってしまいました	프로그램도 이제 작별할 시간이 되어 버렸습니다		节目也快到结束的时间了	needs_chinese_translation	False
+05322	36.9	41.16	ファクションオブトゥルーについては現在のところ何も分かっていることがありません	팩션 오브 트루스에 대해서는 현재로서는 알려진 것이 아무것도 없습니다		关于真实派，目前什么都不清楚	needs_chinese_translation	False
+05323	41.16	43.96	ですが真実は徐々に明らかになっていくでしょう	하지만 진실은 서서히 밝혀지겠지요		但真实会逐渐明朗吧	needs_chinese_translation	False
+05324	43.96	45.46	ではまたの機会に	그럼 다음 기회에		那么下次再见	needs_chinese_translation	False

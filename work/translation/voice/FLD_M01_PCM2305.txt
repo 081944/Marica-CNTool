@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00692	0.0	1.6	マリカがティーダイね	마리카가 T대라니		玛丽卡要考Ｔ大啊	needs_chinese_translation	False
+00693	1.6	3.48	驚いたよな	놀랐지		真让人吃惊	needs_chinese_translation	False
+00694	3.48	5.88	でもどうしてかしら	근데 왜 그런 걸까		可为什么呢	needs_chinese_translation	False
+00695	5.88	8.3	え?母さんは聞いてないのか?	어? 엄마는 못 들었어?		诶？妈妈没听说吗？	needs_chinese_translation	False
+00696	8.42	8.66	ええ	응		是啊	needs_chinese_translation	False
+00697	8.66	10.32	そうか	그렇군		这样啊	needs_chinese_translation	False

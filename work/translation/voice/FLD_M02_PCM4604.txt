@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01422	0.0	1.86	モードチームカオス	머더 팀 카오스		混沌小队登场	needs_chinese_translation	False

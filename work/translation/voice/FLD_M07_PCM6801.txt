@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04096	0.0	2.0	見つけたで	찾았다		找到了	needs_chinese_translation	False
+04097	2.0	4.0	か、金本明か!	가, 가나모토 아키라인가!		金、金本明！	needs_chinese_translation	False
+04098	4.0	8.0	やられてもやられても、これにあっちゃ	당해도 당해도, 이게 있으면		被打倒多少次都还是这样	needs_chinese_translation	False
+04099	8.0	10.0	真実追及を阻む者にしよう!	진실 추구를 방해하는 자로 삼자!		就定为阻碍追寻真实者！	needs_chinese_translation	False
+04100	10.0	12.0	行き飽きたわ!	가는 것도 질렸어!		我都腻了！	needs_chinese_translation	True

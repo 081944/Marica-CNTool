@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04638	0.0	1.72	カナメお嬢様	카나메 아가씨		卡娜美小姐	needs_chinese_translation	False
+04639	1.72	4.24	あの子供からのビジョンでわかったわ	저 아이의 비전으로 알았어		从那孩子的影像里知道了	needs_chinese_translation	False
+04640	4.24	5.3	間違いない	틀림없어		错不了	needs_chinese_translation	False
+04641	5.3	7.04	サッカーチームを誘拐したのは	축구팀을 납치한 건		绑架足球队的是	needs_chinese_translation	False
+04642	7.04	9.04	ファクト機関の総工姉妹	팩트 기관의 장갑 자매	받아쓰기 대조(2026-10-25 하스피 승인) — B «装甲姉妹» = TITLE «装甲姉妹のアジト»(장갑 자매)	法克特机关的总工姐妹	needs_chinese_translation	False
+04643	9.04	10.12	ファクト?	팩트?		法克特？	needs_chinese_translation	False
+04644	10.12	12.88	私たちを誘拐したあの連中の名前よ	우리를 납치한 그 녀석들의 이름이야		就是绑架我们那帮人的名字	needs_chinese_translation	False
+04646	13.76	16.06	林、西馬込まで行って	하야시, 니시마고메까지 가줘		林，去西马込	needs_chinese_translation	False
+04647	16.06	17.32	地下鉄の駅よ	지하철역이야		是地铁站	needs_chinese_translation	False
+04648	17.32	18.68	ああ…	아아…		啊……	needs_chinese_translation	False
+04649	18.68	20.3	東堂カナメだな!	토도 카나메구나!		东堂卡娜美是吧！	needs_chinese_translation	False

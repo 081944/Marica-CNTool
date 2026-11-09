@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02121	0.0	8.48	いつまでもとは言わないわ。あと1ヶ月。いえ、2週間待って。それで結果が出ないようなら。	언제까지고 기다리자는 건 아니야. 앞으로 한 달. 아니, 2주만 기다려줘. 그래도 결과가 안 나오면.		不会说永远。再一个月。不，两周。要是还没结果的话。	needs_chinese_translation	False

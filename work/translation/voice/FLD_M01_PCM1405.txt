@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00587	0.0	3.9	罠もなく、こうもあっけなく侵入できるとは。	함정도 없이, 이렇게 맥없이 침입할 수 있다니.		居然连陷阱都没有，这么轻易就进来了。	needs_chinese_translation	False
+00588	4.76	7.88	サイキとはいえ、こいつも所詮小娘か。	사이키라고 해도, 이놈도 결국 꼬맹이인가.		虽说是赛琪，到底只是个小姑娘。	needs_chinese_translation	False

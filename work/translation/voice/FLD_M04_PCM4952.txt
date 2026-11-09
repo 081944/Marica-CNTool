@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02762	0.0	3.66	評論家を洗脳することにより、世論を操作する。	평론가를 세뇌함으로써, 여론을 조작한다.		通过洗脑评论家操纵舆论。	needs_chinese_translation	False
+02763	4.64	11.48	これは、我々が目的を達成した後の倫理観を構築するためには、必要不可欠な作戦である。	이것은, 우리가 목적을 달성한 후의 윤리관을 구축하기 위해서는, 필요불가결한 작전이다.		这是达成目的后构建伦理观所不可缺的作战。	needs_chinese_translation	False
+02764	12.88	20.5	Xデーの際には、不足する戦力をリバイバードッグなどのビーストで補充し、作戦を円滑に進行させる。	X데이 때는, 부족한 전력을 리바이벌 도그 같은 비스트로 보충하여, 작전을 원활히 진행시킨다.		X日时用复苏犬等野兽补充战力，使作战顺畅。	needs_chinese_translation	False
+02765	21.36	28.32	また、不定型タイプの獣人による作戦は、相互不信を呼び、防衛活動を混乱させるであろう。	또한, 부정형 타입 수인에 의한 작전은, 상호불신을 불러, 방위 활동을 혼란시킬 것이다.		不定型兽人作战会引发互不信任，使防卫混乱。	needs_chinese_translation	False
+02766	28.32	34.2	そして最重要なのはブレイクプラスの非作戦の発動である	그리고 가장 중요한 것은 브레이크 플러스 비작전의 발동이다		最重要的是发动破坏加强作战	needs_chinese_translation	False
+02767	34.2	40.32	この作戦による首都の混乱に乗じ最終兵器であるコンドルが飛び立つ	이 작전에 의한 수도의 혼란을 틈타 최종 병기인 콘도르가 날아오른다		趁首都混乱，最终兵器康多尔起飞	needs_chinese_translation	False
+02768	40.32	45.86	コンドルに搭載されたソドムの柱は首都機能を完全に破壊し	콘도르에 탑재된 소돔의 기둥은 수도 기능을 완전히 파괴하고		康多尔搭载的索多玛之柱彻底破坏首都机能	needs_chinese_translation	False
+02769	45.86	50.06	ここに我々組織の目的は完遂されるものとする	여기서 우리 조직의 목적은 완수되는 것이다		至此本组织目的完成	needs_chinese_translation	False
+02770	51.32	56.3	単純な破壊ではなく価値観倫理観を構築した上での作戦は	단순한 파괴가 아니라 가치관과 윤리관을 구축한 상태에서의 작전은		不是单纯破坏而是构建价值观伦理观的作战	needs_chinese_translation	False
+02771	56.3	59.46	この国を武力制圧した後においても	이 나라를 무력 제압한 후에도		在武力压制这国家后	needs_chinese_translation	False
+02772	59.46	61.68	円滑なる統治を導き出すであろう	원활한 통치를 이끌어 낼 것이다		也能带来顺畅统治	needs_chinese_translation	False

@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05529	0.0	5.96	カナメさん、あの犬やカラスは私が引き受けるわ。カナメさんは操っているあの子。	카나메 씨, 그 개랑 까마귀는 내가 맡을게. 카나메 씨는 조종하고 있는 저 아이를.		卡娜美，那些狗和乌鸦我来应付。卡娜美你去对付操控它们的那个女孩。	needs_chinese_translation	False
+05530	6.54	8.74	いいけど、何か策があるの?	괜찮은데, 무슨 방법이라도 있어?		可以，有什么计策吗？	needs_chinese_translation	False
+05531	9.06	15.16	うん。私の考えていることが当たっているなら、かなり楽をして戦えると思うの。	응. 내 생각이 맞다면, 꽤 편하게 싸울 수 있을 것 같아.		嗯。要是我猜得对，这场仗能打得很轻松。	needs_chinese_translation	False
+05532	16.16	16.88	神崎さん。	간자키 씨.		神崎。	needs_chinese_translation	False

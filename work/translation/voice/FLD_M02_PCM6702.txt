@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01499	0.0	2.0	どこや?	어데고?		哪里？	needs_chinese_translation	False
+01500	2.0	6.0	こ、ここは…	여, 여기는…		这、这里是……	needs_chinese_translation	False
+01501	6.0	9.0	今までのことは夢やったんか?	지금까지 일은 꿈이었나?		之前的事是梦吗？	needs_chinese_translation	True

@@ -1,0 +1,130 @@
+# FLD/M05/MAC014.DAT | source_sha256=AE07D6BA82A43FE8A502020AF42810C51A2E9E0B5365C30DF9DDC6944CD2E8DB | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M05_MAC014.DAT.json
+
+[0000] @0x01040c len=26 kind=dialogue | 用も無いのに警察に入ったら | 没事进警察局
+[0001] @0x01042a len=16 kind=dialogue | 怪しまれるだけだ | 只会招人疑心
+[0002] @0x010452 len=18 kind=dialogue | 不気味な工場跡だ… | 阴森的工厂旧址……
+[0003] @0x010474 len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0004] @0x010496 len=20 kind=dialogue | 警官「八巻さんの家？ | 警察“八卷家？
+[0005] @0x0104ae len=32 kind=dialogue | 　　　右の路地を入って最初の角を | 　　　进右边巷子，第一个路口
+[0006] @0x0104d2 len=34 kind=dialogue | 　　　右に曲がったところにあるよ」 | 　　　右拐就到了”
+[0007] @0x010500 len=24 kind=dialogue | 警官「ん？　何の用だ？」 | 警察“嗯？有什么事？”
+[0008] @0x01052c len=36 kind=dialogue | 会社員「この街は静かで住みやすいね」 | 职员“这城市安静，住着舒服”
+[0009] @0x01055c len=36 kind=dialogue | 会社員「この街も　ついにテロの被害に | 职员“这座城市，
+[0010] @0x010584 len=26 kind=dialogue | 　　　　あってしまった…」 | 　　　　终究还是遭了恐怖袭击……”
+[0011] @0x0105aa len=24 kind=dialogue | 会社員「忙しい　忙しい」 | 职员“忙啊，忙啊”
+[0012] @0x0105ce len=12 kind=dialogue | 会社員の様だ | 像是职员
+[0013] @0x0105e6 len=18 kind=dialogue | 会社員「なんだね？ | 职员“什么事？
+[0014] @0x0105fc len=30 kind=dialogue | 　　　　わたしに何か用かね？」 | 　　　　找我有什么事吗？”
+[0015] @0x010626 len=30 kind=dialogue | 主婦「八巻さんの家ならここよ」 | 主妇“八卷家就在这儿”
+[0016] @0x010650 len=30 kind=dialogue | 主婦「あんたも八巻くんに合いに | 主妇“你也是来找八卷的吧？
+[0017] @0x010672 len=40 kind=dialogue | 　　　来たんでしょ　あの子　今度テレビに | 　　　那孩子听说要上电视了，
+[0018] @0x01069e len=38 kind=dialogue | 　　　でるんですって　すごいわよねぇ」 | 　　　真了不起呢”
+[0019] @0x0106d0 len=38 kind=dialogue | 主婦「超能力ってほんとにあるのかしら？ | 主妇“超能力真的存在吗？
+[0020] @0x0106fa len=36 kind=dialogue | 　　　あたしが使えたらどうしましょ」 | 　　　要是我也会用可怎么办”
+[0021] @0x01072a len=26 kind=dialogue | 子供「のぶながにいちゃんは | 小孩“信长哥哥
+[0022] @0x010748 len=32 kind=dialogue | 　　　すごいちょーのーりょくしゃ | 　　　是超厉害的超能力者，
+[0023] @0x01076c len=32 kind=dialogue | 　　　なんだよ　ほんとだよ！！」 | 　　　真的，不骗你！！”
+[0024] @0x010798 len=28 kind=dialogue | 子供「ぼく　おおきくなったら | 小孩“我长大以后，
+[0025] @0x0107b8 len=32 kind=dialogue | 　　　のぶながにいちゃんみたいな | 　　　要当像信长哥哥那样的
+[0026] @0x0107dc len=28 kind=dialogue | 　　　エスパーになるんだ！」 | 　　　超能力者！”
+[0027] @0x010804 len=32 kind=dialogue | 子供「おねーちゃん　きれーだね」 | 小孩“姐姐，你好漂亮”
+[0028] @0x010830 len=32 kind=dialogue | 子供「ふゆきどーって　どこにでも | 小孩“冬木堂
+[0029] @0x010854 len=18 kind=dialogue | 　　　あるね！！」 | 　　　真是哪儿都有呢！！”
+[0030] @0x010872 len=26 kind=dialogue | 子供「のぶながにいちゃんは | 小孩“信长哥哥
+[0031] @0x010890 len=30 kind=dialogue | 　　　にんきものなんだよ！！」 | 　　　可受欢迎了！！”
+[0032] @0x0108ba len=34 kind=dialogue | 中年「八巻さん？　この近所だったと | 中年男子“八卷家？我记得
+[0033] @0x0108e0 len=16 kind=dialogue | 　　　思うけど」 | 　　　就在这附近”
+[0034] @0x0108fc len=34 kind=dialogue | 中年「この街には警察署がある　でも | 中年男子“这城里有警察局，
+[0035] @0x010922 len=34 kind=dialogue | 　　　だからと言って治安がいいとは | 　　　可这不代表治安
+[0036] @0x010948 len=20 kind=dialogue | 　　　限らないんだ」 | 　　　就一定好”
+[0037] @0x010968 len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0038] @0x01098c len=32 kind=dialogue | 店主「用があるならカウンターから | 店主“有事的话，
+[0039] @0x0109b0 len=22 kind=dialogue | 　　　話しかけてくれ」 | 　　　到柜台来找我”
+[0040] @0x0109d2 len=26 kind=dialogue | 八巻家には誰もいなかった… | 八卷家一个人也没有……
+[0041] @0x0109f8 len=40 kind=dialogue | 警官「三時間前　ここにテロリストグループ | 警察“三小时前恐怖团伙
+[0042] @0x010a24 len=38 kind=dialogue | 　　　が押し入ったんだ　現在捜査中だ」 | 　　　闯进了这里，正在搜查”
+[0043] @0x010a5e len=34 kind=dialogue | 警官「テログループは八巻一家を殺害 | 警察“恐怖团伙杀害了八卷
+[0044] @0x010a84 len=36 kind=dialogue | 　　　唯一の生き残りである信長くんは | 　　　一家，唯一幸存的信长
+[0045] @0x010aac len=26 kind=dialogue | 　　　我々警察で保護した」 | 　　　由我们警方保护”
+[0046] @0x010ad0 len=32 kind=dialogue | 警官「まったく…　やってられんよ | 警察“真是……干不下去了，
+[0047] @0x010af4 len=32 kind=dialogue | 　　　警察署の近所でこんな大胆な | 　　　敢在警察局边上这么
+[0048] @0x010b18 len=26 kind=dialogue | 　　　行動に出るとはなぁ」 | 　　　大胆动手”
+[0049] @0x010b42 len=34 kind=dialogue | 警官「テログループは八巻一家を殺害 | 警察“恐怖团伙杀害了八卷
+[0050] @0x010b68 len=36 kind=dialogue | 　　　唯一の生き残りである信長くんは | 　　　一家，唯一幸存的信长
+[0051] @0x010b90 len=26 kind=dialogue | 　　　我々警察で保護した」 | 　　　由我们警方保护”
+[0052] @0x010bb4 len=32 kind=dialogue | 警官「まったく…　やってられんよ | 警察“真是……干不下去了，
+[0053] @0x010bd8 len=32 kind=dialogue | 　　　警察署の近所でこんな大胆な | 　　　敢在警察局边上这么
+[0054] @0x010bfc len=26 kind=dialogue | 　　　行動に出るとはなぁ」 | 　　　大胆动手”
+[0055] @0x010c2a len=36 kind=dialogue | フロント「お客様！　勝手に上がっては | 前台“客人！擅自上楼的话
+[0056] @0x010c52 len=26 kind=dialogue | 　　　　　私が困ります！！ | 　　　　　我会很为难！！”
+[0057] @0x010c7c len=34 kind=dialogue | 会社員「この辺に住めるのはよほどの | 职员“能住这儿的都是大富翁，
+[0058] @0x010ca2 len=36 kind=dialogue | 　　　　金持ちだよ　僕は仕事で来てる | 　　　　我不过是
+[0059] @0x010cca len=22 kind=dialogue | 　　　　だけだけど…」 | 　　　　来办事的罢了……”
+[0060] @0x010cec len=38 kind=dialogue | 会社員「東堂さん？　うん　確かこの街に | 职员“东堂家？嗯，
+[0061] @0x010d16 len=30 kind=dialogue | 　　　　住んでいるはずだけど」 | 　　　　他应该就住在这城里”
+[0062] @0x010d40 len=22 kind=dialogue | 会社員「学生はいいねぇ | 职员“当学生真好，
+[0063] @0x010d5a len=26 kind=dialogue | 　　　　夏休みが長くって」 | 　　　　暑假那么长”
+[0064] @0x010d80 len=34 kind=dialogue | 主婦「東堂さんの家って大きいのよぉ | 主妇“东堂家的房子可大了，
+[0065] @0x010da6 len=30 kind=dialogue | 　　　ほんと　うらやましいわ」 | 　　　真让人羡慕”
+[0066] @0x010dd0 len=32 kind=dialogue | 主婦「東堂さんはすごい資産家なの | 主妇“东堂家是大财主，
+[0067] @0x010df4 len=30 kind=dialogue | 　　　あれでお嬢さんの性格さえ | 　　　就是他家小姐的脾气
+[0068] @0x010e16 len=22 kind=dialogue | 　　　良ければねぇ…」 | 　　　再好些就好了…”
+[0069] @0x010e38 len=36 kind=dialogue | 主婦「東堂さんはお嬢さんが小さい頃に | 主妇“东堂先生的孩子还小，
+[0070] @0x010e60 len=34 kind=dialogue | 　　　奥さんを亡くしてしまってねぇ | 　　　太太就没了，
+[0071] @0x010e86 len=26 kind=dialogue | 　　　苦労してるみたいよ」 | 　　　看着挺不容易的”
+[0072] @0x010eac len=36 kind=dialogue | 子供「かなめさん？　あんまりおはなし | 小孩“卡娜美？没怎么
+[0073] @0x010ed4 len=24 kind=dialogue | 　　　したことないなぁ」 | 　　　跟她说过话呢”
+[0074] @0x010ef8 len=18 kind=dialogue | 子供「ん　なに？」 | 小孩“嗯，干嘛？”
+[0075] @0x010f16 len=30 kind=dialogue | 女性「最近テロ騒ぎが多いでしょ | 女性“最近恐怖袭击多，
+[0076] @0x010f38 len=40 kind=dialogue | 　　　でも　どう用心したらいいのかしら」 | 　　　可真不知该怎么防备才好”
+[0077] @0x010f6c len=34 kind=dialogue | 女性「かなめさん？　私の妹が同級生 | 女性“卡娜美？我妹妹跟她
+[0078] @0x010f92 len=28 kind=dialogue | 　　　なんだけど　クラスでも | 　　　同班，听说在班里
+[0079] @0x010fb2 len=24 kind=dialogue | 　　　浮いてるみたいよ」 | 　　　也不太合群”
+[0080] @0x010fd6 len=32 kind=dialogue | 警官「我々は東堂家令嬢誘拐事件の | 警察“我们在查东堂家
+[0081] @0x010ffa len=32 kind=dialogue | 　　　捜査中だ　しかし手掛かりが | 　　　千金绑架案，可一点
+[0082] @0x01101e len=20 kind=dialogue | 　　　まるでない…」 | 　　　线索都没有…”
+[0083] @0x01103e len=26 kind=dialogue | 警官「東堂さんのお嬢さんは | 警察“东堂家的小姐
+[0084] @0x01105c len=36 kind=dialogue | 　　　乗っていた車ごと　トレーラーで | 　　　连人带车被拖车
+[0085] @0x011084 len=24 kind=dialogue | 　　　さらわれたらしい」 | 　　　一起绑走了”
+[0086] @0x0110ac len=26 kind=dialogue | 守孝「かなめ…　昔は素直な | 守孝“卡娜美……以前
+[0087] @0x0110ca len=26 kind=dialogue | 　　　よい子だったのに…」 | 　　　明明是个乖孩子……”
+[0088] @0x0110f0 len=16 kind=dialogue | 林「かなめお嬢様 | 林“卡娜美小姐
+[0089] @0x011104 len=34 kind=dialogue | 　　サッカー観戦に行かれますか？」 | 　　要去看足球赛吗？”
+[0090] @0x0111a8 len=22 kind=dialogue | かなめは茨の心を読んだ | 卡娜美读出了茨的心
+[0091] @0x0111ca len=20 kind=dialogue | まりか達は久美子から | 玛丽卡他们从久美子
+[0092] @0x0111e2 len=26 kind=dialogue | それぞれの武器を受け取った | 手里接过各自的武器
+[0093] @0x011208 len=24 kind=dialogue | まりか達は武器を手にした | 玛丽卡他们拿起了武器
+[0094] @0x01122c len=32 kind=dialogue | テレビの報道番組が緊急ニュースに | 电视新闻节目突然
+[0095] @0x011250 len=16 kind=dialogue | 切り替わった！！ | 插播紧急快讯！！
+[0096] @0x01126c len=16 kind=dialogue | リキ「グググ…」 | 利基“咕咕…”
+[0097] @0x011298 len=30 kind=dialogue | 茨「ここで道具を買いたいのなら | 茨“想在这儿买道具，
+[0098] @0x0112ba len=28 kind=dialogue | 　　久美子くんに頼みたまえ」 | 　　就拜托久美子吧”
+[0099] @0x0112e2 len=24 kind=dialogue | 茨「素材も全て手に入った | 茨“素材也齐了，
+[0100] @0x0112fe len=26 kind=dialogue | 　　最強の武器が完成したら | 　　最强的武器一做好，
+[0101] @0x01131c len=30 kind=dialogue | 　　久美子くんに連絡させるぞ」 | 　　我就让久美子通知你”
+[0102] @0x011346 len=28 kind=dialogue | 茨「もうすぐ戦いも終わる…」 | 茨“这场仗也快打完了……”
+[0103] @0x01136e len=16 kind=dialogue | 久美子「買い物ね | 久美子“要买东西
+[0104] @0x011382 len=16 kind=dialogue | 　　　　どうぞ」 | 　　　　请便”
+[0105] @0x0113a2 len=30 kind=dialogue | あきら「まりか　きぃつけろよ」 | 明“玛丽卡，当心点啊”
+[0106] @0x0113cc len=36 kind=dialogue | かなめ「早く博士の部屋に行ったら？」 | 卡娜美“快点去博士房间吧？”
+[0107] @0x0113fc len=22 kind=dialogue | かなめは茨の手を取った | 卡娜美拉起了茨的手
+[0108] @0x01141e len=40 kind=dialogue | テレビでは　太平洋上に出現したコンドルの | 电视上正播报太平洋上
+[0109] @0x01144a len=30 kind=dialogue | 緊急ニュースを放映している！！ | 出现的康多尔紧急快讯！！
+[0110] @0x011474 len=24 kind=dialogue | テレビでは緊急ニュースを | 电视里正播着
+[0111] @0x011490 len=12 kind=dialogue | 放映している | 紧急快讯
+[0112] @0x0114b0 len=26 kind=dialogue | かなめ「林とサッカー観戦に | 卡娜美“得跟林去看
+[0113] @0x0114ce len=20 kind=dialogue | 　　　　いかないと」 | 　　　　足球赛了”
+[0114] @0x0114f2 len=34 kind=dialogue | 留守番電話の再生スイッチが押された | 按下了答录机的播放键
+[0115] @0x011528 len=18 kind=dialogue | 信長は寝ている様だ | 信长像是睡着了
+[0116] @0x01154a len=20 kind=dialogue | 棚には#1形見の服#0が | 架子上
+[0117] @0x011562 len=10 kind=dialogue | 入っていた | 放着#1遗物衣服#0
+[0118] @0x01157c len=18 kind=dialogue | ロッカーにはなぜか | 储物柜里不知为何
+[0119] @0x011592 len=30 kind=dialogue | #1ウルフのまわし#0が入っていた | 放着#1狼的腰带#0
+[0120] @0x0115c0 len=24 kind=dialogue | 扉には鍵がかかっている… | 门上挂着锁……
+[0121] @0x0115ec len=32 kind=dialogue | 銃撃によって家は破壊されている… | 房子已被枪击毁得不成样子……
+[0122] @0x011130 len=10 kind=choice | 観戦に行く | 去观战
+[0123] @0x01113e len=22 kind=choice | まだ準備ができていない | 还没准备好
+[0124] @0x01116e len=12 kind=choice | 身体を休める | 休息一下
+[0125] @0x01117e len=14 kind=choice | 身体を休めない | 暂不休息

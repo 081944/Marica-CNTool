@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05883	0.0	2.46	こいつ、今までにないプレッシャーだ!	이 녀석, 지금까지 없던 압박감이다!		这家伙，前所未有的压力！	needs_chinese_translation	False

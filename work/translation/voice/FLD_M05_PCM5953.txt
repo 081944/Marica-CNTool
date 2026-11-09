@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03603	0.0	1.0	え?	응?		咦？	needs_chinese_translation	False
+03604	1.0	2.92	どうしたの? カナメさん	무슨 일이야? 카나메 씨		怎么了？卡娜美。	needs_chinese_translation	False
+03605	2.92	4.66	テレパシー?	텔레파시?		心灵感应？	needs_chinese_translation	False
+03606	4.66	6.58	誰かが?	누군가가?		有人？	needs_chinese_translation	False
+03607	6.58	7.58	オルガ?	올가?		奥尔加？	needs_chinese_translation	True

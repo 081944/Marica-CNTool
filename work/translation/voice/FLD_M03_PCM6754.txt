@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02377	5.12	9.3	才気の力には、科学の力で対抗する。	사이키의 힘에는, 과학의 힘으로 맞선다.		用科学之力对抗赛琪之力。	needs_chinese_translation	False
+02378	9.6	15.16	これが私の真実の姿、アルティメット・ジェイだ!	이것이 나의 진정한 모습, 얼티밋 제이다!		这就是我真实的姿态，终极J！	needs_chinese_translation	True

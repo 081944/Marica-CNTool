@@ -1,0 +1,159 @@
+# FLD/M07/MAC01C.DAT | source_sha256=3245AF47CC5B89D75A440418274FA4E916DDC96A8C7EBA650435CD01DD1264A3 | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M07_MAC01C.DAT.json
+
+[0000] @0x01040c len=36 kind=dialogue | フロント「お客様！　勝手に上がっては | 前台“客人！擅自上楼的话
+[0001] @0x010434 len=28 kind=dialogue | 　　　　　私が困ります！！」 | 　　　　　我会很为难！！”
+[0002] @0x010468 len=32 kind=dialogue | 店主「グローブに使う皮が欲しい？ | 店主“想要做手套的皮？
+[0003] @0x01048c len=34 kind=dialogue | 　　　うちは一見さんにゃ　あんまり | 　　　生客我可不太想
+[0004] @0x0104b2 len=28 kind=dialogue | 　　　売りたかないんだがね」 | 　　　卖呢”
+[0005] @0x0104d8 len=36 kind=dialogue | 店主「まぁでも　こんなご時性だ　客も | 店主“不过这年头，
+[0006] @0x010500 len=28 kind=dialogue | 　　　滅多にこないからな…」 | 　　　客人也难得上门……”
+[0007] @0x010526 len=28 kind=dialogue | かなめは#1グローブの素材#0を | 卡娜美终于得到了
+[0008] @0x010546 len=14 kind=dialogue | 手に入れた！！ | #1手套材料#0！！
+[0009] @0x010564 len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0010] @0x010584 len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0011] @0x01059e len=24 kind=dialogue | 会社員「ここは都心だから | 职员“这里是市中心，
+[0012] @0x0105ba len=38 kind=dialogue | 　　　　テロ事件がおこるかもしれない」 | 　　　　说不定会出恐怖袭击”
+[0013] @0x0105ec len=30 kind=dialogue | 会社員「左の方にまっすぐ行くと | 职员“往左一直走，
+[0014] @0x01060e len=22 kind=dialogue | 　　　　公園に出るよ」 | 　　　　就到公园了”
+[0015] @0x010630 len=32 kind=dialogue | 会社員「この辺もすっかり人通りが | 职员“这一带行人也少多了，
+[0016] @0x010654 len=34 kind=dialogue | 　　　　減ったよ　あんな爆破事件が | 　　　　出了那么大的爆炸案，
+[0017] @0x01067a len=22 kind=dialogue | 　　　　あっちゃなぁ」 | 　　　　也难怪”
+[0018] @0x01069c len=26 kind=dialogue | 会社員「駅に警官がいたなぁ | 职员“车站有警察呢，
+[0019] @0x0106ba len=32 kind=dialogue | 　　　　やっぱりテロを警戒しての | 　　　　看来果然是在警戒
+[0020] @0x0106de len=26 kind=dialogue | 　　　　ことなんだろーな」 | 　　　　恐怖袭击吧”
+[0021] @0x01070c len=30 kind=dialogue | 青年「公園だったらこの先だよ」 | 青年“公园就在前面”
+[0022] @0x010736 len=32 kind=dialogue | 青年「西馬込の地下鉄に真実の徒の | 青年“听说西马込地铁站
+[0023] @0x01075a len=28 kind=dialogue | 　　　アジトがあったらしいね | 　　　有真实之徒的据点，
+[0024] @0x01077a len=34 kind=dialogue | 　　　警察が向かってるみたいだよ」 | 　　　警察好像正赶过去”
+[0025] @0x0107a8 len=38 kind=dialogue | 青年「君達も夏休み？　僕と遊ばない？」 | 青年“你们也放暑假？陪我玩吧？”
+[0026] @0x0107da len=38 kind=dialogue | 青年「駅とかスタジアムとか　最近やたら | 青年“车站啦体育场啦，
+[0027] @0x010804 len=30 kind=dialogue | 　　　警官が多くて感じ悪いね」 | 　　　最近警察多得让人不舒服”
+[0028] @0x01082e len=34 kind=dialogue | 青年「戒厳令とかになったら　ここも | 青年“要是下了戒严令，
+[0029] @0x010854 len=28 kind=dialogue | 　　　ゴーストタウンみたいに | 　　　这儿也会变成
+[0030] @0x010874 len=22 kind=dialogue | 　　　なるんだろーな」 | 　　　鬼城吧”
+[0031] @0x010896 len=22 kind=dialogue | 会社員「おそいなぁ…」 | 职员“真慢啊……”
+[0032] @0x0108b8 len=24 kind=dialogue | 会社員「南千住で警察署が | 职员“听说南千住
+[0033] @0x0108d4 len=28 kind=dialogue | 　　　　襲撃されたんだって？ | 　　　　警察局被袭了？
+[0034] @0x0108f4 len=34 kind=dialogue | 　　　　もう安心してられないなぁ」 | 　　　　这下再没法安心了”
+[0035] @0x010922 len=32 kind=dialogue | 青年「今日はどこで遊ぼうかなぁ」 | 青年“今天去哪儿玩呢”
+[0036] @0x01094e len=38 kind=dialogue | 青年「駅？　この近所じゃないかなぁ？」 | 青年“车站？不就在这附近吗？”
+[0037] @0x010980 len=26 kind=dialogue | あきらの打撃は　蘭の装甲に | 明的攻击连兰的装甲
+[0038] @0x01099e len=28 kind=dialogue | 傷ひとつつけられなかった！！ | 一道伤都没留下！！
+[0039] @0x0109c6 len=20 kind=dialogue | 蘭は土中に姿を消した | 兰钻进土里不见了
+[0040] @0x0109e6 len=36 kind=dialogue | 会社員「真実企業塾？　知らないなぁ」 | 职员“真实创业塾？没听过”
+[0041] @0x010a1e len=36 kind=dialogue | 会社員「この街のどこかに　着用済みの | 职员“听说这城里有家店，
+[0042] @0x010a46 len=30 kind=dialogue | 　　　　下着を高く買い取る店が | 　　　　专门高价收
+[0043] @0x010a68 len=26 kind=dialogue | 　　　　あるらしいけど…」 | 　　　　穿过的内衣……”
+[0044] @0x010a8e len=28 kind=dialogue | 会社員「こうして歩いていても | 职员“就这么走着，
+[0045] @0x010aae len=36 kind=dialogue | 　　　　いつテロリストに襲われるかと | 　　　　一想到不知何时会遭恐怖分子
+[0046] @0x010ad6 len=18 kind=dialogue | 　　　　思うと…」 | 　　　　袭击……”
+[0047] @0x010af4 len=36 kind=dialogue | 会社員「声の大きい人間は信用できない | 职员“嗓门大的人不可信，
+[0048] @0x010b1c len=36 kind=dialogue | 　　　　声の小さい人間は信頼できない | 　　　　嗓门小的人靠不住，
+[0049] @0x010b44 len=30 kind=dialogue | 　　　　人間って難しいよな…」 | 　　　　人心真难懂啊……”
+[0050] @0x010b6e len=12 kind=dialogue | 会社員の様だ | 像是职员
+[0051] @0x010b86 len=40 kind=dialogue | 会社員「忙しいんだ　話し掛けないでくれ」 | 职员“我忙着呢，别跟我搭话”
+[0052] @0x010bba len=34 kind=dialogue | 会社員「テロリストの目的から言って | 职员“照恐怖分子的目的看，
+[0053] @0x010be0 len=34 kind=dialogue | 　　　　都心であるここを狙ってるん | 　　　　果然是盯上了市中心
+[0054] @0x010c06 len=28 kind=dialogue | 　　　　だろうな　やっぱり」 | 　　　　这一带吧”
+[0055] @0x010c2e len=34 kind=dialogue | 会社員「こ　このあたりに怪しい店が | 职员“这、这一带有家怪店，
+[0056] @0x010c54 len=30 kind=dialogue | 　　　　あると聞いたのだが…」 | 　　　　我听人说的……”
+[0057] @0x010c7e len=32 kind=dialogue | 会社員「真実企業塾？　あんなのに | 职员“真实创业塾？
+[0058] @0x010ca2 len=36 kind=dialogue | 　　　　入会するのは　しょせん人生の | 　　　　入那种会的，说到底
+[0059] @0x010cca len=24 kind=dialogue | 　　　　脱落者なのだよ」 | 　　　　都是人生的失败者啊”
+[0060] @0x010cee len=38 kind=dialogue | 会社員「君達は学生だね　こんな繁華街を | 职员“你们是学生吧，
+[0061] @0x010d18 len=40 kind=dialogue | 　　　　うろついて　悪い遊びをおぼえたら | 　　　　在闹市瞎晃，学坏了可
+[0062] @0x010d44 len=18 kind=dialogue | 　　　　いかんぞ」 | 　　　　不行啊”
+[0063] @0x010d62 len=36 kind=dialogue | 会社員「暑いなぁ　頭の毛が一本残らず | 职员“热啊，头发都快
+[0064] @0x010d8a len=20 kind=dialogue | 　　　　抜けそうだ」 | 　　　　掉光了”
+[0065] @0x010db2 len=34 kind=dialogue | 会社員「私は都庁に勤めているんだが | 职员“我在都政府上班，
+[0066] @0x010dd8 len=30 kind=dialogue | 　　　　テロリストが恐ろしくて | 　　　　可是怕恐怖分子
+[0067] @0x010dfa len=24 kind=dialogue | 　　　　しかたがないよ」 | 　　　　怕得不得了”
+[0068] @0x010e1e len=30 kind=dialogue | 会社員「こんな物騒なのに　僕ら | 职员“世道这么乱，
+[0069] @0x010e40 len=34 kind=dialogue | 　　　　役人は忙しくなる一方だ…」 | 　　　　我们当差的倒越来越忙……”
+[0070] @0x010e6e len=34 kind=dialogue | 会社員「ん？　私になにか用かね？」 | 职员“嗯？找我有事吗？”
+[0071] @0x010e9c len=26 kind=dialogue | 青年「テロ騒ぎすごいけどさ | 青年“恐怖袭击闹得凶，
+[0072] @0x010eba len=28 kind=dialogue | 　　　巻き込まれっかどーかは | 　　　会不会被卷进去全看
+[0073] @0x010eda len=18 kind=dialogue | 　　　運だよ　運」 | 　　　运气，运气”
+[0074] @0x010ef8 len=36 kind=dialogue | 青年「夏休みって言っても　金がなきゃ | 青年“说是暑假，没钱
+[0075] @0x010f20 len=20 kind=dialogue | 　　　ヒマだよなー」 | 　　　也无聊啊——”
+[0076] @0x010f40 len=16 kind=dialogue | 青年「遅いなー」 | 青年“真慢啊…”
+[0077] @0x010f5c len=34 kind=dialogue | 青年「真実企業塾？　僕は学生だから | 青年“真实创业塾？我是学生，
+[0078] @0x010f82 len=18 kind=dialogue | 　　　しらないよ」 | 　　　不清楚”
+[0079] @0x010fa8 len=30 kind=dialogue | 青年「今日はどこで遊ぼうかな」 | 青年“今天去哪儿玩呢”
+[0080] @0x010fd2 len=34 kind=dialogue | 青年「そこの路地で怪しいコート姿の | 青年“在那条巷子看见个
+[0081] @0x010ff8 len=34 kind=dialogue | 　　　やつを見たんだ…　まさか…」 | 　　　穿大衣的可疑人…不会吧…”
+[0082] @0x011026 len=28 kind=dialogue | 青年「ここは新宿の東口だよ」 | 青年“这里是新宿东口”
+[0083] @0x01104e len=26 kind=dialogue | 少女「にしても暑いよねー」 | 少女“不过也真热啊——”
+[0084] @0x011074 len=26 kind=dialogue | 少女「あー！　その制服って | 少女“啊！这身制服
+[0085] @0x011092 len=22 kind=dialogue | 　　　代々木のでしょー | 　　　是代代木的吧？
+[0086] @0x0110ac len=18 kind=dialogue | 　　　カワイー！」 | 　　　好可爱！”
+[0087] @0x0110ca len=28 kind=dialogue | 少女「真…　企業塾？　うーん | 少女“真…创业塾？嗯——
+[0088] @0x0110ea len=22 kind=dialogue | 　　　知らないなぁー」 | 　　　没听过呀——”
+[0089] @0x01110c len=28 kind=dialogue | 少女「まだこないのかなぁ…」 | 少女“还没来呀……”
+[0090] @0x011134 len=30 kind=dialogue | 少女「人が多いよねー　その方が | 少女“人真多呢，
+[0091] @0x011156 len=28 kind=dialogue | 　　　にぎやかでいーけど！」 | 　　　不过热闹点也好！”
+[0092] @0x011186 len=28 kind=dialogue | 少女「どっこで買い物しよう」 | 少女“去哪儿买东西呢”
+[0093] @0x0111ae len=18 kind=dialogue | 少女「テロリスト… | 少女“恐怖分子…
+[0094] @0x0111c4 len=28 kind=dialogue | 　　　いつ捕まるんだろう…」 | 　　　什么时候才抓得到…”
+[0095] @0x0111f4 len=36 kind=dialogue | ただいま店長が修行に出ておりますので | 店长外出修行中，
+[0096] @0x01121c len=30 kind=dialogue | しばらく閉店させていただきます | 本店暂停营业一段时间
+[0097] @0x01123e len=8 kind=dialogue | 成陽皮店 | 成阳皮店
+[0098] @0x01125e len=30 kind=dialogue | 事務所の扉には鍵がかかっている | 事务所的门上着锁
+[0099] @0x01128c len=30 kind=dialogue | 事務所の扉には鍵がかかっている | 事务所的门上着锁
+[0100] @0x0112b6 len=38 kind=dialogue | 会社員「真実企業塾？　ここを上に行って | 职员“真实创业塾？
+[0101] @0x0112e0 len=38 kind=dialogue | 　　　　左角にあるビルじゃないかな？」 | 　　　　往上走，左边拐角那栋楼吧？”
+[0102] @0x011312 len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0103] @0x011336 len=32 kind=dialogue | 店主「用があるならカウンターから | 店主“有事的话，
+[0104] @0x01135a len=22 kind=dialogue | 　　　話しかけてくれ」 | 　　　到柜台来找我”
+[0105] @0x01137c len=12 kind=dialogue | 会社員「…」 | 职员“…”
+[0106] @0x011394 len=24 kind=dialogue | 会社員「な　なんだね？」 | 职员“什、什么事？”
+[0107] @0x0113b8 len=28 kind=dialogue | かなめはあきらの記憶を読んだ | 卡娜美读取了明的记忆
+[0108] @0x0113e8 len=12 kind=dialogue | もと国営鉄道 | 原国营铁路
+[0109] @0x0113f8 len=10 kind=dialogue | 新宿駅南口 | 新宿站南口
+[0110] @0x011412 len=14 kind=dialogue | 戦闘員「う…」 | 战斗员“唔…”
+[0111] @0x011430 len=20 kind=dialogue | 獣人「グルルルル…」 | 兽人“咕噜噜噜……”
+[0112] @0x011454 len=22 kind=dialogue | ガリーナは小犬の亡骸に | 加莉娜往小狗尸体上
+[0113] @0x01146e len=18 kind=dialogue | ダーツの矢を刺した | 扎进了飞镖
+[0114] @0x01148c len=42 kind=dialogue | 運転手「ぎゃぁぁぁぁぁぁぁぁぁぁぁぁ！！」 | 司机“呀啊啊啊啊啊啊啊！！”
+[0115] @0x0114c2 len=16 kind=dialogue | ガリーナは小犬に | 加莉娜往小狗身上
+[0116] @0x0114d6 len=18 kind=dialogue | ダーツの矢を刺した | 扎进了飞镖
+[0117] @0x0114f4 len=24 kind=dialogue | かなめは予知をはじめた… | 卡娜美开始预知……
+[0118] @0x011518 len=12 kind=dialogue | 店員「あ…」 | 店员“啊…”
+[0119] @0x01153c len=30 kind=dialogue | 事務所の扉には鍵がかかっている | 事务所的门上着锁
+[0120] @0x01156e len=26 kind=dialogue | あきらは#1ナイルのしずく#0 | 明把#1尼罗河之滴#0
+[0121] @0x01158c len=14 kind=dialogue | を強奪した！！ | 抢走了！！
+[0122] @0x0115a6 len=20 kind=dialogue | 棚には#1真実の薬#0が | 架子上
+[0123] @0x0115be len=10 kind=dialogue | 入っていた | 放着#1真实之药#0
+[0124] @0x0115d8 len=22 kind=dialogue | 棚には#1精神安定剤#0が | 架子上
+[0125] @0x0115f2 len=10 kind=dialogue | 入っていた | 放着#1镇静剂#0
+[0126] @0x01160c len=12 kind=dialogue | 引き出しには | 抽屉里
+[0127] @0x01161c len=18 kind=dialogue | #1アップツール#0が | #1强化工具#0
+[0128] @0x011632 len=10 kind=dialogue | 入っていた | 就在里面
+[0129] @0x01164c len=12 kind=dialogue | 引き出しには | 抽屉里
+[0130] @0x01165c len=20 kind=dialogue | #1グローブプラス#0が | #1强化手套#0
+[0131] @0x011674 len=10 kind=dialogue | 入っていた | 就在里面
+[0132] @0x01168e len=26 kind=dialogue | 引き出しには#1バンダナ#0が | 抽屉里
+[0133] @0x0116ac len=10 kind=dialogue | 入っていた | 放着#1头巾#0
+[0134] @0x0116c6 len=20 kind=dialogue | 棚には#1ワクチン#0が | 架子上
+[0135] @0x0116de len=10 kind=dialogue | 入っていた | 放着#1疫苗#0
+[0136] @0x0116f8 len=20 kind=dialogue | 棚には#1気付け薬#0が | 架子上
+[0137] @0x011710 len=10 kind=dialogue | 入っていた | 放着#1提神药#0
+[0138] @0x01172a len=26 kind=dialogue | 棚には#1バトルドラッグ#0が | 架子上
+[0139] @0x011748 len=10 kind=dialogue | 入っていた | 放着#1战斗药剂#0
+[0140] @0x011762 len=18 kind=dialogue | 棚には#1回復薬#0が | 架子上
+[0141] @0x011778 len=10 kind=dialogue | 入っていた | 放着#1恢复药#0
+[0142] @0x011792 len=18 kind=dialogue | 棚には#1強壮剤#0が | 架子上
+[0143] @0x0117a8 len=10 kind=dialogue | 入っていた | 放着#1强壮剂#0
+[0144] @0x0117c2 len=20 kind=dialogue | 棚には#1ディバン#0が | 架子上
+[0145] @0x0117da len=10 kind=dialogue | 入っていた | 放着#1折叠床#0
+[0146] @0x0117f4 len=30 kind=dialogue | ロッカーには#1Ｓジャケット#0が | 储物柜里
+[0147] @0x011816 len=10 kind=dialogue | 入っていた | 放着#1Ｓ外套#0
+[0148] @0x011830 len=28 kind=dialogue | まりかは久美子から#1メモ#0を | 玛丽卡从久美子那里
+[0149] @0x011850 len=14 kind=dialogue | 三枚受け取った | 拿到了三张#1笔记#0
+[0150] @0x01186a len=26 kind=dialogue | まりか達はかなめの素材から | 玛丽卡他们先从
+[0151] @0x011888 len=14 kind=dialogue | 探すことにした | 卡娜美的素材找起
+[0152] @0x0118a6 len=36 kind=dialogue | ただいま店長が修行に出ておりますので | 店长外出修行中，
+[0153] @0x0118ce len=30 kind=dialogue | しばらく閉店させていただきます | 本店暂停营业一段时间
+[0154] @0x0118f0 len=8 kind=dialogue | 成陽皮店 | 成阳皮店

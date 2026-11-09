@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05714	0.0	1.34	失敗は許されないんだ!	실패는 용납되지 않는다!		不能失败！	needs_chinese_translation	False

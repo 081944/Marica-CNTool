@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00776	0.0	2.0	神崎マリカね	간자키 마리카네		神崎玛丽卡啊	needs_chinese_translation	False
+00777	2.0	3.82	そうよ	맞아		是的	needs_chinese_translation	False
+00778	3.82	5.58	あなたは	당신은		你是	needs_chinese_translation	False
+00779	5.58	7.28	私はオルガ	난 올가		我是奥尔加	needs_chinese_translation	False
+00780	7.28	10.88	あなたの命を奪いに来たサイキ	네 목숨을 빼앗으러 온 사이키		来取你性命的赛琪	needs_chinese_translation	False
+00781	10.88	12.38	サイキ	사이키		赛琪	needs_chinese_translation	False
+00782	12.38	15.64	さっきから様子を伺っていたの	아까부터 상황을 지켜보고 있었어		刚才一直在观察	needs_chinese_translation	False
+00783	15.64	17.6	あなた	너		你	needs_chinese_translation	False
+00784	17.6	20.4	どうやら家族には私たちのこと	아무래도 가족한텐 우리에 대해		看来你没跟家人	needs_chinese_translation	False
+00785	20.4	22.44	教えていないようね	말 안 한 것 같네		说我们的事	needs_chinese_translation	False
+00786	22.44	23.72	ええ	맞아		是的	needs_chinese_translation	False
+00787	23.72	26.38	なら手間が省けるわ	그럼 수고를 덜었네		那倒省事了	needs_chinese_translation	False
+00788	26.38	29.54	殺すのはあまり好きじゃないから	죽이는 건 별로 안 좋아해서		我不太喜欢杀人	needs_chinese_translation	False
+00789	30.0	32.2	ここじゃ戦えない	여기선 싸울 수 없어		这里没法打	needs_chinese_translation	False

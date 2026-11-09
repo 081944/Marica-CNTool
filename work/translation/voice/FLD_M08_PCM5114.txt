@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04380	0.0	3.48	カナメさんって、やっぱりお嬢様なんだなぁ。	카나메 씨는 역시 아가씨구나.		卡娜美果然是大户人家的小姐啊。	needs_chinese_translation	False
+04381	4.18	7.4	けどダメですね。まだオープン前ですし。	하지만 안 되겠네요. 아직 오픈 전이고.		不过不行啊。还没开业呢。	needs_chinese_translation	False
+04382	7.7	11.14	いえいえ。私の運転でご迷惑をおかけしたのです。	아니에요. 제 운전으로 폐를 끼쳤는걸요.		不不。是我开车给你们添了麻烦。	needs_chinese_translation	False
+04383	11.64	11.8	え?	네?		咦？	needs_chinese_translation	False
+04384	12.24	17.22	オープン前ですが、宿泊の準備はすべて整っております。どうですか?	오픈 전이지만 숙박 준비는 전부 갖춰져 있습니다. 어떠십니까?		虽然还没开业，但住宿的准备都齐了。怎么样？	needs_chinese_translation	False
+04385	18.2	19.6	止めさせてくれるんですか?	묵게 해 주시는 건가요?		能让我们住下吗？	needs_chinese_translation	False
+04386	20.02	20.36	はい。	네.		是。	needs_chinese_translation	False
+04387	21.6	24.62	アキラさん、カナメさん、止まろうよ!ね?	아키라 씨, 카나메 씨, 묵어요! 네?		明、卡娜美，就住下吧！行吗？	needs_chinese_translation	False
+04388	25.2	27.6	私は別に構わないけど、うちも。	나는 상관없는데, 나도.		我无所谓。我也行。	needs_chinese_translation	False
+04389	28.6	29.6	それでは、どうぞ。	그럼, 이쪽으로.		那么，请。	needs_chinese_translation	False

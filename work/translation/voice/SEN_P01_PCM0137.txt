@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05722	0.0	3.44	痛ぇぇぇ!痛ぇぇぇよぉぉぉぉぉぉ!	아프다아아! 아프다고오오오오오!		好痛！好痛啊——！	needs_chinese_translation	False

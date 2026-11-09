@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03334	0.0	0.62	シュート!	슛!		射！	needs_chinese_translation	False
+03335	2.04	3.38	僕、置いてかないで!	나 두고 가지 마!		别丢下我！	needs_chinese_translation	False

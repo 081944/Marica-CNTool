@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04044	0.0	1.96	地震	지진		地震	needs_chinese_translation	False

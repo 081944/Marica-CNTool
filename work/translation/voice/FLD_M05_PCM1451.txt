@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03177	0.0	1.46	おう、神崎君。	오, 칸자키 군.		哦，神崎。	needs_chinese_translation	False
+03178	2.18	4.32	話って、何ですか?	할 얘기가 뭔가요?		你说有事，是什么？	needs_chinese_translation	False
+03179	4.7	11.24	うん。君の力のことなんじゃが、三条節という名前を知っておるかな?	음. 자네의 힘에 관한 건데, 산조 세쓰라는 이름을 아는가?		嗯。是关于你的力量——你听说过三条节这个名字吗？	needs_chinese_translation	False
+03180	12.02	20.76	節は、私の母方のおばあちゃんの名前ですけど、三条って苗字はどうだったっけ?	세쓰는 제 외할머니 이름인데, 산조라는 성은 어땠더라?		节是我外婆的名字，但三条这个姓……是怎样的来着？	needs_chinese_translation	False
+03181	21.56	25.84	そうか。やはり君は節ちゃんの孫だったんだな。	그런가. 역시 자네는 셋짱의 손녀였구나.		这样啊。你果然是节的外孙女。	needs_chinese_translation	False
+03182	26.3	26.58	え?	네?		咦？	needs_chinese_translation	False
+03183	26.58	31.42	超能力は遺伝するというがやはりな	초능력은 유전된다더니 역시나		都说超能力会遗传，果然如此	needs_chinese_translation	False
+03184	31.42	36.1	ちょっと茨博士はおばあちゃんのこと知ってるんですか	잠깐, 이바라 박사님은 할머니를 아세요?		等等，茨博士你认识我外婆？	needs_chinese_translation	False
+03185	36.1	38.32	それに超能力って	게다가 초능력이라니		还有超能力是……	needs_chinese_translation	False
+03186	38.32	41.44	なんじゃ君は何も知らないのか	뭐야, 자네는 아무것도 모르나		什么，你什么都不知道吗	needs_chinese_translation	False
+03187	41.44	42.06	はい	네		是	needs_chinese_translation	False

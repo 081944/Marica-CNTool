@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03430	0.0	2.82	娘さんが誘拐されたのは…	따님이 유괴된 것은…		你女儿被绑架是……	needs_chinese_translation	False
+03431	2.82	10.58	はい。学校が終業し、小武道の道場に通う途中、移動中の車ごと誘拐されたのです。	네. 학교가 끝나고 고무도 도장에 다니는 길에, 이동 중인 차째로 유괴당했습니다.		是。学校放学后，在去小武道道场的路上，连人带车一起被绑走了。	needs_chinese_translation	False
+03432	11.34	14.54	時間は、たぶん四時くらいでしょうか。	시간은 아마 네 시쯤일 겁니다.		时间大概四点左右吧。	needs_chinese_translation	False
+03433	14.86	17.36	うーん、小武道ですか。	으음, 고무도입니까.		嗯，小武道吗。	needs_chinese_translation	False
+03434	18.18	22.16	はい。御神術として、金目に通わせていたのです。	네. 호신술로 카나메를 다니게 했던 겁니다.		是。作为御神术，一直让她去金目学的。	needs_chinese_translation	False
+03435	22.98	25.96	しかし、こんなことになるのなら…	하지만 이렇게 될 줄 알았더라면…		可要是会变成这样……	needs_chinese_translation	False
+03436	25.96	29.92	行き先がソロバンやピアノでも同じ結果になっていたでしょう。	행선지가 주판이나 피아노였더라도 같은 결과가 되었겠죠.		就算去学算盘或钢琴，结果大概也一样。	needs_chinese_translation	False
+03437	30.0	35.48	ああ、刑事さん、これが犯人の脅迫電話を録音したテープです	아, 형사님, 이게 범인의 협박 전화를 녹음한 테이프입니다		啊，刑警先生，这是录下犯人恐吓电话的磁带	needs_chinese_translation	False
+03438	35.48	39.12	刑事じゃないんだけど、まあいいでしょう	형사는 아닙니다만, 뭐 괜찮겠죠		我不是刑警，不过算了	needs_chinese_translation	False

@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05039	0.0	1.56	婚欲?	혼욕?		混浴？	needs_chinese_translation	False
+05040	1.56	3.24	来ないなホテルや	이런 호텔이다 아이가		这家酒店不忌讳吧	needs_chinese_translation	False
+05041	3.24	6.24	客はじいさんばあさんばっかりやろ	손님은 할아버지 할머니뿐일 기다		客人都是老头老太吧	needs_chinese_translation	False
+05042	6.24	7.9	カナメさん?	카나메 씨?		卡娜美？	needs_chinese_translation	False
+05043	7.9	8.96	いいわよ	괜찮아		可以啊	needs_chinese_translation	False
+05044	8.96	11.3	ここまで来たら婚欲だろうがなんだろうが	여기까지 왔으면 혼욕이든 뭐든		都到这儿了，混浴也好什么也好	needs_chinese_translation	False

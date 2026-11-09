@@ -1,0 +1,26 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04452	0.0	1.18	まったく	정말이지		真是的	needs_chinese_translation	False
+04453	1.18	3.62	なんや?何が言いたんや?	뭐야? 뭐가 말하고 싶은 거야?		什么？你想说什么？	needs_chinese_translation	False
+04454	3.62	6.92	別に想像しって思っただけよ	딱히 상상해 봤을 뿐이야		没什么，只是觉得能想象	needs_chinese_translation	False
+04455	6.92	9.06	私の好きな展開じゃないわ	내가 좋아하는 전개가 아니야		不是我喜欢的发展	needs_chinese_translation	False
+04456	9.06	11.84	思ったことずげずげ言うやっちゃな	생각한 걸 거침없이 말하는 녀석이네		真是个有话直说的家伙	needs_chinese_translation	False
+04457	11.84	13.88	自分友達おらんやろ	너 친구 없지?		你没朋友吧	needs_chinese_translation	False
+04458	13.88	15.96	不良に言われたくないわ	불량배한테 그런 말 듣고 싶지 않아		不想被不良少女这么说	needs_chinese_translation	False
+04459	15.96	19.56	ふん、うちは不良かもしれへんけど	흥, 난 불량배일지 몰라도		哼，我也许是不良	needs_chinese_translation	False
+04460	19.56	22.62	あんたのような戦闘オタクやらへん	너 같은 전투 덕후는 아니야		但不像你这种战斗宅	needs_chinese_translation	False
+04461	22.62	24.64	まだマシな方や	그래도 나은 편이야		还算好点	needs_chinese_translation	False
+04462	24.64	26.7	戦闘オタク?	전투 덕후?		战斗宅？	needs_chinese_translation	False
+04463	26.7	27.98	どういう意味よ	무슨 뜻이야		什么意思	needs_chinese_translation	False
+04464	27.98	30.48	うちらとつるむ動機が気迫なんや	우리랑 어울리는 동기가 희박하단 말이야		跟我们混的动机太薄弱了	needs_chinese_translation	False
+04465	30.48	32.24	そう思われてもしゃーないやろ	그렇게 생각돼도 어쩔 수 없잖아		被这么想也没办法吧	needs_chinese_translation	False
+04466	32.24	34.54	私には私の事情があるわ	나한테는 나대로의 사정이 있어		我有我的情况	needs_chinese_translation	False
+04467	34.54	36.78	だけどそんなこといちいち言う必要ないでしょ	하지만 그런 걸 일일이 말할 필요는 없잖아		可没必要一件件都说出来吧	needs_chinese_translation	False
+04468	36.78	38.48	隠し事があるんやったら	숨기는 게 있는 거면		要是有隐瞒的事	needs_chinese_translation	False
+04469	38.48	40.68	ねちっこい嫌味な態度やめや	끈적하고 비꼬는 태도는 그만둬		就别摆那种黏人的刻薄态度	needs_chinese_translation	False
+04470	40.68	42.74	だから関係ないでしょ	그러니까 상관없잖아		所以说没关系吧	needs_chinese_translation	False
+04471	42.74	44.58	お互いの力が必要で	서로의 힘이 필요해서		彼此需要对方的力量	needs_chinese_translation	False
+04472	44.58	47.04	行動を共にしてるだけなんだから	같이 행동하고 있을 뿐이니까		只是在一起行动而已	needs_chinese_translation	False
+04473	47.04	48.04	それに	게다가		而且	needs_chinese_translation	False
+04474	48.04	49.02	ん?	응?		嗯？	needs_chinese_translation	False
+04475	49.02	53.22	神崎マリカっていう個性にも興味があるわ	칸자키 마리카라는 개성에도 흥미가 있어		我对神崎玛丽卡这个个性也有兴趣	needs_chinese_translation	False
+04476	53.22	54.22	ふん	흥		哼	needs_chinese_translation	True

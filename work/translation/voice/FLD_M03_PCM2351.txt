@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01989	0.0	3.28	トゥルーマン、ついに我々に作戦のご指示ですか?	트루먼, 드디어 저희에게 작전 지시를 내리시는 겁니까?		楚门，终于要给我们作战指示了吗？	needs_chinese_translation	False
+01990	3.28	16.76	そうだ。ハーミオン、ロネット、ガリーナ、お前たちはそれぞれ日本人に恨みを持つ者。その気持ちを作戦に反映させてくれ。	그렇다. 허마이온, 로넷, 갈리나, 너희는 각자 일본인에게 원한을 품은 자들이지. 그 마음을 작전에 반영해라.		没错。哈敏、罗内特、加莉娜，你们都恨日本人。把这份心情反映到作战里。	needs_chinese_translation	False
+01991	16.76	21.6	はい。トゥルーマンの期待に必ずそういうような結果を残してみせます。	네. 트루먼의 기대에 반드시 그에 걸맞은 결과를 남겨 보이겠습니다.		是。一定留下不负楚门期待的结果。	needs_chinese_translation	False
+01992	21.6	22.6	ハーミオン。	허마이온.		哈敏。	needs_chinese_translation	False
+01993	22.6	23.52	はい。	네.		是。	needs_chinese_translation	False
+01994	23.52	27.36	神崎マリカの祖母が三条雪であることが判明した	칸자키 마리카의 할머니가 산조 유키라는 게 밝혀졌다		已查明神崎玛丽卡的祖母是三条雪	needs_chinese_translation	False
+01995	28.36	31.08	お前には評論家洗脳作戦を命じるが	너에게는 평론가 세뇌 작전을 명하겠다만		我命你执行评论家洗脑作战	needs_chinese_translation	False
+01996	31.46	34.36	式中に余裕があるのならば	작전 중에 여유가 있다면		若有余力	needs_chinese_translation	False
+01997	34.76	35.26	はい!	네!		是！	needs_chinese_translation	False
+01998	35.78	38.76	神崎マリカとその一刀の命をこの手で	칸자키 마리카와 그 검사의 목숨을 이 손으로		我要亲手取神崎玛丽卡和她同伴的命	needs_chinese_translation	False

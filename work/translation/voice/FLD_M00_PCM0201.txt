@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00061	0.0	3.0	いつ見ても不気味な工場よね	언제 봐도 으스스한 공장이네		不管什么时候看都是座诡异的工厂	needs_chinese_translation	False

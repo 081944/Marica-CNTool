@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04545	0.0	2.0	マリカ、逃げられたわ!	마리카, 놓쳤어!		玛丽卡，让他跑了！	needs_chinese_translation	False
+04546	2.62	6.3	アキラさん、カナメさん、ノブナガくんはきっとあいつに捕まってる!	아키라 씨, 카나메 씨, 노부나가 군은 분명 저 녀석에게 붙잡혀 있어!		明、卡娜美，信长一定被他抓了！	needs_chinese_translation	False
+04547	6.82	8.18	このホテルを探しましょう!	이 호텔을 수색하자!		搜这间酒店吧！	needs_chinese_translation	False

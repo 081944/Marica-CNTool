@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02682	0.0	7.9	国民諸君	국민 여러분		国民们	needs_chinese_translation	False
+02683	7.9	10.12	私が作曲した	제가 작곡한		我作曲的	needs_chinese_translation	False
+02684	10.12	13.02	トゥルーワールドボリューム3はどうかで	트루월드 볼륨 3는 어떤가 해서		《真实世界》第三集如何	needs_chinese_translation	False
+02685	13.02	16.08	より君たちの本性が露呈されるように	여러분의 본성이 더 드러나도록		为让你们的本性更显露	needs_chinese_translation	False
+02686	16.08	18.06	改良を重ねた自信作だ	개량을 거듭한 자신작입니다		是反复改良的自信作	needs_chinese_translation	False
+02687	18.06	20.92	このメロディーに身も心も委ね	이 멜로디에 몸도 마음도 맡기고		把身心交给这旋律	needs_chinese_translation	False
+02688	20.92	23.52	自己を解放するのだ	자신을 해방하십시오		解放自我	needs_chinese_translation	False
+02689	23.52	24.5	マリカ	마리카		玛丽卡	needs_chinese_translation	False
+02690	24.5	25.26	ええ	응		好	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02518	0.0	6.02	あいつ、うちの先手をとっとった	저 녀석, 선수를 쳤어		那家伙抢了先手	needs_chinese_translation	False
+02519	6.02	8.1	動きが読まれてる	움직임이 읽히고 있어		动向被看穿	needs_chinese_translation	False
+02520	8.1	10.28	休んで出直しや	쉬었다가 다시 덤벼라		休息后再来	needs_chinese_translation	False

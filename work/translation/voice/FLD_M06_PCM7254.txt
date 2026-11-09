@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03877	0.0	2.18	真実を消せん黄色い豚どもめ!	진실을 지울 수 없는 노란 돼지들아!		抹不掉真实的黄皮猪们！	needs_chinese_translation	False
+03878	2.82	5.32	貴様らに私を罵倒する権利はない!	네놈들에게 나를 매도할 권리는 없다!		你们没有资格骂我！	needs_chinese_translation	False
+03879	6.02	11.48	それができるのは、私自身と神崎マリカを置いて他にはおらん!	그게 가능한 건, 나 자신과 카나자키 마리카를 빼고는 아무도 없다!		有资格的只有我自己和神崎玛丽卡，别无他人！	needs_chinese_translation	False

@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01126	0.0	2.56	マリカ?となしたんや?	마리카? 무슨 일이야?		玛丽卡？怎么了？	needs_chinese_translation	False
+01127	4.06	7.72	みんな…みんな死んじゃった…	다들… 다들 죽어버렸어…		大家……大家都死了……	needs_chinese_translation	False
+01128	7.72	7.88	え?	어?		诶？	needs_chinese_translation	False
+01129	8.64	12.48	私…誰も助けられなかった…	나… 아무도 구하지 못했어…		我……谁都没救到……	needs_chinese_translation	False
+01130	12.48	18.22	ケイコも…カブラギさんも…みんな死んじゃったよ…	케이코도… 카부라기 씨도… 다들 죽어버렸어…		惠子也……镝木先生也……大家都死了……	needs_chinese_translation	False
+01131	18.22	27.72	そっか…超えさせられてしもたんやな…マリカも…	그렇구나… 선을 넘게 돼버렸구나… 마리카도…		这样啊……被迫越过去了啊……玛丽卡也是……	needs_chinese_translation	False

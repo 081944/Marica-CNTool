@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03260	0.0	1.1	来た!	왔다!		来了！	needs_chinese_translation	False
+03261	1.1	2.34	行くで、マリカ!	가자, 마리카!		上吧，玛丽卡！	needs_chinese_translation	False
+03262	2.34	3.24	ええ!	응!		好！	needs_chinese_translation	False
+03263	3.24	3.68	は?	어?		啊？	needs_chinese_translation	False

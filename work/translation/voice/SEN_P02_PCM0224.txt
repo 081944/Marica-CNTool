@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05832	0.0	2.24	腕を上げたわね、神崎マリカ	실력이 늘었네, 칸자키 마리카		你变强了，神崎玛丽卡	needs_chinese_translation	False
+05833	2.24	4.68	戦いのキャリアを積んだってことよ	전투 경력을 쌓았다는 거지		就是说积累了战斗经验吧	needs_chinese_translation	False
+05834	4.68	7.12	この短い期間でここまでとは	이 짧은 기간에 여기까지라니		这么短的期间就到这地步	needs_chinese_translation	False
+05835	7.12	10.1	私だって好きでこんなになったわけじゃないわ	나도 좋아서 이렇게 된 게 아니야		我也不是因为喜欢才变成这样的	needs_chinese_translation	False
+05836	10.1	10.76	何?	뭐?		什么？	needs_chinese_translation	False
+05837	11.46	15.08	あんたたちが、あんたたちがしつこいからこうなったんじゃない	너희들이, 너희들이 끈질기게 구니까 이렇게 된 거잖아		是你们，是你们死缠着才变成这样	needs_chinese_translation	False
+05838	15.08	17.66	私だってこんなの嫌だよ	나도 이런 거 싫다고		我也讨厌这样啊	needs_chinese_translation	False
+05839	17.66	20.88	なら、楽になりなさい	그럼, 편해지렴		那就解脱吧	needs_chinese_translation	False

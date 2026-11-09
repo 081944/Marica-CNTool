@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00252	0.0	2.72	あいつ人を食べてた	저 녀석, 사람을 먹고 있었어		那家伙在吃人	needs_chinese_translation	False
+00253	2.72	4.36	よく見えなかったけど	잘 못 봤지만		虽然没看清	needs_chinese_translation	False
+00254	4.36	5.76	間違いない	틀림없어		不会错	needs_chinese_translation	False
+00255	5.76	7.62	私も食べられる	나도 먹힌다		我也会被吃掉	needs_chinese_translation	False

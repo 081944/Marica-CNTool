@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00555	0.0	8.62	ソロモンたちは失敗した。あれはいけませんな。手段が迂闊すぎた。	솔로몬 일행은 실패했다. 그건 안 될 일입니다. 수단이 너무 섣불렀어요.		所罗门他们失败了。那可不行。手段太粗率了。	needs_chinese_translation	False
+00556	10.3	16.02	犯罪というものは、誰にも知られずひっそりと行うのが基本です。	범죄라는 건, 아무도 모르게 조용히 하는 게 기본입니다.		犯罪这种事，本来就要不为人知地悄悄进行。	needs_chinese_translation	False
+00557	16.92	21.32	でなければ、無関係の人間まで巻き込んでしまいます。	그렇지 않으면, 무관한 사람들까지 끌어들이게 됩니다.		否则会连无关的人都被卷进来。	needs_chinese_translation	False
+00558	22.9	23.88	あなたは?	당신은?		你呢？	needs_chinese_translation	False
+00559	24.9	29.12	私はゼロ。組織からの殺し屋です。	나는 제로. 조직의 살인청부업자입니다.		我是零。组织派来的杀手。	needs_chinese_translation	False
+00560	30.0	33.38	わざわざ人気のない場所を選ぶとは	일부러 인적 드문 장소를 고르다니		特意挑没人的地方	needs_chinese_translation	False
+00561	33.38	37.48	あなた、よほどの自信があるのですな	당신, 상당히 자신 있나 보군요		你相当有自信啊	needs_chinese_translation	False
+00562	37.48	40.1	人食いの仲間が、カッコつけて	식인종 동료가, 멋 부리기는		食人的同伙还装模作样	needs_chinese_translation	False
+00563	40.1	41.5	失敬な	실례로군		真失礼	needs_chinese_translation	False
+00564	41.5	46.94	私をあんな獣と同類にしてほしくはないものですな	나를 저런 짐승과 같은 부류로 취급하지 말아줬으면 하는데요		可别把我和那种野兽相提并论	needs_chinese_translation	False
+00565	46.94	49.7	こいつの、この余裕って	이놈, 이 여유란		这家伙，这份从容	needs_chinese_translation	False
+00566	49.7	52.7	死になさい、神崎マリカ	죽어라, 간자키 마리카		去死吧，神崎玛丽卡	needs_chinese_translation	False
+00567	52.7	55.16	それがトゥルーマンの意思	그게 트루먼의 뜻		这是楚门的意志	needs_chinese_translation	False
+00568	55.16	56.52	トゥルーマン?	트루먼?		楚门？	needs_chinese_translation	False

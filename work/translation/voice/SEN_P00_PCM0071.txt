@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05659	0.0	2.0	真実の音を喰らえ!	진실의 소리를 받아라!		吃下真实之音吧！	needs_chinese_translation	False

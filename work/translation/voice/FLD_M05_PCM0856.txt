@@ -1,0 +1,16 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03033	0.0	1.22	へー	오~		哦——	needs_chinese_translation	False
+03034	1.22	6.54	力の電動率が今まで君たちが使っていた道具より	힘의 전도율이 지금까지 자네들이 쓰던 도구보다		动力效率比你们一直用的那些工具	needs_chinese_translation	False
+03035	6.54	8.14	はるかにいいはずだ	훨씬 좋을 걸세		应该要好得多	needs_chinese_translation	False
+03036	8.14	12.46	それなら少ない力で大きな効果が得られる	그렇다면 적은 힘으로 큰 효과를 얻을 수 있지		这样就能以很小的力气得到很大的效果	needs_chinese_translation	False
+03037	12.46	14.22	確かに	확실히 그렇네		确实	needs_chinese_translation	False
+03038	14.22	17.82	他に防御用の装備や便利な道具もある	그 밖에 방어용 장비와 편리한 도구도 있네		另外还有防御用的装备和便利的工具	needs_chinese_translation	False
+03039	17.82	19.98	今も開発中でな	지금도 개발 중이지		现在也还在开发	needs_chinese_translation	False
+03040	19.98	21.5	そうですか	그렇군요		这样啊	needs_chinese_translation	False
+03041	21.5	24.48	なんか嬉しいな	왠지 기쁘다		总觉得挺高兴的	needs_chinese_translation	False
+03042	24.48	28.78	私たち今まで誰も協力してくれる人がいなかったから	우린 지금까지 협력해 주는 사람이 아무도 없었으니까		因为我们以前都没有人愿意帮我们	needs_chinese_translation	False
+03043	28.78	33.78	警察はあてにならん。 君たちの力を利用しかねんからな。	경찰은 믿을 게 못 돼. 자네들의 힘을 이용하려 들지도 모르니까.		警察靠不住。他们说不定还想利用你们的力量。	needs_chinese_translation	False
+03044	35.78	38.78	あんたがよければ、 うちらと一緒に行動しないか?	당신만 괜찮다면, 우리랑 같이 행동하지 않겠어?		你要是愿意，要不要和我们一起行动？	needs_chinese_translation	False
+03045	39.78	40.78	はい。	네.		好。	needs_chinese_translation	False
+03046	40.78	47.78	俺たちは直接行動することはできん。 しかし君たちに道具を与えることはできる。	우리는 직접 행동할 수 없네. 하지만 자네들에게 도구를 줄 수는 있지.		我们不能直接行动。但可以给你们提供工具。	needs_chinese_translation	False
+03047	48.78	54.78	助かるで。 こんだけ便利な道具があれば、 西真米の施設に殴り込める境に。	도움이 되겠네. 이렇게 편한 도구가 있으면 니시마고메 시설에 쳐들어갈 수 있을 테니까.	받아쓰기 대조(2026-10-25 하스피 승인) — A·B «西孫» = 西馬込(01685 니시마고메)	那可帮大忙了。有了这么方便的工具，应该就能打进西真米的设施了。	needs_chinese_translation	True

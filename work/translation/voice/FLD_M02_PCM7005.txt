@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01593	0.0	0.96	失敗したね	실패했네		失手了吧	needs_chinese_translation	False
+01594	0.96	2.64	く、くそ!	크, 젠장!		可、可恶！	needs_chinese_translation	False

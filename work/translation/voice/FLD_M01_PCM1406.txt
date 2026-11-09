@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00589	0.0	5.32	このハンカチには、ゾウでも数秒で眠らす神経麻痺薬が染み込ませてある。	이 손수건에는, 코끼리조차 몇 초 만에 재워버리는 신경마비약이 배어 있다.		这块手帕浸了神经麻痹药，连大象几秒都能放倒。	needs_chinese_translation	False
+00590	5.98	9.92	こいつを吸わせ、連れ去らえ、あとはゆっくりと。	이걸 흡입시켜서, 데려간 다음, 그다음엔 천천히.		让她吸了带走，之后慢慢来。	needs_chinese_translation	False

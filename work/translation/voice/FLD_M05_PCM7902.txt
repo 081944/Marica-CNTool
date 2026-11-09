@@ -1,0 +1,19 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03642	0.0	2.32	来週からは学校だな	다음 주부터는 학교로군		下周开始要上学了	needs_chinese_translation	False
+03643	2.32	2.58	ええ	네		是	needs_chinese_translation	False
+03644	2.58	5.9	事件のことは先生に話してやる	사건 일은 선생님께 말씀드려 놓으마		事件的事我会跟老师说	needs_chinese_translation	False
+03645	5.9	8.16	これからは普通にやるんだぞ	앞으로는 평범하게 지내거라		以后就正常过日子吧	needs_chinese_translation	False
+03646	8.16	10.6	わかってるわ、お父様	알고 있어요, 아버지		我知道，父亲	needs_chinese_translation	False
+03647	10.6	12.72	そうかそうか	그래 그래		是吗是吗	needs_chinese_translation	False
+03648	12.72	16.92	林も、さらわれるようなヘマはもうなしだぞ	하야시도, 또 납치당하는 실수는 이제 없도록		林也是，别再犯被绑走这种糊涂事了	needs_chinese_translation	False
+03649	16.92	18.04	はい	네		是	needs_chinese_translation	False
+03650	18.04	19.76	あれは不可抗力よ	그건 불가항력이었어		那是不可抗力	needs_chinese_translation	False
+03651	19.76	20.32	カナメ	카나메		卡娜美	needs_chinese_translation	False
+03652	20.32	23.3	派手にお金を使っているから狙われるのよ	화려하게 돈을 쓰니까 노림수가 되는 거야		是因为花钱太张扬才被盯上的	needs_chinese_translation	False
+03653	23.3	25.5	カナメ、そりゃ違うぞ	카나메, 그건 아니지		卡娜美，那不对	needs_chinese_translation	False
+03654	25.5	26.56	違わないわ	안 틀렸어		没什么不对	needs_chinese_translation	False
+03655	26.56	29.98	私の他に誘拐された二つのうちも	나 말고도 납치됐던 두 집도		另外两起绑架案	needs_chinese_translation	False
+03656	30.0	32.14	随分と有名なお金持ちらしいじゃない	꽤나 유명한 부자였다며		听说都是相当有名的有钱人家	needs_chinese_translation	False
+03657	32.14	33.62	何が悪いというのだ	뭐가 나쁘다는 거냐		那有什么不对	needs_chinese_translation	False
+03658	33.62	34.3	別に	딱히		没什么	needs_chinese_translation	False
+03659	34.3	36.14	なんとなく言いたかっただけ	그냥 왠지 말하고 싶었을 뿐이야		只是想说说而已	needs_chinese_translation	False

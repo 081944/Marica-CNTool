@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05490	0.0	2.0	夜やな	밤이네		晚上了	needs_chinese_translation	False
+05491	2.0	3.4	どうしたの?	왜 그래?		怎么了？	needs_chinese_translation	False
+05492	3.4	6.5	まだ一時よ	아직 한 시야		才一点	needs_chinese_translation	False
+05493	6.5	9.3	これから合金研究所に行くで	이제부터 합금 연구소에 갈 거야		现在去合金研究所	needs_chinese_translation	False
+05494	9.3	9.9	え?	응?		咦？	needs_chinese_translation	False

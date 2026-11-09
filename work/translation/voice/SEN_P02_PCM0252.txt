@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05894	0.0	5.52	しかしあの日と、トゥルーマンと出会うことで、私は変わった。	하지만 그날, 트루먼과 만나면서, 나는 변했다.		但那天，与楚门相遇，让我变了。	needs_chinese_translation	False
+05895	7.16	10.96	トゥルーマンは私に、人として生きる価値を与えてくれた。	트루먼은 나에게, 인간으로서 살아가는 가치를 주었다.		楚门给了我作为人活着的价值。	needs_chinese_translation	False
+05896	12.48	14.08	それをあなたたちは…	그런데 너희들은…		而你们却……	needs_chinese_translation	False

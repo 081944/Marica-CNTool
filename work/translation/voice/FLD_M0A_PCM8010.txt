@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04950	0.0	2.58	ト、トウドウ様!今しばらくお待ちを!	도, 도도 님! 잠시만 더 기다려 주십시오!		东、东堂大人！请稍等！	needs_chinese_translation	False

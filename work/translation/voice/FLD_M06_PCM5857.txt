@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03773	0.0	5.88	あなた、林さんの言う通り、今はマリカたちを信じましょう。	여보, 하야시 씨 말대로, 지금은 마리카 일행을 믿어요.		老公，就照林说的，现在相信玛丽卡她们吧。	needs_chinese_translation	False
+03774	6.3	7.82	あ、あ、ああ。	그, 그, 그래.		啊，啊，好。	needs_chinese_translation	False

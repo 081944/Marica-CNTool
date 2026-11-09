@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03964	0.0	6.38	ワンワンカーカーやと思ったら意外にやるやないか	멍멍 까악까악이라고 생각했더니 의외로 하는데		以为是汪汪嘎嘎的，没想到还挺能打	needs_chinese_translation	False
+03965	6.38	12.0	不死のダーツはこの子たちの身体能力を90%まで引き出す	불사의 다트는 이 애들의 신체 능력을 90%까지 끌어올려		不死飞镖能把这家伙们的身体能力引到九成	needs_chinese_translation	False
+03966	12.0	15.0	動物の力を甘く見たらいけないわ	동물의 힘을 얕보면 안 돼		可不能小看动物的力量	needs_chinese_translation	False

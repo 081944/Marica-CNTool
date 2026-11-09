@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01098	0.0	2.98	実を言うと、あれから大した証拠が上がっていないんだ。	사실 그 뒤로 이렇다 할 증거가 안 나왔어.		说实话，那之后没找到什么像样的证据。	needs_chinese_translation	False
+01099	4.14	7.0	それに君はあと数日でいなくなってしまうんだろう。	게다가 자네는 며칠 뒤면 없어질 거 아닌가.		而且你过几天就要走了吧。	needs_chinese_translation	False
+01100	8.0	10.32	だとしたら俺はもうこいつにかけるしかないんだ。	그렇다면 난 이제 이놈에게 걸 수밖에 없어.		那我就只能赌在这家伙身上。	needs_chinese_translation	False
+01101	11.2	14.1	でも、どうして通報なんてしたのかしら?	그런데 왜 신고 같은 걸 한 걸까?		可他为什么要报案呢？	needs_chinese_translation	False
+01102	14.48	19.34	わからん。だが犯罪心理学においてはそんなに不自然なことじゃない。	모르겠다. 하지만 범죄심리학에선 그리 부자연스러운 일이 아니야.		不知道。但在犯罪心理学上并不算不自然。	needs_chinese_translation	False
+01103	19.82	20.04	え?	네?		诶？	needs_chinese_translation	False
+01104	20.52	25.44	犯人は初めてやった自分の一食いを知らせたかったのさ。	범인은 처음 저지른 자신의 식인을 알리고 싶었던 거야.		犯人想让人知道自己第一次的“进食”。	needs_chinese_translation	False
+01105	26.26	29.88	最初に事件が起こったあの日は曇りがちの天気でな。	첫 사건이 일어난 그날은 흐린 날씨였지.		第一起案件那天天气阴沉。	needs_chinese_translation	False
+01106	30.0	33.24	雨が降れば殺害現場は荒らされる	비가 오면 살해 현장은 훼손되지		下雨的话杀害现场会被破坏	needs_chinese_translation	False
+01107	33.24	38.46	それにあの辺りは繁華街が近く野良犬も多い	게다가 그 근처는 번화가가 가깝고 들개도 많아		而且那一带靠近闹市，野狗也多	needs_chinese_translation	False
+01108	38.46	39.9	そんなことって	그런 일이		怎么会这样	needs_chinese_translation	False
+01109	39.9	41.58	異常な犯罪者だ	이상한 범죄자다		是异常的罪犯	needs_chinese_translation	False
+01110	41.58	45.12	その真理を君が理解できないのも当然だろうが	그 심리를 자네가 이해 못 하는 것도 당연하겠지만		你无法理解这种真实也正常	needs_chinese_translation	False

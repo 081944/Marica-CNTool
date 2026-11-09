@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05182	0.0	4.14	アキラさんはわかるよ。一人でいることが多かったんだし。	아키라 씨는 이해가 돼. 혼자 있는 일이 많았으니까.		明我懂。你一直都一个人。	needs_chinese_translation	False
+05183	4.88	8.22	でも、どうしてカナメさんまで手際がいいのよ。	근데, 왜 카나메 씨까지 솜씨가 좋은 거야.		可为什么连卡娜美都这么麻利。	needs_chinese_translation	False
+05184	8.5	12.94	育ちが違うのよ。この程度のことは小さい頃から教わっていたわ。	자란 환경이 다르거든. 이 정도 일은 어릴 때부터 배웠어.		成长环境不同。这种事我从小就学。	needs_chinese_translation	False
+05185	13.56	16.76	マリカも練習しとかんと、ええ男もつかまれへんで。	마리카도 연습해 두지 않으면, 좋은 남자도 못 잡는다.		玛丽卡也得练练，不然抓不到好男人。	needs_chinese_translation	False
+05186	17.32	21.86	いいもん。私、お金持ちの人見つけて、毎日外食するから。	상관없어. 나는 부자를 찾아서 매일 외식할 거니까.		才不呢。我要找个有钱人，天天在外面吃。	needs_chinese_translation	False

@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01473	0.0	4.32	アクト機関との決着、なかなか簡単にはつけられないわね	팩트 기관과의 결판은 좀처럼 쉽게 낼 수 없겠네	받아쓰기 대조(2026-10-25 하스피 승인) — «アクト» = ファクト	和法克特机关的了断，还真不容易	needs_chinese_translation	False
+01474	4.32	8.08	そうね、なんていうのかな	그러게, 뭐랄까		是啊，怎么说呢	needs_chinese_translation	False
+01475	8.08	12.3	これからもしばらくは、モグラ叩きが続きそうだね	앞으로도 한동안은 두더지 잡기가 계속될 것 같아		看来还要打一阵地鼠	needs_chinese_translation	False
+01476	12.3	16.38	モグラ叩き?そうかもしれないわ	두더지 잡기? 그럴지도 모르겠네		打地鼠？也许吧	needs_chinese_translation	False
+01477	16.38	19.5	でも、カナメさんはすごいんだね	그래도 카나메 씨는 대단하네		不过卡娜美真厉害	needs_chinese_translation	False
+01478	19.5	20.12	え?	어?		诶？	needs_chinese_translation	False
+01479	20.12	22.68	戦いにもあっという間に慣れちゃったし	싸움에도 눈 깜짝할 새 적응했고		一下子就习惯战斗了	needs_chinese_translation	False
+01480	22.68	24.06	すやな	그렇네		是啊	needs_chinese_translation	False
+01481	24.06	29.32	まあ、うちは下地があった境に、頭の切り替えは早うついたけど	뭐, 나는 바탕이 있었으니까 머리 전환은 빨랐지만		我有底子，转换得快	needs_chinese_translation	False
+01482	29.32	31.96	マリカなんかは大変やったもんなぁ	마리카는 고생 많이 했었지		玛丽卡可就辛苦了	needs_chinese_translation	False
+01483	31.96	33.66	うん、そうね	응, 그래		嗯，是啊	needs_chinese_translation	False

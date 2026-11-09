@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04137	0.0	1.72	あ、あきらさん?	아, 아키라 씨?		明、明？	needs_chinese_translation	False
+04138	2.92	4.02	厳任やないか	겐닌 아니냐		不是挺有精神的嘛	needs_chinese_translation	False
+04139	4.02	4.94	え?	어?		咦？	needs_chinese_translation	False

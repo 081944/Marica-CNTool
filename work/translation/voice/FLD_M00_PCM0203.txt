@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00063	0.0	2.0	どういうことよ、こらー!	어떻게 된 거야, 이 자식아!		怎么回事啊，喂！	needs_chinese_translation	False

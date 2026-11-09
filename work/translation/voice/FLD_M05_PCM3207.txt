@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03340	0.0	1.36	アキラさん!	아키라 씨!		明！	needs_chinese_translation	False
+03341	1.36	2.24	え?	어?		咦？	needs_chinese_translation	False
+03342	2.24	3.94	か、神崎さん!	칸, 칸자키 씨!		神、神崎！	needs_chinese_translation	False
+03343	3.94	5.14	ファクト機関ね!	팩트 기관이구나!		是法克特机关吧！	needs_chinese_translation	False
+03344	5.14	8.88	そう!俺たちはマーダーチームカオス!	그래! 우리는 머더 팀 카오스!		没错！我们是杀人小队混沌！	needs_chinese_translation	False

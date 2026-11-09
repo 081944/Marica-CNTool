@@ -1,0 +1,14 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05187	0.0	1.28	マリカ!	마리카!		玛丽卡！	needs_chinese_translation	False
+05188	1.28	3.56	あ、おじいちゃん!	아, 할아버지!		啊，外公！	needs_chinese_translation	False
+05189	3.56	5.64	昨日はよく眠れたか?	어제는 잘 잤냐?		昨天睡得好吗？	needs_chinese_translation	False
+05190	5.64	7.04	うん!	응!		嗯！	needs_chinese_translation	False
+05191	7.04	12.88	あ、それでさ、やっぱり私たち、今日帰るね。	아, 그래서 말인데, 역시 우리 오늘 돌아갈게.		啊，那个，我们还是今天回去吧。	needs_chinese_translation	False
+05192	12.88	14.36	そうなのか?	그러냐?		这样啊？	needs_chinese_translation	False
+05193	14.36	15.84	うん。	응.		嗯。	needs_chinese_translation	False
+05194	15.84	17.16	マリカや。	마리카야.		玛丽卡啊。	needs_chinese_translation	False
+05195	17.16	18.32	え?	응?		咦？	needs_chinese_translation	False
+05196	18.32	21.88	婆さんのこと、調べに来たんじゃろ?	할멈에 대해 조사하러 온 거지?		你们是来查外婆的事的吧？	needs_chinese_translation	False
+05197	21.88	23.0	おじいちゃん…	할아버지…		外公……	needs_chinese_translation	False
+05198	23.0	25.44	事情は言わんでいい。	사정은 말하지 않아도 된다.		情况不用说了。	needs_chinese_translation	False
+05199	25.44	29.56	屋根裏にあいつのものが、まだいくつかあるはずじゃ。	다락방에 그 사람 물건이 아직 몇 개 있을 게다.		阁楼上应该还有几件她的东西。	needs_chinese_translation	False

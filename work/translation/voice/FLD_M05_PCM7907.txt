@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03696	0.0	2.68	うん、いいわ、行ってあげる	응, 됐어, 가 줄게		嗯，好吧，我去	needs_chinese_translation	False
+03697	2.68	4.7	カナメお嬢様	카나메 아가씨		卡娜美小姐	needs_chinese_translation	False
+03698	4.7	8.18	ごめんね、ちょっと困らせてみたかっただけ	미안해, 그냥 좀 곤란하게 해 보고 싶었을 뿐이야		抱歉，我只是想为难你一下	needs_chinese_translation	False
+03699	8.18	10.42	林ってば間に受けるんだもの	하야시는 참 곧이곧대로 듣는다니까		谁让林你这么当真	needs_chinese_translation	False

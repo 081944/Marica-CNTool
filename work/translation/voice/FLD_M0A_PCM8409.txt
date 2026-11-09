@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04984	0.0	3.24	計画って、サッカー選手を誘拐するどこが…	계획이라니, 축구 선수를 납치하는 게 어디가…		计划？绑架足球选手哪里算……	needs_chinese_translation	False
+04985	3.24	7.98	うるさい!トルーマンの高尚な計画を貴様ごときに理解されてたまるものかよ!	시끄러워! 트루먼의 고상한 계획을 네깟 놈이 이해하게 둘 줄 알고!		闭嘴！楚门的高尚计划，岂是你这种东西能懂的！	needs_chinese_translation	False
+04986	8.84	11.44	あの時は不覚を取ったが、今度はそうはいかんぞ!	그때는 불찰을 겪었지만, 이번엔 그렇게 안 된다!		那时候是我大意了，这次可不会！	needs_chinese_translation	False

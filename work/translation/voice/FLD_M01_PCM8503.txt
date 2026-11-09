@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00899	0.0	4.38	マリカ?テレビで見たけど、日本じゃ大変なことになってるみたいね。	마리카? 텔레비전에서 봤는데, 일본이 큰일 난 모양이더라.		玛丽卡？我在电视上看到了，日本好像出了大事。	needs_chinese_translation	False
+00900	5.3	9.08	こっちでも渡航制限とかやってるみたいだけど、できるだけ早く帰るから。	여기서도 도항 제한 같은 걸 하는 모양인데, 최대한 빨리 돌아갈게.		这边也在限制出境，但我会尽量早点回去。	needs_chinese_translation	False
+00901	11.84	15.86	来週には母さんたちが帰ってくる。早く出ていかないと。	다음 주엔 엄마네가 돌아와. 서둘러 나가야 해.		下周妈妈他们就回来了。得早点出门。	needs_chinese_translation	False

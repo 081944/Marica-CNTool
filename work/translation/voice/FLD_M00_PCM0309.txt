@@ -1,0 +1,45 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00152	0.0	2.46	それにしてもここのところ物騒よね	그나저나 요즘 뒤숭숭하네		话说回来，最近真不太平	needs_chinese_translation	False
+00153	2.46	5.56	空港爆破犯も捕まってないしな	공항 폭파범도 안 잡혔고		机场爆炸案的犯人也没抓到	needs_chinese_translation	False
+00154	5.56	8.88	しかし今時テロとはね	근데 요즘 시대에 테러라니		可现在居然还有恐怖袭击	needs_chinese_translation	False
+00155	8.88	10.86	ええ昔はよくあったけど	그러게, 옛날엔 자주 있었지만		是啊，以前倒是常有	needs_chinese_translation	False
+00156	10.86	13.72	犯人外国人って噂もあるんでしょ	범인 외국인이라는 소문도 있다며		也有传闻说犯人是外国人吧	needs_chinese_translation	False
+00157	13.72	14.24	ああ	아아		嗯	needs_chinese_translation	False
+00158	14.24	19.18	日本は世界中から嫌われてるし金もあるからな	일본은 전 세계에서 미움받고 돈도 있으니까		日本被全世界讨厌，又有钱嘛	needs_chinese_translation	False
+00159	19.18	23.26	脅し目的の国際テロがあっても仕方がないさ	협박 목적 국제 테러가 있어도 어쩔 수 없지		有以恐吓为目的的国际袭击也不奇怪	needs_chinese_translation	False
+00160	23.26	24.7	外国人	외국인		外国人	needs_chinese_translation	False
+00161	24.7	27.52	でもあいつら日本語使ってた	근데 걔네 일본어 쓰던데		可那些家伙说的是日语	needs_chinese_translation	False
+00162	27.52	32.2	マリカは遅刻しそうな時よくあそこを通るんでしょ	마리카는 지각할 것 같을 때 자주 거길 지나가지?		玛丽卡快迟到的时候常从那儿走吧	needs_chinese_translation	False
+00163	32.2	34.44	うん、まあ	응, 뭐		嗯，算是	needs_chinese_translation	False
+00164	34.44	37.1	よかったわね、事故に巻き込まれなくって	다행이네, 사고에 휘말리지 않아서		太好了，没被事故卷进去	needs_chinese_translation	False
+00165	37.1	38.66	そうだね	그러게		是啊	needs_chinese_translation	False
+00166	38.66	41.52	明日からゴールデンウィークよね	내일부터 골든위크네		明天开始就是黄金周了呢	needs_chinese_translation	False
+00167	41.52	43.94	あ、わ、悪いな	아, 미, 미안한데		啊，不、不好意思	needs_chinese_translation	False
+00168	43.94	47.18	この連休ずっと仕事が入ってて	이번 연휴 내내 일이 들어와서		这个长假一直有工作	needs_chinese_translation	False
+00169	47.18	48.92	わかってますけどね	알고는 있지만요		我明白啦	needs_chinese_translation	False
+00170	48.92	51.4	お休みなんでしょ、ねえパパ	쉬는 날이잖아요, 그치 아빠		是休息吧，呐爸爸	needs_chinese_translation	False
+00171	51.4	52.34	すまん、ハルミ	미안하다, 하루미		抱歉，晴美	needs_chinese_translation	False
+00172	52.34	53.8	それにマリカも	게다가 마리카도		还有玛丽卡	needs_chinese_translation	False
+00173	53.8	57.06	あ、このお目合わせは夏休みにきっとする	아, 이 미팅은 여름방학에 꼭 할게		这个补偿，暑假一定补上	needs_chinese_translation	False
+00174	57.06	58.8	へー	헤—		哦～	needs_chinese_translation	False
+00175	58.8	62.38	そうだ今年の夏は外国に連れてってやろう	그래 올여름은 외국에 데려가 주마		对了，今年夏天带你们去国外吧	needs_chinese_translation	False
+00176	62.38	63.06	外国	외국		国外	needs_chinese_translation	False
+00177	63.06	65.46	いいのそんな約束しちゃって	그런 약속 해도 괜찮아?		许这种承诺好吗	needs_chinese_translation	False
+00178	65.46	69.64	ああ今世話をしているお客さんが旅行代理店の社長さんでな	아아 지금 담당하는 손님이 여행사 사장님이시거든		我现在接待的客人是旅行社的社长	needs_chinese_translation	False
+00179	69.64	72.4	いろいろと安くしてもらえそうなんだ	여러모로 싸게 해 주실 것 같아		好像能便宜不少	needs_chinese_translation	False
+00180	72.4	74.8	へー素敵じゃない	헤— 멋지다		哦～那不错啊	needs_chinese_translation	False
+00181	74.8	77.2	ねえ外国ってどこどこどこ	저기 외국이면 어디어디어디		那国外是哪里哪里哪里	needs_chinese_translation	False
+00182	77.2	79.32	エジプトなんかどうだ	이집트 같은 건 어때		埃及怎么样	needs_chinese_translation	False
+00183	79.32	80.92	エジプト	이집트		埃及	needs_chinese_translation	False
+00184	80.92	82.66	面白いぞハルミ	재밌다고, 하루미		很有意思哦，晴美	needs_chinese_translation	False
+00185	82.66	85.52	ピラミッドやスフィンクスがあるんだぞ	피라미드랑 스핑크스가 있잖니		有金字塔和狮身人面像	needs_chinese_translation	False
+00186	85.52	86.88	ピラミッド	피라미드		金字塔	needs_chinese_translation	False
+00187	86.88	89.54	すごいすごい	대박 대박		好棒好棒	needs_chinese_translation	False
+00188	89.54	93.08	ゴールデンウィークでケチに国内旅行なんかしても仕方がない	골든위크에 괜히 국내 여행 같은 거 해 봤자 의미 없어		黄金周抠抠搜搜地国内旅行也没意思	needs_chinese_translation	False
+00189	93.08	95.56	大地どこも混んでるからな	어딜 가도 사람 많을 때니까		哪里都挤	needs_chinese_translation	False
+00190	95.56	99.16	だがエジプト一面大砂漠	하지만 이집트는 온통 대사막		可埃及是一片大沙漠	needs_chinese_translation	False
+00191	99.16	103.22	文明の発祥の地ロマンがあるぞ	문명 발상지, 낭만이 있지		是文明发祥地，很有浪漫气息	needs_chinese_translation	False
+00192	103.22	105.26	ロマンロマン	낭만 낭만		浪漫浪漫	needs_chinese_translation	False
+00193	105.26	107.48	だからなパパを許してくれるか	그러니까 말이야 아빠 용서해 줄 거지		所以能原谅爸爸吗	needs_chinese_translation	False
+00194	107.48	109.22	許す許す許す	용서 용서 용서		原谅原谅原谅	needs_chinese_translation	False
+00195	109.22	111.5	エジプトか楽しそうよね	이집트라, 재밌겠다		埃及啊，好像很好玩	needs_chinese_translation	False

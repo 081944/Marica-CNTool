@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02491	0.0	3.5	恐怖が適量であれば、進化への栄養となる。	공포가 적당하면, 진화의 영양이 된다.		适量的恐惧是进化的养分。	needs_chinese_translation	False
+02492	4.26	8.46	君たちが真実に目覚めるまで、我々の活動は続くである。	너희가 진실에 눈뜰 때까지, 우리의 활동은 계속될 것이다.		直到你们觉醒真实，我们的活动不会停止。	needs_chinese_translation	False
+02493	9.52	13.32	悩み、考え、そして行動せよ。	고민하고, 생각하고, 그리고 행동하라.		烦恼、思考，然后行动吧。	needs_chinese_translation	False
+02494	14.0	18.2	その果てには必ず、君の真実が見えるはずだ。	그 끝에는 반드시, 너의 진실이 보일 것이다.		尽头必定能看到你的真实。	needs_chinese_translation	False

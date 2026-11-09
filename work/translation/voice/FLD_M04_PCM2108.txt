@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02514	0.0	3.02	予想通り逃げられたか	예상대로 놓쳤나		果然跑了	needs_chinese_translation	False
+02515	3.02	6.16	隠れ家に帰ったな	은신처로 돌아갔군		回藏身处了	needs_chinese_translation	False
+02516	6.16	9.94	まあそれならそれでよい	뭐 그거면 그걸로 됐다		那样也好	needs_chinese_translation	False
+02517	9.94	12.96	奴の明日は我が焼酎にある	그놈의 내일은 내 소주 안에 있지		他的明天在我掌中	needs_chinese_translation	False

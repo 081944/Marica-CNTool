@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05560	0.0	3.54	神崎マリカめ。やはり来たか。	칸자키 마리카 녀석. 역시 왔군.		神崎玛丽卡。果然来了。	needs_chinese_translation	False
+05561	5.32	8.76	賊が侵入した。神崎マリカとその一等だ。	적이 침입했다. 칸자키 마리카와 그 일당이다.		有贼入侵。是神崎玛丽卡和她那一伙。	needs_chinese_translation	False
+05562	9.96	13.22	皆の者、総力を挙げて侵入者を抹殺せよ!	모두들, 총력을 기울여 침입자를 말살하라!		所有人，全力抹杀入侵者！	needs_chinese_translation	False

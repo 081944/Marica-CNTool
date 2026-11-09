@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02275	0.0	4.24	それにしても、マダーチームが輸送任務とはねぇ。	그나저나, 머더 팀이 수송 임무라니.		不过杀人小队居然干运输任务。	needs_chinese_translation	False
+02276	4.76	7.78	三人の佐伯との交戦も考えられるからだ。	세 사이키와의 교전도 상정되기 때문이다.		也可能与那三个赛琪交战。	needs_chinese_translation	False
+02277	8.44	11.74	すでに現場には、別道戦力を派遣させてある。	이미 현장에는 별동 전력을 파견해뒀다.		已向现场派遣别动战力。	needs_chinese_translation	False
+02278	11.92	12.58	別道?	별동?		别动？	needs_chinese_translation	False
+02279	12.72	13.22	ああ。	그래.		嗯。	needs_chinese_translation	False

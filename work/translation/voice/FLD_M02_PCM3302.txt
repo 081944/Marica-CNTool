@@ -1,0 +1,18 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01245	0.0	8.34	自分なんやねん。うちらが必死こいて戦ってるちゅうのに、ガタガタガタガタ震えてるだけで、ほんま飽きれんで。	너 뭐야. 우린 죽도록 싸우고 있는데, 덜덜덜덜 떨기만 하고, 진짜 기가 막힌다.		你算什么啊。我们拼死战斗，你就只会抖个不停，真让人无语。	needs_chinese_translation	False
+01246	8.96	10.46	君たちが異常なんだよ!	너희가 이상한 거야!		是你们不正常！	needs_chinese_translation	False
+01247	10.56	14.06	なんやて、自分も能力者やったら、ええとこ見せんかい!	뭐라고, 너도 능력자면 멋진 모습 좀 보여봐!		什么，你也是能力者的话，就露一手啊！	needs_chinese_translation	False
+01248	14.14	15.12	僕はそんなのじゃない!	난 그런 거 아니야!		我才不是那种！	needs_chinese_translation	False
+01249	17.26	20.42	僕は、能力なんて何もない。	난, 능력 같은 건 아무것도 없어.		我什么能力都没有。	needs_chinese_translation	False
+01250	20.42	23.06	せ、せやけど雑誌に?	그, 그치만 잡지에?		可、可杂志上？	needs_chinese_translation	False
+01251	23.94	26.2	あれは、全部トリックだ。	그건 전부 트릭이야.		那些全是把戏。	needs_chinese_translation	False
+01252	26.76	28.64	せやけど、スプーンを?	그래도 숟가락을?		可勺子呢？	needs_chinese_translation	False
+01253	28.64	32.3	曲がったスプーンと絵だけのスプーンを2本用意するのさ	구부러진 숟가락과 손잡이만 있는 숟가락, 두 개를 준비하는 거야		准备一把弯的和一把只有图案的	needs_chinese_translation	False
+01254	32.3	35.38	古典的なトリックだよ	고전적인 트릭이야		老套的把戏	needs_chinese_translation	False
+01255	35.38	36.66	空中浮遊は?	공중부양은?		空中飘浮呢？	needs_chinese_translation	False
+01256	37.26	41.96	紙をポマードで固めて飛び降りたところを写真で撮っただけだ	종이를 포마드로 굳혀서 뛰어내리는 순간을 사진으로 찍었을 뿐이야		只是把纸用发油固定，跳下来时拍了照片	needs_chinese_translation	False
+01257	41.96	43.44	なんやて	뭐라고		什么	needs_chinese_translation	False
+01258	43.44	48.06	あんたたちも含めてみんな騙されてるだけなんだよ	너희를 포함해서 다들 속고 있을 뿐이야		包括你们，大家都只是被骗了	needs_chinese_translation	False
+01259	48.06	50.16	雑誌の連中は分かってたのかもしれないけど	잡지 쪽 사람들은 알고 있었을지도 모르지만		杂志那些人可能知道	needs_chinese_translation	False
+01260	50.16	52.6	とにかく僕は帰る!	아무튼 난 갈 거야!		总之我回去了！	needs_chinese_translation	False
+01261	52.62	53.22	待たんかい!	기다려!		等等！	needs_chinese_translation	False

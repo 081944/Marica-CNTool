@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00616	0.0	2.88	でも結構疲れる	근데 꽤 지치네		但挺累的	needs_chinese_translation	False

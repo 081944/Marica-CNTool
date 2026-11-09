@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04169	0.0	1.72	マリカちゃん、どうするんだい?	마리카, 어떻게 할 거야?		玛丽卡，怎么办？	needs_chinese_translation	False
+04170	3.5	4.02	番犬?	집 지키는 개?		看门狗？	needs_chinese_translation	False
+04171	5.48	6.66	泥棒を見てるかも。	도둑을 봤을지도 몰라.		它说不定看见小偷了。	needs_chinese_translation	False

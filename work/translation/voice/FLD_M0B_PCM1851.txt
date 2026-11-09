@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05045	0.0	2.94	気持ちいい	기분 좋다		好舒服	needs_chinese_translation	False

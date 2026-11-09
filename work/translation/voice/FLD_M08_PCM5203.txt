@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04404	0.0	4.2	こういうホテルで怒鳴るのって、マナーがなってないわね。	이런 호텔에서 고함치는 건 매너가 없네.		在这种酒店里大声嚷嚷，真没教养。	needs_chinese_translation	False
+04405	4.6	7.2	うちは実りのない会話が好かんだけや。	난 쓸데없는 대화가 싫을 뿐이야.		我只是不喜欢没营养的对话。	needs_chinese_translation	False
+04406	8.7	10.8	だけど他の客がいなくてよかったわ。	그래도 다른 손님이 없어서 다행이야.		不过还好没有别的客人。	needs_chinese_translation	False
+04407	11.0	12.1	どういう意味や?	무슨 뜻이야?		什么意思？	needs_chinese_translation	False
+04408	12.2	16.3	あなたみたいのと仲間だなんて思われたら、笑われますもの。	너 같은 애랑 한패라고 생각되면 웃음거리가 될 테니까.		要是被当成跟你这种人一伙的，会被笑的。	needs_chinese_translation	False
+04409	16.4	17.5	なんやと?	뭐라고?		你说什么？	needs_chinese_translation	False
+04410	17.6	19.5	二人ともやめなさいよ!	둘 다 그만해!		你们俩住手！	needs_chinese_translation	False

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03608	0.0	3.06	オルガが決着をつけましょうって	올가가 결판을 내자며		奥尔加说做个了断吧	needs_chinese_translation	False
+03609	3.06	7.98	ファクト機関、本部のビジョンを送ってきたわ	팩트 기관 본부의 비전을 보내왔어		她送来了法克特机关本部的影像	needs_chinese_translation	False
+03610	7.98	10.18	罠かもしれないな	함정일지도 모르겠네		也许是陷阱	needs_chinese_translation	False
+03611	10.18	11.44	だとしても	그렇다 해도		就算是	needs_chinese_translation	False
+03612	11.44	14.54	行くしかあらへん、最後の決戦や	갈 수밖에 없어, 마지막 결전이야		也只能去了，最后一战	needs_chinese_translation	False

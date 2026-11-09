@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03322	0.0	2.4	カネモトアキラと、誰だ?	가네모토 아키라와, 누구지?		金本明，还有谁？	needs_chinese_translation	False
+03323	2.8	3.5	誰?	누구?		谁？	needs_chinese_translation	False
+03324	4.9	7.1	こいつは、ヤマキノブナガ!	이 녀석은 야마키 노부나가!		这家伙是山木信长！	needs_chinese_translation	False
+03325	7.5	9.0	ウチらと同じサイキ!	우리랑 같은 사이키!		和我们一样的超能力者！	needs_chinese_translation	False
+03326	9.3	10.6	新しい仲間や!	새 동료야!		新伙伴！	needs_chinese_translation	False
+03327	10.7	11.9	サイキだと?	사이키라고?		超能力者？	needs_chinese_translation	False
+03328	12.3	13.9	カ、カネモトさん!	가, 가네모토 씨!		金、金本！	needs_chinese_translation	False
+03329	14.2	17.0	俺は、マダーシームカオスの隊長ロナールド。	나는 머더 팀 카오스의 대장 로널드.		我是杀人小队混沌的队长罗纳德。	needs_chinese_translation	False
+03330	17.7	20.0	死んでもらうぞ、サイキども。	죽어 줘야겠다, 사이키들.		去死吧，你们这些超能力者。	needs_chinese_translation	False

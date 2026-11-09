@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02122	0.0	4.0	トゥルーマンは私が責任を持って始末します	트루먼은 제가 책임지고 처리하겠습니다		楚门由我负责解决	needs_chinese_translation	False

@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00543	0.0	2.84	すまん。母さん、怒ってたか?	미안. 엄마, 화났어?		抱歉。妈妈生气了吗？	needs_chinese_translation	False
+00544	3.18	6.66	ううん。いつものことみたいって慣れてたよ。	아니. 늘 있는 일이라 익숙하다고 그랬어.		没有。好像每次都这样，我都习惯了。	needs_chinese_translation	False
+00545	6.98	11.04	そうか。ああ、そうだ。母さんにこれを届けてくれないか。	그렇구나. 아, 맞다. 엄마한테 이거 전해줄래.		是吗。啊，对了。能把这个送给妈妈吗？	needs_chinese_translation	False
+00546	11.36	12.02	何これ?	이게 뭐야?		这是什么？	needs_chinese_translation	False
+00547	12.74	16.52	父さんの同僚がお土産をくれたんだ。忘れるといけないから。	아빠 동료가 선물을 줬거든. 깜빡하면 안 되니까.		爸爸的同事送的伴手礼。怕忘了。	needs_chinese_translation	False
+00548	17.64	19.36	じゃあ、私帰るね。	그럼, 나 갈게.		那我回去了。	needs_chinese_translation	False

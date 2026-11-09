@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00698	0.0	4.2	よし、これで当分は父さんたちも安全ね	좋아, 이걸로 당분간은 아빠네도 안전하겠지		好，这样爸爸他们暂时就安全了	needs_chinese_translation	False
+00699	4.2	8.84	あとは夏休み中にケリをつける	나머진 여름방학 중에 매듭을 지어야지		剩下的就在暑假里解决	needs_chinese_translation	False

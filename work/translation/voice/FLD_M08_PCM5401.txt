@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04506	0.0	4.8	ボイラー室、こんなとこにはいないだろうなぁ	보일러실, 이런 데는 없겠지		锅炉房……应该不会在这儿吧	needs_chinese_translation	False

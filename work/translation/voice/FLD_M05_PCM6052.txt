@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03614	0.0	0.88	マリカ?	마리카?		玛丽卡？	needs_chinese_translation	False
+03615	0.88	2.76	なに?アキラさん	뭐야? 아키라 씨		什么？明	needs_chinese_translation	False
+03616	2.76	6.04	出発は明日でかめへんか?	출발은 내일로 해도 괜찮을까?		明天出发不碍事吧？	needs_chinese_translation	False
+03617	6.04	9.24	うん…どうしたの?	응… 왜 그래?		嗯……怎么了？	needs_chinese_translation	False
+03618	9.24	12.12	ちょっと行っておきたいところがあるんや	잠깐 가 보고 싶은 데가 있어서		有个地方我想去一下	needs_chinese_translation	False

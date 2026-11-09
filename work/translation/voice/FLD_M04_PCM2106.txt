@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02505	0.0	3.56	な、なんや?こいつらの親玉か?	뭐, 뭐야? 이놈들 두목인가?		什、什么？是他们的头目？	needs_chinese_translation	False
+02506	4.1	9.62	そう、私は時計男。今日と明日を見つめる者。	그래, 나는 시계남. 오늘과 내일을 지켜보는 자.		没错，我是钟表男。凝视今日与明日者。	needs_chinese_translation	False
+02507	10.46	13.78	アホや。こいつらほんまのアホや。	바보네. 이놈들 진짜 바보들이네.		蠢货。这些家伙真是蠢货。	needs_chinese_translation	False
+02508	14.44	21.46	何にしても間に合ってよかった。お前、何故我々に関わり合いを持とうとする?	어쨌든 늦지 않아서 다행이군. 너는 왜 우리와 엮이려 하는가?		总之赶上了就好。你为什么要与我们牵扯？	needs_chinese_translation	False
+02509	21.92	27.58	うちの古文が、お前らのCDでおかしなった!ぶっ潰さんと、気をさまれへん!	내 옛 친구가, 너희 CD 때문에 이상해졌어! 때려 부수지 않고는 눈을 감을 수 없어!		我的同伴被你们的ＣＤ弄坏了！不砸了你们我咽不下气！	needs_chinese_translation	False
+02510	27.8	28.56	単純。	단순하군.		单纯。	needs_chinese_translation	False
+02511	28.56	29.46	何やと	뭐라고		什么	needs_chinese_translation	False
+02512	29.46	30.84	行くぞ	간다		上	needs_chinese_translation	False

@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05805	0.0	2.82	なんてパワーなの	무슨 파워가 이래		好强的力量	needs_chinese_translation	False
+05806	2.82	5.5	サイキの力なんて大したことないね	사이키의 힘 따위 별거 아니네		超能力者的力量也没什么了不起	needs_chinese_translation	False

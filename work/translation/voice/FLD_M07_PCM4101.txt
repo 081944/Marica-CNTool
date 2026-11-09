@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03981	0.0	6.5	11時45分。予定だとあと5分で品川駅の引き渡しね。せやな。	11시 45분. 예정대로라면 앞으로 5분 뒤에 시나가와역 전달이네. 그렇구나.		11点45分。按计划还有五分钟就是品川站的交接。是啊。	needs_chinese_translation	False

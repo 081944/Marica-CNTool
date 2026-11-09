@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04601	0.0	5.2	私たちを追い詰めるなら、もっと準備をしっかりとしておくべきだったわね。	우리를 몰아붙이려면 좀 더 제대로 준비했어야 했지.		要逼我们到绝境，就该准备得更充分些。	needs_chinese_translation	False
+04602	5.66	6.02	何?	뭐?		什么？	needs_chinese_translation	False
+04603	6.56	11.02	手柄を前にして判断を誤った。気持ちはわからなくないけど。	공을 눈앞에 두고 판단을 그르쳤어. 마음은 이해 못 할 것도 없지만.		在功劳面前判断失误了。心情不是不能理解。	needs_chinese_translation	False
+04604	12.12	14.4	小娘が言うか。	애송이가 말은 잘하는군.		小丫头也敢说。	needs_chinese_translation	False

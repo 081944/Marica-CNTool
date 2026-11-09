@@ -1,0 +1,20 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01392	0.0	1.5	うわっ! カナメさん!	으앗! 카나메 씨!		哇！卡娜美！	needs_chinese_translation	False
+01393	1.5	2.5	どないしたんや?	무슨 일이고?		怎么了？	needs_chinese_translation	False
+01394	3.5	6.5	大丈夫。ブロックがきつすぎて。	괜찮아. 블록이 너무 강해서.		没事。阻隔太强了。	needs_chinese_translation	False
+01395	6.5	7.5	ブロック?	블록?		阻隔？	needs_chinese_translation	False
+01396	7.5	13.5	ええ。何かこう、何重にも壁があって、心の奥が読めないのよ。	응. 뭐랄까, 몇 겹이나 벽이 있어서 마음속 깊은 곳을 읽을 수가 없어.		嗯。好像有好几重墙，读不到心底。	needs_chinese_translation	False
+01397	13.5	17.5	私も迂闊だったけど、こんなの初めてだわ。	나도 방심했지만, 이런 건 처음이야.		我也大意了，这种事第一次。	needs_chinese_translation	False
+01398	19.0	25.0	壁は、人為的に作られたもの。難しい言葉でできた壁。	벽은 인위적으로 만들어진 거야. 어려운 말로 만들어진 벽.		墙是人造的。用难懂的话筑成的墙。	needs_chinese_translation	False
+01399	25.0	28.0	洗脳を受けた場所のビジョンは微かに見えたけど、	세뇌를 받은 장소의 비전은 희미하게 보였지만,		被洗脑场所的影像隐约看到了	needs_chinese_translation	False
+01400	28.0	29.96	それ以上の情報は拾えなかったわ	그 이상의 정보는 건지지 못했어		但更多信息捡不到	needs_chinese_translation	False
+01401	29.96	31.18	洗脳?	세뇌?		洗脑？	needs_chinese_translation	False
+01402	31.82	33.12	そうかもしれないわ	그럴지도 몰라		也许吧	needs_chinese_translation	False
+01403	33.12	35.52	ううん、そうね	으음, 그래		不，是啊	needs_chinese_translation	False
+01404	35.52	37.06	どうないするんや?	우짤 거고?		怎么办？	needs_chinese_translation	False
+01405	37.72	39.16	うちにはさっぱりやで	난 통 모르겠데이		我完全没头绪	needs_chinese_translation	False
+01406	39.16	43.28	新聞に載ってたファクト機関の主催する真実企業塾	신문에 실려 있던 팩트 기관이 주최하는 진실 기업 세미나		报纸上登的法克特机关主办的“真实创业塾”	needs_chinese_translation	False
+01407	43.28	46.82	この男はそのセミナーに参加して洗脳	이 남자는 그 세미나에 참가해서 세뇌		这男人参加了那个研讨会，被洗脑	needs_chinese_translation	False
+01408	46.82	49.56	マインドコントロールされたのよ	마인드 컨트롤을 당한 거야		被精神控制了	needs_chinese_translation	False
+01409	49.56	52.32	事務所が新宿にあるって新聞に書いてあったけど	사무소가 신주쿠에 있다고 신문에 쓰여 있었는데		报纸说事务所在新宿	needs_chinese_translation	False
+01410	52.32	53.6	行ってみましょう	가 보자		去看看吧	needs_chinese_translation	False

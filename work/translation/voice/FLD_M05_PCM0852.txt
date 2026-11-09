@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03018	0.0	13.6	俺がイバラだ。君たちのことは全て知っておる。遺伝子と環境の偶然が生み出したサイキ。ファクトどもに運命をねじ曲げられた不幸な少女たち。	내가 이바라다. 자네들에 대해서는 전부 알고 있네. 유전자와 환경의 우연이 낳은 사이키. 팩트 놈들에게 운명을 뒤틀린 불행한 소녀들.		我就是茨。你们的事我全都知道。基因与环境偶然造就的超能力者。被法克特那帮人扭曲了命运的不幸少女们。	needs_chinese_translation	False
+03019	14.38	16.8	あなたは何者なんですか?	당신은 누구죠?		你到底是什么人？	needs_chinese_translation	False
+03020	17.36	28.64	俺はファクト機関の科学者だった。しかし今は違う。あやつらの陰謀に抵抗する。つまりは裏切り者というわけだ。	나는 팩트 기관의 과학자였다. 하지만 지금은 아니지. 그놈들의 음모에 맞서고 있네. 요컨대 배신자라는 거지.		我曾是法克特机关的科学家。但现在不是了。我要抵抗那帮人的阴谋。也就是说，我是个叛徒。	needs_chinese_translation	False

@@ -1,0 +1,7 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04368	0.0	1.6	カナメさん	카나메 씨		卡娜美	needs_chinese_translation	False
+04369	1.6	3.3	わかってるわよ	알고 있어		我知道	needs_chinese_translation	False
+04370	3.3	5.8	マスターが怪我したのに言い過ぎたって	마스터가 다쳤는데 너무 심하게 말했다는 거지		老板受伤了还说得太过分	needs_chinese_translation	False
+04371	5.8	6.7	うん	응		嗯	needs_chinese_translation	False
+04372	6.7	9.0	でもついつい言っちゃうのよね	그래도 나도 모르게 말해 버린단 말이야		可就是忍不住要说	needs_chinese_translation	False
+04373	9.0	12.1	金本さん見てるとなんか怒らせたくなっちゃって	가나모토 씨를 보면 왠지 화나게 하고 싶어져서		一看到金本，就想惹她生气	needs_chinese_translation	False

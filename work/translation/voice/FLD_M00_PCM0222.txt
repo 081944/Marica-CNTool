@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00121	0.0	1.6	巻き込んでしまってすまん	휘말리게 해서 미안하구나		把你卷进来，抱歉	needs_chinese_translation	False
+00122	1.6	4.78	しかし遅かれ早かれ	하지만 조만간		但迟早	needs_chinese_translation	False
+00123	4.78	7.74	日本人全員が関わり合いを持ってしまうのだ	일본인 전원이 관계를 맺게 될 거다		所有日本人都会被牵扯进来	needs_chinese_translation	False
+00124	7.74	11.62	この国をお前たちが守るんだ	이 나라를 너희들이 지키는 거다		这个国家就由你们来守护	needs_chinese_translation	False

@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04312	0.0	5.9	か、海蔵住人がごもあけなく、ば、化け物どもめ。	개, 개조 수인이 이렇게 어이없이… 괴, 괴물 같은 놈들.	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «カイゾウ獣人»	改、改造兽人居然这么不中用，你、你们这些怪物。	needs_chinese_translation	False
+04313	6.72	9.98	さて、もう用心棒もネタ切れやな。	자, 이제 경호원도 바닥났네.		好了，保镖也没货了吧。	needs_chinese_translation	False
+04314	10.78	12.94	な、何をするつもりだ。	뭐, 뭘 할 셈이냐.		你、你想干什么。	needs_chinese_translation	False
+04315	13.86	18.0	なぜ私たちがあなたの仕事をこうして潰したか、分かって?	우리가 왜 당신의 일을 이렇게 망쳐 놓았는지, 알겠어?		知道我们为什么这样搞掉你的生意吗？	needs_chinese_translation	False
+04316	18.7	20.46	な、なんだと?	뭐, 뭐라고?		什、什么？	needs_chinese_translation	False
+04317	20.8	26.76	なるべく早めにケリをつけたいの。ファクト機関の本拠地、教えてもらうわ。	되도록 빨리 끝내고 싶어. 팩트 기관의 본거지, 알려 줘야겠어.		我们想尽快了结。法克特机关的本据点，告诉我们。	needs_chinese_translation	False
+04318	26.76	29.42	私の心を読むつもりか	내 마음을 읽을 셈이냐		你想读我的心？	needs_chinese_translation	False
+04319	29.42	32.76	やめろやめるんだやめてくれ	그만둬 그만두라고 제발 그만둬 줘		住手，住手，别这样	needs_chinese_translation	False

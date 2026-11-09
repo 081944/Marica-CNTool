@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02896	0.0	2.0	ごめん、勝手に入ったりして	미안, 멋대로 들어와서		抱歉，擅自进来	needs_chinese_translation	False
+02897	3.26	6.7	ゲンニーのことやったら、けりついたで	겐니 건은, 매듭지었어		源哥的事已经了结了	needs_chinese_translation	False
+02898	9.46	12.66	明日から本格的にマリカたちを探すで	내일부터 본격적으로 마리카 일행을 찾을 거야		明天开始正式找玛丽卡她们	needs_chinese_translation	False
+02899	13.78	15.18	手伝ってくれへんか?	도와주지 않을래?		能帮忙吗？	needs_chinese_translation	False
+02900	16.56	19.02	ああ、情報を拾ってみるよ	그래, 정보 좀 주워 볼게		嗯，我收集情报	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05756	0.0	5.7	超能力は精神力を使う、サイキの特性だ。長期戦は増えて。	초능력은 정신력을 쓰는, 사이키의 특성이다. 장기전에는 불리하지.		超能力消耗精神力，这是超能力者的特性。持久战对你们不利。	needs_chinese_translation	False

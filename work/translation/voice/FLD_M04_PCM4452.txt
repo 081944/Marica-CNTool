@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02663	0.0	0.74	快音波?	괴음파?		快音波？	needs_chinese_translation	False
+02664	2.22	5.72	うん、確かに3時から変な音楽が流れてるよ	응, 확실히 3시부터 이상한 음악이 흘러		嗯，3点起确实放着怪音乐	needs_chinese_translation	False
+02665	5.72	6.96	やっぱり	역시		果然	needs_chinese_translation	False
+02666	6.96	10.32	警察がうちにも事情を聞きに来たよ	경찰이 우리한테도 상황 물으러 왔어		警察也来店里问情况了	needs_chinese_translation	False
+02667	10.32	13.14	だけどいくらスピーカーを撤去しても	근데 아무리 스피커를 철거해도		但不管拆多少喇叭	needs_chinese_translation	False
+02668	13.14	16.58	次の朝には新しいのが取り付けられているんだってさ	다음 날 아침엔 새 걸로 달려 있대		第二天早上又装新的	needs_chinese_translation	False
+02669	16.58	18.62	なら張り込めばいいんや	그럼 잠복하면 되잖아		那就蹲守啊	needs_chinese_translation	False
+02670	18.62	20.34	そうもいかないらしいよ	그것도 안 되는 모양이야		好像不行	needs_chinese_translation	False
+02671	20.34	24.58	東京じゃもっと深刻なテロ騒ぎがあちこちで起こってるんだ	도쿄에선 더 심각한 테러 소동이 여기저기서 일어나고 있거든		东京到处有更严重的恐怖事件	needs_chinese_translation	False
+02672	24.58	27.2	事件のレベルが低いからね	사건 수준이 낮으니까		案件级别低	needs_chinese_translation	False
+02673	27.2	29.3	本腰にはなれないんだろう	본격적으로 나서지 못하는 거겠지		没法全力	needs_chinese_translation	False
+02674	30.0	34.46	そういえば警察の人たちが言ってたな	그러고 보니 경찰 사람들이 그러던데		对了警察说过	needs_chinese_translation	False
+02675	34.46	37.84	曲が毎日微妙に変化してるって	곡이 매일 미묘하게 바뀐대		曲子每天微妙变化	needs_chinese_translation	False
+02676	37.84	41.1	変化?やっぱり実験をしてるんだな	바뀐다고? 역시 실험을 하고 있는 거구나		变化？果然在实验	needs_chinese_translation	False

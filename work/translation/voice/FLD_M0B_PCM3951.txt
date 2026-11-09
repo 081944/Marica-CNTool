@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05486	0.0	3.84	なーにが研究中の素材やからノーサンキューですようや	뭐가 연구 중인 소재라서 사양이라는 거야		什么“研究中的素材所以不行”啊	needs_chinese_translation	False
+05487	3.84	5.48	腹立つな	열받네		真让人火大	needs_chinese_translation	False
+05488	5.48	7.92	仕方ないよアキラさん	어쩔 수 없어, 아키라 씨		没办法啊，明	needs_chinese_translation	False
+05489	7.92	9.6	うちはまだ諦めへんで	나는 아직 포기 안 해		我还没放弃	needs_chinese_translation	False

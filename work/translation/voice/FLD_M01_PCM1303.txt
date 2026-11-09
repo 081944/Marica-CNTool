@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00570	0.0	3.76	逃げられたか	놓쳤나		让她跑了	needs_chinese_translation	False
+00571	3.76	12.7	まあそうでないと指5本の価値もないがな	뭐 그 정도는 돼야 손가락 다섯 개 값어치는 있지		不然也不值五根手指了	needs_chinese_translation	False
+00572	12.7	15.8	久しぶりに燃えてきたぞ	오랜만에 불타오르는군		好久没这么燃了	needs_chinese_translation	False

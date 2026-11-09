@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03128	0.0	5.28	立体映像は、映写機が破壊されたのか。そのすべてが消滅した。	입체 영상은 영사기가 파괴된 것인지, 전부 사라졌다.		立体影像——是放映机被破坏了吗。全部消失了。	needs_chinese_translation	False
+03129	6.96	9.14	あれが、トゥルーマン。	저게 트루먼.		那就是，楚门。	needs_chinese_translation	False
+03130	10.14	14.42	ああ、陰謀の時は終わったってことね。	그래, 음모의 시기는 끝났다는 거네.		啊，也就是说阴谋的时代结束了。	needs_chinese_translation	False

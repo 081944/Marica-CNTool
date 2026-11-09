@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00847	0.0	2.22	あの子も私と同じ	저 애도 나랑 같아		那孩子也和我一样	needs_chinese_translation	False
+00848	2.22	4.78	それに霊柱のことも知ってる	게다가 영주에 대해서도 알고 있어		而且知道那伙人的事	needs_chinese_translation	False

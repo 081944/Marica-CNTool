@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05875	0.0	4.74	あ、あ、あ、な、なんやこの音、前のCDより	아, 아, 아, 뭐, 뭐야 이 소리, 전번 CD보다		啊、啊、啊，什、什么声音，比之前的CD还	needs_chinese_translation	False
+05876	4.74	12.08	トゥルーマンが直々に作曲なされたトゥルーワールドボリューム2だ	트루먼이 직접 작곡하신 트루월드 볼륨2다		是楚门亲自作曲的《真实世界》第二卷	needs_chinese_translation	False
+05877	12.08	18.58	その効力は前作を遥かに凌ぎ、貴様たちの脳を刺激する	그 효력은 전작을 훨씬 능가해, 네놈들의 뇌를 자극한다		效力远超前作，刺激你们的脑	needs_chinese_translation	False

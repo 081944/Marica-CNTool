@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04963	0.0	3.48	誰かが私を見ている	누군가가 나를 보고 있어		有人在看我	needs_chinese_translation	False
+04964	3.48	6.46	手当たり次第に心を読むしかないわね	닥치는 대로 마음을 읽을 수밖에 없겠네		只能挨个读心了	needs_chinese_translation	False

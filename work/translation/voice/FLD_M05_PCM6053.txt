@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03619	0.0	1.3	信長くん	노부나가 군		信长	needs_chinese_translation	False
+03620	1.3	2.0	マリカちゃん	마리카		玛丽卡	needs_chinese_translation	False
+03621	2.0	5.76	一緒に行ってきなよ	같이 다녀와		一起去吧	needs_chinese_translation	False
+03622	5.76	7.28	ああ	응		好啊	needs_chinese_translation	False

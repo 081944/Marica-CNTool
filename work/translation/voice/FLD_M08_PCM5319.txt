@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04503	0.0	3.62	なんや?なんでシャワールームにこないなものがあるんや?	뭐야? 왜 샤워룸에 이런 게 있어?		什么？为什么浴室里有这种东西？	needs_chinese_translation	False

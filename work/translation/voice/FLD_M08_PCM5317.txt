@@ -1,0 +1,9 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04494	0.0	3.36	分かってるよ。逃げ切ることなんてできないって。	알고 있어. 끝까지 도망칠 수는 없다는 걸.		我知道。逃是逃不掉的。	needs_chinese_translation	False
+04495	4.56	7.66	でも、僕は戦うのに何の戦力にもなってない。	하지만 나는 싸우는 데 아무 전력도 안 돼.		可是，我根本算不上战力。	needs_chinese_translation	False
+04496	8.8	10.08	足を引っ張ってばかりで。	발목만 잡고 있고.		只会拖后腿。	needs_chinese_translation	False
+04497	10.28	11.4	そんなことないよ!	그렇지 않아!		不是那样！	needs_chinese_translation	False
+04498	12.28	13.02	マリカちゃん。	마리카.		玛丽卡。	needs_chinese_translation	False
+04499	13.46	15.9	信長君は役に立ってる。例えば。	노부나가 군은 도움이 되고 있어. 예를 들면.		信长是有用的。比如说……	needs_chinese_translation	False
+04500	17.96	20.1	あ、ないかも。	아, 없을지도.		啊，好像没有。	needs_chinese_translation	False
+04501	20.1	23.42	ほら、やっぱりそうだろ。僕なんて至って迷惑なんだ。	거 봐, 역시 그렇지. 나 같은 건 그저 민폐일 뿐이야.		看吧，果然是这样。我就是个十足的麻烦。	needs_chinese_translation	False

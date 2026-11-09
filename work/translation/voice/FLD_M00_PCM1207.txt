@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00498	0.0	3.6	また連中ね	또 그놈들이네		又是那伙人	needs_chinese_translation	False
+00499	3.6	5.44	人がいっぱいいるのに	사람이 이렇게 많은데		明明人这么多	needs_chinese_translation	False

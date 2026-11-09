@@ -1,0 +1,15 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05392	0.0	0.52	カナメさん	카나메 씨		卡娜美	needs_chinese_translation	False
+05393	0.52	3.74	ヤマキ君、眠れないの?	야마키 군, 잠이 안 와?		山木，睡不着？	needs_chinese_translation	False
+05394	4.24	7.86	うん、しっかし思い出すな	응, 근데 정말 생각나네		嗯，不过真让人想起啊	needs_chinese_translation	False
+05395	7.86	8.38	え?	응?		咦？	needs_chinese_translation	False
+05396	8.96	10.64	中学3年の修学旅行さ	중학교 3학년 때 수학여행 말이야		初三的修学旅行	needs_chinese_translation	False
+05397	10.64	12.8	別に同じ部屋じゃなかったでしょ?	딱히 같은 방은 아니었잖아?		又不是同一个房间吧？	needs_chinese_translation	False
+05398	13.22	17.16	うん、実を言うと僕見てたんだ	응, 사실은 나 보고 있었어		嗯，说实话我看到了	needs_chinese_translation	False
+05399	17.16	18.16	見てた?	보고 있었다고?		看到了？	needs_chinese_translation	False
+05400	18.72	22.06	最後の夜、寝つけなくて部屋を抜け出してさ	마지막 밤에 잠이 안 와서 방을 빠져나왔는데		最后一晚睡不着，溜出房间	needs_chinese_translation	False
+05401	22.06	25.74	偶然カナメさんがベランダから星を見てるのさ	우연히 카나메 씨가 베란다에서 별을 보고 있는 거야		碰巧看到卡娜美在阳台看星星	needs_chinese_translation	False
+05402	26.74	29.96	ああ、やだ、それを覗いてたの?	어머, 싫어, 그걸 엿보고 있었어?		啊，讨厌，你在偷看那个？	needs_chinese_translation	False
+05403	30.0	31.72	覗こうとしたわけじゃないよ	엿보려던 건 아니야		不是故意偷看	needs_chinese_translation	False
+05404	31.72	32.84	偶然偶然さ	우연이야, 우연		偶然偶然	needs_chinese_translation	False
+05405	32.84	34.1	ふーん	흐응		哼——	needs_chinese_translation	False

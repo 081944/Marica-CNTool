@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01186	0.0	1.8	ケッタイな格好して!	이상한 꼴을 하고!		穿得真怪！	needs_chinese_translation	False
+01187	1.8	3.24	なんや? 自分ら	뭐야? 너희		什么？你们	needs_chinese_translation	False
+01188	3.24	5.64	なぜCDを破壊した?	왜 CD를 파괴했지?		为什么破坏ＣＤ？	needs_chinese_translation	False
+01189	5.64	7.9	今日はせわしない日やな	오늘은 정신없는 날이네		今天真忙啊	needs_chinese_translation	False
+01190	7.9	10.1	ほんま	진짜		是啊	needs_chinese_translation	False
+01191	10.1	11.72	品質者やな	수상한 놈들이네		变态啊	needs_chinese_translation	False
+01192	11.72	13.94	相手したんで	상대해 주지		陪你玩玩	needs_chinese_translation	False
+01193	13.94	15.62	相手言うても	상대라고 해도		说陪玩	needs_chinese_translation	False
+01194	15.62	17.72	どつき合いのやけどな	치고받는 거지만		其实是互殴	needs_chinese_translation	False
+01195	17.72	20.92	やはり敵対勢力か	역시 적대 세력인가		果然是敌对势力	needs_chinese_translation	False
+01196	20.92	23.2	こ、こいつらプロや	이, 이놈들 프로다		这、这些家伙是专业的	needs_chinese_translation	False
+01197	23.2	24.76	ごつばなれしてる	엄청 싸움에 이골이 났어		身手不凡	needs_chinese_translation	False

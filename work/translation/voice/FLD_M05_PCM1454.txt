@@ -1,0 +1,25 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03205	0.0	2.08	それからせっちゃんの復讐が始まった。	그 뒤로 셋짱의 복수가 시작됐다.		从那以后，小节的复仇就开始了。	needs_chinese_translation	False
+03206	3.58	6.52	事情を偶然知った俺も協力させてもらったよ。	사정을 우연히 알게 된 나도 협력하게 됐지.		偶然得知内情的我也帮了忙。	needs_chinese_translation	False
+03207	7.68	11.38	今で言うと、君と信長君のような関係じゃ。	지금으로 치면 자네와 노부나가 군 같은 관계일세.		放到现在，就像你和信长那样的关系。	needs_chinese_translation	False
+03208	12.64	17.78	そして俺たちは、ついにせっちゃんの両親を殺したスパイと対決した。	그리고 우리는 마침내 셋짱의 부모를 죽인 스파이와 대결했네.		然后我们终于和杀了小节父母的间谍对上了。	needs_chinese_translation	False
+03209	19.5	23.34	その頃には政府もせっちゃんの力に感づき始めてな。	그 무렵엔 정부도 셋짱의 힘을 눈치채기 시작했지.		那时政府也开始察觉小节的力量了。	needs_chinese_translation	False
+03210	24.08	25.18	どうなったんですか?	어떻게 됐나요?		后来怎么样了？	needs_chinese_translation	False
+03211	26.54	28.54	ところが戦争が勃発した。	그런데 전쟁이 터졌네.		可战争爆发了。	needs_chinese_translation	False
+03212	28.54	31.48	すべてはそれでうやむやじゃ	모든 게 그 바람에 흐지부지됐지		一切就此不了了之	needs_chinese_translation	False
+03213	31.48	34.4	そしてせっちゃんは	그리고 셋짱은		而小节她	needs_chinese_translation	False
+03214	34.4	36.0	福音してきた	전쟁터에서 돌아온		复员回来了	needs_chinese_translation	False
+03215	36.0	39.24	本田のアホタレと結婚しての	혼다 그 멍청이와 결혼했지		跟本田那个蠢货结了婚	needs_chinese_translation	False
+03216	39.24	43.34	俺がもうちっとしっかりしとればな	내가 좀 더 똑바로 했더라면 말이지		要是我当时再靠得住一点就好了	needs_chinese_translation	False
+03217	43.34	48.06	それ以来暗い研究室に閉じこもって	그 뒤로 어두운 연구실에 틀어박혀서		从那以后就把自己关在昏暗的研究室里	needs_chinese_translation	False
+03218	48.06	50.68	この老人は現在にいた	이 늙은이는 지금에 이르렀네		这老头子就到了今天	needs_chinese_translation	False
+03219	50.68	52.98	茨博士	이바라 박사		茨博士	needs_chinese_translation	False
+03220	52.98	56.78	本当惜しいことをした	정말 아까운 일을 했어		真是可惜了	needs_chinese_translation	False
+03221	56.78	61.5	せっちゃんの死に際はどうじゃった	셋짱의 임종은 어땠나		小节临死时是什么样子	needs_chinese_translation	False
+03222	61.5	65.06	私は5歳でしたから	저는 다섯 살이었으니까요		我才五岁	needs_chinese_translation	False
+03223	65.06	67.56	でも母が言ってました	하지만 어머니가 말씀하셨어요		但母亲说过	needs_chinese_translation	False
+03224	67.56	71.22	とても安らかに眠るようだったって	아주 평안히 잠드는 것 같았다고		她睡得很安详	needs_chinese_translation	False
+03225	71.22	72.56	そうか	그런가		这样啊	needs_chinese_translation	False
+03226	72.56	74.96	そうか	그런가		这样啊	needs_chinese_translation	False
+03227	74.96	79.12	だからおばあちゃんのお守りがきっかけだったのね	그러니까 할머니의 부적이 계기였던 거구나		所以外婆的护身符才是契机啊	needs_chinese_translation	False
+03228	79.72	84.0	このお守りにはきっとおばあちゃんの力が込められてたんだ	이 부적에는 분명 할머니의 힘이 담겨 있었던 거야		这护身符里一定注入了外婆的力量	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00476	0.0	2.74	サイキって私のこと?	사이키라는 게 나 말하는 건가?		赛琪说的是我？	needs_chinese_translation	False

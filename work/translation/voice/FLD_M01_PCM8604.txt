@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00908	0.0	5.46	カブラギさん、これが私の目覚めた力です	카부라기 씨, 이게 제가 눈뜬 힘이에요		镝木先生，这就是我觉醒的力量	needs_chinese_translation	False
+00909	5.46	7.94	わかった、信じる、信じるから	알았어, 믿을게, 믿을 테니까		知道了，我信，我信	needs_chinese_translation	False

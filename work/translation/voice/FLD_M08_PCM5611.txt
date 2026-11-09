@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04574	0.0	2.08	何するんだ、カナメさん	뭐 하는 거야, 카나메 씨		干什么，卡娜美	needs_chinese_translation	False
+04575	2.08	4.0	本物みたいね	진짜 같네		好像是真的	needs_chinese_translation	False
+04576	4.0	5.12	当たり前だろ	당연하지		当然啊	needs_chinese_translation	False
+04577	5.12	8.06	それより大変だ、ここのオーナー	그것보다 큰일이야, 여기 오너		比起这个，糟了，这儿的老板	needs_chinese_translation	False
+04578	8.06	9.3	ファクトや、言いたんやろ	팩트라고, 말하려던 거제?		是法克特，你想说吧	needs_chinese_translation	False
+04579	9.3	11.06	なんだ、知ってたの?	뭐야, 알고 있었어?		什么，你知道？	needs_chinese_translation	False
+04580	11.6	13.52	しっかし、どないする?	그나저나, 우짤래?		不过，怎么办？	needs_chinese_translation	False
+04581	14.72	17.32	壁を壊して、外に出るしかないわ	벽을 부수고 밖으로 나가는 수밖에 없어		只能打破墙出去了	needs_chinese_translation	False
+04582	17.32	18.96	一階まで降りましょう	1층까지 내려가자		下到一楼吧	needs_chinese_translation	False

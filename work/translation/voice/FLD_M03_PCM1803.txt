@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01906	0.0	1.3	カオスか	카오스인가		混沌啊	needs_chinese_translation	False
+01907	1.3	2.02	はい	네		是	needs_chinese_translation	False
+01908	2.02	4.76	連中はいい仕事をする	그놈들은 일을 잘하지		他们干得不错	needs_chinese_translation	False
+01909	4.76	9.1	第二次カンザキマリカ暗殺作戦にはうってつけだ	제2차 간자키 마리카 암살 작전에는 안성맞춤이다		正适合第二次神崎玛丽卡暗杀作战	needs_chinese_translation	False
+01910	9.1	9.86	はい	네		是	needs_chinese_translation	False

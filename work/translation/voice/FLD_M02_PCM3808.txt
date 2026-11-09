@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01324	0.0	3.14	カナメちゃんの住所は、港区一ノ橋だ。	카나메의 주소는 미나토구 이치노하시야.		卡娜美住在港区一之桥。	needs_chinese_translation	False

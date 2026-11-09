@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00903	0.0	0.82	カブラギさん	카부라기 씨		镝木先生	needs_chinese_translation	False
+00904	0.82	2.22	やっと見つけたぞ	드디어 찾았다		终于找到你了	needs_chinese_translation	False
+00905	2.22	4.08	ちょっと話をさせてもらう	잠깐 얘기 좀 하자		让我跟你谈谈	needs_chinese_translation	False

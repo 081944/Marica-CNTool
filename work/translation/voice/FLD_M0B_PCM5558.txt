@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05573	0.0	5.0	こ、これでファクション・オブ・トゥルーも終わりだ	이, 이걸로 팩션 오브 트루도 끝이다		这、这下真实派也完了	needs_chinese_translation	False
+05574	6.0	12.0	まさか、たった三人の少女にこうもしてやられるとは	설마, 고작 세 명의 소녀한테 이렇게까지 당할 줄이야		没想到被仅仅三个少女搞成这样	needs_chinese_translation	False
+05575	14.0	21.0	真実が破れるのか、正義がどこに	진실이 깨지는 건가, 정의는 어디에		真实要被破了吗，正义在哪	needs_chinese_translation	False

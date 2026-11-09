@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00635	0.0	5.82	こんなあっけなく	이렇게 맥없이		就这么轻易	needs_chinese_translation	False
+00636	5.82	12.68	私としたことがこんな小娘にしてやられるとは	내가 이런 꼬맹이한테 당하다니		我居然被这么个小姑娘收拾了	needs_chinese_translation	False

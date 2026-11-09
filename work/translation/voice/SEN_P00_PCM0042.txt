@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05625	0.0	3.0	やったーーーーーーーー image	해냈다ーーーーーー		太好了——！	needs_chinese_translation	True

@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04047	0.0	1.54	いないか	없나		不在吗	needs_chinese_translation	False
+04048	1.54	3.5	ナイルの雫はどこだ	나일의 물방울은 어디 있나		尼罗河之滴在哪	needs_chinese_translation	False
+04049	3.5	4.16	あんた	당신		你这家伙	needs_chinese_translation	False
+04050	4.16	5.94	どこだどこに消えた	어디야, 어디로 사라졌지		在哪，消失到哪去了	needs_chinese_translation	False
+04051	5.94	7.76	娘は気にならないのかよ	딸은 신경도 안 쓰이나		你就不担心女儿吗	needs_chinese_translation	False

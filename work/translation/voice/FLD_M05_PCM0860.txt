@@ -1,0 +1,17 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03089	0.0	3.92	なるほどね。道理で作戦に一貫性がないはずだわ。	과연. 어쩐지 작전에 일관성이 없더라니.		原来如此。怪不得作战毫无连贯性。	needs_chinese_translation	False
+03090	4.92	8.58	あいつは俺のチームにおぞましい要求を突きつけた。	그놈은 내 팀에게 끔찍한 요구를 들이밀었다.		那家伙对我的团队提出了骇人的要求。	needs_chinese_translation	False
+03091	9.96	14.16	人体に薬物を投与し、その肉体を怪物化させる。	인체에 약물을 투여해 그 육체를 괴물로 만든다.		往人体注射药物，把肉体变成怪物。	needs_chinese_translation	False
+03092	15.24	17.36	俺はその時点で組織に見切りをつけた。	나는 그 시점에서 조직을 단념했다.		我那时就对组织断了念。	needs_chinese_translation	False
+03093	19.44	22.56	あいつの目的はただの殺戮破滅だ。	그놈의 목적은 그저 살육과 파멸이야.		他的目的只是杀戮与破坏。	needs_chinese_translation	False
+03094	23.74	27.24	日本はあいつの望む歪な世界に塗りつぶされるだろう。	일본은 그놈이 바라는 뒤틀린 세계로 물들어 버릴 걸세.		日本会被涂成他想要的那种扭曲世界吧。	needs_chinese_translation	False
+03095	27.24	33.58	俺はあいつに抵抗するため兵器の開発を始めたんだ	나는 그놈에게 저항하기 위해 병기 개발을 시작한 거네		为了抵抗他，我才开始开发兵器	needs_chinese_translation	False
+03096	33.58	39.7	幸いファクトで得た収入はすべて金で支払われておってな	다행히 팩트에서 얻은 수입은 전부 금으로 지급됐거든		幸好法克特给的钱都是现金	needs_chinese_translation	False
+03097	39.7	45.54	こういった施設を秘密裏に建設するのもそれほど苦労はなかった	이런 시설을 비밀리에 건설하는 것도 그리 어렵지 않았지		秘密建这种设施也没费多大劲	needs_chinese_translation	False
+03098	45.54	49.96	それに数こそ少ないが協力者もってな	게다가 수는 적지만 협력자도 있었고		而且帮手虽少也是有的	needs_chinese_translation	False
+03099	51.02	52.8	そして君たちの情報を得た	그리고 자네들의 정보를 얻었네		然后就得到了你们的情报	needs_chinese_translation	False
+03100	52.8	56.46	俺には技術がある	나에게는 기술이 있네		我有技术	needs_chinese_translation	False
+03101	56.46	59.78	しかしそれを使う体力も勇気もない	하지만 그걸 쓸 체력도 용기도 없지		但没有用它所需的体力和勇气	needs_chinese_translation	False
+03102	59.78	63.08	だが君たちにはそれができる	하지만 자네들은 그게 가능하네		可你们能做到	needs_chinese_translation	False
+03103	63.08	63.56	どうだ	어떤가		怎么样	needs_chinese_translation	False
+03104	63.56	65.78	俺と手を組まんか	나와 손잡지 않겠나		要不要跟我联手	needs_chinese_translation	False

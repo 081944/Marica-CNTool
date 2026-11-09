@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01319	0.0	4.46	自分その子に惚れてるんやろ	너 그 애한테 반했지		你是喜欢上那孩子了吧	needs_chinese_translation	False
+01320	4.46	7.7	それは	그건		那是	needs_chinese_translation	False
+01321	7.7	10.54	まあええ	뭐, 됐어		算了	needs_chinese_translation	False
+01322	10.54	12.52	そうやったらその子に	그렇다면 그 애를		那就去见见	needs_chinese_translation	False
+01323	12.52	13.42	会いに行きましょう	만나러 가요		那孩子吧	needs_chinese_translation	False

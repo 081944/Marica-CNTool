@@ -1,0 +1,33 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00959	0.0	7.76	殺されたのはいずれも女性ばかり。犯行が行われたのは東京都内。殺害現場と発見現場も同一だ。	살해된 건 모두 여성뿐이다. 범행은 도쿄 도내에서 이루어졌고, 살해 현장과 발견 현장도 동일하다.		死者全是女性。作案地点都在东京都内。杀害现场和发现现场相同。	needs_chinese_translation	False
+00960	9.4	17.88	そして、遺体にはすべて著しい外傷が見られる。狂気は刃物というよりは牙のようなもの。	그리고 시신에는 하나같이 심한 외상이 보인다. 흉기는 칼붙이라기보다 송곳니 같은 것.		而且遗体上都有明显外伤。与其说刀伤，更像牙印。	needs_chinese_translation	False
+00961	18.4	21.22	つまり、被害者は食べられた。	즉, 피해자는 먹힌 거다.		也就是说，被害者被吃掉了。	needs_chinese_translation	False
+00962	21.5	24.9	ああ、君の言っていたソロモンってやつと同じだ。	그래, 자네가 말한 솔로몬이라는 놈과 같아.		嗯，和你说的那个所罗门一样。	needs_chinese_translation	False
+00963	25.38	27.46	ファクト機関の仕業に違いないでしょう。	팩트 기관의 소행이 틀림없겠죠.		一定是法克特机关干的。	needs_chinese_translation	False
+00964	27.86	28.08	ああ。	그래.		嗯。	needs_chinese_translation	False
+00965	28.08	32.64	だけど、遺体を残すなんてらしくないな	하지만, 시신을 남기다니 놈들답지 않군		可留下遗体不像他们的作风	needs_chinese_translation	False
+00966	32.64	34.92	犯行には妙な一貫性がある	범행에는 묘한 일관성이 있어		作案有种奇妙的一致性	needs_chinese_translation	False
+00967	34.92	38.32	まず、女性ばかりが食べられたということ	우선, 여성만 먹혔다는 것		首先，被吃的全是女性	needs_chinese_translation	False
+00968	38.32	42.02	そして10代の被害者に限ってのことなんだが	그리고 10대 피해자에 한해서인데		而且仅限十几岁的被害者	needs_chinese_translation	False
+00969	42.02	42.74	はい	네		是	needs_chinese_translation	False
+00970	42.74	47.32	手や足、つまり体の一部が完全に損失している	손이나 발, 즉 몸의 일부가 완전히 손실돼 있어		手脚，也就是身体一部分完全缺失	needs_chinese_translation	False
+00971	47.32	49.56	でも、食べられたんだったら	그치만, 먹힌 거라면		可要是被吃了的话	needs_chinese_translation	False
+00972	49.56	52.66	いや、犯人は肉や内臓しか食べていない	아니, 범인은 살과 내장만 먹었어		不，犯人只吃了肉和内脏	needs_chinese_translation	False
+00973	52.66	54.84	つまり骨は残しているんだ	다시 말해 뼈는 남겨뒀다는 거지		也就是说骨头留下了	needs_chinese_translation	False
+00974	54.84	60.38	だが一部の被害者に限り手や足が骨ごと損失している	하지만 일부 피해자에 한해서는 손이나 발이 뼈째로 없어졌어		但只有部分被害者手脚连骨一起没了	needs_chinese_translation	False
+00975	60.38	63.86	犯人が持ち帰った可能性が高い	범인이 가져갔을 가능성이 높아		很可能是犯人带走了	needs_chinese_translation	False
+00976	63.86	69.52	なぜ10代の少女に限ってそうしたことになっているのかはわからん	왜 10대 소녀에게만 그런 일이 일어나는지는 모르겠다		为什么只有十几岁少女会这样，我不清楚	needs_chinese_translation	False
+00977	69.52	72.44	まあこうした猟奇事件じゃよくあることなんだが	뭐, 이런 엽기 사건에선 흔한 일이긴 하지만		不过这种猎奇案件里也算常见	needs_chinese_translation	False
+00978	72.44	76.98	証拠がないんじゃ私にもどうしたらいいのか	증거가 없으면 저도 어떻게 해야 할지		没有证据我也不知道该怎么办	needs_chinese_translation	False
+00979	76.98	78.02	そうなのか	그런가		这样啊	needs_chinese_translation	False
+00980	78.38	81.68	私が使えるのは物を動かすとかの	제가 쓸 수 있는 건 물건을 움직이는 것 같은		我能用的是移动物体之类	needs_chinese_translation	False
+00981	81.68	84.4	つまり念動力ってやつなんです	즉 염동력이라는 거예요		也就是念动力	needs_chinese_translation	False
+00982	84.4	88.94	だから犯人を見つけてからだったら何とかできますけど	그러니까 범인을 찾은 뒤라면 어떻게든 할 수 있지만		所以找到犯人之后总有办法	needs_chinese_translation	False
+00983	88.94	92.96	都合よくはいかないってわけか	그리 쉽게는 안 된다는 거군		就是说没那么顺利	needs_chinese_translation	False
+00984	92.96	93.7	ええ	네		是的	needs_chinese_translation	False
+00985	93.7	94.74	わかった	알았다		明白	needs_chinese_translation	False
+00986	94.74	97.52	俺もできるだけ早く証拠を押さえる	나도 최대한 빨리 증거를 확보하지		我也会尽快掌握证据	needs_chinese_translation	False
+00987	97.52	99.46	そうしたら連絡するから	그러면 연락할 테니		到时联系你	needs_chinese_translation	False
+00988	99.46	104.2	でも私来週になったらこのうち出て行っちゃうつもりなんですけど	그런데 저 다음 주가 되면 이 집을 나갈 생각인데요		可我下周就打算搬出去了	needs_chinese_translation	False
+00989	104.2	105.64	それほど時間をかけない	그렇게 오래 걸리진 않아		不会花那么久	needs_chinese_translation	False
+00990	105.64	105.88	じゃあ	그럼		那就	needs_chinese_translation	False

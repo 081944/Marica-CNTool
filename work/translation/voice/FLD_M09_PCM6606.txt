@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04755	0.0	1.6	綺麗な人だなぁ	예쁜 사람이네		真是个漂亮的人啊	needs_chinese_translation	False

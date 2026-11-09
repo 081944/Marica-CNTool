@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04866	0.0	3.9	言っても仕方がないでしょ。あんな方法じゃどうしようもなかったわ。	말해 봤자 소용없잖아. 그런 방법으로는 어쩔 도리가 없었어.		说也没用吧。那种办法也没别的法子。	needs_chinese_translation	False
+04867	5.0	8.64	それより林、私を誘拐した連中は何者なのかしら?	그것보다 하야시, 나를 납치한 녀석들은 누구일까?		比起这个，林，绑架我的那帮人是什么来头？	needs_chinese_translation	False
+04868	9.2	13.98	組織力はかなりしっかりしたものだと、この林は考えます。	조직력은 상당히 탄탄하다고 이 하야시는 생각합니다.		我林认为，他们的组织力相当扎实。	needs_chinese_translation	False
+04869	14.64	16.36	お父様のライバル企業かもね。	아버님의 라이벌 기업일지도 모르겠네.		也许是父亲的竞争企业。	needs_chinese_translation	False
+04870	17.04	18.52	それはなんとも。	그건 뭐라 말씀드리기 어렵습니다.		那可就难说了。	needs_chinese_translation	False
+04871	19.02	22.86	まあいいわ。殺さないってことは利用価値があるということ。	뭐, 됐어. 죽이지 않았다는 건 이용 가치가 있다는 거야.		算了。不杀我，就说明有利用价值。	needs_chinese_translation	False
+04872	22.86	25.3	しばらく相手の出方を待ちましょう。	잠시 상대가 나오는 걸 기다리자.		先看看对方怎么动吧。	needs_chinese_translation	False

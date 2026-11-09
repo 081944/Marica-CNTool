@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03160	0.0	6.72	僕が。そうだよな。役に立たない上、みんなの足まで引っ張って。	내가. 그렇지. 쓸모도 없는 데다 다들 발목까지 잡고.		我啊。是啊。不但没用，还拖大家后腿。	needs_chinese_translation	False
+03161	7.82	12.16	そうね。ヤマキ君にとってもそれが一番安全かもしれないわ。	그래. 야마키 군에게도 그게 가장 안전할지도 몰라.		是啊。对山木来说，那或许也是最安全的。	needs_chinese_translation	False
+03162	13.5	19.32	僕は、自分の両親の仇も討てないんだ。僕は。	나는, 내 부모님의 원수도 못 갚는구나. 나는.		我连自己父母的仇都报不了。我啊。	needs_chinese_translation	False

@@ -1,0 +1,10 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05131	0.0	1.36	おじいちゃん?	할아버지?		外公？	needs_chinese_translation	False
+05132	1.36	2.5	なんじゃ?	왜 그러냐?		什么？	needs_chinese_translation	False
+05133	2.5	6.34	あのさ、二、三日止めてもらえないかな?	저기, 이삼 일 재워 줄 수 없을까?		那个，能让我们住两三天吗？	needs_chinese_translation	False
+05134	6.34	8.0	そのつもりなんじゃろ?	그럴 생각이었겠지?		你就是这么打算的吧？	needs_chinese_translation	False
+05135	8.0	10.48	ありがとう!助かるわ!	고마워! 살았다!		谢谢！帮大忙了！	needs_chinese_translation	False
+05136	10.48	13.18	何かと事情がありそうじゃな	여러모로 사정이 있어 보이는구나		看来有些情况啊	needs_chinese_translation	False
+05137	13.18	17.02	どうだ、エイミーにはわしから連絡を入れておこうか?	어떠냐, 에이미한테는 내가 연락해 둘까?		怎么样，要不要我替你跟艾米联络一下？	needs_chinese_translation	False
+05138	17.02	20.38	ううん、それは自分でやるからいいよ	아니, 그건 내가 직접 할 거니까 괜찮아		不用，那个我自己来	needs_chinese_translation	False
+05139	20.38	21.12	そうか?	그러냐?		是吗？	needs_chinese_translation	False

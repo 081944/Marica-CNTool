@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02593	0.0	4.0	私も、連中の殺し屋と戦ったことがある。大丈夫だよ。	나도 그놈들 자객이랑 싸운 적 있어. 괜찮아.		我也和他们的杀手打过。没事的。	needs_chinese_translation	False
+02594	4.0	7.5	ふん。せいぜい足、引っ張らんとってな。	흥. 발이나 안 잡으면 다행이지.		哼。至少别拖后腿。	needs_chinese_translation	False
+02595	7.5	8.5	そっちこそ。	그건 그쪽이고.		你才是。	needs_chinese_translation	False

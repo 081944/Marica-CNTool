@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05858	0.0	4.32	こ、この子たち、力の使い方をマスターしたというの?	이, 이 애들, 힘 쓰는 법을 마스터했다는 거야?		这、这些孩子，已经掌握了力量的用法？	needs_chinese_translation	False

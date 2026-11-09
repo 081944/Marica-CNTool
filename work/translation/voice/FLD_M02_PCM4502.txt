@@ -1,0 +1,17 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01357	0.0	5.76	関西で多発する強盗事件。犯人はいずれも元一流企業の社員。	간사이에서 다발하는 강도 사건. 범인은 모두 전직 일류 기업 사원.		关西多发的抢劫案。犯人都是原一流企业的员工。	needs_chinese_translation	False
+01358	6.22	6.84	元って?	전직이라니?		原？	needs_chinese_translation	False
+01359	7.56	12.84	今は不景気だ。犯人たちはリストラで会社をクビになった連中らしいよ。	지금은 불경기잖아. 범인들은 구조조정으로 회사에서 잘린 사람들이래.		现在不景气。犯人好像都是被裁员的。	needs_chinese_translation	False
+01360	13.16	13.98	みんながみんな?	전부 다?		全都是？	needs_chinese_translation	False
+01361	14.4	14.76	ああ。	응.		嗯。	needs_chinese_translation	False
+01362	15.22	22.16	犯人のいずれもが真実企業塾で抗議を受けており、逮捕後も真実の資本主義を実行した。	범인은 모두 진실 창업숙에서 강의를 들었으며, 체포 뒤에도 '진정한 자본주의를 실행했다'고.		犯人都曾在真实创业塾听讲	needs_chinese_translation	False
+01363	22.78	28.06	不当に資金を蓄える銀行に正義の鉄椎を振り下ろしたのだよ、などと供述。	부당하게 자금을 쌓아두는 은행에 정의의 철퇴를 내리쳤을 뿐이라고 진술.		供述说：对不正蓄资的银行挥下了正义之锤。	needs_chinese_translation	False
+01364	28.06	31.9	警察では同塾の事件との関連性を捜査中	경찰은 이 숙과 사건의 관련성을 수사 중		警方正在调查该塾与案件的关联	needs_chinese_translation	False
+01365	31.9	35.04	近く事務所を捜索する可能性も	조만간 사무소를 수색할 가능성도		近期可能搜查其事务所	needs_chinese_translation	False
+01366	35.04	37.04	真実起業塾	진실 창업숙		真实创业塾	needs_chinese_translation	False
+01367	37.04	39.7	そのものズバリやな	딱 그거네		名字直接点名了啊	needs_chinese_translation	False
+01368	39.7	40.84	そうね	그러게		是啊	needs_chinese_translation	False
+01369	40.84	42.46	どういうことだ	무슨 소리야		怎么回事	needs_chinese_translation	False
+01370	42.46	42.96	アホ	멍청아		笨蛋	needs_chinese_translation	False
+01371	42.96	45.78	ファクトの仕業や言うてるんや	팩트 짓이라는 거잖아		是说这是法克特干的	needs_chinese_translation	False
+01372	45.78	46.72	そうか	그런가		这样啊	needs_chinese_translation	False

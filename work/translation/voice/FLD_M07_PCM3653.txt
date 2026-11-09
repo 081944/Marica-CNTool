@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03953	0.0	3.96	外出禁止令なんてこいつらには関係ないもんな	외출 금지령 같은 건 이 애들이랑은 상관없나 보네		禁止外出的命令对这家伙们可不管用	needs_chinese_translation	False
+03954	3.96	5.96	動物はいいわ	동물은 좋아		动物好啊	needs_chinese_translation	False
+03955	5.96	8.36	悪意も善意もないから	악의도 선의도 없으니까		既没有恶意也没有善意	needs_chinese_translation	False

@@ -1,0 +1,25 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00935	0.0	3.46	嬉しいんですけど、お断りします	기쁘긴 한데, 거절하겠습니다		我很荣幸，但我拒绝	needs_chinese_translation	False
+00936	3.46	4.8	なぜ?	왜?		为什么？	needs_chinese_translation	False
+00937	4.8	7.76	カブラギさんも上司には逆らえないでしょ?	카부라기 씨도 상사한테는 못 거스르잖아요?		镝木先生也没法违抗上司吧？	needs_chinese_translation	False
+00938	7.76	10.24	ん?そりゃまあ…	응? 그야 뭐…		嗯？那倒是……	needs_chinese_translation	False
+00939	10.24	15.48	保証してもらっても、ファクト機関、エフーシホンですか?	보장해 주셔도, 팩트 기관, FC-1인가요?		就算你保证，法克特机关，是ＦＣ事件吗？	needs_chinese_translation	False
+00940	15.48	21.38	それをやっつけた後、上の方が私たちの力に興味を持ったりしたら	그걸 해치운 뒤에, 윗분들이 저희 힘에 흥미를 가지기라도 하면		打垮他们之后，上面的人对我们的力量起了兴趣的话	needs_chinese_translation	False
+00941	21.38	24.66	私たち、自由になるために戦っているんです	저희는 자유로워지기 위해 싸우고 있어요		我们是为了自由而战	needs_chinese_translation	False
+00942	24.66	27.94	だから、誰にも貸し借りは作りたくありません	그래서 누구에게도 빚을 만들고 싶지 않아요		所以不想欠任何人情	needs_chinese_translation	False
+00943	27.94	28.82	うん	음		嗯	needs_chinese_translation	False
+00944	30.0	37.32	分かった。そうだな。国家権力だってろくなもんじゃない。あんたたちの好きにすればいい。	알았다. 그렇군. 국가권력이라고 별거 없지. 너희 좋을 대로 해라.		明白了。是啊。国家权力也不是什么好东西。你们随意吧。	needs_chinese_translation	False
+00945	37.88	38.68	カブラギさん!	카부라기 씨!		镝木先生！	needs_chinese_translation	False
+00946	39.52	43.8	それに、その力をこっちに向けられるのは勘弁だからな。	게다가, 그 힘이 이쪽으로 향하는 건 사양이니까.		而且，那力量可别朝我们这边来。	needs_chinese_translation	False
+00947	43.92	45.66	そんなこと、そんなことは!	그런 일, 그런 일은!		那种事，怎么会！	needs_chinese_translation	False
+00948	45.96	52.54	あんたが国家を信用しないのと同じでね。俺も16歳の女の子を完全に信用することはできない。	네가 국가를 믿지 않는 것과 마찬가지야. 나도 열여섯 살 여자애를 완전히 믿을 수는 없어.		就像你不信国家一样，我也没法完全相信一个16岁的女孩。	needs_chinese_translation	False
+00949	53.36	56.16	それは、そうかもしれませんね。	그건, 그럴지도 모르겠네요.		那倒也是。	needs_chinese_translation	False
+00950	56.16	61.06	だからな、今日見たこの力に関しては秘密にしておく	그러니까, 오늘 본 이 힘에 관해서는 비밀로 해두마.		所以，今天看到的力量我会保密	needs_chinese_translation	False
+00951	61.06	68.14	はい、でしたら、私も帰ろうとするカブラギさんの口を封じるようなことはしません	네, 그렇다면 저도 돌아가려는 카부라기 씨의 입을 막는 짓은 하지 않겠어요.		好，那我也不会堵住要回去的镝木先生的嘴	needs_chinese_translation	False
+00952	68.14	72.02	しかしな、俺は帰らんぞ	하지만 말이지, 난 안 돌아간다		不过，我不回去	needs_chinese_translation	False
+00953	72.02	72.42	え?	네?		诶？	needs_chinese_translation	False
+00954	73.68	76.5	ここからは俺の個人的な行動だ	여기서부터는 나의 개인적인 행동이다		接下来是我的个人行动	needs_chinese_translation	False
+00955	76.5	79.5	どうしても君に手伝ってほしいことがある	꼭 자네가 도와줬으면 하는 일이 있어		有件事无论如何想请你帮忙	needs_chinese_translation	False
+00956	79.5	80.48	私に?	저한테요?		我？	needs_chinese_translation	False
+00957	82.78	83.54	これなんだ	이거야		是这个	needs_chinese_translation	False
+00958	83.54	86.88	それは死体の写真であった	그것은 시체 사진이었다		那是尸体的照片	needs_chinese_translation	False

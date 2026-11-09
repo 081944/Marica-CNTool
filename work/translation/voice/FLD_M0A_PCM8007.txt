@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04939	0.0	5.38	武蔵野の選手を乗せたバスが競技場へと向かうアザブトンネルの途中で行方不明となった。	무사시노 선수들을 태운 버스가 경기장으로 향하던 중 아자부 터널 도중에 행방불명되었다.		载着武藏野选手的大巴在前往球场的麻布隧道途中失踪了。	needs_chinese_translation	False
+04940	7.08	8.92	私の時と同じシチュエーション。	내 때와 같은 상황.		和我那时一样的情形。	needs_chinese_translation	False
+04941	10.18	11.78	走行姉妹の仕業ね。	장갑 자매의 짓이네.	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «装甲姉妹»	是总工姐妹干的。	needs_chinese_translation	False
+04942	12.96	13.74	まいったな。	난처하네.		麻烦了啊。	needs_chinese_translation	False
+04943	14.8	18.3	変に関わってもまたあのオルガってやつが出てきたら厄介だし。	괜히 얽히면 또 그 올가라는 녀석이 나타날 테니 성가시고.		随便插手，那个叫奥尔加的又出来就麻烦了。	needs_chinese_translation	False

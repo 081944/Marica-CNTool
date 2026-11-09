@@ -1,0 +1,239 @@
+# FLD/M02/MAC009.DAT | source_sha256=D177296BD748280E1A24ABE78A1BEC2302D738226D3D5674C266130BB4C0515D | preserve source, offsets, lengths and control tags; record kind/status are in the catalog
+# only edit the text after the last '|'; local ids are per-file
+# metadata: work/text/catalog/japan/FLD_M02_MAC009.DAT.json
+
+[0000] @0x010404 len=36 kind=dialogue | あきらはつよしからＣＤウオークマンを | 明从阿刚手里一把夺过
+[0001] @0x01042c len=12 kind=dialogue | 取り上げた！ | ＣＤ随身听！
+[0002] @0x010444 len=32 kind=dialogue | あきらはつよしに手刀をみまった！ | 明对阿刚劈了一记手刀！
+[0003] @0x010470 len=14 kind=dialogue | 特になにもない | 没什么特别的
+[0004] @0x01048a len=32 kind=dialogue | あきらの足元にＣＤウオークマンが | 明的脚边
+[0005] @0x0104ae len=12 kind=dialogue | 落ちている… | 掉着一台ＣＤ随身听……
+[0006] @0x0104c6 len=36 kind=dialogue | あきらはヘッドフォンを耳にあててみた | 明把耳机贴到耳边试了试
+[0007] @0x0104f6 len=36 kind=dialogue | あきらはＣＤウオークマンのふたを開け | 明打开ＣＤ随身听的盖子
+[0008] @0x01051e len=18 kind=dialogue | 中身を確認してみた | 看了看里面的光盘
+[0009] @0x010534 len=20 kind=dialogue | タイトル・真実の世界 | 标题《真实世界》
+[0010] @0x010554 len=12 kind=dialogue | レーベルには | 唱片上印着
+[0011] @0x010564 len=14 kind=dialogue | 作曲・真実の人 | 作曲：真实之人
+[0012] @0x010576 len=20 kind=dialogue | とプリントされている | 这几个字。
+[0013] @0x010596 len=22 kind=dialogue | 棚には真実の世界が数枚 | 架子上摆着好几张
+[0014] @0x0105b0 len=14 kind=dialogue | 陳列されている | 《真实世界》
+[0015] @0x0105ca len=34 kind=dialogue | あきらは足元に落ちている昨日付けの | 明捡起脚边那张
+[0016] @0x0105f0 len=16 kind=dialogue | 新聞を拾い上げた | 昨天的报纸
+[0017] @0x01064e len=40 kind=dialogue | 会社員「相変わらず　すごい人出だなぁ…」 | 职员“今天人还是多得吓人……”
+[0018] @0x01068a len=22 kind=dialogue | 会社員「僕に何か用？」 | 职员“找我有事？”
+[0019] @0x0106ac len=32 kind=dialogue | 会社員「ＣＤ屋？　この近所だよ」 | 职员“唱片店？就在附近”
+[0020] @0x0106d8 len=22 kind=dialogue | 会社員「こう人が多いと | 职员“人这么多，
+[0021] @0x0106f2 len=34 kind=dialogue | 　　　　歩き辛くてしょうがないよ」 | 　　　　走路都费劲啊”
+[0022] @0x010720 len=26 kind=dialogue | 会社員「フルメタルカフェ？ | 职员“全金属咖啡馆？
+[0023] @0x01073e len=28 kind=dialogue | 　　　　左の横断歩道を渡って | 　　　　过左边的斑马线，
+[0024] @0x01075e len=20 kind=dialogue | 　　　　上に行って」 | 　　　　再往上走”
+[0025] @0x01077c len=30 kind=dialogue | 会社員「最初の角を左に曲がった | 职员“第一个路口左转，
+[0026] @0x01079e len=20 kind=dialogue | 　　　　先にあるよ」 | 　　　　就到了”
+[0027] @0x0107be len=22 kind=dialogue | 会社員「西徳デパートは | 职员“西德百货
+[0028] @0x0107d8 len=28 kind=dialogue | 　　　　いい品揃えしてるね」 | 　　　　货色不错呢”
+[0029] @0x010800 len=30 kind=dialogue | 会社員「僕もテロリストを見たぞ | 职员“我也见过恐怖分子，
+[0030] @0x010822 len=38 kind=dialogue | 　　　　軍服みたいなの着た連中だった」 | 　　　　穿得像军装的一伙人”
+[0031] @0x010854 len=32 kind=dialogue | 会社員「きみ　すごい格好だねぇ」 | 职员“你这一身真够惹眼”
+[0032] @0x010880 len=12 kind=dialogue | 会社員の様だ | 像是职员
+[0033] @0x010898 len=36 kind=dialogue | 会社員「テロ騒ぎで盛り上がってるけど | 职员“恐怖袭击闹得满城风雨，
+[0034] @0x0108c0 len=40 kind=dialogue | 　　　　大抵のやつはそれで儲けることしか | 　　　　可多数人只想着
+[0035] @0x0108ec len=26 kind=dialogue | 　　　　考えていないんだ」 | 　　　　靠它赚钱”
+[0036] @0x010912 len=28 kind=dialogue | 会社員「フルメタルカフェなら | 职员“全金属咖啡馆啊，
+[0037] @0x010932 len=32 kind=dialogue | 　　　　ここを左にまっすぐ行った | 　　　　从这儿往左一直走，
+[0038] @0x010956 len=20 kind=dialogue | 　　　　先にあるよ」 | 　　　　就到了”
+[0039] @0x010976 len=20 kind=dialogue | 会社員「あー忙しい」 | 职员“啊，忙死了”
+[0040] @0x010996 len=32 kind=dialogue | 会社員「不良共がうろうろしている | 职员“小混混到处晃，
+[0041] @0x0109ba len=34 kind=dialogue | 　　　　どうにかならんものかのぉ」 | 　　　　就没人管管吗”
+[0042] @0x0109e8 len=38 kind=dialogue | 会社員「わたしはとても偉い人間なのだよ | 职员“我可是大人物，
+[0043] @0x010a12 len=32 kind=dialogue | 　　　　気軽に話しかけんでくれ」 | 　　　　别随便搭话”
+[0044] @0x010a3e len=38 kind=dialogue | 会社員「テロ騒動が景気に影響しなければ | 职员“只要恐怖袭击不影响景气，
+[0045] @0x010a68 len=22 kind=dialogue | 　　　　いいのだが…」 | 　　　　就好了……”
+[0046] @0x010a8a len=16 kind=dialogue | 会社員「テロか… | 职员“恐怖袭击…
+[0047] @0x010a9e len=22 kind=dialogue | 　　　　懐かしいなぁ… | 　　　　真怀念啊…
+[0048] @0x010ab8 len=28 kind=dialogue | 　　　　わたしも若い頃は…」 | 　　　　我年轻时也……”
+[0049] @0x010ae0 len=34 kind=dialogue | 会社員「豊かな社会にテロはありえん | 职员“富足的社会不会有恐怖袭击，
+[0050] @0x010b06 len=34 kind=dialogue | 　　　　つまり我々のいるこの社会が | 　　　　也就是说我们这社会
+[0051] @0x010b2c len=28 kind=dialogue | 　　　　貧しいということだ」 | 　　　　其实很贫穷”
+[0052] @0x010b54 len=26 kind=dialogue | 会社員「そんなに薄いかなぁ | 职员“我的头发
+[0053] @0x010b72 len=20 kind=dialogue | 　　　　おれの頭…」 | 　　　　真有那么稀吗……”
+[0054] @0x010b92 len=34 kind=dialogue | 会社員「デパートは　品揃えはいいが | 职员“百货店货倒是齐全，
+[0055] @0x010bb8 len=34 kind=dialogue | 　　　　高いものしか売っとらんのが | 　　　　可尽卖贵东西，
+[0056] @0x010bde len=30 kind=dialogue | 　　　　我々庶民には辛いなぁ」 | 　　　　老百姓哪受得了”
+[0057] @0x010c08 len=32 kind=dialogue | 会社員「なんだね？　わたしに何か | 职员“怎么？找我
+[0058] @0x010c2c len=18 kind=dialogue | 　　　　用かね？」 | 　　　　有事吗？”
+[0059] @0x010c4a len=26 kind=dialogue | 青年「ＣＤ屋を探してるんだ | 青年“我在找唱片店，
+[0060] @0x010c68 len=20 kind=dialogue | 　　　どこだろう…」 | 　　　在哪儿呢……”
+[0061] @0x010c88 len=28 kind=dialogue | 青年「ん？　ひょっとして僕を | 青年“嗯？难道是来
+[0062] @0x010ca8 len=26 kind=dialogue | 　　　ナンパしに来たの？」 | 　　　跟我搭讪的？”
+[0063] @0x010cce len=40 kind=dialogue | 青年「うー　昨日はコンパで飲みすぎた…」 | 青年“呃，昨天联谊会喝多了……”
+[0064] @0x010d02 len=24 kind=dialogue | 青年「きみもこのＣＤ屋に | 青年“你也是来这家
+[0065] @0x010d1e len=28 kind=dialogue | 　　　ＣＤを買いに来たの？」 | 　　　唱片店买ＣＤ的？”
+[0066] @0x010d46 len=34 kind=dialogue | 青年「なんかこう　ラクしてパーっと | 青年“有没有那种轻松
+[0067] @0x010d6c len=32 kind=dialogue | 　　　もうかる手はないかなぁ…」 | 　　　赚大钱的门路啊……”
+[0068] @0x010d98 len=30 kind=dialogue | 青年「テロリストに襲われたって | 青年“就算被恐怖分子袭击，
+[0069] @0x010dba len=36 kind=dialogue | 　　　逃げりゃいーんだよ　逃げりゃ」 | 　　　跑就完了，跑啊”
+[0070] @0x010dea len=38 kind=dialogue | 青年「この通りがいちばん人が多いよね」 | 青年“这条街人最多呢”
+[0071] @0x010e1c len=26 kind=dialogue | 青年「彼女を待ってるんだ」 | 青年“我在等女朋友”
+[0072] @0x010e42 len=38 kind=dialogue | 青年「渋谷もこっち側はにぎやかだなぁ」 | 青年“涩谷这一带也真热闹”
+[0073] @0x010e74 len=40 kind=dialogue | 青年「この辺も　いつテロ騒ぎがあるか…」 | 青年“这一带不知何时会出恐怖袭击……”
+[0074] @0x010ea8 len=34 kind=dialogue | 青年「次はどの店に行こうかなぁ…」 | 青年“接下来逛哪家店呢……”
+[0075] @0x010ed6 len=26 kind=dialogue | 少女「どこで遊ぼうかなー」 | 少女“去哪儿玩好呢——”
+[0076] @0x010efc len=32 kind=dialogue | 少女「今日は買い物しすぎちゃった | 少女“今天买太多了，
+[0077] @0x010f20 len=24 kind=dialogue | 　　　パパからおこずかい | 　　　得找爸爸要
+[0078] @0x010f3c len=22 kind=dialogue | 　　　もらわないとー」 | 　　　零花钱才行——”
+[0079] @0x010f5e len=30 kind=dialogue | 少女「あんた恐い目してるねー」 | 少女“你眼神好凶啊——”
+[0080] @0x010f88 len=18 kind=dialogue | 少女「おそいなぁー | 少女“真慢啊——
+[0081] @0x010f9e len=26 kind=dialogue | 　　　なにやってんのかしら | 　　　到底在干嘛呀，
+[0082] @0x010fbc len=22 kind=dialogue | 　　　超ムカつくー！」 | 　　　气死我了！”
+[0083] @0x010fde len=26 kind=dialogue | 少女「カレシまってんだー！ | 少女“男朋友在等我啦！
+[0084] @0x010ffc len=24 kind=dialogue | 　　　ここは待ち合わせに | 　　　在这儿碰头
+[0085] @0x011018 len=24 kind=dialogue | 　　　ちょーどいいしー」 | 　　　刚刚好嘛——”
+[0086] @0x01103c len=22 kind=dialogue | 少女「この辺はイケてる | 少女“这一带没什么
+[0087] @0x011056 len=24 kind=dialogue | 　　　お店　ないなぁー」 | 　　　像样的潮店啊——”
+[0088] @0x01107a len=20 kind=dialogue | 少女「あっついよねー | 少女“好热啊——
+[0089] @0x011092 len=30 kind=dialogue | 　　　どこかで涼もうかなぁー」 | 　　　找个地方凉快下吧——”
+[0090] @0x0110bc len=26 kind=dialogue | 少女「なんかおもしろいこと | 少女“有没有什么
+[0091] @0x0110da len=20 kind=dialogue | 　　　ないかなー？」 | 　　　好玩的事呀？”
+[0092] @0x0110fa len=18 kind=dialogue | 少女「夏ってなんか | 少女“夏天总让人
+[0093] @0x011110 len=24 kind=dialogue | 　　　ドキドキするね！」 | 　　　心跳得好快！”
+[0094] @0x011134 len=18 kind=dialogue | 仲間「あきらさん！ | 同伴“明先生！
+[0095] @0x01114a len=30 kind=dialogue | 　　　今日もきれいですね！！」 | 　　　今天也很漂亮呢！！”
+[0096] @0x011174 len=18 kind=dialogue | 仲間「あきらさん！ | 同伴“明先生！
+[0097] @0x01118a len=28 kind=dialogue | 　　　俺達二人　あきらさんに | 　　　我们哥俩这条命
+[0098] @0x0111aa len=24 kind=dialogue | 　　　命かけてます！！」 | 　　　就交给您了！！”
+[0099] @0x0111ce len=30 kind=dialogue | 中年「この下のガードを抜けると | 中年男子“穿过下面通道，
+[0100] @0x0111f0 len=30 kind=dialogue | 　　　駅の反対側に出られるよ」 | 　　　就到车站另一边了”
+[0101] @0x01121a len=40 kind=dialogue | 中年「テロリストは宇宙人かも知れないって | 中年男子“都在传恐怖分子
+[0102] @0x011246 len=28 kind=dialogue | 　　　もっぱらのうわさだぞ」 | 　　　可能是外星人呢”
+[0103] @0x01126e len=30 kind=dialogue | 中年「僕もフルメタルカフェには | 中年男子“我也偶尔去
+[0104] @0x011290 len=30 kind=dialogue | 　　　たまに行くけど　あそこは | 　　　全金属咖啡馆，那儿
+[0105] @0x0112b2 len=28 kind=dialogue | 　　　落ち着けていい店だね」 | 　　　清静，是个好店”
+[0106] @0x0112da len=30 kind=dialogue | 中年「眠い…　きのう報道番組を | 中年男子“困……昨晚
+[0107] @0x0112fc len=26 kind=dialogue | 　　　遅くまで見てたから… | 　　　看新闻看到很晚……
+[0108] @0x01131a len=14 kind=dialogue | 　　　眠い…」 | 　　　困……”
+[0109] @0x011334 len=28 kind=dialogue | 中年「冬木堂はどこかなぁ…」 | 中年男子“冬木堂在哪儿呢…”
+[0110] @0x01136c len=36 kind=dialogue | マモル「つよし　最近姿見せませんね」 | 阿守“阿刚最近都不露面呢”
+[0111] @0x01139c len=28 kind=dialogue | マモル「つよしを引き取りに？ | 阿守“来接阿刚？
+[0112] @0x0113bc len=20 kind=dialogue | 　　　　いいっすよ」 | 　　　　行啊”
+[0113] @0x0113dc len=40 kind=dialogue | マモル「つよしは家に帰しときましたから」 | 阿守“我已经让阿刚回家了”
+[0114] @0x011418 len=36 kind=dialogue | 仲間「つよしのやつフルメタルカフェに | 同伴“阿刚在全金属咖啡馆
+[0115] @0x011440 len=18 kind=dialogue | 　　　いましたよ」 | 　　　待着呢”
+[0116] @0x01145c len=34 kind=dialogue | 仲間「フルメタルカフェはここを出て | 同伴“全金属咖啡馆，
+[0117] @0x011482 len=34 kind=dialogue | 　　　左にまーっすぐ行った先っす」 | 　　　出门往左直走就到”
+[0118] @0x0114b0 len=36 kind=dialogue | 仲間「真実の世界ってヤバイそうっすよ | 同伴“《真实世界》听说很邪门，
+[0119] @0x0114d8 len=36 kind=dialogue | 　　　聴いたやつの何人かが頭おかしく | 　　　有人听了几遍，
+[0120] @0x011500 len=30 kind=dialogue | 　　　なったってウワサっすよ」 | 　　　脑子就不正常了，都这么说”
+[0121] @0x01152e len=18 kind=dialogue | 仲間「あきらさーん | 同伴“明先生——
+[0122] @0x011544 len=26 kind=dialogue | 　　　なんかおもしろいこと | 　　　找点好玩的事
+[0123] @0x011562 len=22 kind=dialogue | 　　　しましょーよー」 | 　　　干吧——”
+[0124] @0x011584 len=36 kind=dialogue | 仲間「あきらさん　オレ　あきらさんと | 同伴“明先生，我光是能
+[0125] @0x0115ac len=34 kind=dialogue | 　　　こうして向かい合ってるだけで | 　　　这样跟您面对面，
+[0126] @0x0115d2 len=20 kind=dialogue | 　　　幸せっす！！」 | 　　　就幸福了！！”
+[0127] @0x0115fa len=28 kind=dialogue | 店長「ふ　不良が何の用だ…」 | 店长“哼，混混来干什么……”
+[0128] @0x011622 len=24 kind=dialogue | 店長「ま　また来たな！」 | 店长“哟，又来了！”
+[0129] @0x011644 len=14 kind=dialogue | 店長はあきらに | 店长盯着明，
+[0130] @0x011656 len=26 kind=dialogue | 疑惑のまなざしを向けている | 眼神里满是怀疑
+[0131] @0x01167c len=24 kind=dialogue | 客「何を買おうかなぁ…」 | 顾客“买点什么好呢……”
+[0132] @0x0116a0 len=24 kind=dialogue | 客「今月は　もう二十枚も | 顾客“这个月都买了
+[0133] @0x0116bc len=24 kind=dialogue | 　　ＣＤ買っちゃったよ」 | 　　二十张ＣＤ了”
+[0134] @0x0116e0 len=30 kind=dialogue | 客「最近の音楽って　何聴いても | 顾客“最近的音乐，
+[0135] @0x011702 len=22 kind=dialogue | 　　みんな一緒よねー」 | 　　听来都一样——”
+[0136] @0x011724 len=26 kind=dialogue | 客「今日は買いすぎちゃった | 顾客“今天买太多了，
+[0137] @0x011742 len=28 kind=dialogue | 　　またバイトしないとなー」 | 　　又得去打工了——”
+[0138] @0x011782 len=34 kind=dialogue | マスター「あきらちゃん　二階の部屋 | 老板“小明，二楼的房间
+[0139] @0x0117a8 len=32 kind=dialogue | 　　　　　いつでも使っていいよ」 | 　　　　　随时用都行哦”
+[0140] @0x0117d4 len=32 kind=dialogue | マスター「あきらちゃん　あんまり | 老板“小明，危险的事
+[0141] @0x0117f8 len=38 kind=dialogue | 　　　　　危ないことに　首つっこまない | 　　　　　还是别太掺和
+[0142] @0x011822 len=24 kind=dialogue | 　　　　　ほうがいいよ」 | 　　　　　为好哦”
+[0143] @0x011846 len=38 kind=dialogue | マスター「やぁ　ゆっくりしていきなよ」 | 老板“哟，坐下来歇会儿吧”
+[0144] @0x011878 len=28 kind=dialogue | 信長はスパゲッティーを食べた | 信长吃下了意大利面
+[0145] @0x0118a0 len=22 kind=dialogue | 信長は無言でうなずいた | 信长默默点了点头
+[0146] @0x0118c2 len=18 kind=dialogue | マスターはあきらに | 老板给明端来
+[0147] @0x0118d8 len=20 kind=dialogue | ホットミルクを出した | 一杯热牛奶
+[0148] @0x0118f8 len=36 kind=dialogue | 男は強引な動作であきらの自由を奪った | 男人强行把明按住
+[0149] @0x011928 len=22 kind=dialogue | 男はあきらの頬を張った | 男人扇了明一巴掌
+[0150] @0x01194a len=40 kind=dialogue | 警官「関係者以外　あんまりうろつくなよ」 | 警察“无关人员别在这儿乱转”
+[0151] @0x01197e len=36 kind=dialogue | 警官「これで四件目だ…　なんとしても | 警察“这都第四起了……
+[0152] @0x0119a6 len=28 kind=dialogue | 　　　犯人を探し出さねば…」 | 　　　一定要找出凶手……”
+[0153] @0x0119ce len=26 kind=dialogue | 警官「被害者は女性ばかり… | 警察“受害者都是女的，
+[0154] @0x0119ec len=28 kind=dialogue | 　　　犯人は変質者かもな…」 | 　　　凶手八成是变态……”
+[0155] @0x011a14 len=34 kind=dialogue | 警官「被害者は首筋から太い針の様な | 警察“受害者脖子上
+[0156] @0x011a3a len=32 kind=dialogue | 　　　ものを刺されて　ひからびて | 　　　被粗针似的东西扎过，
+[0157] @0x011a5e len=20 kind=dialogue | 　　　死んでいた…」 | 　　　干瘪而死……”
+[0158] @0x011a82 len=22 kind=dialogue | あきらは棚に入っている | 明抄起架子里的
+[0159] @0x011a9c len=20 kind=dialogue | ＣＤを叩き割った！！ | ＣＤ砸了个粉碎！！
+[0160] @0x011abc len=32 kind=dialogue | 店長が血相を変えて走ってきた！！ | 店长脸色大变冲了过来！！
+[0161] @0x011ae8 len=34 kind=dialogue | あきらはケンにディスクを解析させた | 明让肯分析了那张光盘
+[0162] @0x011b16 len=34 kind=dialogue | ディスプレイに解析結果が表示された | 显示器上显示出分析结果
+[0163] @0x011b44 len=24 kind=dialogue | ディスプレイにぼんやりと | 显示器上隐隐
+[0164] @0x011b60 len=22 kind=dialogue | 時計男の姿が表示された | 浮现出钟表男的身影
+[0165] @0x011b82 len=24 kind=dialogue | これより先　開発中なので | 再往后还在开发中，
+[0166] @0x011b9e len=28 kind=dialogue | イベントはつながっていません | 剧情还没有接上
+[0167] @0x011bbe len=14 kind=dialogue | フェイクラフト | 伪法克特
+[0168] @0x011bd8 len=32 kind=dialogue | あきらの足元にカードが落ちている | 明脚边掉着一张卡片
+[0169] @0x011c04 len=32 kind=dialogue | 店主「用があるならカウンターから | 店主“有事的话，
+[0170] @0x011c28 len=22 kind=dialogue | 　　　話しかけてくれ」 | 　　　到柜台来找我”
+[0171] @0x011c62 len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0172] @0x011c86 len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
+[0173] @0x011ca4 len=38 kind=dialogue | まりか達は#1オカルト雑誌#0を手に入れた | 玛丽卡一行拿到了#1神秘学杂志#0
+[0174] @0x011cda len=14 kind=dialogue | まりか達は早速 | 玛丽卡他们立刻
+[0175] @0x011cec len=24 kind=dialogue | オカルト雑誌を開いてみた | 翻开了神秘学杂志
+[0176] @0x011d10 len=24 kind=dialogue | あきらは意識を集中した！ | 明集中了精神！
+[0177] @0x011d38 len=26 kind=dialogue | かなめは強盗の精神を覗いた | 卡娜美窥探了强盗的心
+[0178] @0x011d5e len=26 kind=dialogue | 主婦「どれも高そうねぇ…」 | 主妇“看着都好贵……”
+[0179] @0x011d84 len=34 kind=dialogue | 主婦「水着かぁ…　いまのわたしじゃ | 主妇“泳装啊……
+[0180] @0x011daa len=38 kind=dialogue | 　　　なに着ても似合わないでしょうね」 | 　　　现在的我穿什么都不会好看吧”
+[0181] @0x011ddc len=34 kind=dialogue | 中年「妻の買い物に付き合ってるんだ | 中年男子“陪老婆买东西，
+[0182] @0x011e02 len=36 kind=dialogue | 　　　高いものは買ってやれないけど」 | 　　　贵的可买不起啊”
+[0183] @0x011e32 len=32 kind=dialogue | 中年「いいねぇ　水着はいいねぇ」 | 中年男子“泳装好啊，真好”
+[0184] @0x011e5e len=28 kind=dialogue | 信長「そうだよね　僕なんかが | 信长“说得也是，
+[0185] @0x011e7e len=38 kind=dialogue | 　　　ついていっても足手まといだよね」 | 　　　我跟去只会拖后腿吧”
+[0186] @0x011eb0 len=20 kind=dialogue | 信長は気を失った！！ | 信长昏了过去！！
+[0187] @0x011ed0 len=24 kind=dialogue | あきら「見つけたでぇ…」 | 明“找到了嘞……”
+[0188] @0x011ef2 len=24 kind=dialogue | 工作員「か　金本あきら… | 特工“金、金本明…
+[0189] @0x011f0e len=30 kind=dialogue | 　　　　生きていたのか…！！」 | 　　　　你还活着…！！”
+[0190] @0x011f3c len=24 kind=dialogue | 信長「おはようあきらさん | 信长“早啊明先生，
+[0191] @0x011f58 len=36 kind=dialogue | 　　　情報を集めてきたよ　ファクトが | 　　　我打听到消息，法克特
+[0192] @0x011f80 len=34 kind=dialogue | 　　　新宿南口にあらわれたらしい」 | 　　　好像在新宿南口现身了”
+[0193] @0x011fb2 len=24 kind=dialogue | 信長「おはようあきらさん | 信长“早啊明先生，
+[0194] @0x011fce len=32 kind=dialogue | 　　　今日は新宿東口にファクトが | 　　　今天法克特
+[0195] @0x011ff2 len=26 kind=dialogue | 　　　あらわれたみたいだ」 | 　　　好像在新宿东口现身了”
+[0196] @0x012034 len=16 kind=dialogue | ケン「つよしクン | 肯“阿刚啊，
+[0197] @0x012048 len=34 kind=dialogue | 　　　最近こっちに顔見せませんね」 | 　　　最近都不来这边露面了呢”
+[0198] @0x012076 len=20 kind=dialogue | ケン「ＣＤを聞いて… | 肯“听了ＣＤ……
+[0199] @0x01208e len=34 kind=dialogue | 　　　うーん　どーゆーことだろう」 | 　　　唔，这到底是怎么回事呢”
+[0200] @0x0120bc len=34 kind=dialogue | ケン「あきらさん　おかえりなさい」 | 肯“明先生，欢迎回来”
+[0201] @0x0120ee len=16 kind=dialogue | ケン「あきらさん | 肯“明先生，
+[0202] @0x012102 len=22 kind=dialogue | 　　　気をつけて！！」 | 　　　千万小心！！”
+[0203] @0x012124 len=28 kind=dialogue | ＣＤの製造工場は錦糸町にある | ＣＤ制造厂在锦丝町
+[0204] @0x01214a len=26 kind=dialogue | 他の街へは「移動」コマンド | 用“移动”指令
+[0205] @0x012168 len=36 kind=dialogue | による瞬間移動（テレポーテーション） | 的瞬间移动（传送），
+[0206] @0x012190 len=18 kind=dialogue | で行くことができる | 就能去其他城市
+[0207] @0x0121ae len=24 kind=dialogue | つよしは意識を失っている | 阿刚已失去意识
+[0208] @0x0121d2 len=26 kind=dialogue | すでに息を引きとっている… | 已经断气了……
+[0209] @0x0121f8 len=22 kind=dialogue | 強盗は意識を失っている | 强盗已失去意识
+[0210] @0x012222 len=16 kind=dialogue | 源兄ぃは寝ている | 源哥睡着了
+[0211] @0x012242 len=34 kind=dialogue | 段ボールには#1貴重なボンテージ#0が | 纸箱里
+[0212] @0x012268 len=10 kind=dialogue | 入っていた | 放着#1贵重皮绳装#0
+[0213] @0x012292 len=12 kind=dialogue | 西徳デパート | 西德百货
+[0214] @0x0122a2 len=24 kind=dialogue | しかし買い物なら冬木堂の | 不过买东西的话，
+[0215] @0x0122be len=14 kind=dialogue | 方がいいだろう | 冬木堂更好
+[0216] @0x0122e4 len=12 kind=dialogue | 西徳デパート | 西德百货
+[0217] @0x0122f4 len=20 kind=dialogue | 現在閉店しております | 现在暂停营业
+[0218] @0x012318 len=22 kind=dialogue | 中年「最近のおもちゃは | 中年男子“最近的玩具
+[0219] @0x012332 len=24 kind=dialogue | 　　　よくできてるねぇ」 | 　　　做得真精巧呢”
+[0220] @0x012356 len=22 kind=dialogue | 中年「このデパートには | 中年男子“这家百货店
+[0221] @0x012370 len=20 kind=dialogue | 　　　エレベーターが | 　　　里面连电梯
+[0222] @0x012388 len=20 kind=dialogue | 　　　ないんだよね」 | 　　　都没有呢”
+[0223] @0x0123a8 len=28 kind=dialogue | 中年「君たちも買い物かい？」 | 中年男子“你们也来买东西？”
+[0224] @0x0123d0 len=24 kind=dialogue | 主婦「デパートはやっぱり | 主妇“百货店果然
+[0225] @0x0123ec len=18 kind=dialogue | 　　　品ぞろえが」 | 　　　货品齐全啊”
+[0226] @0x012402 len=18 kind=dialogue | 　　　豊富よねぇ」 | 　　　真丰富呀”
+[0227] @0x012420 len=32 kind=dialogue | 主婦「こんなの着てみたいわねぇ」 | 主妇“真想试试穿这样的”
+[0228] @0x01244c len=22 kind=dialogue | 主婦「やっぱりどれも」 | 主妇“果然都不便宜”
+[0229] @0x012466 len=18 kind=dialogue | 　　　高いわねぇ」 | 　　　那么贵呀”
+[0230] @0x012484 len=24 kind=dialogue | 店員「いらっしゃいませ」 | 店员“欢迎光临”
+[0231] @0x0124b0 len=22 kind=dialogue | これから上にのぼっても | 再往楼上走，
+[0232] @0x0124ca len=18 kind=dialogue | 強盗はいそうにない | 强盗也不像在上面
+[0233] @0x010614 len=12 kind=choice | 身体を休める | 休息一下
+[0234] @0x010624 len=14 kind=choice | 身体を休めない | 暂不休息

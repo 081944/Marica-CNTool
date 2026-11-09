@@ -1,0 +1,30 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00419	0.0	2.68	マリカちゃん大変だったねー	마리카, 큰일이었겠다		玛丽卡真是遭罪了	needs_chinese_translation	False
+00420	2.68	4.6	うん、怖かったのよ	응, 무서웠어		嗯，好可怕	needs_chinese_translation	False
+00421	4.6	7.02	結局何だったの?	결국 뭐였던 거야?		到底是怎么回事？	needs_chinese_translation	False
+00422	7.22	11.72	うん、なんか警察の人が父さんに言ってたらしいんだけど	음, 경찰 아저씨가 아빠한테 말했던 것 같은데		嗯，好像警察跟爸爸说了	needs_chinese_translation	False
+00423	11.72	14.94	うちって放火のあった工場の近所でしょ	우리 집이 방화 있었던 공장 근처잖아		我们家不是在那座被烧的工厂附近吗	needs_chinese_translation	False
+00424	14.94	15.44	うん	응		嗯	needs_chinese_translation	False
+00425	15.44	21.38	だからその犯人が私たち家族の中に目撃者がいると思って来たんだって	그래서 그 범인이 우리 가족 중에 목격자가 있다고 생각해서 온 거래		所以那犯人以为我们家里有目击者才来的	needs_chinese_translation	False
+00426	21.38	22.8	へー	오-		哦～	needs_chinese_translation	False
+00427	22.8	25.86	でも誰も見てないんでしょ	근데 아무도 못 봤잖아		可谁都没看到吧	needs_chinese_translation	False
+00428	25.86	26.16	え?	어?		诶？	needs_chinese_translation	False
+00429	27.2	27.56	ええ	응		是啊	needs_chinese_translation	False
+00430	27.56	30.12	どうしてマリカちゃんの家に	왜 마리카네 집에		为什么会去玛丽卡家	needs_chinese_translation	False
+00431	30.12	34.92	あそっかマリカちゃんの家大きくて目立つもんね	아, 그렇구나 마리카네 집 커서 눈에 띄니까		啊对了，玛丽卡家又大又显眼	needs_chinese_translation	False
+00432	34.92	37.48	そうよだからよ	맞아 그래서 그런 거야		就是啊，所以才	needs_chinese_translation	False
+00433	37.48	39.5	よく助かったよね	용케 무사했네		能活下来真是万幸	needs_chinese_translation	False
+00434	39.5	41.98	運が良かったのよ	운이 좋았던 거야		是运气好	needs_chinese_translation	False
+00435	41.98	43.56	そっか	그렇구나		这样啊	needs_chinese_translation	False
+00436	43.56	46.04	あそうだマリカちゃん	아 맞다 마리카		啊对了玛丽卡	needs_chinese_translation	False
+00437	46.04	46.98	何	왜		什么	needs_chinese_translation	False
+00438	46.98	50.5	だったら昨日のテレビは見逃しちゃったんだ	그럼 어제 티비는 못 봤겠네		那你昨天错过电视了	needs_chinese_translation	False
+00439	50.5	51.28	うん	응		嗯	needs_chinese_translation	False
+00440	51.28	53.42	面白かったのよ	재밌었어		很有意思哦	needs_chinese_translation	False
+00441	53.42	54.92	超能力だっけ	초능력이었나		是超能力那个吧	needs_chinese_translation	False
+00442	54.92	55.32	そう	맞아		对	needs_chinese_translation	False
+00443	55.32	58.82	手も触れずに本とか宙に浮いちゃうんだよ	손도 안 대고 책 같은 게 공중에 떠버려		不用手就能让书浮起来	needs_chinese_translation	False
+00444	58.82	61.0	それだけじゃないんだよ	그뿐만이 아니야		还不止这样	needs_chinese_translation	False
+00445	61.0	63.56	スプーンもグニャって曲がっちゃったんだよ	숟가락도 휘어져 버렸어		勺子也弯得软趴趴的	needs_chinese_translation	False
+00446	63.56	64.68	すごいね	대단하다		好厉害	needs_chinese_translation	False
+00447	64.68	65.2	でしょ	그치		对吧	needs_chinese_translation	False

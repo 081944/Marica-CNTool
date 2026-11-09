@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03623	0.0	1.06	神崎さん	신자키 씨		神崎	needs_chinese_translation	False
+03624	1.06	2.18	何?	왜?		什么？	needs_chinese_translation	False
+03625	2.18	6.14	あなたも今日は家に戻ったら?	너도 오늘은 집에 돌아가지 그래?		你今天也回家一趟吧？	needs_chinese_translation	False
+03626	6.14	8.0	別れが辛くなるのなら	이별이 괴로울 것 같으면		要是觉得离别太难受	needs_chinese_translation	False
+03627	8.0	10.4	せめて電話ぐらいした方がいいわ	적어도 전화 정도는 하는 게 좋아		至少打个电话吧	needs_chinese_translation	False
+03628	10.4	13.16	ご両親も心配しているでしょ?	부모님도 걱정하고 계실 거야		你父母也在担心吧？	needs_chinese_translation	False
+03629	13.16	15.54	そうだね	그러네		是啊	needs_chinese_translation	False
+03630	15.54	17.1	うん	응		嗯	needs_chinese_translation	False
+03631	17.1	19.66	でも、かなめさんは?	근데, 카나메 씨는?		可是，卡娜美你呢？	needs_chinese_translation	False
+03632	19.66	21.56	私は、いいわ	난, 괜찮아		我，就算了	needs_chinese_translation	False

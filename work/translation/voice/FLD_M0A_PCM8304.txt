@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04969	0.0	1.3	ここから下に行けそうね。	여기서 아래로 갈 수 있을 것 같네.		从这里好像能下去。	needs_chinese_translation	False
+04970	2.26	6.2	カナメお嬢様、どうしても行くのですか?	카나메 아가씨, 꼭 가셔야 합니까?		卡娜美小姐，您一定要去吗？	needs_chinese_translation	False
+04971	6.86	9.38	こうして仕掛ける方がかえって安全だと思えるの。	이렇게 먼저 건드리는 편이 오히려 안전하다고 생각해.		我觉得这样主动出手反而更安全。	needs_chinese_translation	False
+04972	10.22	12.88	普通に生活しててもあいつらには狙われるんだし、	평범하게 생활해도 저 녀석들한테 노려질 테고,		就算正常生活，也会被那帮人盯上，	needs_chinese_translation	False
+04973	13.78	15.26	お父様にも迷惑かけちゃうわ。	아버님께도 폐를 끼치게 돼.		还会给父亲添麻烦。	needs_chinese_translation	False
+04974	17.34	20.44	いろんなゴタゴタが片付いたら、絶対に帰るわ。	여러 가지 소동이 정리되면 반드시 돌아갈게.		等这些乱子都收拾干净，我一定回来。	needs_chinese_translation	False
+04975	20.44	23.56	お父様には林から行っておいて。	아버님께는 하야시가 말씀드려 줘.		父亲那边由林去说。	needs_chinese_translation	False
+04976	24.18	24.48	はい。	네.		是。	needs_chinese_translation	False
+04977	24.48	29.84	カナメお嬢様、くれぐれもお気をつけて	카나메 아가씨, 부디 조심하십시오		卡娜美小姐，请务必小心	needs_chinese_translation	False
+04978	29.84	32.02	うん、ありがとう	응, 고마워		嗯，谢谢	needs_chinese_translation	False

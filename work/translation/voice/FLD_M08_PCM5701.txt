@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04594	0.0	2.0	どや? 壊せそうか?	우떻노? 부술 수 있겠나?		怎么样？能打破吗？	needs_chinese_translation	False
+04595	3.9	5.6	ちょっと、無理っぽいかな	좀, 무리일 것 같은데		有点，好像不行	needs_chinese_translation	False
+04596	6.0	8.1	なら、ウチが飛ばしたる	그럼, 내가 날려주지		那我来送你过去	needs_chinese_translation	False

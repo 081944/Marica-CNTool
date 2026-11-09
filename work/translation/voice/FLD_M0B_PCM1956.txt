@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05149	0.0	3.46	すごい! 力がどんどん流れていく!	굉장해! 힘이 계속 흘러가!		好厉害！力量不断涌进来！	needs_chinese_translation	False
+05150	3.46	8.88	そうね。 その櫛、あなたのおばあさまが武器として使っていたのね。	그러네. 그 빗, 네 할머니께서 무기로 쓰셨던 거구나.		是啊。那把梳子，是你外婆当武器用的。	needs_chinese_translation	False
+05151	8.88	14.0	これではっきりしたわ。 おばあちゃん、やっぱり超能力者だった。	이걸로 확실해졌어. 할머니는 역시 초능력자였어.		这样就清楚了。外婆果然是超能力者。	needs_chinese_translation	False

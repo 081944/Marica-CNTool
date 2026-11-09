@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03230	0.0	2.66	君が力をもっと強力にしたいのなら、	자네가 힘을 더 강하게 하고 싶다면,		你要是想让力量更强，	needs_chinese_translation	False
+03231	3.82	5.9	せっちゃんのことをよく調べてみることじゃ。	셋짱에 대해 잘 조사해 보게.		就好好查一查小节的事。	needs_chinese_translation	False
+03232	7.26	10.02	きっと何かきっかけがつかめるはずだ。	분명 뭔가 계기를 잡을 수 있을 걸세.		一定能抓住什么线索。	needs_chinese_translation	False
+03233	10.56	10.8	はい!	네!		是！	needs_chinese_translation	False
+03234	11.7	13.36	茨博士、ありがとうございます!	이바라 박사님, 감사합니다!		茨博士，谢谢您！	needs_chinese_translation	False

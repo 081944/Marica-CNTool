@@ -1,0 +1,13 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01894	0.0	3.1	さてフランソワズ君	자, 프랑수아즈 군		那么弗朗索瓦兹	needs_chinese_translation	False
+01895	3.1	5.98	キラーゼロはどのような成果をあげた	킬러 제로는 어떤 성과를 올렸나		杀手零取得了什么成果	needs_chinese_translation	False
+01896	5.98	7.72	ただ一つです	단 하나입니다		只有一项	needs_chinese_translation	False
+01897	7.72	8.86	言ってみろ	말해 봐라		说来听听	needs_chinese_translation	False
+01898	8.86	12.94	神崎マリカはオルガ様に匹敵する能力者	간자키 마리카는 올가 님에 필적하는 능력자		神崎玛丽卡是能与奥尔加匹敌的能力者	needs_chinese_translation	False
+01899	12.94	18.8	キラーゼロの死はその可能性があることを我々に示唆しました	킬러 제로의 죽음은 그럴 가능성이 있다는 것을 우리에게 시사했습니다		杀手零的死暗示了这种可能	needs_chinese_translation	False
+01900	18.8	21.5	これが唯一の成果です	이것이 유일한 성과입니다		这是唯一的成果	needs_chinese_translation	False
+01901	21.5	21.92	うん	음		嗯	needs_chinese_translation	False
+01902	21.92	23.9	ではどうすればいい	그럼 어떻게 하면 좋겠나		那该怎么办	needs_chinese_translation	False
+01903	24.4	29.28	聡明なるフランソワズ君であれば次なる手を考えておるだろう	총명한 프랑수아즈 군이라면 다음 수를 생각해 두었겠지		聪明的弗朗索瓦兹应该想好了下一步	needs_chinese_translation	False
+01904	29.28	29.98	はい	네		是	needs_chinese_translation	False
+01905	29.98	33.48	マーダーチームカオスを派遣します	머더 팀 카오스를 파견하겠습니다		派遣杀人小队混沌	needs_chinese_translation	False

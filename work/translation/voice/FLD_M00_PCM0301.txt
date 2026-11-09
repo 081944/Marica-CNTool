@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00132	0.0	2.3	どうしたの?ずいぶん時間かかって	무슨 일이야? 꽤 시간 걸렸네		怎么了？花了这么久	needs_chinese_translation	False
+00133	2.3	5.78	ちょっとケイコと話し込んじゃって	좀 케이코랑 얘기하느라		和惠子多聊了几句	needs_chinese_translation	False

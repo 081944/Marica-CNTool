@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03265	0.0	2.04	ウチらと信長くんがターゲットやな	우리랑 노부나가가 타깃이네		目标是咱们和信长吧	needs_chinese_translation	False
+03266	2.04	2.54	たぶん!	아마도!		大概！	needs_chinese_translation	False

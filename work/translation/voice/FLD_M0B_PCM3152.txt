@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05410	0.0	2.18	か、神崎真理か	칸, 칸자키 마리카	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «神崎マリカ» · 이름 칸자키	神、神崎玛丽卡吗	needs_chinese_translation	False

@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04565	0.0	4.52	あ、な、なんや、バスルーム	어, 뭐, 뭐꼬, 욕실		啊，什、什么啊，浴室	needs_chinese_translation	False
+04566	4.52	8.18	お、おかしいで、うちは外に飛んだはずや	이, 이상하다 아이가, 내는 밖으로 날아갔을 텐데		奇、奇怪，我应该飞到外面了	needs_chinese_translation	False
+04567	8.18	10.32	もう一回や	한 번 더다		再来一次	needs_chinese_translation	False

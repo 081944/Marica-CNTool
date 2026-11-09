@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02310	0.0	7.96	よく来たな。真実に背を向ける破滅のサイキどもよ。私はトゥルーマン。	잘 왔구나. 진실에 등을 돌린 파멸의 사이키들이여. 나는 트루먼이다.		来得好。背对真实的毁灭赛琪们。我是楚门。	needs_chinese_translation	False
+02311	8.28	8.9	出たな。	나왔군.		出来了。	needs_chinese_translation	False
+02312	9.9	15.66	この最下層で貴様たちを待っているぞ。力と力の勝負だ。	이 최하층에서 네놈들을 기다리고 있었다. 힘과 힘의 승부다.		我在最下层等你们。力量与力量的较量。	needs_chinese_translation	False
+02313	16.42	17.54	望むところよ。	바라던 바야.		正合我意。	needs_chinese_translation	False

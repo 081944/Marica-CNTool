@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03818	0.0	6.12	くれぐれも気をつけるんじゃ。トゥルーマンは用心深い男じゃ。罠があるかもしれん。	부디 조심하거라. 트루먼은 용의주도한 남자다. 함정이 있을지도 모른다.		千万小心。楚门是个谨慎的男人。也许有陷阱。	needs_chinese_translation	False
+03819	6.82	11.56	心配なら無用。うちらこれまで行三危険な橋渡ってんねや。	걱정은 필요 없어요. 저희 지금까지 수없이 위험한 다리를 건너왔거든요.		不用担心。我们到现在走过的险桥可不少。	needs_chinese_translation	False
+03820	12.48	16.42	博士の作ってくださった道具、必ず役に立ててみせます。	박사님이 만들어 주신 도구, 반드시 쓸모 있게 써 보이겠습니다.		博士做的道具，我们一定让它派上用场。	needs_chinese_translation	False

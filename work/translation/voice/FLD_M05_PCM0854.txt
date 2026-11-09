@@ -1,0 +1,11 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03022	0.0	3.84	この人、嘘はついてないわ。でも。	이 사람, 거짓말은 안 하고 있어. 하지만.		这个人没说谎。不过……	needs_chinese_translation	False
+03023	4.46	4.82	でも?	하지만?		不过？	needs_chinese_translation	False
+03024	5.5	11.62	どちらかというと、日本を守りたいってよりは、トゥルーマンに対する個人的な恨みが強烈ね。	굳이 말하자면 일본을 지키고 싶다기보다는 트루먼에 대한 개인적인 원한이 강렬해.		要说的话，与其说他想守护日本，不如说他对楚门的个人怨恨更强烈。	needs_chinese_translation	False
+03025	12.24	13.76	どうでもいいだろう、そんなこと。	어찌 됐든 상관없잖나, 그런 건.		那种事怎样都无所谓吧。	needs_chinese_translation	False
+03026	14.28	16.7	その方が、うちは安心するけどな。	그편이 우린 오히려 안심되지만.		那样我们反而更放心。	needs_chinese_translation	False
+03027	19.0	19.64	それでだ。	그래서 말인데.		那么。	needs_chinese_translation	False
+03028	20.26	26.0	紹介がまだだったわね。私はミサキ・クミコ、茨博士の助手をしているわ。	소개가 아직이었네. 나는 미사키 쿠미코, 이바라 박사님의 조수를 하고 있어.		还没自我介绍呢。我是三崎久美子，在给茨博士当助手。	needs_chinese_translation	False
+03029	26.0	31.88	あなたたちと同じで、私もファクト機関に人生をねじ曲げられたもの	너희와 마찬가지로 나도 팩트 기관에 인생을 뒤틀린 사람이야		和你们一样，我的人生也被法克特机关扭曲过	needs_chinese_translation	False
+03030	31.88	34.58	久美子君、例のものを	쿠미코 군, 그것을		久美子，把那个拿来	needs_chinese_translation	False
+03031	34.58	35.58	はい、博士	네, 박사님		是，博士	needs_chinese_translation	False

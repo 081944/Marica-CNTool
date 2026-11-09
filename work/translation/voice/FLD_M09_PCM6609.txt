@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04765	0.0	8.36	神崎マリカ。どうすればあなたと友達になれるの?どうすれば?	칸자키 마리카. 어떻게 하면 너와 친구가 될 수 있어? 어떻게 하면?		神崎玛丽卡。我要怎么做才能跟你成为朋友？要怎么做？	needs_chinese_translation	False

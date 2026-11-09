@@ -1,0 +1,3 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04919	0.0	6.4	これはこれは、東堂のお嬢様。本日はわざわざご足労いただき、誠にありがとうございます。	이거 이거, 토도 아가씨. 오늘은 일부러 발걸음해 주셔서 정말 감사합니다.		哎呀哎呀，东堂家的小姐。今天劳您特意前来，实在感谢。	needs_chinese_translation	False
+04920	6.4	7.84	あ、ええ。	아, 네.		啊，嗯。	needs_chinese_translation	False

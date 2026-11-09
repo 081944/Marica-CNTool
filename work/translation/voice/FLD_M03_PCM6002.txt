@@ -1,0 +1,27 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02249	0.0	3.0	これはこれは、麗しのフランソワーズ殿。	이거 이거, 아름다우신 프랑소와즈 전.		哎呀哎呀，美丽的弗朗索瓦兹大人。	needs_chinese_translation	False
+02250	3.78	5.66	貴様の次の任務が決まった。	네놈의 다음 임무가 정해졌다.		你的下一个任务定了。	needs_chinese_translation	False
+02251	6.56	10.54	マーダーチームカオスを使い、この役立たずを廃棄処分しろ。	머더 팀 카오스를 써서, 이 쓸모없는 물건을 폐기 처분해라.		用杀人小队混沌把这废物废弃处理。	needs_chinese_translation	False
+02252	10.98	14.22	廃棄処分?海にでも捨てるのか?	폐기 처분? 바다에라도 버리라는 건가?		废弃处理？扔海里？	needs_chinese_translation	False
+02253	14.56	18.88	いや、トゥルーマンは役立たずに最後の仕事を与えるそうだ。	아니, 트루먼은 이 쓸모없는 것에게 마지막 일거리를 준다는군.		不，楚门说要给废物最后的工作。	needs_chinese_translation	False
+02254	19.32	23.36	役立たず?ずいぶん深い意味にとれるが。	쓸모없는 것? 꽤 의미심장하게 들리는데.		废物？听起来意味深长。	needs_chinese_translation	False
+02255	23.64	25.18	貴様の意見はどうでもよい。	네놈의 의견 따위는 아무래도 좋다.		你的意见无所谓。	needs_chinese_translation	False
+02256	25.18	30.56	マーダーチームカオスは人工太陽ホワイトを新潟県に輸送	머더 팀 카오스는 인공태양 화이트를 니가타현으로 수송한다		杀人小队混沌把人工太阳“白色”运到新潟县	needs_chinese_translation	False
+02257	30.56	32.04	これを稼働させろ	이걸 가동시켜라		让它运转	needs_chinese_translation	False
+02258	32.04	35.56	この失敗策を稼働させろと	이 실패작을 가동시키라고		让这失败作运转？	needs_chinese_translation	False
+02259	35.56	36.18	そうだ	그렇다		没错	needs_chinese_translation	False
+02260	36.18	38.98	数日間は安定するだろう	며칠간은 안정될 거다		几天内会稳定	needs_chinese_translation	False
+02261	38.98	41.58	それでこの作戦は成功する	그걸로 이 작전은 성공한다		这样这作战就成功	needs_chinese_translation	False
+02262	41.58	47.08	しかし自衛隊や米軍が攻撃を仕掛けてきたらどうにもならんぞ	하지만 자위대나 미군이 공격해오면 손쓸 도리가 없다고		但自卫队和美军来攻就没辙了	needs_chinese_translation	False
+02263	47.26	52.46	ホワイトの内部にはコンドリオの爆弾ソドムの柱を搭載させる	화이트 내부에는 콘도르의 폭탄, 소돔의 기둥을 탑재시킨다		白色内部搭载康多里奥炸弹索多玛之柱	needs_chinese_translation	False
+02264	52.46	55.44	な、ソドムの柱を使うのか	뭐, 소돔의 기둥을 쓴다고		什、要用索多玛之柱？	needs_chinese_translation	False
+02265	55.44	59.5	そうだ、ホワイトが故障し落下してもよし	그렇다, 화이트가 고장 나서 추락해도 좋고		没错，白色故障坠落也好	needs_chinese_translation	False
+02266	59.5	62.72	軍隊による攻撃で爆発してもよし	군대의 공격으로 폭발해도 좋다		被军队攻击爆炸也好	needs_chinese_translation	False
+02267	62.72	66.54	どの道ソドムの柱の実験になる	어느 쪽이든 소돔의 기둥 실험이 된다		反正都是索多玛之柱的实验	needs_chinese_translation	False
+02268	66.54	70.24	そ、それは、トゥルーマンの意思なのか	그, 그건 트루먼의 뜻인가		那、那是楚门的意思吗	needs_chinese_translation	False
+02269	70.24	74.06	いや、作戦には私の習性が施されている	아니, 작전에는 내 취향이 가미돼 있다		不，作战经过我的加工	needs_chinese_translation	False
+02270	74.06	78.12	ソドムの柱を使うのはトゥルーマンのアイデアではない	소돔의 기둥을 쓰는 건 트루먼의 발상이 아니다		用索多玛之柱不是楚门的点子	needs_chinese_translation	False
+02271	78.12	81.32	いいのかよ、アレンジが過ぎやしないが	괜찮은 거냐, 마음대로 너무 바꾼 거 아니야		行吗，改得有点过	needs_chinese_translation	False
+02272	81.32	84.24	ホワイトには多額の資金を投下している	화이트에는 거액의 자금을 투입했다		白色投入了巨额资金	needs_chinese_translation	False
+02273	84.24	87.78	ただヒデリをさせるだけでは元が取れんのだ	그냥 가뭄만 일으키는 걸로는 본전을 못 뽑는다		只造成干旱收不回本	needs_chinese_translation	False
+02274	87.78	89.76	責任は私が取る	책임은 내가 진다		责任我来负	needs_chinese_translation	False

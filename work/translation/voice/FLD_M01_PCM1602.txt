@@ -1,0 +1,21 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00637	0.0	2.6	いや、やられましたよ。	아니, 당했어요.		不，是我输了。	needs_chinese_translation	False
+00638	4.5	7.4	私は、やりたくてやったんじゃないのよ。	난, 하고 싶어서 한 게 아니야.		我不是想这么做才做的。	needs_chinese_translation	False
+00639	8.04	9.24	わかっています。	알고 있습니다.		我明白。	needs_chinese_translation	False
+00640	10.82	13.32	命の取り合いで負けたんだ。	목숨을 건 싸움에서 진 거다.		是在搏命上输了。	needs_chinese_translation	False
+00641	14.02	16.84	く、悔いはありませんよ。	미, 미련은 없습니다.		没、没有遗憾。	needs_chinese_translation	False
+00642	17.82	18.82	死んじゃうの?	죽는 거야?		要死了吗？	needs_chinese_translation	False
+00643	24.06	26.6	もう嫌だよ、殺したり。	이제 싫어, 죽이는 거.		我不想再杀人了。	needs_chinese_translation	False
+00644	26.94	28.56	勘違い寄せるな。	착각하지 마라.		别误会。	needs_chinese_translation	False
+00645	29.04	29.28	え?	어?		诶？	needs_chinese_translation	False
+00646	30.0	33.2	お前は誰も殺してはおらん	넌 아무도 죽이지 않았다		你谁都没杀	needs_chinese_translation	False
+00647	33.2	35.62	でも泡になって	근데 거품이 돼서		可你化成泡了	needs_chinese_translation	False
+00648	35.62	41.28	俺たち組織の人間は戦闘力を失った瞬間	우리 조직 인간은 전투력을 잃는 순간		我们组织的人一旦失去战斗力	needs_chinese_translation	False
+00649	41.28	45.5	体内に埋め込まれた薬物が反応してな	체내에 심어진 약물이 반응해서		体内埋的药物就会起反应	needs_chinese_translation	False
+00650	45.5	50.22	命を絶たれ泡になる	목숨을 잃고 거품이 된다		断命化成泡	needs_chinese_translation	False
+00651	50.22	53.16	殺すだとうぬぼれるな	죽였다고 자만하지 마라		别自以为杀了人	needs_chinese_translation	False
+00652	53.16	55.34	でもどうして	근데 왜		可为什么	needs_chinese_translation	False
+00653	56.48	59.98	組織の秘密を守るためだ	조직의 비밀을 지키기 위해서다		为了守住组织的秘密	needs_chinese_translation	False
+00654	59.98	62.98	組織?	조직?		组织？	needs_chinese_translation	False
+00655	62.98	65.98	日本を破滅に導くと	일본을 파멸로 이끈다고		引领日本走向毁灭	needs_chinese_translation	False
+00656	66.98	67.98	えっ?	뭐?		诶？	needs_chinese_translation	False

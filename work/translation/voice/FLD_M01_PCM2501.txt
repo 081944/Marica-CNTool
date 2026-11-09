@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00826	0.0	1.42	ここなら誰も来ないわ	여기라면 아무도 안 와		这里没人会来	needs_chinese_translation	False
+00827	1.42	5.86	そうね、私たちサイキにとっては一番都合のいい場所	그러네, 우리 사이키한텐 제일 알맞은 장소		是啊，对我们赛琪来说最方便的地方	needs_chinese_translation	False
+00828	5.86	7.0	行くわよ	간다		上吧	needs_chinese_translation	False

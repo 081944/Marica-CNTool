@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04502	0.0	4.26	にしても、うちらほんまにあいつらを倒せるんやろか。	그건 그렇고, 우리 정말 저놈들을 쓰러뜨릴 수 있을까.		不过，我们真能打倒那帮人吗。	needs_chinese_translation	False

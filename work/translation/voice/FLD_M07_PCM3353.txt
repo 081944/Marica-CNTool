@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03894	0.0	3.5	よかった、生き返ったのね	다행이야, 살아났구나		太好了，活过来了	needs_chinese_translation	False

@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02681	0.0	1.24	その手があったわ	그 수가 있었구나		有这手	needs_chinese_translation	False

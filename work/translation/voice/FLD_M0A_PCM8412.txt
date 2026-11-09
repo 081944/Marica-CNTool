@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04991	0.0	2.04	逃げられた	도망쳤어		跑了	needs_chinese_translation	False

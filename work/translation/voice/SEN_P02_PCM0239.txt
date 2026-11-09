@@ -1,0 +1,2 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05862	0.0	2.22	くそー!当たらなくちゃしょうがない!	젠장! 맞혀야만 소용 있지!		可恶！打不中也没办法！	needs_chinese_translation	False

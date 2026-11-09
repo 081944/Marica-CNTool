@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04611	0.0	7.46	ここね。プロサッカーチームがバスごと消えたんですものね。これだけの騒ぎになるのも当然か。	여기구나. 프로 축구팀이 버스째로 사라졌으니까. 이 정도 소동이 되는 것도 당연한가.		就是这里。职业足球队连大巴一起消失了。闹成这样也是当然。	needs_chinese_translation	False
+04612	8.38	13.82	カナメお嬢様、よろしければこの林が情報を集めてまいりますが。	카나메 아가씨, 괜찮으시다면 이 하야시가 정보를 모아 오겠습니다만.		卡娜美小姐，若您允许，就由我林去收集情报。	needs_chinese_translation	False
+04613	14.26	14.8	頼むわ。	부탁해.		拜托了。	needs_chinese_translation	False

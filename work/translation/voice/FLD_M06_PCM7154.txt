@@ -1,0 +1,6 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+03859	0.0	2.76	エミー、ボールが4つあるけど。	에미, 공이 4개 있는데.		艾米，球有四个啊。	needs_chinese_translation	False
+03860	3.68	5.04	マリカが帰ってくるんです。	마리카가 돌아오거든요.		因为玛丽卡要回来了。	needs_chinese_translation	False
+03861	6.18	6.38	え?	에?		咦？	needs_chinese_translation	False
+03862	7.46	11.42	私、わかるんです。電話があったからじゃない。	저, 알아요. 전화가 와서 그런 게 아니에요.		我知道的。不是因为打了电话。	needs_chinese_translation	False
+03863	13.04	15.46	マリカは今日、きっと帰ってきます。	마리카는 오늘, 분명 돌아올 거예요.		玛丽卡今天一定会回来。	needs_chinese_translation	False

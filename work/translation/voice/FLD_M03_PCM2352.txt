@@ -1,0 +1,8 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+01999	0.0	1.12	ロネット!	로넷!		罗内特！	needs_chinese_translation	False
+02000	1.12	2.54	はい、トゥルーマン!	네, 트루먼!		是，楚门！	needs_chinese_translation	False
+02001	2.54	5.84	お前にはブレイクプラスの非作戦を命じる。	너에게는 브레이크 플러스 비 작전을 명한다.		我命你执行破坏加强作战。	needs_chinese_translation	False
+02002	5.84	9.88	同時発動する三作戦の中で最も重要な作戦だ。	동시 발동하는 세 작전 중 가장 중요한 작전이다.		这是同时发动三作战中最重要的。	needs_chinese_translation	False
+02003	9.88	12.18	失敗は許されんぞ。	실패는 용납되지 않는다.		不许失败。	needs_chinese_translation	False
+02004	12.18	14.14	お任せください、トゥルーマン。	맡겨만 주십시오, 트루먼.		请交给我，楚门。	needs_chinese_translation	False
+02005	14.14	18.06	ドグラマグラを預けられた機体、必ずや応えてみせます!	도구라마구라를 맡은 기체, 반드시 기대에 부응해 보이겠습니다!		被托付多格拉马格拉之机，一定回应期待！	needs_chinese_translation	False

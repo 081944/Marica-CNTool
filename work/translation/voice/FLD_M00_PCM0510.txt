@@ -1,0 +1,5 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00257	0.0	4.38	おばあちゃん、助けて。あたし、殺される。	할머니, 도와줘. 나, 죽을 것 같아.		外婆，救救我。我快被杀了。	needs_chinese_translation	False
+00258	7.2	9.44	このボール、光ってる。	이 공, 빛나고 있어.		这个球，在发光。	needs_chinese_translation	False
+00259	11.16	18.36	思考反応、思考反応、バルブリアクションケース4、レベルAへ移行。	사고 반응, 사고 반응, 밸브 리액션 케이스4, 레벨A로 이행.		思维反应，思维反应，增幅阀反应盒4，转入等级A。	needs_chinese_translation	False
+00260	19.26	21.3	潜在能力限界値をチェック。	잠재능력 한계치를 체크.		检测潜在能力极限值。	needs_chinese_translation	False

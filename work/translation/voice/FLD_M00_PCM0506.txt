@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+00246	0.0	1.14	兄貴、小娘が!	형님, 계집애가!		大哥，小丫头！	needs_chinese_translation	False
+00247	1.14	2.0	分かってる!	알고 있다!		知道！	needs_chinese_translation	False
+00248	2.0	2.5	ソロモン!	솔로몬!		所罗门！	needs_chinese_translation	False

@@ -1,0 +1,24 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+02873	0.0	1.2	強くなったな	강해졌구나		变强了啊	needs_chinese_translation	False
+02874	1.2	2.46	アキラ	아키라		明	needs_chinese_translation	False
+02875	2.46	4.24	ケンに	겐니	이름 통일 ゲンにぃ = 겐니	源	needs_chinese_translation	False
+02876	4.24	6.02	俺は	나는		我	needs_chinese_translation	False
+02877	6.02	8.28	弱かった	약했다		很弱	needs_chinese_translation	False
+02878	8.28	11.6	やってもいない罪を	저지르지도 않은 죄를		没犯的罪	needs_chinese_translation	False
+02879	11.6	12.54	着せられ	뒤집어쓰고		被栽上	needs_chinese_translation	False
+02880	12.54	15.86	店もクビになって	가게에서도 잘리고		店也被开除	needs_chinese_translation	False
+02881	15.86	17.86	連中の支えに	그놈들의 지지대가		被他们扶植	needs_chinese_translation	False
+02882	17.86	18.42	乗った	됐다		我上了	needs_chinese_translation	False
+02883	18.42	20.26	しかし	하지만		可是	needs_chinese_translation	False
+02884	20.26	22.62	その結果がこれだ	그 결과가 이거다		结果就是这样	needs_chinese_translation	False
+02885	22.62	26.18	お前を倒せば	너를 쓰러뜨리면		打倒你	needs_chinese_translation	False
+02886	26.18	28.06	連中は	그놈들이		他们就	needs_chinese_translation	False
+02887	28.06	30.74	俺の体を治してくれると言ったんだ	내 몸을 고쳐 준다고 했다		说会治好我的身体	needs_chinese_translation	False
+02888	30.74	33.34	だが	하지만		可是	needs_chinese_translation	False
+02889	33.34	36.0	こんな苦しみも	이런 고통도		这种苦	needs_chinese_translation	False
+02890	36.0	40.06	もう終わりだ	이제 끝이다		也结束了	needs_chinese_translation	False
+02891	40.06	46.06	だが俺は	하지만 나는		可是我	needs_chinese_translation	False
+02892	46.06	49.06	差別した連中を	차별했던 그놈들을		歧视我的那些人	needs_chinese_translation	False
+02893	49.94	52.06	決して許さない	절대 용서하지 않는다		绝不原谅	needs_chinese_translation	False
+02894	52.66	55.14	嘘か	거짓말이었나		骗人吗	needs_chinese_translation	False
+02895	58.06	88.04	それではまた	그럼 또 보자		那就再见	needs_chinese_translation	True

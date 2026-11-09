@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05757	0.0	3.34	運動神経もさすが	운동신경도 역시		运动神经也了不起	needs_chinese_translation	False
+05758	3.34	7.22	さっきのガキどもとは違うというわけだな	아까 그 꼬맹이들과는 다르다는 거군		跟刚才那些小鬼不一样啊	needs_chinese_translation	False
+05759	7.22	8.54	一人が	혼자서		其中一人	needs_chinese_translation	False

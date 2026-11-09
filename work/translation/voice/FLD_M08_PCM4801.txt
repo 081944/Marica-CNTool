@@ -1,0 +1,12 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+04246	0.0	3.94	そうか。新宿の事務所に警察がね。	그런가. 신주쿠 사무실에 경찰이 말이지.		这样啊。警察去了新宿的事务所。	needs_chinese_translation	False
+04247	4.38	9.82	撤収させた判断は正解だったわね。警察にもここの所在は知られていないようだし。	철수시킨 판단은 정답이었네. 경찰도 이곳의 소재는 모르는 것 같고.		让他们撤走的判断是对的。警察似乎也不知道这里的所在。	needs_chinese_translation	False
+04248	10.22	16.54	そうかそうか。しかしこれからは口コミで生徒を募集しなければならんな。	그렇군 그렇군. 하지만 앞으로는 입소문으로 수강생을 모집해야겠군.		是吗是吗。不过今后得靠口口相传来招学生了。	needs_chinese_translation	False
+04249	17.12	18.14	上になってね。	위가 되어 줘.		别太得意了。	needs_chinese_translation	False
+04250	18.94	19.3	なんだ?	뭐지?		什么？	needs_chinese_translation	False
+04251	20.02	25.64	市民を凶暴化させ強盗を増やすのであれば、いっそ誘拐で人材を集めてしまえばいいわ。	시민을 흉포화시켜 강도를 늘릴 거라면, 차라리 유괴로 인재를 모아 버리면 되잖아.		既然要让市民凶暴化、增加强盗，那干脆用绑架来凑人手好了。	needs_chinese_translation	False
+04252	25.64	26.78	バカモノ!	이 멍청이!		蠢货！	needs_chinese_translation	False
+04253	27.48	30.0	それではトゥルーマンの理想に反するわい	그건 트루먼의 이상에 반하느니라		那违背楚门的理想	needs_chinese_translation	False
+04254	30.0	33.38	生活に給食した失業者を犯罪者に変化させるのが	생활이 궁한 실업자를 범죄자로 변화시키는 것이		让生活困顿的失业者变成罪犯	needs_chinese_translation	False
+04255	33.38	37.14	この企業化セミナー入れ食い作戦の本質なんじゃい	이 기업화 세미나 낚시 작전의 본질이니라		这才是这个创业研讨会“钓鱼作战”的本质	needs_chinese_translation	False
+04256	37.14	39.82	わかったか	알겠느냐		明白了吗	needs_chinese_translation	False

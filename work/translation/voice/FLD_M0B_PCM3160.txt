@@ -1,0 +1,4 @@
+source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
+05428	0.0	1.4	トゥルーマンの薬?	트루먼의 약?		楚门的药？	needs_chinese_translation	False
+05429	2.4	3.12	何のこと?	무슨 소리야?		什么事？	needs_chinese_translation	False
+05430	5.86	6.66	カナベさん!	카나메 씨!		卡娜美！	needs_chinese_translation	False
