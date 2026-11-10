@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03706	0.0	5.48	行進所の情報は、カナメの父、森高におぼろげな真実を示唆していた。	행진소의 정보는, 카나메의 아버지 모리타카에게 어렴풋한 진실을 시사하고 있었다.		那些情报向卡娜美的父亲森高暗示了一个模糊的真相。	needs_chinese_translation	False
+03706	0.0	5.48	行進所の情報は、カナメの父、森高におぼろげな真実を示唆していた。	행진소의 정보는, 카나메의 아버지 모리타카에게 어렴풋한 진실을 시사하고 있었다.		那些情报向卡娜美的父亲森高，暗示了一个模糊的真相。	needs_chinese_translation	False
 03707	6.8	11.32	彼の使用人林は、これまでの事情をヒロトたちに説明した。	그의 사용인 하야시는, 지금까지의 사정을 히로토 일행에게 설명했다.		他的佣人林把至今的经过向博人他们说明了。	needs_chinese_translation	False
 03708	12.4	15.14	マ、マリカが?テログループと?	마, 마리카가? 테러 그룹이랑?		玛、玛丽卡？跟恐怖组织？	needs_chinese_translation	False
 03709	15.54	21.56	はい。この林も、カナメお嬢様から詳しいことを聞いているわけではないので、	네. 이 하야시도, 카나메 아가씨한테서 자세한 걸 들은 건 아니라서,		是。我林也没有从卡娜美小姐那里听到详细情况，	needs_chinese_translation	False

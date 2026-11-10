@@ -26,10 +26,20 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+
+from marica_subtitle_layout import (  # noqa: E402
+    MAX_WIDTH as SUBTITLE_MAX_WIDTH,
+    page_durations,
+    split_pages as paginate,
+)
+
+# Findings that are expected engine behaviour, kept as counts rather than rows.
+INFO = Counter()
 
 CATALOG = ROOT / "work/text/catalog/text-catalog.csv"
 TRANSLATIONS = ROOT / "work/build/translations.csv"
@@ -44,10 +54,31 @@ CTRL = re.compile(r"#[0-9]")
 PLACEHOLDER = re.compile(r"(?<![Ａ-Ｚ０-９])[ＸＷＹＺＶＵＲ](?![Ａ-Ｚ０-９])|ＳＰ|ＨＰ|ＥＸ|ＥＮ|ＰＫ|ＴＰ|ＡＬ")
 LINE_INITIAL = "，。！？、；：…”）》」』·"
 TAIL_DANGLING = "的得地把被和与若虽因即还就都也很更最在是着了"
+# A dangling function word is a defect only when the character IS a function
+# word.  In these bisyllabic words the final character merely looks like one:
+# 「掺和 / 现在 / 真是 / 也是」 are complete words, not broken phrases.
+WORD_INTERNAL_TAIL = {
+    "掺和", "现在", "真是", "也是", "正在", "印着", "记得", "想着",
+    "装着", "播着", "忙着", "看着", "等着", "有着", "得到", "就是",
+    "还是", "于是", "但是", "可是", "要是", "才是", "都是", "已在",
+    "好在", "实在", "存在", "属于", "关于", "对于", "由于", "终于",
+    "处在", "落在", "免得", "显得", "懂得", "觉得", "舍得", "认得",
+}
 CLOSERS = "。？！…”》」』）"
 OPENERS = "“《「『（"
-SUBTITLE_MAX_WIDTH = 300
 SUBTITLE_FPS = 60
+
+# Hand-verified exceptions from the 2026-11-10 proofread.  Keeping them as
+# explicit ids (rather than loosening the rules) preserves the audit trail.
+# 003815 「　Ｔ Ｖ 局　」 and 004300 「Ｗランチャー」: the isolated fullwidth
+# letter is part of a spaced-out word / a product name, not a runtime
+# placeholder.  004800/004929 are two-line item descriptions whose Chinese
+# moved the tail field to the paired line (004800 「毒攻撃に」 -> 004801
+# 「毒攻击防御力高」); 005319 spreads 「使 用 不 可」 across columns while
+# Chinese writes 「无法使用」 as one word.  Per-line column comparison is
+# meaningless for all three.
+PLACEHOLDER_EXEMPT_IDS = {"003815", "004300"}
+COLUMN_ANCHOR_EXEMPT_IDS = {"004800", "004929", "005319"}
 
 FIELDS = ["scope", "key", "source", "unit", "issue", "severity", "detail",
           "original", "translation", "suggestion", "status"]
@@ -98,6 +129,19 @@ def space_counts(text: str) -> tuple[int, int]:
     return lead, trail
 
 
+def last_field_start(text: str) -> int | None:
+    """Start column of the final non-blank field (status / attribute / value)."""
+    col, start = 0, None
+    for ch in text:
+        w = char_width(ch)
+        if ch in "　 ":
+            start = None
+        elif start is None:
+            start = col
+        col += w
+    return start
+
+
 def column_anchors(text: str) -> list[int]:
     """Start columns of runs of >=2 space columns (composite UI blocks)."""
     anchors, col, run, start = [], 0, 0, 0
@@ -144,30 +188,45 @@ def scan_menu(catalog: dict, trans: dict, writeback: list) -> list[dict]:
         slot = int(wb["slot_bytes"])
         kind = wb["kind"]
         src = wb["source"]
-        if padded >= 6:
-            add(rows, "menu", key, src, kind, "tail_padding",
-                "high" if padded >= 12 else "medium",
-                f"尾部补 {padded} B（{padded // 2} 个全角空格）；槽位 {slot} B，译文 {byte_len(text)} B",
-                original, text,
-                "按中文实际列宽重新分配首尾空格，禁止把补白全留在尾部")
         ol, ot = space_counts(original)
         tl, tt = space_counts(text)
-        if (ol, ot) != (tl, tt):
-            add(rows, "menu", key, src, kind, "alignment_shift", "high",
-                f"对齐空格变化：原文首/尾 {ol}/{ot} 列，译文 {tl}/{tt} 列",
-                original, text, "恢复与原文同型的前导/尾随空格，或按新列宽重新居中")
-        if ol > 0 and ot > 0 and (tl == 0 or tt == 0):
-            add(rows, "menu", key, src, kind, "centered_label", "high",
-                "原文是首尾空格对称的居中标签，译文失去一侧空格",
-                original, text, "中文短词用等宽首尾空格重新居中")
         oa, ta = column_anchors(original), column_anchors(text)
-        if len(oa) >= 3 and (len(oa) != len(ta) or
-                             (ta and max(abs(a - b) for a, b in zip(oa, ta)) >= 8)):
-            add(rows, "menu", key, src, kind, "column_anchor_shift", "high",
-                f"复合块列锚点变化：原文 {oa[:8]}，译文 {ta[:8]}",
-                original, text, "按原列锚点重排各字段，保持数值/状态列对齐")
-        missing = [p for p in set(PLACEHOLDER.findall(original))
-                   if p not in text]
+        centered = ol > 0 and ot > 0 and abs(ol - ot) <= 2
+        composite = len(oa) >= 2 or bool(CTRL.search(original))
+        # Fixed slots MUST be padded back to their byte length.  For a
+        # left-aligned field a tail blank is correct and invisible; for a
+        # centred label it breaks the symmetry unless the translation itself
+        # absorbs the spare columns on both sides.
+        if padded and not centered:
+            INFO["menu_tail_padding_expected"] += 1
+        if centered:
+            if abs(tl - tt) > 1 or padded:
+                add(rows, "menu", key, src, kind, "centered_broken", "high",
+                    f"居中标签失衡：原文首/尾 {ol}/{ot} 列，译文 {tl}/{tt} 列，工具另补 {padded} B",
+                    original, text, "用等宽首尾空格让译文自身填满槽位，左右对称")
+        elif ol == 0 and ot == 0:
+            if tl or tt:
+                add(rows, "menu", key, src, kind, "alignment_shift", "high",
+                    f"左对齐块擅自加首尾空格：原文 0/0 列，译文 {tl}/{tt} 列",
+                    original, text, "删除首尾空格，只用中间空格对齐字段")
+        if key in COLUMN_ANCHOR_EXEMPT_IDS:
+            INFO["menu_cross_line_item_desc"] += 1
+        elif composite and not centered:
+            # Chinese labels are shorter, so the blank RUNS move left.  What
+            # must not move is the final field itself (status / attribute
+            # value / date).  Compare that field's start column, not blank runs.
+            o_last, t_last = last_field_start(original), last_field_start(text)
+            if o_last is not None and t_last is not None and abs(t_last - o_last) >= 4:
+                add(rows, "menu", key, src, kind, "field_anchor_shift", "high",
+                    f"末字段列位偏移：原文第 {o_last} 列，译文第 {t_last} 列（差 {t_last-o_last:+d}）",
+                    original, text, "增减字段间空格，把末字段（数值/状态/日期）推回原列")
+            else:
+                INFO["menu_composite_anchor_ok"] += 1
+        missing = ([p for p in set(PLACEHOLDER.findall(original))
+                    if p not in text]
+                   if key not in PLACEHOLDER_EXEMPT_IDS else [])
+        if key in PLACEHOLDER_EXEMPT_IDS:
+            INFO["menu_word_internal_letter"] += 1
         if missing:
             add(rows, "menu", key, src, kind, "placeholder_missing", "high",
                 f"运行时占位符丢失：{','.join(sorted(missing))}",
@@ -206,9 +265,17 @@ def scan_dialogue(catalog: dict, trans: dict, groups: list, max_cols: int) -> li
                 continue
             stripped = text.lstrip("　 ")
             if stripped and stripped[0] in LINE_INITIAL:
-                add(rows, "dialogue", i, src, unit, "line_initial_punct", "high",
-                    f"行首标点「{stripped[0]}」", catalog[i]["original"] if i in catalog else "",
-                    text, "把标点移到上一行，或重新在分句边界分行")
+                orig = catalog[i]["original"] if i in catalog else ""
+                orig_stripped = orig.lstrip("　 ")
+                # 「？」 followed by an opening quote is a speaker label for an
+                # unidentified speaker; the Japanese line starts the same way.
+                speaker_tag = (stripped[0] == "？" and len(stripped) > 1
+                               and stripped[1] in OPENERS)
+                if not speaker_tag and not (orig_stripped
+                                            and orig_stripped[0] == stripped[0]):
+                    add(rows, "dialogue", i, src, unit, "line_initial_punct", "high",
+                        f"行首标点「{stripped[0]}」", orig,
+                        text, "把标点移到上一行，或重新在分句边界分行")
             if render_cols(text) > max_cols:
                 add(rows, "dialogue", i, src, unit, "line_too_wide", "high",
                     f"显示宽度 {render_cols(text)} 列 > 上限 {max_cols} 列",
@@ -228,10 +295,13 @@ def scan_dialogue(catalog: dict, trans: dict, groups: list, max_cols: int) -> li
                 if last and last[-1] not in CLOSERS + "，、；：…":
                     tail = last
                     if tail[-1] in TAIL_DANGLING:
-                        add(rows, "dialogue", i, src, unit, "dangling_tail", "medium",
-                            f"行尾悬空虚词「{tail[-1]}」",
-                            catalog[i]["original"] if i in catalog else "", text,
-                            "断在中文词组/分句边界，不留在虚词后")
+                        if len(tail) >= 2 and tail[-2:] in WORD_INTERNAL_TAIL:
+                            INFO["dialogue_word_internal_tail"] += 1
+                        else:
+                            add(rows, "dialogue", i, src, unit, "dangling_tail", "medium",
+                                f"行尾悬空虚词「{tail[-1]}」",
+                                catalog[i]["original"] if i in catalog else "", text,
+                                "断在中文词组/分句边界，不留在虚词后")
         if len(widths) > 1 and max(widths) - min(widths) >= 16:
             add(rows, "dialogue", "|".join(ids), src, unit, "line_imbalance", "medium",
                 f"句群内行宽 {widths}，极差 {max(widths)-min(widths)} 列",
@@ -253,11 +323,21 @@ def scan_dialogue(catalog: dict, trans: dict, groups: list, max_cols: int) -> li
                 f"单元内 #N 序列：原文 {CTRL.findall(joined_o)} / 译文 {CTRL.findall(joined_t)}",
                 " / ".join(originals), " / ".join(texts),
                 "按单元聚合恢复序列；允许在单元内换行，不允许增删或换序")
-        if joined_t.count("“") != joined_t.count("”"):
-            add(rows, "dialogue", "|".join(ids), src, unit, "quote_unbalanced", "high",
-                f"单元内引号 “×{joined_t.count('“')} / ”×{joined_t.count('”')}",
+        # Compare against the Japanese quote structure instead of forcing each
+        # unit to be self-balanced: many units legitimately carry only the
+        # opening or only the closing mark because the quote spans groups.
+        # Only flag a unit whose Japanese quote IS balanced but whose Chinese
+        # quote is NOT.  Translators may legitimately render 「…」 as 《…》 or
+        # drop the quotes entirely for a sign/label line.
+        o_open = sum(joined_o.count(c) for c in "「『")
+        o_close = sum(joined_o.count(c) for c in "」』")
+        t_open = sum(joined_t.count(c) for c in "“‘《〈【「『")
+        t_close = sum(joined_t.count(c) for c in "”’》〉】」』")
+        if o_open == o_close and o_open > 0 and t_open != t_close:
+            add(rows, "dialogue", "|".join(ids), src, unit, "quote_mismatch", "high",
+                f"原文引号成对（{o_open} 组），译文不成对：开×{t_open}/闭×{t_close}",
                 " / ".join(originals), " / ".join(texts),
-                "只在首行开引号、末行闭引号，整单元成对")
+                "补齐缺失的开/闭引号；跨单元引号保持与原文相同的开闭位置")
     return rows
 
 
@@ -278,32 +358,19 @@ def load_slots() -> tuple[dict[str, int], bytes]:
     return slots, ADVANCES.read_bytes()
 
 
-def split_pages(text: str, slots: dict, advances: bytes) -> tuple[list[str], bool]:
-    """Mirror build-voice-subtitle-assets.py, and flag character-level cuts."""
-    def width(value: str) -> int:
-        total = 0
-        for c in value.replace("|", " ").replace("\n", " "):
-            idx = slots.get(c)
-            total += advances[idx] if idx is not None and idx < len(advances) else 16
-        return total
+def page_width(value: str, slots: dict, advances: bytes) -> int:
+    total = 0
+    for c in value.replace("|", " ").replace("\n", " "):
+        idx = slots.get(c)
+        total += advances[idx] if idx is not None and idx < len(advances) else 16
+    return total
 
-    pages, current, hard = [], "", False
-    for word in text.replace("　", " ").split(" "):
-        candidate = word if not current else current + " " + word
-        if current and width(candidate) > SUBTITLE_MAX_WIDTH:
-            pages.append(current)
-            current, candidate = "", word
-        while candidate and width(candidate) > SUBTITLE_MAX_WIDTH:
-            hard = True
-            cut = len(candidate)
-            while cut > 1 and width(candidate[:cut]) > SUBTITLE_MAX_WIDTH:
-                cut -= 1
-            pages.append(candidate[:cut])
-            candidate = candidate[cut:]
-        current = candidate
-    if current:
-        pages.append(current)
-    return pages, hard
+
+def split_pages(text: str, slots: dict, advances: bytes) -> tuple[list[str], bool]:
+    """Use the same pagination module as the runtime asset builder."""
+    width = lambda v: page_width(v, slots, advances)  # noqa: E731
+    result = paginate(text, width, SUBTITLE_MAX_WIDTH)
+    return result.pages, result.hard_cut
 
 
 def scan_subtitle(data: dict, slots: dict, advances: bytes) -> list[dict]:
@@ -323,13 +390,8 @@ def scan_subtitle(data: dict, slots: dict, advances: bytes) -> list[dict]:
                     "含 | 或换行，运行时会被替换成空格", "", text,
                     "改用中文标点断句，不要手工插分隔符")
             pages, hard = split_pages(text, slots, advances)
-            total = max(1, sum(len(p) for p in pages))
-            cursor = start
-            page_times = []
-            for page in pages:
-                nxt = cursor + (end - start) * len(page) / total
-                page_times.append((cursor, nxt))
-                cursor = nxt
+            width = lambda v: page_width(v, slots, advances)  # noqa: E731
+            page_times = page_durations(pages, start, end, width)
             if hard:
                 add(rows, "subtitle", key, resource, "", "hard_page_cut", "high",
                     f"共 {len(pages)} 页，存在按字符硬切（中文无空格词边界）",
@@ -346,12 +408,18 @@ def scan_subtitle(data: dict, slots: dict, advances: bytes) -> list[dict]:
                         f"第 {n+1} 页以开引号/开括号收尾", "", body,
                         "避尾处理：把开符移到下一页")
                     break
-            for n, (page, (a, b)) in enumerate(zip(pages, page_times)):
-                if b - a < 1.0:
-                    add(rows, "subtitle", key, resource, f"p{n+1}", "page_too_short", "medium",
-                        f"第 {n+1} 页仅 {b-a:.2f}s（{len(page)} 字）", "", page,
-                        "合并分页或人工调整时间段")
-                    break
+            # A single-page cue simply follows its voice clip; a 0.7 s "嗯" is
+            # not a layout defect.  Only a multi-page cue that gives one of its
+            # pages < 1 s is a real timing problem.
+            if len(pages) == 1 and end - start < 1.0:
+                INFO["subtitle_single_short_cue"] += 1
+            else:
+                for n, (page, (a, b)) in enumerate(zip(pages, page_times)):
+                    if b - a < 1.0:
+                        add(rows, "subtitle", key, resource, f"p{n+1}", "page_too_short", "medium",
+                            f"第 {n+1} 页仅 {b-a:.2f}s（{len(page)} 字，共 {len(pages)} 页）", "", page,
+                            "合并分页或人工调整时间段")
+                        break
             if len(pages) > 1 and any(len(p) > 24 for p in pages):
                 add(rows, "subtitle", key, resource, "", "dense_page", "low",
                     f"分页 {len(pages)} 页，最长页 {max(len(p) for p in pages)} 字",
@@ -374,17 +442,22 @@ def write_report(rows: list[dict], out: Path) -> dict:
             writer.writeheader()
             writer.writerows(part)
     summary = dict(
-        generated="2026-11-10",
+        generated=date.today().isoformat(),
         total=len(rows),
         by_scope=dict(Counter(r["scope"] for r in rows)),
         by_severity=dict(Counter(r["severity"] for r in rows)),
         by_issue=dict(Counter(r["issue"] for r in rows).most_common()),
+        informational=dict(INFO.most_common()),
         top_sources=dict(Counter(r["source"] for r in rows if r["source"]).most_common(12)),
         inputs={p.name: sha256(p) for p in
                 (CATALOG, TRANSLATIONS, WRITEBACK, GROUPS, VOICE_JSON, ADVANCES)},
         rules=dict(dialogue_max_cols="configurable, default 40 (20 fullwidth chars)",
                    subtitle_max_width=SUBTITLE_MAX_WIDTH,
+                   subtitle_pagination="marica_subtitle_layout: punctuation breaks + kinsoku",
+                   subtitle_timing="rendered-width weighted, 1 s floor for multi-page cues",
+                   menu_padding="tail padding is expected for left-aligned fixed slots",
                    control_tags="menu: per line; dialogue: aggregated per sentence group",
+                   quotes="compared against Japanese quote structure, not self-balanced",
                    read_only=True),
     )
     (out / "summary.json").write_text(

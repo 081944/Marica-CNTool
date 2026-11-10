@@ -92,7 +92,15 @@ def main():
     result = subprocess.run([sys.executable, 'tools/import-text.py', '--code-map',
                              'work/fonts/chinese/code-map.csv'], cwd=ROOT)
     if result.returncode:
-        raise SystemExit(result.returncode)
+        # Slot-mode import is only responsible for fixed UI.  Every FLD/MAC row
+        # is rebuilt below with variable-length operands, so its slot-mode
+        # "error" / "overflow" notes are expected noise, not a failure.  Only
+        # abort when a genuine fixed-UI row did not get written.
+        wb = rows(ROOT / 'work/build/text-writeback.csv')
+        bad = [r['id'] for r in wb
+               if not r['source'].startswith('FLD/') and r['status'] != 'written']
+        if bad:
+            raise SystemExit(f"fixed UI writeback failed for {len(bad)} rows: {bad[:5]}")
     spec = importlib.util.spec_from_file_location('kr_mac', ROOT / 'work/audio/reference/hospi0-marica-kr/tools/macscript.py')
     walker = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(walker)

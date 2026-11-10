@@ -2,7 +2,7 @@
 # only edit the text after the last '|'; local ids are per-file
 # metadata: work/text/catalog/japan/TITLE.BIN.json
 
-[0000] @0x0229d5 len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00  
+[0000] @0x0229d5 len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00
 [0001] @0x066810 len=6 kind=fixed_text | ロード | 读档
 [0002] @0x066819 len=5 kind=fixed_text | 切 替 | 切 换
 [0003] @0x066821 len=10 kind=fixed_text | 本体ＲＡＭ | 主机内存
@@ -115,6 +115,6 @@
 [0110] @0x067112 len=6 kind=fixed_text | ＯＦＦ | 关闭
 [0111] @0x06711b len=26 kind=fixed_text | ファイル1 1999.12.31-23:12 | 存档1     1999.12.31-23:12
 [0112] @0x067138 len=25 kind=fixed_text | ファイル1  未    使    用 | 存档1      未    使    用
-[0113] @0x067154 len=25 kind=fixed_text | ファイル1  壊 れ て い る | 存档1      已损坏        
-[0114] @0x067170 len=25 kind=fixed_text | ファイル1  使  用  不  可 | 存档1      无法使用      
-[0115] @0x06718c len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00  
+[0113] @0x067154 len=25 kind=fixed_text | ファイル1  壊 れ て い る | 存档1      已损坏
+[0114] @0x067170 len=25 kind=fixed_text | ファイル1  使  用  不  可 | 存档1      无法使用
+[0115] @0x06718c len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00

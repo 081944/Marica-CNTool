@@ -1,7 +1,8 @@
 # 排版校对方案（2026-11-10 定稿）
 
-用户确认：**游戏正文对白与语音字幕都纳入本轮校对**。本轮只建立校对工作台与问题清单，
-不批量改译文、不重建镜像。
+用户确认：**游戏正文对白与语音字幕都纳入本轮校对**。
+第 0 轮建立工作台与基线清单；**第 1 轮（2026-11-10）已完成工具根因修复、译文回填与镜像回归**，
+结果见第 10 节。第 5 节的 1,621 条是校准前的基线数字，已被第 10 节取代。
 
 ## 1. 范围
 
@@ -118,12 +119,19 @@ translation, suggestion, status`（`status` 留作校对回填）。按 `high �
 
 ```powershell
 python tools/assemble-translations.py
-python tools/proofread-layout.py                 # 新口径回归
-python tools/import-complete-text.py
+python tools/import-complete-text.py              # 内部会调用 import-text.py（固定 UI）
 python tools/assemble-voice-subtitles.py
+python tools/build-voice-subtitle-assets.py     # 分页/时轴改动后必须重建 DRAM 资产
+python tools/proofread-layout.py --out-dir work/build/proofread/round1
+python tools/preview-layout.py --lists work/build/proofread/round1 --sample 4
 python tools/build-release.py --out-dir work/build/proofread-round1
 python tools/verify-disc-build.py --out-dir work/build/proofread-round1
 ```
+
+注意：`import-text.py` 对 FLD/MAC 用 slot 模式必然报 `error`/`overflow`，属已知噪声；
+`import-complete-text.py` 已改为只在**固定 UI 行**未写成功时中止，其余交给变长 operand 重建。
+工作表的译文分隔符是 `" | "`（前后各一个半角空格），译文自身可含首尾空格，
+批量回填时不要用 `rsplit('|', 1)` 粗暴拼接，否则会把分隔符空格算进槽位导致溢出。
 
 ## 8. 验收门槛
 
@@ -141,3 +149,81 @@ python tools/verify-disc-build.py --out-dir work/build/proofread-round1
 - `Ｒ` 等全角字母既可能是运行时占位符，也可能是 `ＲＡＭ` 之类单词的一部分；
   扫描器已加边界判定，剩余 3 条需人工确认。
 - 图片菜单、字模重绘、字库容量、字幕显存保留区不在本轮范围。
+
+## 10. 第一轮校对结果（2026-11-10）
+
+产物目录 `work/build/proofread/round1/`（三份清单、`summary.json`、`round1-changelog.csv`、
+`preview/*.png` 14 张、`backup/` 改前工作表副本）；镜像 `work/build/proofread-round1/`。
+
+### 10.1 先分清「伪问题 / 工具根因 / 译文问题」
+
+基线 1,621 条里真正要动译文的很少：
+
+| 类别 | 条数 | 结论 |
+| --- | ---: | --- |
+| `tail_padding` | 591 | **伪问题**。固定槽位必须补回原字节数；原文左对齐时尾补白正确且不可见。仅 5 条原文首尾都有空白的居中标签是真问题 |
+| `page_too_short` 单页 | 641 | **伪问题**。2–3 字短台词的语音本身 <1 s，字幕跟随音频是正确行为。记为 `informational` |
+| `hard_page_cut` / `page_initial_punct` / 多页短页 / `dense_page` | 196 | **工具根因**。旧分页按 ASCII 空格分词，中文整句被当成一个词按字符硬切 |
+| `quote_unbalanced` / `line_initial_punct` | 19 | 部分是真问题，部分是句群跨单元引号、`？「` 说话人标记造成的误报 |
+| 菜单居中标签、列位、占位符 | 18 | **真问题** |
+
+`informational` 计数：`menu_tail_padding_expected` 1,071、`subtitle_single_short_cue` 641、
+`menu_composite_anchor_ok` 232。这些不再进问题清单，但保留计数便于复核。
+
+### 10.2 工具改动
+
+| 文件 | 改动 |
+| --- | --- |
+| `tools/marica_subtitle_layout.py`（新增） | 分页单一真源：优先在 `。！？；，、…` 后断页、避头尾、ASCII 词/数字不拆、按渲染宽度加权分配时长并给多页 cue 每页 1 s 下限 |
+| `tools/build-voice-subtitle-assets.py` | 运行时接入共享分页与新时轴；顺带修正原时长公式把 cursor 当成 cue 起点的偏移 bug |
+| `tools/proofread-layout.py` | 三套口径二次校准：尾补白/单页短 cue 降级 info；引号改为与日文原文结构比对；菜单改为比较**末字段起始列**（中文变短时空格段必然前移，比较空格段会误报）；说话人标记 `？「` 不算行首标点 |
+| `tools/preview-layout.py` | 接入共享分页，新增 `--lists` 指向轮次清单 |
+| `tools/import-complete-text.py` | 不再因 `import-text.py` 对 FLD 的已知 slot 报错而中止，只在固定 UI 行写失败时报错 |
+
+### 10.3 译文回填（8 组 / 11 行，明细见 `round1-changelog.csv`）
+
+- 5 条居中标签（`003722/003728/003729/003766/003772`）：让译文**自身填满槽位**且左右对称，
+  工具补白归零。例如 `　选　项　`(10 B) → `　　选　项　　`(14 B)。
+- `004172` `SP不足！` → `ＳＰ不足！`，与全项目全角占位符一致。
+- `000436/000647` 补闭引号 `”`，保持 5 全角空格缩进；
+  `000237/000475/000686` 把行首 `……` 移到句末，消除行首标点。
+
+### 10.4 数字对比
+
+| 指标 | 基线 | 第一轮后 |
+| --- | ---: | ---: |
+| 问题总数 | 1,621 | **130** |
+| 高严重度 | 352 | **42** |
+| 菜单 | 604 | **9** |
+| 对白 | 106 | **85** |
+| 字幕 | 911 | **36** |
+| 字幕按字符硬切 | 146 | **33** |
+| 字幕标点落页首 | 18 | **0** |
+| 字幕页时长 <1 s | 715 | **0**（641 条为音频本身短，记为 info） |
+| 引号不成对 / 行首标点 / 末行未收尾 | 21 | **0** |
+
+### 10.5 回归结果（全绿）
+
+`assemble-translations` → `import-complete-text`（5,316 条、412 处 MAC 分支重定位、0 skipped）
+→ `assemble-voice-subtitles`（5,717 段 / 0 待译）→ `build-voice-subtitle-assets`（1,214 语音、
+5,860 页）→ `build-release` → `verify-disc-build`：
+
+- 镜像 644,763,168 B / 274,134 帧 / 2 轨，81 个补丁文件、4,690 扇区，EDC/ECC 全通过；
+- 回读 **5,316 条译文**（含控制符）与中文 63,840 B 共享字模一致，0 坏扇区；
+- DRAM payload 275,828 B，距 300 KiB 上限尚有 **31,372 B** 余量；
+- 预览图复核：`003722` 居中对称且无橙色补白；`FLD_M00_PCM0207` 第一页在句号后断开，
+  第二页为完整「这家伙有点不妙啊。」（原为孤立「妙啊。」）。
+
+### 10.6 剩余 130 条与下一轮
+
+| 剩余项 | 条数 | status | 处置 |
+| --- | ---: | --- | --- |
+| 对白框尾悬空虚词 | 63 | `round2_reflow` | 按句群整体重新分行，断在词组边界 |
+| 句群行长极差 | 22 | `round2_reflow` | 保持行数、均分各行 |
+| 字幕无自然断点长句 | 33 | `round2_rewrite` | 补标点或人工改写，使分页落在分句边界 |
+| 菜单列位 / 复合块 | 7 | `needs_screenshot` | **需 2–3 张实机截图**标定存档画面字段列位后再改 |
+| 字幕单页过密 | 3 | `round2_rewrite` | 同上 |
+| 菜单占位符 | 2 | `confirmed_ok` | `Ｔ Ｖ 局` 为词内字母、`Ｗランチャー` 为意译，非运行时占位符 |
+
+下一轮顺序：按句群重排对白 → 长字幕补标点 → 拿到截图后定稿菜单列位 → 重建镜像实机抽样。
+改动前工作表副本在 `round1/backup/`，可逐文件回滚。

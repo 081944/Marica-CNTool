@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03420	0.0	1.58	むっちゃでっかい家やな。	엄청 큰 집이네.		好大的房子啊。	needs_chinese_translation	False
 03421	2.0	2.8	そりゃそうさ。	그야 그렇지.		那当然。	needs_chinese_translation	False
-03422	3.44	7.64	カナメちゃんのお父さんはアメリカにも支社があるコンピューターソフト会社の社長なんだ。	카나메네 아버지는 미국에도 지사가 있는 컴퓨터 소프트웨어 회사 사장이거든.		卡娜美的父亲是家在美国也有分公司的电脑软件公司的社长。	needs_chinese_translation	False
+03422	3.44	7.64	カナメちゃんのお父さんはアメリカにも支社があるコンピューターソフト会社の社長なんだ。	카나메네 아버지는 미국에도 지사가 있는 컴퓨터 소프트웨어 회사 사장이거든.		卡娜美的父亲，是一家在美国也有分公司的电脑软件公司社长。	needs_chinese_translation	False

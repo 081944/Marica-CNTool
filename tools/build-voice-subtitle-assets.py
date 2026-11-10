@@ -22,6 +22,7 @@ import struct
 import zlib
 from pathlib import Path
 from marica_subtitle_runtime import build as build_runtime
+from marica_subtitle_layout import MAX_WIDTH, page_durations, split_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 FONT = ROOT / "work/fonts/chinese/font-16x14-cn.bin"
@@ -77,31 +78,10 @@ def load_font_assets() -> tuple[bytes, bytes]:
     return bank, bytes(advances)
 
 
-def split_pages(text: str, slots: dict[str, int], advances: bytes) -> list[tuple[str, int]]:
+def make_chunk(voice_number: int, cues: list[dict], slots: dict[str, int], advances: bytes) -> tuple[bytes, int]:
     def width(value: str) -> int:
         return sum(advances[slots[ch]] for ch in value)
 
-    pages: list[tuple[str, int]] = []
-    current = ""
-    for word in text.replace("　", " ").split(" "):
-        candidate = word if not current else current + " " + word
-        if current and width(candidate) > MAX_WIDTH:
-            pages.append((current, width(current)))
-            current = ""
-            candidate = word
-        while candidate and width(candidate) > MAX_WIDTH:
-            cut = len(candidate)
-            while cut > 1 and width(candidate[:cut]) > MAX_WIDTH:
-                cut -= 1
-            pages.append((candidate[:cut], width(candidate[:cut])))
-            candidate = candidate[cut:]
-        current = candidate
-    if current:
-        pages.append((current, width(current)))
-    return pages
-
-
-def make_chunk(voice_number: int, cues: list[dict], slots: dict[str, int], advances: bytes) -> tuple[bytes, int]:
     pages: list[tuple[int, int, int, int, list[int]]] = []
     for index, cue in enumerate(cues):
         text = cue["text"].replace("|", " ").replace("\n", " ").strip()
@@ -110,16 +90,13 @@ def make_chunk(voice_number: int, cues: list[dict], slots: dict[str, int], advan
         missing = sorted(set(text) - set(slots))
         if missing:
             raise SystemExit(f"{cue['source_row_id']}: missing shared glyphs: {''.join(missing)}")
-        split = split_pages(text, slots, advances)
-        total = max(1, sum(len(page) for page, _ in split))
-        start = float(cue["start"])
-        end = float(cue["end"])
-        for page, width in split:
-            next_start = start + (end - float(cue["start"])) * len(page) / total
+        split = split_pages(text, width, MAX_WIDTH).pages
+        start, end = float(cue["start"]), float(cue["end"])
+        for page, (a, b) in zip(split, page_durations(split, start, end, width)):
+            page_width = width(page)
             glyphs = [slots[ch] for ch in page]
-            pages.append((int(round(start * FPS)), max(int(round(next_start * FPS)), int(round(start * FPS)) + 1),
-                          max(0, (320 - width) // 2), width, glyphs))
-            start = next_start
+            pages.append((int(round(a * FPS)), max(int(round(b * FPS)), int(round(a * FPS)) + 1),
+                          max(0, (320 - page_width) // 2), page_width, glyphs))
     body = bytearray(struct.pack(">2H", voice_number, len(pages)))
     for start, end, x0, width, glyphs in pages:
         body += struct.pack(">5H", start, end, x0, width, len(glyphs))

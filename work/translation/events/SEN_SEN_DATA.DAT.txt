@@ -10,14 +10,14 @@
 [0005] @0x0040be len=14 kind=ui_label | 　　道　具　　 | 　　道　具　　
 [0006] @0x0040cf len=14 kind=ui_label | 　合体超能力　 | 　合体超能力　
 [0007] @0x0040e0 len=14 kind=ui_label | 　　思　考　　 | 　　思　考　　
-[0008] @0x0040f1 len=14 kind=ui_label | 　オプション　 | 　选　项　
+[0008] @0x0040f1 len=14 kind=ui_label | 　オプション　 | 　　选　项　　
 [0009] @0x004102 len=14 kind=ui_label | 　　移　動　　 | 　　移　动　　
 [0010] @0x004113 len=14 kind=ui_label | セーブ・ロード | 存档·读档
 [0011] @0x004124 len=10 kind=ui_label | 神崎まりか | 神崎玛丽卡
 [0012] @0x004131 len=10 kind=ui_label | 金本あきら | 金本明
 [0013] @0x00413e len=10 kind=ui_label | 東堂かなめ | 东堂卡娜美
-[0014] @0x00414b len=12 kind=ui_label |    セーブ    |    存档   
-[0015] @0x00415a len=12 kind=ui_label |    ロード    |    读档   
+[0014] @0x00414b len=12 kind=ui_label |    セーブ    |     存档
+[0015] @0x00415a len=12 kind=ui_label |    ロード    |     读档
 [0016] @0x004169 len=10 kind=ui_label |   は　い   |   是　的  
 [0017] @0x004176 len=10 kind=ui_label |   いいえ   |   不　是  
 [0018] @0x004183 len=7 kind=ui_label |  切 替  |  切 换 
@@ -54,13 +54,13 @@
 [0049] @0x0043f8 len=10 kind=ui_label | 　出　る　 | 　退　出　
 [0050] @0x004405 len=8 kind=ui_label | 価格(円) | 价格(元)
 [0051] @0x004410 len=2 kind=ui_label | 数 | 数
-[0052] @0x004415 len=10 kind=ui_label |  買わない  |  不买 
+[0052] @0x004415 len=10 kind=ui_label |  買わない  |    不买
 [0053] @0x004422 len=6 kind=ui_label | 所持金 | 现金
 [0054] @0x00442b len=6 kind=ui_label | 合　計 | 合　计
 [0055] @0x004434 len=6 kind=ui_label | 所有数 | 持有数
 [0056] @0x00443d len=8 kind=ui_label | 売価(円) | 卖价(元)
 [0057] @0x004448 len=10 kind=ui_label | 　売　る　 | 　卖　出　
-[0058] @0x004455 len=10 kind=ui_label |  売らない  |  不卖 
+[0058] @0x004455 len=10 kind=ui_label |  売らない  |    不卖
 [0059] @0x004462 len=24 kind=ui_label | 売れるものがありません。 | 没有可出售的物品。
 [0060] @0x00447d len=6 kind=ui_label | 武器　 | 武器　
 [0061] @0x004486 len=6 kind=ui_label | 防具　 | 防具　

@@ -33,6 +33,12 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+from marica_subtitle_layout import (  # noqa: E402
+    MAX_WIDTH as SUBTITLE_MAX_WIDTH,
+    page_durations,
+    split_pages as paginate,
+)
+
 CATALOG = ROOT / "work/text/catalog/text-catalog.csv"
 TRANSLATIONS = ROOT / "work/build/translations.csv"
 WRITEBACK = ROOT / "work/build/text-writeback.csv"
@@ -222,37 +228,18 @@ def render_unit(cn: Bank, jp: Bank, ids: list[str], catalog: dict,
 
 
 def split_pages(text: str, cn: Bank) -> list[str]:
-    def width(value: str) -> int:
-        return sum(cn.advance(c) for c in value)
-
-    pages, current = [], ""
-    for word in text.replace("　", " ").split(" "):
-        candidate = word if not current else current + " " + word
-        if current and width(candidate) > MAX_WIDTH:
-            pages.append(current)
-            current, candidate = "", word
-        while candidate and width(candidate) > MAX_WIDTH:
-            cut = len(candidate)
-            while cut > 1 and width(candidate[:cut]) > MAX_WIDTH:
-                cut -= 1
-            pages.append(candidate[:cut])
-            candidate = candidate[cut:]
-        current = candidate
-    if current:
-        pages.append(current)
-    return pages
+    width = lambda v: sum(cn.advance(c) for c in v)  # noqa: E731
+    return paginate(text, width, SUBTITLE_MAX_WIDTH).pages
 
 
 def render_voice(cn: Bank, audio_id: str, voice: dict, out: Path) -> str:
     lines = []
+    width = lambda v: sum(cn.advance(c) for c in v)  # noqa: E731
     for cue in voice.get("cues", []):
         pages = split_pages(cue["text"], cn)
-        total = max(1, sum(len(p) for p in pages))
-        start = float(cue["start"])
-        for page in pages:
-            nxt = start + (float(cue["end"]) - float(cue["start"])) * len(page) / total
-            lines.append((page, start, nxt))
-            start = nxt
+        slots = page_durations(pages, float(cue["start"]), float(cue["end"]), width)
+        for page, (a, b) in zip(pages, slots):
+            lines.append((page, a, b))
     height = 30 + 30 * len(lines)
     img = new_canvas(430, height)
     d = ImageDraw.Draw(img)
@@ -279,6 +266,8 @@ def main() -> None:
                     help="auto-render N high-severity items per scope")
     ap.add_argument("--limit", type=int, default=6)
     ap.add_argument("--out-dir", type=Path, default=PROOFREAD / "preview")
+    ap.add_argument("--lists", type=Path, default=PROOFREAD,
+                    help="directory containing the *-layout.csv issue lists")
     args = ap.parse_args()
 
     out = args.out_dir.resolve()
@@ -311,7 +300,7 @@ def main() -> None:
         for scope, name in (("menu", "menu-layout.csv"),
                             ("dialogue", "dialogue-layout.csv"),
                             ("subtitle", "subtitle-layout.csv")):
-            path = PROOFREAD / name
+            path = args.lists / name
             if not path.exists():
                 continue
             rows = [r for r in read_csv(path) if r["severity"] == "high"][:args.sample]

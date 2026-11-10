@@ -52,8 +52,8 @@
 [0047] @0x010c6c len=12 kind=dialogue | 会社員の様だ | 像是职员
 [0048] @0x010c84 len=38 kind=dialogue | 子供「えいがはどれも　たちみでまんいん | 小孩“电影场场都挤满了人，
 [0049] @0x010cae len=22 kind=dialogue | 　　　つまんないなー」 | 　　　真没劲啊”
-[0050] @0x010cd0 len=32 kind=dialogue | 子供「ぼく　このまえへんなビルに | 小孩“我前阵子进了
-[0051] @0x010cf4 len=20 kind=dialogue | 　　　はいったんだ」 | 　　　一栋怪楼”
+[0050] @0x010cd0 len=32 kind=dialogue | 子供「ぼく　このまえへんなビルに | 小孩“我前阵子
+[0051] @0x010cf4 len=20 kind=dialogue | 　　　はいったんだ」 | 　　　进了一栋怪楼”
 [0052] @0x010d12 len=38 kind=dialogue | 子供「ようふくいっぱいうってるおみせが | 小孩“那儿有家店，
 [0053] @0x010d3c len=20 kind=dialogue | 　　　あったんだよ」 | 　　　卖好多衣服呢”
 [0054] @0x010d64 len=38 kind=dialogue | 子供「ぼくみたよ　しろいふくきたへんな | 小孩“我看见啦，有个
@@ -65,8 +65,8 @@
 [0060] @0x010e2c len=28 kind=dialogue | 青年「新しいレーベルのＣＤ？ | 青年“新厂牌的ＣＤ？
 [0061] @0x010e4c len=32 kind=dialogue | 　　　それならハチ公口のＣＤ屋に | 　　　去八公口的ＣＤ店
 [0062] @0x010e70 len=18 kind=dialogue | 　　　売ってたよ」 | 　　　就有卖哦”
-[0063] @0x010e96 len=34 kind=dialogue | 青年「その制服は代々木の高校のだね | 青年“你这身制服，
-[0064] @0x010ebc len=34 kind=dialogue | 　　　今ならいい値で売れるなぁ…」 | 　　　是代代木高中的吧，挺值钱……”
+[0063] @0x010e96 len=34 kind=dialogue | 青年「その制服は代々木の高校のだね | 青年“你这身制服是代代木高中的吧，
+[0064] @0x010ebc len=34 kind=dialogue | 　　　今ならいい値で売れるなぁ…」 | 　　　现在挺值钱……”
 [0065] @0x010eea len=28 kind=dialogue | 青年「どこかに着用済みの服を | 青年“听说有家店，
 [0066] @0x010f0a len=30 kind=dialogue | 　　　高く買い取ってくれる店が | 　　　专门高价收购
 [0067] @0x010f2c len=30 kind=dialogue | 　　　あるってうわさだけど…」 | 　　　穿过的衣服呢……”
@@ -78,7 +78,7 @@
 [0073] @0x011014 len=32 kind=dialogue | 　　　知らないよ　興味ないから」 | 　　　不知道，没兴趣”
 [0074] @0x011040 len=18 kind=dialogue | 青年「用もないのに | 青年“没事的话
 [0075] @0x011056 len=28 kind=dialogue | 　　　話しかけないでくれる」 | 　　　别跟我搭话”
-[0076] @0x01107e len=20 kind=dialogue | 青年「たいくつだなぁ | 青年“好无聊啊
+[0076] @0x01107e len=20 kind=dialogue | 青年「たいくつだなぁ | 青年“好无聊啊，
 [0077] @0x011096 len=40 kind=dialogue | 　　　なんかおもしろいことないかなぁ…」 | 　　　就没点有意思的事吗……”
 [0078] @0x0110e2 len=30 kind=dialogue | 少女「ハチ公口の不良グループの | 少女“听说八公口
 [0079] @0x011104 len=30 kind=dialogue | 　　　リーダーって　あたしたち | 　　　不良团伙的头目，
@@ -109,7 +109,7 @@
 [0104] @0x0114c6 len=28 kind=dialogue | 父の同僚「やぁいらっしゃい」 | 父亲的同事“哎呀，来啦”
 [0105] @0x0114ee len=34 kind=dialogue | 父の同僚「大きな声じゃいえないけど | 父亲的同事“这事别大声说，
 [0106] @0x011514 len=38 kind=dialogue | 　　　　　このビルの屋上って滅多に人が | 　　　　　这楼天台几乎没人，
-[0107] @0x01153e len=22 kind=dialogue | 　　　　　いないから」 | 　　　　　正好说话
+[0107] @0x01153e len=22 kind=dialogue | 　　　　　いないから」 | 　　　　　正好说话”
 [0108] @0x01155e len=40 kind=dialogue | 父の同僚「仕事をサボるのに丁度いいんだ」 | 父亲的同事“摸鱼正合适”
 [0109] @0x011592 len=38 kind=dialogue | 父の上司「君のお父さんはよく働いてるよ | 父亲的上司“你爸爸干活
 [0110] @0x0115bc len=34 kind=dialogue | 　　　　　うん　実によく働いてる」 | 　　　　　可勤快了，嗯，真勤快”
@@ -138,7 +138,7 @@
 [0133] @0x011936 len=40 kind=dialogue | 会社員「ここは昔　製薬工場だったそうだ」 | 职员“听说这里以前是制药厂”
 [0134] @0x01196a len=22 kind=dialogue | 子供「つまんないなー」 | 小孩“好无聊啊——”
 [0135] @0x01198c len=20 kind=dialogue | 子供「ん？　なに？」 | 小孩“嗯？什么？”
-[0136] @0x0119ac len=20 kind=dialogue | 子供「ここってぶきみ | 小孩“这地方阴森森的
+[0136] @0x0119ac len=20 kind=dialogue | 子供「ここってぶきみ | 小孩“这地方阴森森的，
 [0137] @0x0119c4 len=20 kind=dialogue | 　　　なんかでそう」 | 　　　好像会钻出什么”
 [0138] @0x0119e4 len=34 kind=dialogue | 予備校生「冬木堂はよく新製品を入荷 | 补习生“冬木堂
 [0139] @0x011a0a len=20 kind=dialogue | 　　　　　するんだ」 | 　　　　　常进新货”
@@ -148,7 +148,7 @@
 [0143] @0x011a9e len=14 kind=dialogue | 予備校生の様だ | 像是补习生
 [0144] @0x011ab8 len=26 kind=dialogue | 予備校生「必死に勉強して… | 补习生“拼命读书……
 [0145] @0x011ad6 len=28 kind=dialogue | 　　　　　それが何になるって | 　　　　　又能换来什么？
-[0146] @0x011af6 len=22 kind=dialogue | 　　　　　いうんだ…」 | 　　　　　……谁知道”
+[0146] @0x011af6 len=22 kind=dialogue | 　　　　　いうんだ…」 | 　　　　　谁知道……”
 [0147] @0x011b18 len=38 kind=dialogue | 予備校生「代々木って予備校が多いのよね | 补习生“代代木一带
 [0148] @0x011b42 len=36 kind=dialogue | 　　　　　地元の子だったら受験勉強も | 　　　　　补习班多，本地孩子
 [0149] @0x011b6a len=24 kind=dialogue | 　　　　　ラクよねー！」 | 　　　　　备考也轻松！”
@@ -178,8 +178,8 @@
 [0173] @0x011eb0 len=20 kind=dialogue | ゼロはまりかのＰＫで | 玛丽卡的ＰＫ
 [0174] @0x011ec8 len=20 kind=dialogue | 動きを封じられた！！ | 封住了零的行动！！
 [0175] @0x011ee8 len=22 kind=dialogue | ここは父　博人の職場だ | 这里是父亲博人的单位
-[0176] @0x011f02 len=24 kind=dialogue | しかし父はエジプト旅行に | 可父亲正在
-[0177] @0x011f1e len=12 kind=dialogue | 行っている… | 埃及旅行…
+[0176] @0x011f02 len=24 kind=dialogue | しかし父はエジプト旅行に | 可父亲这会儿
+[0177] @0x011f1e len=12 kind=dialogue | 行っている… | 正在埃及旅行…
 [0178] @0x011f3e len=16 kind=dialogue | 扉が開かない！！ | 门打不开！！
 [0179] @0x011f5e len=28 kind=dialogue | ダンボール箱には#1回復薬#0が | 纸箱里
 [0180] @0x011f7e len=10 kind=dialogue | 入っていた | 放着#1恢复药#0
