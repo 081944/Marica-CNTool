@@ -7,9 +7,9 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03711	25.06	30.84	つまりですな。オタクのお子さんが、うちの娘をそそのかしたと言いたいんですよ。	요컨대, 댁의 자제분이, 우리 딸을 꼬드겼다고 말씀하고 싶은 거겠지요.		也就是说，你是想说你家孩子教唆了我女儿。	needs_chinese_translation	False
 03712	31.4	34.62	ま、まさか。うちのマリカに限って。	서, 설마. 우리 마리카가 그럴 리가.		怎、怎么会。我家玛丽卡不可能。	needs_chinese_translation	False
 03713	34.84	37.94	そう来ると思ったが、そんな言葉に騙されんぞ。	그렇게 나올 줄 알았지만, 그런 말에는 안 속아.		就知道你会这么说，我可不会被这种话骗过去。	needs_chinese_translation	False
-03714	38.98	42.62	うちのカナメは、我が東道家の後取り娘なんだ。	우리 카나메는, 토도 가문의 후계자 딸이다.		我家卡娜美可是我东道家的继承人。	needs_chinese_translation	False
+03714	38.98	42.62	うちのカナメは、我が東道家の後取り娘なんだ。	우리 카나메는, 토도 가문의 후계자 딸이다.		我家卡娜美可是我东堂家的继承人。	needs_chinese_translation	False
 03715	43.74	46.98	自分で勝手に、テログループなんぞ相手にするわけがない。	자기 멋대로, 테러 그룹을 상대할 리가 없지.		她不可能自作主张去跟什么恐怖组织作对。	needs_chinese_translation	False
-03716	48.04	51.96	あんたね、東道グループの偉いさんだがなんだか知らないけど、	당신 말이야, 토도 그룹의 높으신 분인지 뭔지 모르겠지만,		我说你啊，不管你是东道集团的什么大人物，	needs_chinese_translation	False
+03716	48.04	51.96	あんたね、東道グループの偉いさんだがなんだか知らないけど、	당신 말이야, 토도 그룹의 높으신 분인지 뭔지 모르겠지만,		我说你啊，不管你是东堂集团的什么大人物，	needs_chinese_translation	False
 03717	52.56	54.42	妙な言いがかりをつけるのはよしてくれ。	이상한 트집 잡는 건 그만둬 줘.		别乱扣帽子。	needs_chinese_translation	False
 03718	55.06	57.72	マリカは僕たちが真っ直ぐに育てた娘なんだ	마리카는 우리가 올곧게 키운 딸이야		玛丽卡是我们堂堂正正养大的女儿	needs_chinese_translation	False
 03719	57.72	60.68	だいたい何が超能力だ	애초에 초능력이 무슨 소리야		再说，什么超能力	needs_chinese_translation	False

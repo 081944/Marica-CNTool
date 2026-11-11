@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01144	0.0	2.72	朝から来てその調子なんだよ	아침부터 와서 계속 저 상태야		从早上来就那副样子	needs_chinese_translation	False
 01145	2.72	4.74	秋田ちゃん、頼む	아키라, 부탁해		秋田，拜托了	needs_chinese_translation	False
-01146	4.74	5.64	強し?	츠요시?		强？	needs_chinese_translation	False
+01146	4.74	5.64	強し?	츠요시?		阿刚？	needs_chinese_translation	False
 01147	7.32	8.42	この下手れが!	이 한심한 놈이!		这个笨蛋！	needs_chinese_translation	False

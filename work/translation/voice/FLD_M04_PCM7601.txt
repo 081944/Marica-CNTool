@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02845	2.5	3.9	なんでそう言えるんや?	왜 그렇게 말할 수 있는 거야?		你怎么能这么说？	needs_chinese_translation	False
 02846	4.3	4.8	え?	어?		诶？	needs_chinese_translation	False
 02847	5.7	8.5	ここは前から、うちらのアジトやったやろ?	여기 예전부터, 우리 아지트였잖아?		这里一直是我们的据点吧？	needs_chinese_translation	False
-02848	9.6	11.1	マモルもツヨシもいた	마모루도 츠요시도 있었어		守和强都在	needs_chinese_translation	False
+02848	9.6	11.1	マモルもツヨシもいた	마모루도 츠요시도 있었어		阿守和阿刚都在	needs_chinese_translation	False
 02849	12.4	15.4	なんで誰もおれへんのを、不思議に思えへんのや?	근데 왜 아무도 없는 걸 이상하다고 생각 안 하는 거야?		为什么没人在你不觉得奇怪？	needs_chinese_translation	False
 02850	16.0	16.8	アキラ…	아키라…		明……	needs_chinese_translation	False
 02851	17.4	21.1	うちを騙すんやったら、もっとマシな方法があるやろ?	나 속이려면, 더 나은 방법이 있잖아?		要骗我也该有更好的法子吧？	needs_chinese_translation	False

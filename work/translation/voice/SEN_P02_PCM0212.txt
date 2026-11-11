@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05790	0.0	6.4	オルガ様ですら仕留め損ねた才気を俺が	올가 님조차 처치하지 못한 사이키를 내가	받아쓰기 오인식 才気→サイキ(다시 받아쓰기)	连奥尔加大人都没能了结的超能力者，就由我	needs_chinese_translation	False
+05790	0.0	6.4	オルガ様ですら仕留め損ねた才気を俺が	올가 님조차 처치하지 못한 사이키를 내가	받아쓰기 오인식 才気→サイキ(다시 받아쓰기)	连奥尔加大人都没能了结的赛琪，就由我	needs_chinese_translation	False
 05791	6.4	9.56	ご誠意か	후회하는 거냐		是吗	needs_chinese_translation	False
 05792	9.56	12.96	マリカすまん	마리카 미안하다		玛丽卡，对不起	needs_chinese_translation	False
 05793	12.96	14.66	うちが巻き込んだばっかりに	내가 끌어들인 탓에		都怪我把你卷进来	needs_chinese_translation	False

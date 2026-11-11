@@ -9,7 +9,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02131	17.8	21.94	しかしこの困難な状況でコンドルを運用できるのは君しかおらんのだ。	하지만 이 곤란한 상황에서 콘도르를 운용할 수 있는 건 자네뿐이다.		但在这种困境下能运用康多尔的只有你。	needs_chinese_translation	False
 02132	22.6	26.66	黄色い豚どもの使徒に真実の塊を打ち込んでくれ!	노란 돼지놈들의 사도에게 진실의 덩어리를 박아 넣어줘라!		把真实之块打进黄皮猪的使徒！	needs_chinese_translation	False
 02133	27.4	29.64	成功すれば政府中枢は麻痺!	성공하면 정부 중추는 마비된다!		成功的话政府中枢将麻痹！	needs_chinese_translation	False
-02134	30.0	33.84	混乱に乗じ工作員2000名をテレポートさせることができる	혼란을 틈타 공작원 2000명을 텔레포트시킬 수 있다		趁混乱传送2000名工作员	needs_chinese_translation	False
+02134	30.0	33.84	混乱に乗じ工作員2000名をテレポートさせることができる	혼란을 틈타 공작원 2000명을 텔레포트시킬 수 있다		趁混乱传送2000名特工	needs_chinese_translation	False
 02135	33.84	36.94	私が一つ懸念するのは	제가 한 가지 걱정되는 건		我有一点担心	needs_chinese_translation	False
 02136	36.94	40.32	神崎マリカたちの動向です	칸자키 마리카 일행의 동향입니다		神崎玛丽卡她们的动向	needs_chinese_translation	False
 02137	40.32	44.2	当然この機内にテレポートしてくるでしょう	당연히 이 기내로 텔레포트해 올 겁니다		她们当然会传送到这里	needs_chinese_translation	False

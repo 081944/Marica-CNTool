@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04715	0.0	1.5	ダ、ダイオ!?	다, 다이오!?		好、好大！？	needs_chinese_translation	False
-04716	3.0	6.46	サイキとはいえ、あのデカブツを相手にするのは…	사이키라고는 해도, 저 덩치를 상대하는 건…		就算是超能力者，对付那大家伙也……	needs_chinese_translation	False
+04716	3.0	6.46	サイキとはいえ、あのデカブツを相手にするのは…	사이키라고는 해도, 저 덩치를 상대하는 건…		就算是赛琪，对付那大家伙也……	needs_chinese_translation	False
 04717	6.46	7.8	止めてみせるわ!	막아 보이겠어!		我一定拦住它！	needs_chinese_translation	False
-04718	7.8	12.76	セア!うちの力があれば、あのデカブツの中にテレポることもできる!	그래! 내 힘이 있으면 저 덩치 속으로 텔레포트할 수도 있다 아이가!	받아쓰기 대조(2026-10-25 하스피 승인) — «セア» = せや	看我的！有我的力量，就能瞬移进那大家伙里面！	needs_chinese_translation	False
+04718	7.8	12.76	セア!うちの力があれば、あのデカブツの中にテレポることもできる!	그래! 내 힘이 있으면 저 덩치 속으로 텔레포트할 수도 있다 아이가!	받아쓰기 대조(2026-10-25 하스피 승인) — «セア» = せや	对啊！有我的力量，就能传送进那大家伙里面！	needs_chinese_translation	False
 04719	12.76	15.0	それを阻止するのが俺の仕事だ!	그걸 저지하는 게 내 일이다!		阻止你才是我的工作！	needs_chinese_translation	False
 04720	15.64	17.76	今日こそ蹴りをつけさせてもらうぞ!	오늘이야말로 결판을 내겠다!		今天就来个了断！	needs_chinese_translation	False

@@ -4,6 +4,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05817	6.36	8.22	柔術感銘流	유술 간메이류		柔术感铭流	needs_chinese_translation	False
 05818	8.22	11.8	あなたはもうその姿から変わることができない	넌 이제 그 모습에서 변할 수 없어		你已经无法从那形态变回来了	needs_chinese_translation	False
 05819	11.8	14.04	なに	뭐		什么	needs_chinese_translation	False
-05820	14.04	16.86	東道カナメを甘く見ないことね	토다 카나메를 얕보지 않는 게 좋을 거야		可别小看东道卡娜美	needs_chinese_translation	False
+05820	14.04	16.86	東道カナメを甘く見ないことね	토다 카나메를 얕보지 않는 게 좋을 거야		可别小看东堂卡娜美	needs_chinese_translation	False
 05821	16.86	18.4	くそ	젠장		可恶	needs_chinese_translation	False
 05822	18.4	21.24	小作詞が柵に溺れたわね	잔꾀가 제 꾀에 빠졌네		小丫头自投罗网了	needs_chinese_translation	False

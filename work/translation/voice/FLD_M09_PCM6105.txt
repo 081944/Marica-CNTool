@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04688	0.0	1.62	私の勝ち!	내가 이겼어!		我赢了！	needs_chinese_translation	False
-04689	1.62	4.54	工作員レベルやったら、もう楽勝やな	공작원 레벨이라면 식은 죽 먹기다 아이가		只是工作员级别的话，轻松	needs_chinese_translation	False
+04689	1.62	4.54	工作員レベルやったら、もう楽勝やな	공작원 레벨이라면 식은 죽 먹기다 아이가		只是特工级别的话，轻松	needs_chinese_translation	False
 04690	4.54	6.14	これでもう確実ね	이걸로 확실해졌네		这样就稳了	needs_chinese_translation	False
 04691	6.14	9.38	せやな、あいつらはこの村に潜伏してる	그렇지, 그놈들은 이 마을에 잠복해 있다		是啊，那帮人潜伏在这个村里	needs_chinese_translation	False

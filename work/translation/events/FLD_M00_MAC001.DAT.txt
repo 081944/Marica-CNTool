@@ -9,7 +9,7 @@
 [0004] @0x01047e len=28 kind=dialogue | まりかは#1牛肉#0を受け取った | 玛丽卡拿到了#1牛肉#0
 [0005] @0x0104aa len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
 [0006] @0x0104de len=28 kind=dialogue | まりかは#1牛肉#0を奪われた！ | 玛丽卡的#1牛肉#0被抢走了！
-[0007] @0x0104fe len=20 kind=dialogue | 夕飯の#1牛肉#0を！！ | 晚饭的#1牛肉#0！！
+[0007] @0x0104fe len=20 kind=dialogue | 夕飯の#1牛肉#0を！！ | 那可是晚饭的#1牛肉#0！！
 [0008] @0x010522 len=14 kind=dialogue | 特になにもない | 没什么特别的
 [0009] @0x010544 len=12 kind=dialogue | もと国営鉄道 | 原国营铁路
 [0010] @0x010554 len=8 kind=dialogue | 代々木駅 | 代代木站
@@ -45,9 +45,9 @@
 [0040] @0x010a98 len=32 kind=dialogue | 　　　　売ったりしちゃ駄目だよ」 | 　　　　别卖给怪店哦”
 [0041] @0x010ac4 len=22 kind=dialogue | 会社員「夏とは言っても | 职员“虽说是夏天，
 [0042] @0x010ade len=30 kind=dialogue | 　　　　その格好はすごいなぁ」 | 　　　　这身打扮真够可以的”
-[0043] @0x010b08 len=28 kind=dialogue | 会社員「ロッカーや棚なんかに | 职员“储物柜和架子上，
-[0044] @0x010b28 len=28 kind=dialogue | 　　　　アイテムが入っている | 　　　　有时会找到东西，
-[0045] @0x010b48 len=20 kind=dialogue | 　　　　場合がある」 | 　　　　多翻翻吧”
+[0043] @0x010b08 len=28 kind=dialogue | 会社員「ロッカーや棚なんかに | 职员“储物柜和架子里，
+[0044] @0x010b28 len=28 kind=dialogue | 　　　　アイテムが入っている | 　　　　有时会放着道具，
+[0045] @0x010b48 len=20 kind=dialogue | 　　　　場合がある」 | 　　　　多翻翻看”
 [0046] @0x010b66 len=28 kind=dialogue | 会社員「勝手に持っていくのは | 职员“随便拿走东西，
 [0047] @0x010b86 len=22 kind=dialogue | 　　　　泥棒だけどね」 | 　　　　可就是偷了”
 [0048] @0x010ba8 len=30 kind=dialogue | 会社員「信号機が青にならないと | 职员“信号灯不变绿，

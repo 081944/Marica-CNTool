@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01687	0.0	1.8	アキラさん…	아키라 씨…		明……	needs_chinese_translation	False
-01688	1.8	3.56	お気に入り…	아키라 씨…	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «アキラさん»	中意……	needs_chinese_translation	False
+01688	1.8	3.56	お気に入り…	아키라 씨…	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «アキラさん»	明……	needs_chinese_translation	False
 01689	3.56	6.04	代償行為だったらやめてくれよ	대리 만족이라면 그만둬 줘		如果是补偿行为就住手吧	needs_chinese_translation	False
 01690	6.04	7.3	うん	응		嗯	needs_chinese_translation	False
 01691	7.3	9.6	加藤さんと今のアキラさんは	가토 씨와 지금의 아키라 씨는		加藤和现在的明	needs_chinese_translation	False

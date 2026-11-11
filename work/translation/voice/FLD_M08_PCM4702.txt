@@ -53,7 +53,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04235	158.54	163.4	まずこの国の経済体系をそのから破壊することが必要です	먼저 이 나라의 경제 체계를 근본부터 파괴해야 합니다		首先必须把这个国家的经济体系从根基上破坏	needs_chinese_translation	False
 04236	163.4	166.7	不当な中間手数料を取る小売店	부당한 중간 수수료를 챙기는 소매점		收取不当中间手续费的小零售店	needs_chinese_translation	False
 04237	166.7	168.92	資金運用を名目に	자금 운용을 명목으로		以资金运用为名	needs_chinese_translation	False
-04238	168.92	171.72	バータリ的な顧客拡大を図る銀行	주먹구구식으로 고객 확대를 꾀하는 은행	받아쓰기 대조(2026-10-25 하스피 승인) — A·B «場当たり的»	图谋掠夺式扩大客户的银行	needs_chinese_translation	False
+04238	168.92	171.72	バータリ的な顧客拡大を図る銀行	주먹구구식으로 고객 확대를 꾀하는 은행	받아쓰기 대조(2026-10-25 하스피 승인) — A·B «場当たり的»	只顾眼前乱扩大客户的银行	needs_chinese_translation	False
 04239	171.72	176.66	すべて真実の追求をはまぶ憎むべき敵なのです	모두 진실 추구를 가로막는 증오해야 할 적입니다		全都是妨碍追寻真实的可憎敌人	needs_chinese_translation	False
 04240	176.66	182.22	しかしそれらを破壊した暁にはきっとあなたの世界	하지만 그것들을 파괴한 날에는 분명 당신의 세계,		但等破坏了它们，你的世界	needs_chinese_translation	False
 04241	182.22	185.86	すなわち真実の資本主義による公正な経済体系が	즉 진실의 자본주의에 의한 공정한 경제 체계가		也就是基于真实资本主义的公正经济体系	needs_chinese_translation	False

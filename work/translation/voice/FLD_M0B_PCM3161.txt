@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05431	0.0	1.3	遅かったようやな	늦었나 보네		好像来晚了	needs_chinese_translation	False
-05432	1.3	4.42	ええ、薬も重陣も泡になったわ	응, 약도 수인도 거품이 됐어	받아쓰기 대조(2026-10-25 하스피 승인) — «重陣/重鎮» = 獣人	是，药和重阵都化成泡沫了	needs_chinese_translation	False
+05432	1.3	4.42	ええ、薬も重陣も泡になったわ	응, 약도 수인도 거품이 됐어	받아쓰기 대조(2026-10-25 하스피 승인) — «重陣/重鎮» = 獣人	是，药和兽人都化成泡沫了	needs_chinese_translation	False
 05433	4.42	7.58	自分、少しは戦力になったんか?	너, 조금은 전력이 됐어?		你算有点战力了吗？	needs_chinese_translation	False
 05434	7.7	8.96	うん、もちろんさ	응, 물론이지		嗯，当然	needs_chinese_translation	False
 05435	8.96	10.5	まあええ、まあええ	뭐, 됐어, 됐어		行吧，行吧	needs_chinese_translation	False

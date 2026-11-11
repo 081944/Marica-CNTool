@@ -1,0 +1,96 @@
+﻿key,audio_id,wav_duration_s,cue_start,cue_end,wav_exists,timing_ok,round1_fixed,decision,evidence,note
+FLD_M00_PCM0106:00019,FLD_M00_PCM0106,4.64,3.38,4.64,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 稽古→ケイコ(2026-10-25 하스피 승인)
+FLD_M00_PCM0108:00040,FLD_M00_PCM0108,104.75,60.62,63.04,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)
+FLD_M00_PCM0108:00041,FLD_M00_PCM0108,104.75,63.04,67.5,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)
+FLD_M00_PCM0204:00065,FLD_M00_PCM0204,5.97,3.24,5.34,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,娘かよ = 계집애/여자애(딸 아님) — 하스피 불러 줌(2026-10-25 실기)
+FLD_M00_PCM0214:00106,FLD_M00_PCM0214,35.26,27.74,32.12,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 才気→サイキ(게임 글은 サイキ 만 씀)
+FLD_M00_PCM0223:00127,FLD_M00_PCM0223,9.59,4.2,6.18,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,하스피 지시(2026-10-25) — 떨어졌지→당했지
+FLD_M00_PCM0304:00139,FLD_M00_PCM0304,22.04,0.0,1.0,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,マリカネ = マリカ姉 — 00345 와 같게(2026-10-25 하스피 지적 «마리카언니로 바꿨다고»)
+FLD_M00_PCM0502:00238,FLD_M00_PCM0502,14.92,4.94,14.38,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «悪いソロモン»(得意 아님)
+FLD_M00_PCM0512:00275,FLD_M00_PCM0512,39.43,36.5,37.98,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,«죽어서» 아님 — 하스피 불러 줌(2026-10-25 실기)
+FLD_M00_PCM0522:00322,FLD_M00_PCM0522,28.13,0.0,10.56,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,粘土力 = 念動力 오인식(2026-10-25 하스피)
+FLD_M00_PCM0522:00323,FLD_M00_PCM0522,28.13,10.56,12.58,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 粘土力→念動力(다시 받아쓰기)
+FLD_M00_PCM0603:00344,FLD_M00_PCM0603,21.94,20.18,20.66,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,"받아쓰기 오인식 成田→マリカ(용어 프롬프트 다시 받아쓰기 2026-10-25, 하스피 «ㄱㄱ»)"
+FLD_M00_PCM0603:00345,FLD_M00_PCM0603,21.94,20.98,21.62,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,マリカねえ(언니)를 マリカね로 받아씀 — 하스피 불러 줌(2026-10-25)
+FLD_M01_PCM1210:00550,FLD_M01_PCM1210,9.45,4.66,11.06,yes,no,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,뒤에 «따라오고 있어» — 사람 많은 곳을 피함(2026-10-25 하스피)
+FLD_M01_PCM1304:00574,FLD_M01_PCM1304,5.04,0.58,4.68,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받은 거래→거야(2026-10-25 하스피)
+FLD_M01_PCM2510:00852,FLD_M01_PCM2510,8.08,0.0,5.46,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — B·C «サイキ»(幸き 아님) — 01201 사이키와 같음
+FLD_M01_PCM2516:00876,FLD_M01_PCM2516,25.15,11.8,16.68,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «よう事情わかってへん»
+FLD_M01_PCM8906:01090,FLD_M01_PCM8906,9.53,2.0,4.0,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «どじったぜ»(どうした 아님)
+FLD_M02_PCM3404:01298,FLD_M02_PCM3404,24.86,21.84,23.6,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «かまんはややで» = 構うのは嫌や
+FLD_M02_PCM4503:01379,FLD_M02_PCM4503,17.81,13.4,14.94,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·B «ヘリクツ»(エリクス 아님)
+FLD_M02_PCM4504:01385,FLD_M02_PCM4504,21.11,7.44,9.58,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,"받아쓰기 대조(2026-10-25 하스피 승인) — A «イカレタカタギヤ» = 堅気(일반인), 직함 아님"
+FLD_M02_PCM4605:01426,FLD_M02_PCM4605,19.31,14.82,19.12,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — C «非難»
+FLD_M02_PCM5001:01473,FLD_M02_PCM5001,33.67,0.0,4.32,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «アクト» = ファクト
+FLD_M02_PCM7201:01658,FLD_M02_PCM7201,45.78,9.72,12.84,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A «メタカフェやさかい» = 풀 메탈 카페(TITLE 장소 이름)
+FLD_M02_PCM7205:01688,FLD_M02_PCM7205,18.02,1.8,3.56,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «アキラさん»
+FLD_M03_PCM0801:01745,FLD_M03_PCM0801,11.75,2.08,4.3,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 장소 이름 加妻新島(메뉴 «가쓰마신지마»)과 통일
+FLD_M03_PCM0804:01751,FLD_M03_PCM0804,27.12,5.52,14.4,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 従人→獣人(다시 받아쓰기)
+FLD_M03_PCM0806:01760,FLD_M03_PCM0806,157.26,5.88,12.82,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 従人→獣人(다시 받아쓰기)
+FLD_M03_PCM1102:01859,FLD_M03_PCM1102,108.16,103.1,105.22,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 才気→サイキ
+FLD_M03_PCM1102:01861,FLD_M03_PCM1102,108.16,107.48,107.94,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 재작업 확정 «上位»
+FLD_M03_PCM2202:01933,FLD_M03_PCM2202,33.96,10.96,13.24,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 アルカ→オルガ(다시 받아쓰기)
+FLD_M03_PCM2202:01936,FLD_M03_PCM2202,33.96,24.02,29.3,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 アルカ→オルガ(다시 받아쓰기)
+FLD_M03_PCM2203:01944,FLD_M03_PCM2203,17.46,13.98,17.46,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 サンキン→サイキ(다시 받아쓰기)
+FLD_M03_PCM5954:02244,FLD_M03_PCM5954,13.03,4.88,6.88,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 再起因→サイキ(다시 받아쓰기)
+FLD_M03_PCM7801:02439,FLD_M03_PCM7801,29.64,0.92,3.14,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,이름 통일(다른 줄 전부 프랑소와즈)
+FLD_M04_PCM2104:02499,FLD_M04_PCM2104,17.03,6.72,12.18,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 再起→サイキ(다시 받아쓰기 «主会にして、サイキ»)
+FLD_M04_PCM2104:02500,FLD_M04_PCM2104,17.03,12.84,13.38,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 再起→サイキ(다시 받아쓰기)
+FLD_M04_PCM7504:02836,FLD_M04_PCM7504,27.81,0.0,2.86,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 «あ、げんにぃ…» 를 아키라로 옮김 → 겐니
+FLD_M04_PCM7602:02861,FLD_M04_PCM7602,12.1,3.76,5.24,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,이름 통일 ゲンにぃ = 겐니(다른 줄 전부)
+FLD_M04_PCM7607:02875,FLD_M04_PCM7607,59.0,2.46,4.24,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,이름 통일 ゲンにぃ = 겐니
+FLD_M04_PCM9001:02902,FLD_M04_PCM9001,4.39,0.0,4.18,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 かぶやき→カブラギ(다시 받아쓰기 2026-10-25)
+FLD_M04_PCM9104:02943,FLD_M04_PCM9104,105.8,91.98,95.74,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 번역 칸이 비고 메모에 번역이 들어 있었음
+FLD_M04_PCM9104:02944,FLD_M04_PCM9104,105.8,95.74,99.44,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 번역 칸이 비고 메모에 번역이 들어 있었음
+FLD_M04_PCM9110:02981,FLD_M04_PCM9110,21.1,13.74,17.06,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 稽古→ケイコ — 앞 음성 «하이지마 케이코의 것»(2026-10-25 하스피 승인)
+FLD_M04_PCM9110:02983,FLD_M04_PCM9110,21.1,18.92,20.54,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 稽古→ケイコ(2026-10-25 하스피 승인)
+FLD_M05_PCM0856:03047,FLD_M05_PCM0856,54.55,48.78,54.78,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·B «西孫» = 西馬込(01685 니시마고메)
+FLD_M05_PCM0857:03048,FLD_M05_PCM0857,22.52,0.0,2.5,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «痛っ»(見た 아님)
+FLD_M05_PCM3605:03408,FLD_M05_PCM3605,3.89,0.0,2.0,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — B «銃声» — 비명 직후
+FLD_M05_PCM3804:03426,FLD_M05_PCM3804,7.05,1.26,3.74,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A «カナメっちゅうやつ»
+FLD_M05_PCM3902:03440,FLD_M05_PCM3902,39.1,7.22,11.44,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «生産機» = 精算機(せいさんき)
+FLD_M07_PCM4108:03992,FLD_M07_PCM4108,1.13,0.0,0.4,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,"받아쓰기 오인식 この目→カナメ(다시 받아쓰기, 0.4초 부르는 소리)"
+FLD_M07_PCM4202:04015,FLD_M07_PCM4202,11.6,0.0,1.0,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 カノメ→カナメ(다시 받아쓰기)
+FLD_M07_PCM4204:04026,FLD_M07_PCM4204,12.62,9.2,10.04,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «カナメ»(카노메 아님)
+FLD_M07_PCM4208:04038,FLD_M07_PCM4208,10.98,0.0,3.0,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «鎧が»(くっくっ 아님)
+FLD_M07_PCM4208:04040,FLD_M07_PCM4208,10.98,5.38,8.58,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·B «東堂カナメ»
+FLD_M07_PCM4215:04052,FLD_M07_PCM4215,2.03,0.0,2.0,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 鹿野目→カナメ(다시 받아쓰기)
+FLD_M07_PCM4453:04058,FLD_M07_PCM4453,44.66,23.04,27.04,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — C «ライトバン»
+FLD_M07_PCM4508:04076,FLD_M07_PCM4508,34.06,33.02,33.62,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «悪いね»
+FLD_M07_PCM5902:04083,FLD_M07_PCM5902,10.52,0.0,9.08,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «ファクト機関» · 이름 카네모토
+FLD_M08_PCM2751:04141,FLD_M08_PCM2751,32.79,0.0,3.3,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «直子»
+FLD_M08_PCM2751:04146,FLD_M08_PCM2751,32.79,25.68,32.28,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «生地» = なまじ
+FLD_M08_PCM3754:04179,FLD_M08_PCM3754,28.44,12.3,13.48,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 カノメ→カナメ(다시 받아쓰기)
+FLD_M08_PCM4702:04238,FLD_M08_PCM4702,202.78,168.92,171.72,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·B «場当たり的»
+FLD_M08_PCM4901:04282,FLD_M08_PCM4901,5.82,0.0,2.24,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A «ずれ寄った» = ずれよった
+FLD_M08_PCM4908:04312,FLD_M08_PCM4908,33.36,0.0,5.9,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «カイゾウ獣人»
+FLD_M08_PCM5302:04437,FLD_M08_PCM5302,30.12,4.54,7.82,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «そないな場所»
+FLD_M08_PCM5610:04572,FLD_M08_PCM5610,2.45,0.0,1.32,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «信長» 이어짐
+FLD_M08_PCM5702:04597,FLD_M08_PCM5702,1.04,0.0,1.04,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 재작업 확정 — 빈 번역 채움
+FLD_M08_PCM5706:04608,FLD_M08_PCM5706,7.47,0.0,3.8,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «間にとっと» = マニトット(04559·04610 이름)
+FLD_M08_PCM8201:04642,FLD_M08_PCM8201,20.32,7.04,9.04,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — B «装甲姉妹» = TITLE «装甲姉妹のアジト»(장갑 자매)
+FLD_M09_PCM6106:04693,FLD_M09_PCM6106,20.0,2.68,9.12,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 재작업 확정 «予知した太陽»(対応 아님) — 04083 태양
+FLD_M09_PCM6310:04718,FLD_M09_PCM6310,17.8,7.8,12.76,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «セア» = せや
+FLD_M0A_PCM0651:04824,FLD_M0A_PCM0651,20.21,5.4,6.84,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — C «蘭の姉、装甲姉妹リン»
+FLD_M0A_PCM0651:04828,FLD_M0A_PCM0651,20.21,13.06,14.78,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — C «テレポるしかあらへん»
+FLD_M0A_PCM4652:04880,FLD_M0A_PCM4652,42.93,14.48,21.16,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·B 같음
+FLD_M0A_PCM8007:04941,FLD_M0A_PCM8007,18.65,10.18,11.78,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «装甲姉妹»
+FLD_M0A_PCM8101:04955,FLD_M0A_PCM8101,10.89,3.14,4.36,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A «カナメお嬢様»
+FLD_M0A_PCM8413:04992,FLD_M0A_PCM8413,12.05,0.0,3.96,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «気迫» = 希薄(04464 희박과 같음)
+FLD_M0B_PCM1553:04995,FLD_M0B_PCM1553,11.18,0.0,1.6,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «うみやうみや» = 海や
+FLD_M0B_PCM1752:05034,FLD_M0B_PCM1752,14.34,7.96,12.04,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — C «人工太陽の例»
+FLD_M0B_PCM2557:05282,FLD_M0B_PCM2557,63.83,43.62,46.36,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A «継承» = 警鐘(05276)
+FLD_M0B_PCM2559:05311,FLD_M0B_PCM2559,11.15,7.28,8.84,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·B «つよし»(01139 츠요시)
+FLD_M0B_PCM3058:05374,FLD_M0B_PCM3058,1.23,0.0,1.06,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «見張る境に»
+FLD_M0B_PCM3152:05410,FLD_M0B_PCM3152,2.43,0.0,2.18,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «神崎マリカ» · 이름 칸자키
+FLD_M0B_PCM3155:05417,FLD_M0B_PCM3155,5.35,2.14,5.18,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «十人/獣神» = 獣人
+FLD_M0B_PCM3158:05425,FLD_M0B_PCM3158,4.91,1.28,4.54,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «獣神/重鎮» = 獣人
+FLD_M0B_PCM3159:05426,FLD_M0B_PCM3159,3.95,0.0,1.72,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «東堂カナメ»
+FLD_M0B_PCM3161:05432,FLD_M0B_PCM3161,23.21,1.3,4.42,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — «重陣/重鎮» = 獣人
+FLD_M0B_PCM3853:05464,FLD_M0B_PCM3853,46.3,2.88,5.38,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «サイキ»
+FLD_M0B_PCM4056:05523,FLD_M0B_PCM4056,30.59,18.4,22.34,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 이름 표기 카네모토·칸자키
+SEN_P00_PCM0073:05661,SEN_P00_PCM0073,4.19,0.0,4.19,yes,yes,no,confirmed_ok,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — 같은 글자 수백 개 되풀이 → 짧게
+SEN_P01_PCM0140:05726,SEN_P01_PCM0140,4.06,0.0,1.5,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «何!?»
+SEN_P01_PCM0145:05732,SEN_P01_PCM0145,4.06,0.0,3.8,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 대조(2026-10-25 하스피 승인) — A·C «ウゼェ»
+SEN_P01_PCM0152:05743,SEN_P01_PCM0152,2.43,0.0,2.0,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 開き当たる→アキラさん(다시 받아쓰기)
+SEN_P02_PCM0212:05790,SEN_P02_PCM0212,36.71,0.0,6.4,yes,yes,yes,round1_corrected,WAV + KR reference + upstream_correction_note + ROM context,받아쓰기 오인식 才気→サイキ(다시 받아쓰기)

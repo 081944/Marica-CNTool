@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04610	0.0	5.48	影踏みから渡されたディスクも、マニトットの体とともに泡と化していた。	그림자밟기에게서 받은 디스크도 마니토드의 몸과 함께 거품이 되어 있었다.		影踏交给的光盘，也随马尼托德的身体一起化成泡沫了。	needs_chinese_translation	False
+04610	0.0	5.48	影踏みから渡されたディスクも、マニトットの体とともに泡と化していた。	그림자밟기에게서 받은 디스크도 마니토드의 몸과 함께 거품이 되어 있었다.		影踏交给的光盘，也随玛尼托特的身体一起化成泡沫了。	needs_chinese_translation	False

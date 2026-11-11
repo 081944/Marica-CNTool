@@ -7,7 +7,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02352	9.92	12.82	それが私トゥルーマンだ	그것이 바로 나, 트루먼이다		就是我楚门	needs_chinese_translation	False
 02353	12.82	16.26	逃げへんとはさすがに親玉やな	도망 안 가는 거 보니 역시 두목답네		居然不逃，不愧是头目	needs_chinese_translation	False
 02354	16.26	20.28	力を持たないあなたが愚かね	힘도 없으면서 여기 있다니 어리석네요		没有力量的你真愚蠢	needs_chinese_translation	False
-02355	20.28	23.14	調子の温泉宿で	그때의 그 온천 여관에서		在调子的温泉旅馆	needs_chinese_translation	False
+02355	20.28	23.14	調子の温泉宿で	그때의 그 온천 여관에서		在铫子的温泉旅馆	needs_chinese_translation	False
 02356	23.14	27.8	あの時仕掛けておけばこんな事態にはならなかった	그때 손을 썼더라면 이런 사태는 벌어지지 않았을 텐데		那时动手就不会变成这样	needs_chinese_translation	False
 02357	27.8	32.56	全ては俺のミスだ	전부 내 실수다		全是我的失误	needs_chinese_translation	False
 02358	32.56	39.38	こんなに自分を責めたのは何十年ぶりかな	이렇게 자신을 탓한 게 몇십 년 만인지		几十年没这么自责了	needs_chinese_translation	False

@@ -2,7 +2,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01655	0.0	5.02	目覚めたようやな	깨어난 모양이네		好像醒了	needs_chinese_translation	False
 01656	5.02	7.26	驚いた?	놀랐나?		吓到了？	needs_chinese_translation	False
 01657	8.4	9.72	もう安心してええんよ	이제 안심해도 된데이		已经可以安心了	needs_chinese_translation	False
-01658	9.72	12.84	ここはメタカフェ屋坂井	여기는 메타카페니까	받아쓰기 대조(2026-10-25 하스피 승인) — A «メタカフェやさかい» = 풀 메탈 카페(TITLE 장소 이름)	这里是全金属咖啡馆，坂井家的	needs_chinese_translation	False
+01658	9.72	12.84	ここはメタカフェ屋坂井	여기는 메타카페니까	받아쓰기 대조(2026-10-25 하스피 승인) — A «メタカフェやさかい» = 풀 메탈 카페(TITLE 장소 이름)	这里可是全金属咖啡馆	needs_chinese_translation	False
 01659	12.84	15.22	アキラ	아키라		明	needs_chinese_translation	False
 01660	15.22	17.36	そうか	그렇구나		这样	needs_chinese_translation	False
 01661	17.36	19.74	俺は助かったのか	나는 살았구나		我得救了吗	needs_chinese_translation	False

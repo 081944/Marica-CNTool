@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05726	0.0	1.5	ブゥゥゥゥゥゥ~~~	뭐!?	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «何!?»	呜——	needs_chinese_translation	False
+05726	0.0	1.5	ブゥゥゥゥゥゥ~~~	뭐!?	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «何!?»	什么！？	needs_chinese_translation	False
 05727	1.5	2.5	なにっ!?	뭐이!?		什么！？	needs_chinese_translation	False

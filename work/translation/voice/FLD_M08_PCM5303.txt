@@ -3,6 +3,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04446	0.94	3.2	イタズラな慈悲は相手を傷つけるだけ	부질없는 자비는 상대를 상처 입힐 뿐이야		半吊子的慈悲只会伤到对方	needs_chinese_translation	False
 04447	3.9	4.6	神崎さん	칸자키 씨		神崎	needs_chinese_translation	False
 04448	4.6	6.1	そんなこと言ったって!	그런 말을 해도!		就算你这么说！	needs_chinese_translation	False
-04449	6.54	10.24	まぁ、山木くんがいきなり情緒不安定になったのも事実だから	뭐, 야마키 군이 갑자기 정서불안이 된 것도 사실이니까		不过山木突然情绪不稳也是事实	needs_chinese_translation	False
+04449	6.54	10.24	まぁ、山木くんがいきなり情緒不安定になったのも事実だから	뭐, 야마키 군이 갑자기 정서불안이 된 것도 사실이니까		不过八卷突然情绪不稳也是事实	needs_chinese_translation	False
 04450	10.56	12.7	全部を神崎さんのせいにもできないけど	전부 칸자키 씨 탓으로 돌릴 수도 없지만		也不能全怪神崎	needs_chinese_translation	False
 04451	13.44	15.24	とにかく、連れ戻してくる!	아무튼, 데려올게!		总之，我去把他带回来！	needs_chinese_translation	False

@@ -2,6 +2,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03244	0.0	2.94	本には詳しい住所まで載ってなかったけど	책에는 자세한 주소까지는 안 실려 있었지만		书上没写到详细地址	needs_chinese_translation	False
 03245	2.94	5.68	今世紀最大の超能力者やろ?	금세기 최대의 초능력자잖아?		他是本世纪最强的超能力者吧？	needs_chinese_translation	False
 03246	5.68	8.32	聞き込みで住んでる場所は分かるはずや	탐문하면 사는 곳은 알 수 있을 거야		打听一下应该能知道他住哪	needs_chinese_translation	False
-03247	8.32	13.62	問題は、ヤマキ君って人が仲間になってくれるかどうかだけど	문제는 야마키 군이라는 사람이 동료가 되어 줄지 어떨지인데		问题是那个叫山木的人肯不肯入伙	needs_chinese_translation	False
+03247	8.32	13.62	問題は、ヤマキ君って人が仲間になってくれるかどうかだけど	문제는 야마키 군이라는 사람이 동료가 되어 줄지 어떨지인데		问题是那个叫八卷的人肯不肯入伙	needs_chinese_translation	False
 03248	13.62	15.5	グダグダ抜かすようやったら	질질 끌면서 빼면		要是他啰啰嗦嗦	needs_chinese_translation	False
 03249	15.5	19.0	力ずくでも引っ張ったる境に安心し	억지로라도 끌고 갈 테니까 안심해		就算硬来也把他拉过来，放心吧	needs_chinese_translation	False

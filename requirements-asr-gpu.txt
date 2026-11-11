@@ -1,0 +1,21 @@
+# Project-local GPU ASR environment (RTX 2070 8 GiB / CUDA 12 / cuDNN 9).
+# Use Python 3.12.x: the CTranslate2 and av Windows wheels used here do not
+# ship for the machine's default 3.13/3.14 interpreters.
+#
+#   py -3.12 -m venv work/asr/venv
+#   work/asr/venv/Scripts/python.exe -m pip install -r requirements-asr-gpu.txt
+#   work/asr/venv/Scripts/python.exe tools/fetch-asr-model.py
+#   work/asr/venv/Scripts/python.exe tools/fetch-asr-model.py --model Systran/faster-whisper-large-v3
+#
+# On Windows the CUDA runtime DLLs come from the pip wheels below rather than
+# from a system CUDA Toolkit; tools/asr-proofread.py adds their bin/ folders to
+# the DLL search path before importing faster_whisper.  No audio leaves the
+# machine; model weights and drafts stay under the gitignored work/asr/.
+
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+huggingface-hub==0.25.2
+av==13.1.0
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.28.1.4
+nvidia-cuda-nvrtc-cu12==12.9.86

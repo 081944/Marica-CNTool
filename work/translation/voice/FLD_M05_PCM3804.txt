@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03425	0.0	1.26	カブラギさんだ	카부라기 씨야		是镝木先生	needs_chinese_translation	False
-03426	1.26	3.74	このめっちゅうやつの親父	카나메라는 녀석의 아버지	받아쓰기 대조(2026-10-25 하스피 승인) — A «カナメっちゅうやつ»	那个爱显摆家伙的老爹	needs_chinese_translation	False
+03426	1.26	3.74	このめっちゅうやつの親父	카나메라는 녀석의 아버지	받아쓰기 대조(2026-10-25 하스피 승인) — A «カナメっちゅうやつ»	卡娜美那丫头的老爹	needs_chinese_translation	False
 03427	3.74	5.8	脱税でもしたんかいな	탈세라도 했나		是不是逃税了	needs_chinese_translation	False
 03428	5.8	6.84	さあ	글쎄		谁知道	needs_chinese_translation	False

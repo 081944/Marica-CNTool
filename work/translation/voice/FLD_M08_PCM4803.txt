@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04258	0.0	4.52	報告によると3人組のサイキが首を突っ込んできたらしいな	보고에 따르면 3인조 사이키가 끼어들었다는군		据报告，有三个超能力者插手进来了	needs_chinese_translation	False
+04258	0.0	4.52	報告によると3人組のサイキが首を突っ込んできたらしいな	보고에 따르면 3인조 사이키가 끼어들었다는군		据报告，有三个赛琪插手进来了	needs_chinese_translation	False
 04259	4.52	8.42	そうだ、次期この本部にも姿を現すかもね	그래, 다음엔 이 본부에도 모습을 드러낼지도 몰라		是啊，下次说不定还会出现在这个本部	needs_chinese_translation	False
 04260	8.42	10.04	それはないだろう	그럴 리 없겠지		那不会吧	needs_chinese_translation	False
 04261	10.04	12.6	この場所は秘密になっている	이 장소는 비밀로 돼 있다		这地方是保密的	needs_chinese_translation	False

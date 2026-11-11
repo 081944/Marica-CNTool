@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00507	0.0	2.0	アキラさん	아키라 씨		明小姐	needs_chinese_translation	False
+00507	0.0	2.0	アキラさん	아키라 씨		明	needs_chinese_translation	False
 00508	2.0	4.0	自分がやるんか?	네가 할 거냐?		你要自己来吗？	needs_chinese_translation	False
 00509	4.0	6.0	せやな	그래야지		是啊	needs_chinese_translation	False
 00510	6.0	10.0	鉄砲にはPKバリアーが一番やしな	총에는 PK배리어가 제일이지		对枪来说ＰＫ屏障最管用	needs_chinese_translation	False

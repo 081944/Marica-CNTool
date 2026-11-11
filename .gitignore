@@ -8,6 +8,7 @@
 !/README.md
 !/requirements.txt
 !/requirements-asr.txt
+!/requirements-asr-gpu.txt
 
 # --- 1. Documentation ---
 !/docs/
@@ -46,6 +47,8 @@
 !/analysis/file-manifest.csv
 !/analysis/translation-sentence-groups.csv
 !/analysis/translation-context-exceptions.csv
+!/analysis/semantic-proofread/
+!/analysis/semantic-proofread/*.csv
 !/analysis/text-supplement-layout.csv
 !/analysis/localization-images.csv
 !/analysis/image-layout.csv

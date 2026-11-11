@@ -2,4 +2,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01484	0.0	1.24	嘘?	거짓말?		真的？	needs_chinese_translation	False
 01485	1.24	2.5	なんやて?	뭐라꼬?		什么？	needs_chinese_translation	False
 01486	2.5	3.86	ん?	응?		嗯？	needs_chinese_translation	False
-01487	3.86	4.94	ファクト期間!	팩트 기관!		法克特！	needs_chinese_translation	False
+01487	3.86	4.94	ファクト期間!	팩트 기관!		法克特机关！	needs_chinese_translation	False

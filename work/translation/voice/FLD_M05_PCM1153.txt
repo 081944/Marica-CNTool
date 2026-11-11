@@ -2,6 +2,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03154	0.0	1.88	マリカ、本気か?	마리카, 진심이야?		玛丽卡，你是认真的？	needs_chinese_translation	False
 03155	2.82	3.02	うん。	응.		嗯。	needs_chinese_translation	False
 03156	4.0	5.7	神崎さんの判断は正しいわ。	칸자키 씨의 판단이 맞아.		神崎的判断是对的。	needs_chinese_translation	False
-03157	6.4	8.74	ヤマキ君は何の戦力にもなっていないんだし、	야마키 군은 아무 전력도 안 되고 있고,		山木根本算不上什么战力，	needs_chinese_translation	False
+03157	6.4	8.74	ヤマキ君は何の戦力にもなっていないんだし、	야마키 군은 아무 전력도 안 되고 있고,		八卷根本算不上什么战力，	needs_chinese_translation	False
 03158	9.68	11.36	これからは戦いも厳しくなるわ。	앞으로는 전투도 힘들어질 거야.		往后的战斗会更艰难。	needs_chinese_translation	False
 03159	12.24	13.64	彼を守ってる余裕なんて。	그를 지켜 줄 여유 같은 건.		哪有余力保护他。	needs_chinese_translation	False

@@ -1,0 +1,110 @@
+﻿chain,key,new_text,reason
+events,FLD_M00_MAC000.DAT.txt:0001,玛丽卡“请给我,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0004,玛丽卡拿到了#1牛肉#0,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0007,那可是晚饭的#1牛肉#0！！,语义补全：承接 0006「牛肉被抢走」，补出「那可是晚饭的…！！」；宽度 20 正好贴合槽位
+events,FLD_M00_MAC001.DAT.txt:0007,那可是晚饭的#1牛肉#0！！,语义补全：承接 0006「牛肉被抢走」，补出「那可是晚饭的…！！」；宽度 20 正好贴合槽位
+events,FLD_M00_MAC000.DAT.txt:0012,玛丽卡从贝克那里收到了#1两件物品#0,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0013,玛丽卡被抢走了#1光盘#0和#1阀门#0！,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0014,玛丽卡收到了#1光盘#0和#1阀门#0,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0015,玛丽卡把#1牛肉#0递给了妈妈,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0017,　　　在屋里等哦”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0018,永美“欢迎回来，玛丽卡”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0019,永美“说起来……那工厂旧址,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0021,玛丽卡把影踏交给她的光盘,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0023,但光盘没有被识别出来,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0024,玛丽卡从书架上,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0025,抽出了《超能力的世纪》,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0026,玛丽卡从妈妈那里拿到了#1父亲的文件#0,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0028,玛丽卡取出了#1祖母的护身符#0,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0030,像共鸣般一同亮了起来！！,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0032,阴森的工厂旧址……,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0035,但家里没人,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0038,职员“你这身制服，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0040,　　　　别卖给怪店哦”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0042,　　　　这身打扮真够可以的”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC001.DAT.txt:0043,职员“储物柜和架子里，,修正误译：ロッカーや棚なんかに 为「储物柜和架子里」，非「架子上」
+events,FLD_M00_MAC001.DAT.txt:0044,　　　　有时会放着道具，,修正误译：アイテムが入っている 是「放着道具」，非「找到东西」
+events,FLD_M00_MAC001.DAT.txt:0045,　　　　多翻翻看”,与 0043/0044 同组，保留更自然的「多翻翻看」
+events,FLD_M00_MAC000.DAT.txt:0046,职员“随便拿走东西，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0047,　　　　可就是偷了”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0050,职员“冬木堂卖的东西好，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0051,　　　　而且不用的东西，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0052,　　　　也会收购哦”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0055,　　　　它钻进工厂去了”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0056,职员“最近这工厂里,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0057,　　　　有可疑的人出没”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0059,小孩“嗯？什么？”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0060,小孩“这地方阴森森的，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0061,　　　好像会钻出什么”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0063,　　　走进这工厂里了”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0064,补习生“冬木堂,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0065,　　　　　常进新货”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0068,　　　　　货也会变”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0071,　　　　　又能换来什么？,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0072,　　　　　谁知道……”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0073,补习生“代代木一带,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0074,　　　　　补习班多，本地孩子,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0075,　　　　　备考也轻松！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0077,　　　　　这站就能去吧？”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0078,补习生“冬木堂啊，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0079,　　　　　是连锁折扣店，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0080,　　　　　各个城区都有呢”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0081,补习班“去冬木堂？,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0082,　　　　左转直走就到！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0083,警察“冬木堂？就在这儿旁边”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0084,警察“袭警凶手必抓！,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0085,　　　替町川巡警报仇！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0086,警察“袭警案的线索,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0087,　　　还找不到！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0088,警察“起火的制药厂旧址,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0091,　　　往下是机密”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0092,主妇“冬木堂？,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0093,　　　沿这条路往左直走，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0094,　　　到头往上走就到了”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0095,主妇“怪狗？从这里直走，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0096,　　　第四个路口往下拐，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0097,　　　就到”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0100,　　　最近没见着呢”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0101,主妇“听说啊，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0102,　　　失火的工厂旧址，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0103,　　　有恐怖分子出没呢”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0104,主妇“代代木这地方，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0105,　　　没商店街真不便”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0110,　　　　买去啦！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0112,晴美“妈妈在厨房里哦！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0115,主妇“今天晚饭吃什么好呢”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0116,主妇“今天晚饭吃什么好呢……,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0117,　　　哎呀，都这个点了！？”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0118,职员“好累啊……”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0121,小孩“就算在公园玩,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0122,　　　也没劲”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0124,晴美“埃吉普托，埃吉普托！！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0125,永美“去涩谷从车站走就好”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0127,　　　到柜台来找我”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0128,玛丽卡“不能在家里打……！”,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0131,在粉碎法克特的阴谋前，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0132,我不能连累家人,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0147,暂时没发现,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0148,有用的东西,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0152,从前父亲参加社团时,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0153,用过的东西,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0158,在粉碎法克特的阴谋前，,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0159,我不能连累家人,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0160,玛丽卡来处理,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0161,明来处理,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,FLD_M00_MAC000.DAT.txt:0163,暂不休息,M00 重复资源对齐：以 FLD_M00_MAC001 为准（全库同日文多数译法；MAC000 为孤立分叉）
+events,SEN_SEN_DATA.DAT.txt:0390,　变成了#1ＰＫ炸弹#0！,技能名对齐菜单 ＰＫボム→ＰＫ炸弹
+events,SEN_SEN_DATA.DAT.txt:0391,　ＰＫ火焰和ＰＫ暴雪,技能名对齐菜单 ＰＫブリザード→ＰＫ暴雪
+events,SEN_SEN_DATA.DAT.txt:0392,　变成了#1ＰＫ粉碎#0！,技能名对齐菜单 ＰＫクラッシュ→ＰＫ粉碎
+events,SEN_SEN_DATA.DAT.txt:0394,　变成了#1ＰＫ破坏弹#0！,技能名对齐菜单 ＰＫバスター→ＰＫ破坏弹
+events,SEN_SEN_DATA.DAT.txt:0395,　ＴＰ重击和霞命碎,技能名对齐菜单 ＴＰバッティング→ＴＰ重击
+events,SEN_SEN_DATA.DAT.txt:0397,　ＴＰ重击和心中碎,技能名对齐菜单 ＴＰバッティング→ＴＰ重击
+events,FLD_M01_MAC004.DAT.txt:0170,使出了ＰＫ治愈,技能名对齐菜单 ＰＫヒーリング→ＰＫ治愈
+events,FLD_M01_MAC005.DAT.txt:0170,使出了ＰＫ治愈,技能名对齐菜单 ＰＫヒーリング→ＰＫ治愈
+events,TITLE.BIN.txt:0019,爸爸单位,场所名统一：与 SEN_SEN_DATA 0112 一致；宽度 8 = 槽位 8
+events,TITLE.BIN.txt:0023,唱片店,场所名统一：ＣＤ店→唱片店；宽度 6 = 槽位 6
+events,TITLE.BIN.txt:0030,商务酒店,场所名统一：商务饭店→商务酒店；宽度 8 ≤ 槽位 14
+events,TITLE.BIN.txt:0043,修女布商仓库,场所名统一：全库 4 处用「修女布商仓库」；宽度 12 ≤ 槽位 18
+events,TITLE.BIN.txt:0046,套餐店,场所名统一：定食屋→套餐店；宽度 6 = 槽位 6
+events,TITLE.BIN.txt:0090,加莉娜之笛,道具名统一：与 SEN_SEN_DATA 0842 一致；宽度 10 ≤ 槽位 12
+events,SEN.BIN.txt:0005,没有战斗中能用的道具！,同一日文系统消息统一；宽度 22 ≤ 槽位 34

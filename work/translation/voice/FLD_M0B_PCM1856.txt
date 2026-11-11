@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05062	0.0	0.58	トゥルーマン。	트루먼.		楚门。	needs_chinese_translation	False
-05063	1.2	4.18	今、三人のサイキと風呂場で会ってきたよ。	지금 세 명의 사이키와 욕실에서 만나고 왔어.		刚才在澡堂碰见了那三个超能力者。	needs_chinese_translation	False
-05064	4.68	7.06	すぐに、新鋭隊の手配をしましょう。	바로 신예대를 준비시키겠습니다.		马上安排新锐队吧。	needs_chinese_translation	False
+05063	1.2	4.18	今、三人のサイキと風呂場で会ってきたよ。	지금 세 명의 사이키와 욕실에서 만나고 왔어.		刚才在澡堂碰见了那三个赛琪。	needs_chinese_translation	False
+05064	4.68	7.06	すぐに、新鋭隊の手配をしましょう。	바로 신예대를 준비시키겠습니다.		马上安排亲卫队吧。	needs_chinese_translation	False
 05065	7.62	9.86	いや、それには及ばん。	아니, 그럴 필요 없다.		不，不必了。	needs_chinese_translation	False
 05066	10.34	11.0	トゥルーマン。	트루먼.		楚门。	needs_chinese_translation	False
 05067	11.42	13.38	あいつらも休暇の最中のようだ。	그 애들도 휴가 중인 모양이다.		他们好像也在休假。	needs_chinese_translation	False

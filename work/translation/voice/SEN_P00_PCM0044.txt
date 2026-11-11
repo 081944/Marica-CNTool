@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05627	0.0	1.32	テレポーションバッティング!	텔레포테이션 배팅!		瞬移轰击！	needs_chinese_translation	False
+05627	0.0	1.32	テレポーションバッティング!	텔레포테이션 배팅!		传送轰击！	needs_chinese_translation	False

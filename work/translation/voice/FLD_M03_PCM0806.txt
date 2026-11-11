@@ -1,12 +1,12 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-01758	0.0	4.04	脱走者追跡指令を下した工作員たちの行方が判明しました	탈주자 추적 지령을 내린 공작원들의 행방이 판명됐습니다		已查明下达追捕逃亡者指令的工作员们的下落	needs_chinese_translation	False
+01758	0.0	4.04	脱走者追跡指令を下した工作員たちの行方が判明しました	탈주자 추적 지령을 내린 공작원들의 행방이 판명됐습니다		已查明下达追捕逃亡者指令的特工们的下落	needs_chinese_translation	False
 01759	4.04	5.88	おおあそうか	오오, 그런가		哦，这样	needs_chinese_translation	False
-01760	5.88	12.82	管理班の報告によると工作員82号91号従人ソロモン	관리반 보고에 따르면 공작원 82호, 91호, 수인 솔로몬,	받아쓰기 오인식 従人→獣人(다시 받아쓰기)	据管理班报告，工作员82号、91号、随从所罗门	needs_chinese_translation	False
+01760	5.88	12.82	管理班の報告によると工作員82号91号従人ソロモン	관리반 보고에 따르면 공작원 82호, 91호, 수인 솔로몬,	받아쓰기 오인식 従人→獣人(다시 받아쓰기)	据管理班报告，特工82号、91号、兽人所罗门	needs_chinese_translation	False
 01761	12.82	19.5	以上3名の生命反応は先日20時35分過ぎより途絶えたままとのことです	이상 3명의 생명 반응은 일전 20시 35분 지나서부터 끊긴 채라고 합니다		以上3人的生命反应自前天20点35分后消失	needs_chinese_translation	False
 01762	19.5	24.34	君の報告は常に正確だったな	자네 보고는 늘 정확했지		你的报告一向准确	needs_chinese_translation	False
 01763	24.34	27.04	ありがとうございますトゥルーマン	감사합니다, 트루먼		谢谢，楚门	needs_chinese_translation	False
 01764	27.04	29.62	しかし納得がいかん	하지만 납득이 안 간다		但我无法接受	needs_chinese_translation	False
-01765	30.0	33.14	新聞を読んでも工作員が倒された事件などは載っとらん	신문을 읽어도 공작원이 쓰러졌다는 사건 같은 건 실려 있지 않아		报纸上也没登工作员被打倒的事	needs_chinese_translation	False
+01765	30.0	33.14	新聞を読んでも工作員が倒された事件などは載っとらん	신문을 읽어도 공작원이 쓰러졌다는 사건 같은 건 실려 있지 않아		报纸上也没登特工被打倒的事	needs_chinese_translation	False
 01766	33.14	34.7	大新聞にだぞ	대형 신문에도 말이다		还是大报	needs_chinese_translation	False
 01767	34.7	36.62	ニュースでもやっとらん	뉴스에서도 안 나온다		新闻也没播	needs_chinese_translation	False
 01768	36.62	36.9	はい	네		是	needs_chinese_translation	False
@@ -21,7 +21,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01777	60.0	65.24	3 名 は その 処理 に 向かっ た と の こと で そいつ に やら れ た の か おそらく	3명은 그 처리를 하러 갔다고 하니, 그 녀석에게 당한 것이겠지요, 아마도		3人去处理，大概是被那人干掉的	needs_chinese_translation	False
 01778	66.4	72.0	脱走 者 に 強奪 さ れ た ディスク と バルブ も その 目撃 者 が 所持 し て いる もの と 思わ れ ます	탈주자에게 강탈당한 디스크와 밸브도 그 목격자가 소지하고 있는 것으로 보입니다		被夺走的光盘和阀应在那目击者手上	needs_chinese_translation	False
 01779	72.44	74.44	目撃 者 か	목격자인가		目击者吗	needs_chinese_translation	False
-01780	74.66	78.1	しかし 2人 の 工作 員 は ともかく ソロモン は 重 陣 だ	하지만 공작원 두 명은 그렇다 쳐도 솔로몬은 수인이다		不过两个工作员另说，所罗门很强	needs_chinese_translation	False
+01780	74.66	78.1	しかし 2人 の 工作 員 は ともかく ソロモン は 重 陣 だ	하지만 공작원 두 명은 그렇다 쳐도 솔로몬은 수인이다		不过两个特工另说，所罗门很强	needs_chinese_translation	False
 01781	78.78	80.88	並 の 方法 で は 殺す こと は でき ん	보통 방법으로는 죽일 수 없다		一般方法杀不了	needs_chinese_translation	False
 01782	81.56	83.32	何者 な の だ	정체가 뭐냐		到底是什么人	needs_chinese_translation	False
 01783	83.32	84.56	はい	네		是	needs_chinese_translation	False
@@ -46,7 +46,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01802	131.44	134.84	何にせよ我々の計画を目撃した以上	어쨌든 우리 계획을 목격한 이상		总之既然目击了我们的计划	needs_chinese_translation	False
 01803	134.84	138.0	神崎マリカという娘は抹殺せねばならんな	간자키 마리카라는 아이는 말살해야겠군		神崎玛丽卡必须抹杀	needs_chinese_translation	False
 01804	138.0	138.86	はい	네		是	needs_chinese_translation	False
-01805	138.86	140.96	工作員を大支給差し向けろ	공작원을 서둘러 보내라		派大量工作员去	needs_chinese_translation	False
+01805	138.86	140.96	工作員を大支給差し向けろ	공작원을 서둘러 보내라		派大量特工去	needs_chinese_translation	False
 01806	140.96	144.08	ディスクとバルブの奪回もしくは破壊もだ	디스크와 밸브의 탈환 혹은 파괴도 말이다		光盘和阀也要夺回或破坏	needs_chinese_translation	False
 01807	144.36	145.02	よいな	알겠나		明白吗	needs_chinese_translation	False
 01808	145.02	146.08	了解	알겠습니다		明白	needs_chinese_translation	False

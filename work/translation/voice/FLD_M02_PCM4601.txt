@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01411	0.0	3.5	すまん。ちょっと目を離している隙に逃げられちまった。	미안. 잠깐 눈을 뗀 사이에 놓쳐 버렸어.		抱歉。一不留神让他跑了。	needs_chinese_translation	False
 01412	3.84	3.98	え?	어?		诶？	needs_chinese_translation	False
-01413	4.8	8.72	あの後、次はそこの正徳デパートを襲うって叫んでいた。	그 뒤로 다음엔 저기 쇼토쿠 백화점을 털겠다고 외치고 있었어.		之后他喊着下一个要袭击那边的正德百货。	needs_chinese_translation	False
+01413	4.8	8.72	あの後、次はそこの正徳デパートを襲うって叫んでいた。	그 뒤로 다음엔 저기 쇼토쿠 백화점을 털겠다고 외치고 있었어.		之后他喊着下一个要袭击那边的西德百货。	needs_chinese_translation	False
 01414	9.24	9.8	わかりました。	알겠습니다.		明白了。	needs_chinese_translation	False

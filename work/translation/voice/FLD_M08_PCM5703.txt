@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04598	0.0	0.58	マニトッド!	마니토드!		马尼托德！	needs_chinese_translation	False
+04598	0.0	0.58	マニトッド!	마니토드!		玛尼托特！	needs_chinese_translation	False
 04599	1.24	3.54	リスクを覚悟しての賭けなんだ	리스크를 각오한 도박이야		这是做好了风险觉悟的赌注	needs_chinese_translation	False
 04600	3.54	6.5	逃がしはせんぞ	놓치지는 않겠다		不会放你们走	needs_chinese_translation	False

@@ -9,7 +9,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03374	16.68	21.6	待たせてもらうさ。目撃証言からしても、俺の管轄だろうしな。	기다리지. 목격 증언으로 봐도 내 관할일 테니까.		就让我等着吧。从目击证词来看，也该归我管。	needs_chinese_translation	False
 03375	22.22	23.54	その件で一つ。	그 건으로 하나.		关于这件事，有一点。	needs_chinese_translation	False
 03376	23.8	24.02	ん?	응?		嗯？	needs_chinese_translation	False
-03377	24.02	27.48	山木信長君がここに収容された直後	야마키 노부나가 군이 이곳에 수용된 직후		山木信长被收容到这里之后不久	needs_chinese_translation	False
+03377	24.02	27.48	山木信長君がここに収容された直後	야마키 노부나가 군이 이곳에 수용된 직후		八卷信长被收容到这里之后不久	needs_chinese_translation	False
 03378	27.48	30.26	こちらとしては精神を安定させるために	저희로서는 정신을 안정시키기 위해		我们为了稳定他的精神	needs_chinese_translation	False
 03379	30.26	32.2	睡眠薬を使用したのですよ	수면제를 사용했습니다		用了安眠药	needs_chinese_translation	False
 03380	32.2	32.9	それで	그랬더니		然后	needs_chinese_translation	False

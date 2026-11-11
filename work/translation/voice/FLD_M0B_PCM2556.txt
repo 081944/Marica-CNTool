@@ -20,7 +20,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05266	70.48	73.58	その有名人を特定できひんやろくんぽげ	그 유명인을 특정할 수 없잖아		可也确定不了那个名人是谁啊	needs_chinese_translation	False
 05267	73.58	74.86	それはそうだけど	그건 그렇지만		话是这么说	needs_chinese_translation	False
 05268	75.12	78.88	洗脳の方法とやったやつが誰なのかがわかれば	세뇌 방법과 한 놈이 누군지 알 수 있다면		要是知道洗脑的方法和是谁干的	needs_chinese_translation	False
-05269	78.88	80.26	素子の仕様もあるんだけど	손쓸 방도도 있을 텐데		还有元件的规格问题	needs_chinese_translation	False
+05269	78.88	80.26	素子の仕様もあるんだけど	손쓸 방도도 있을 텐데		就有办法阻止了	needs_chinese_translation	False
 05270	80.26	81.36	マリカ	마리카		玛丽卡	needs_chinese_translation	False
 05271	81.36	83.02	信長君の言う通り	노부나가 군 말대로야		信长说得对	needs_chinese_translation	False
 05272	83.02	85.06	このまま放ってはおけないわ	이대로 내버려 둘 수는 없어		不能就这么放着不管	needs_chinese_translation	False

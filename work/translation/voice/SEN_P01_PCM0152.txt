@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05743	0.0	2.0	開き当たる!	아키라 씨!	받아쓰기 오인식 開き当たる→アキラさん(다시 받아쓰기)	门开了！	needs_chinese_translation	False
+05743	0.0	2.0	開き当たる!	아키라 씨!	받아쓰기 오인식 開き当たる→アキラさん(다시 받아쓰기)	明！	needs_chinese_translation	False

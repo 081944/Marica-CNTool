@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04965	0.0	1.66	工事現場のさらに地下	공사 현장의 더 아래 지하		工地再往下的地下	needs_chinese_translation	False
 04966	1.66	4.76	ファクト機関の収容施設	팩트 기관의 수용 시설		法克特机关的收容设施	needs_chinese_translation	False
-04967	4.76	7.98	武蔵野雷像拉致	무사시노 라이즈 납치		武藏野Rise球员被绑	needs_chinese_translation	False
-04968	7.98	11.18	トゥルーリーガー作戦	트루리거 작전		真实联赛作战	needs_chinese_translation	False
+04967	4.76	7.98	武蔵野雷像拉致	무사시노 라이즈 납치		武藏野莱斯球员被绑	needs_chinese_translation	False
+04968	7.98	11.18	トゥルーリーガー作戦	트루리거 작전		真实同盟作战	needs_chinese_translation	False

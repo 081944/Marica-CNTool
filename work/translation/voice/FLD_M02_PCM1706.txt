@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-01148	0.0	2.5	お前、ほんまに強しか?	너, 진짜 츠요시 맞아?		你真的是强吗？	needs_chinese_translation	False
+01148	0.0	2.5	お前、ほんまに強しか?	너, 진짜 츠요시 맞아?		你真的是阿刚吗？	needs_chinese_translation	False
 01149	4.1	5.5	返せよ!	돌려줘!		还给我！	needs_chinese_translation	False

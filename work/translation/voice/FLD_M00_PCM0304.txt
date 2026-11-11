@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00139	0.0	1.0	マリカネ!	마리카언니!	マリカネ = マリカ姉 — 00345 와 같게(2026-10-25 하스피 지적 «마리카언니로 바꿨다고»)	玛丽卡！	needs_chinese_translation	False
+00139	0.0	1.0	マリカネ!	마리카언니!	マリカネ = マリカ姉 — 00345 와 같게(2026-10-25 하스피 지적 «마리카언니로 바꿨다고»)	玛丽卡姐姐！	needs_chinese_translation	False
 00140	1.0	6.0	ハルミ…どうしたの?病気?	하루미…무슨 일이야? 아파?		晴美……怎么了？生病了？	needs_chinese_translation	False
 00141	10.0	13.0	ごめん、お姉ちゃんちょっと気分が悪いの	미안, 언니가 좀 속이 안 좋아서		抱歉，姐姐有点不舒服	needs_chinese_translation	False
 00142	15.0	18.0	でもママが晩御飯だって言ってたけど	근데 엄마가 저녁밥이라고 하던데		可是妈妈说该吃晚饭了	needs_chinese_translation	False

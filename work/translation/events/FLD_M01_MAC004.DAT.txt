@@ -63,7 +63,7 @@
 [0058] @0x010dea len=30 kind=dialogue | 　　　おねぇちゃんみたいなひと | 　　　超喜欢像姐姐
 [0059] @0x010e0c len=20 kind=dialogue | 　　　だーいすき！」 | 　　　那样的人！”
 [0060] @0x010e2c len=28 kind=dialogue | 青年「新しいレーベルのＣＤ？ | 青年“新厂牌的ＣＤ？
-[0061] @0x010e4c len=32 kind=dialogue | 　　　それならハチ公口のＣＤ屋に | 　　　去八公口的ＣＤ店
+[0061] @0x010e4c len=32 kind=dialogue | 　　　それならハチ公口のＣＤ屋に | 　　　去八公口的唱片店
 [0062] @0x010e70 len=18 kind=dialogue | 　　　売ってたよ」 | 　　　就有卖哦”
 [0063] @0x010e96 len=34 kind=dialogue | 青年「その制服は代々木の高校のだね | 青年“你这身制服是代代木高中的吧，
 [0064] @0x010ebc len=34 kind=dialogue | 　　　今ならいい値で売れるなぁ…」 | 　　　现在挺值钱……”
@@ -172,7 +172,7 @@
 [0167] @0x011dfa len=16 kind=dialogue | 蕪木「来たな…」 | 芜木“你来了…”
 [0168] @0x011e14 len=22 kind=dialogue | 蕪木は写真を取り出した | 芜木拿出了照片
 [0169] @0x011e3a len=14 kind=dialogue | まりかは蕪木に | 玛丽卡对芜木
-[0170] @0x011e4c len=22 kind=dialogue | ＰＫヒーリングを念じた | 使出了ＰＫ治疗
+[0170] @0x011e4c len=22 kind=dialogue | ＰＫヒーリングを念じた | 使出了ＰＫ治愈
 [0171] @0x011e6e len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
 [0172] @0x011e92 len=14 kind=dialogue | 店員「はい…」 | 店员“是…”
 [0173] @0x011eb0 len=20 kind=dialogue | ゼロはまりかのＰＫで | 玛丽卡的ＰＫ

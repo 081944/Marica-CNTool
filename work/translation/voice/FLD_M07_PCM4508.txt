@@ -8,4 +8,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04073	24.26	26.26	うちに考えがある境に	나한테 생각이 있으니까		我有我的打算	needs_chinese_translation	False
 04074	26.26	31.02	あんたは今の気色悪い力を使うてくれたらええんや	너는 그 기분 나쁜 힘을 써 주기만 하면 돼		你只要用那恶心的力量就行	needs_chinese_translation	False
 04075	31.02	33.02	気色悪い	기분 나쁘다니		恶心	needs_chinese_translation	False
-04076	33.02	33.62	ね	미안해	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «悪いね»	是吧	needs_chinese_translation	False
+04076	33.02	33.62	ね	미안해	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «悪いね»	抱歉	needs_chinese_translation	False

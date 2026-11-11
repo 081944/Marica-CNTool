@@ -10,7 +10,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03759	30.56	31.62	殺されて?	살해당했다고?		被杀了？	needs_chinese_translation	False
 03760	32.4	32.88	カナメは	카나메는		卡娜美她	needs_chinese_translation	False
 03761	32.88	34.66	カナメが	카나메가		卡娜美她	needs_chinese_translation	False
-03762	34.66	37.56	東道グループはどうなるのだ	토도 그룹은 어떻게 되는 거냐		东道集团要怎么办	needs_chinese_translation	False
+03762	34.66	37.56	東道グループはどうなるのだ	토도 그룹은 어떻게 되는 거냐		东堂集团要怎么办	needs_chinese_translation	False
 03763	37.56	41.2	あんたたちの娘と関わらなければ	당신네 딸이랑 엮이지만 않았다면		要是没跟你们女儿扯上关系	needs_chinese_translation	False
 03764	41.2	44.12	娘はこんな目に遭うことはなかったんだ	딸은 이런 꼴을 당하지 않았을 거다		我女儿就不会遭这种事	needs_chinese_translation	False
 03765	44.12	45.68	お前たちのせいだぞ	너희들 탓이야		都是你们害的	needs_chinese_translation	False
@@ -19,5 +19,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03768	49.2	50.04	旦那様	주인님		老爷	needs_chinese_translation	False
 03769	50.04	51.86	怪しい	수상해		这太奇怪了	needs_chinese_translation	False
 03770	51.86	55.22	今はカナメお嬢様を信じるしかないのです	지금은 카나메 아가씨를 믿는 수밖에 없습니다		现在只能相信卡娜美小姐	needs_chinese_translation	False
-03771	55.22	59.64	あなたも一代で東道グループを大越しになった方でしたら	당신도 맨손으로 토도 그룹을 일으킨 분이라면		您也是凭一代就把东道集团做大的人	needs_chinese_translation	False
+03771	55.22	59.64	あなたも一代で東道グループを大越しになった方でしたら	당신도 맨손으로 토도 그룹을 일으킨 분이라면		您也是凭一代就把东堂集团做大的人	needs_chinese_translation	False
 03772	59.64	61.92	もっと弾力をお見せください	좀 더 배짱을 보여주세요		请拿出更多气度来	needs_chinese_translation	False

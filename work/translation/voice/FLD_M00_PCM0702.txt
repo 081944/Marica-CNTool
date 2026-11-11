@@ -3,6 +3,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00385	1.0	3.96	この力も昨日のことも	이 힘도 어제 있었던 일도		这股力量还有昨天的事	needs_chinese_translation	False
 00386	3.96	6.78	出ないと怖いことになる	들키면 무서운 일이 벌어질 거야		不出去会出大事	needs_chinese_translation	False
 00387	6.78	8.26	それと	그리고		还有	needs_chinese_translation	False
-00388	8.26	11.36	影文って人	카게후미라는 사람		那个叫影文的人	needs_chinese_translation	False
+00388	8.26	11.36	影文って人	카게후미라는 사람		那个叫影踏的人	needs_chinese_translation	False
 00389	11.36	14.6	これを茨博士に届けてくれって	이걸 이바라 박사한테 전해달라고 했는데		说把这个交给茨博士	needs_chinese_translation	False
 00390	14.6	17.94	その人どこにいるのかしら	그 사람 어디 있는 걸까		那个人在哪呢	needs_chinese_translation	False

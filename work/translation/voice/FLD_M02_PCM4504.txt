@@ -2,10 +2,10 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01382	0.0	2.74	お見事	훌륭해		干得漂亮	needs_chinese_translation	False
 01383	2.74	6.7	この人ファクト機関じゃないわね	이 사람, 팩트 기관 소속이 아니네		这人不是法克特机关的	needs_chinese_translation	False
 01384	6.7	7.44	そやな	그렇네		是啊	needs_chinese_translation	False
-01385	7.44	9.58	イカれた肩着やん	그러네, 맛이 간 일반인이야	받아쓰기 대조(2026-10-25 하스피 승인) — A «イカレタカタギヤ» = 堅気(일반인), 직함 아님	就是个疯变态	needs_chinese_translation	False
+01385	7.44	9.58	イカれた肩着やん	그러네, 맛이 간 일반인이야	받아쓰기 대조(2026-10-25 하스피 승인) — A «イカレタカタギヤ» = 堅気(일반인), 직함 아님	是个疯了的普通人啊	needs_chinese_translation	False
 01386	9.58	10.2	カナメさん	카나메 씨		卡娜美	needs_chinese_translation	False
 01387	10.2	12.46	そうね私の仕事ね	그래, 내 일이네		是啊，轮到我了	needs_chinese_translation	False
 01388	12.46	14.44	何をするんだい	뭘 할 셈이야?		要做什么	needs_chinese_translation	False
-01389	14.44	16.7	この男の真相真理を覗いてみるわ	이 남자의 심층 심리를 들여다볼게		窥探这男人的真实	needs_chinese_translation	False
+01389	14.44	16.7	この男の真相真理を覗いてみるわ	이 남자의 심층 심리를 들여다볼게		窥探这男人的深层心理	needs_chinese_translation	False
 01390	16.7	18.72	ファクトと関わりがあんねやったら	팩트와 관련이 있는 거라면		要是和法克特有关	needs_chinese_translation	False
 01391	18.72	20.78	なんかわかるかもしれへんしな	뭔가 알아낼지도 모르잖아		也许能知道些什么	needs_chinese_translation	False

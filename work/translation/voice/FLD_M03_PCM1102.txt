@@ -6,7 +6,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01824	6.92	11.42	しかし私は人手不足を理由に君を召喚したりはせん	하지만 나는 일손 부족을 이유로 자네를 소환하지는 않는다		但我不会以人手不足为由召你	needs_chinese_translation	False
 01825	11.42	12.56	でしょうな	그렇겠지요		那是	needs_chinese_translation	False
 01826	12.56	16.14	強奪されたディスクの件知っているか	강탈당한 디스크 건은 알고 있나		知道被夺光盘的事吗	needs_chinese_translation	False
-01827	16.14	22.94	噂で工作員がディスクと超能力バルブを強奪し脱走したと	소문으로 공작원이 디스크와 초능력 밸브를 강탈하고 탈주했다고		传闻有工作员夺走光盘和超能力阀逃走	needs_chinese_translation	False
+01827	16.14	22.94	噂で工作員がディスクと超能力バルブを強奪し脱走したと	소문으로 공작원이 디스크와 초능력 밸브를 강탈하고 탈주했다고		传闻有特工夺走光盘和超能力阀逃走	needs_chinese_translation	False
 01828	22.94	28.52	そうだバルブは破壊したがディスクは現在こいつが保有しているのだ	그렇다. 밸브는 파괴했지만 디스크는 현재 이 아이가 보유하고 있다		对，阀毁了，但光盘现在在她手上	needs_chinese_translation	False
 01829	28.52	30.72	脱走者の娘ですか	탈주자의 딸입니까		是逃亡者的女儿吗	needs_chinese_translation	False
 01830	30.72	31.34	違う	아니다		不是	needs_chinese_translation	False
@@ -24,7 +24,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01842	56.84	58.06	ソロモンが	솔로몬이		所罗门他	needs_chinese_translation	False
 01843	58.06	60.76	この子供にですか	이 아이한테 말입니까		被这孩子？	needs_chinese_translation	False
 01844	60.76	62.02	そうだ	그렇다		没错	needs_chinese_translation	False
-01845	62.02	65.48	追撃に差し向けた工作員もな	추격에 보낸 공작원도 말이다		派去追击的工作员也是	needs_chinese_translation	False
+01845	62.02	65.48	追撃に差し向けた工作員もな	추격에 보낸 공작원도 말이다		派去追击的特工也是	needs_chinese_translation	False
 01846	65.48	67.78	茨を除けば現在	이바라를 제외하면 현재		除茨之外现在	needs_chinese_translation	False
 01847	67.78	71.42	この娘は我が組織にとって最大の敵と言える	이 아이는 우리 조직에게 최대의 적이라 할 수 있다		这女孩可说是我们组织最大的敌人	needs_chinese_translation	False
 01848	71.42	72.86	なるほど	과연		原来如此	needs_chinese_translation	False
@@ -40,4 +40,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01858	99.34	103.1	15年間誰も使いこなすことのできなかった	15년간 아무도 다루지 못했던		15年来无人能驾驭的	needs_chinese_translation	False
 01859	103.1	105.22	バルブを支配したほどの才気だ	밸브를 지배할 정도의 사이키다	받아쓰기 오인식 才気→サイキ	能支配阀的赛琪	needs_chinese_translation	False
 01860	105.22	107.48	心して書かれよ	마음 단단히 먹고 임하게		小心应付	needs_chinese_translation	False
-01861	107.48	107.94	行為	상위	받아쓰기 대조(2026-10-25 하스피 승인) — 재작업 확정 «上位»	行动	needs_chinese_translation	False
+01861	107.48	107.94	行為	상위	받아쓰기 대조(2026-10-25 하스피 승인) — 재작업 확정 «上位»	上位	needs_chinese_translation	False

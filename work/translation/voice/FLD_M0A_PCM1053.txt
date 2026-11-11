@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04858	0.0	2.32	神崎さん、データルームに向かうわよ。	칸자키 씨, 데이터 룸으로 향할게.		神崎，去数据室。	needs_chinese_translation	False
+04858	0.0	2.32	神崎さん、データルームに向かうわよ。	칸자키 씨, 데이터 룸으로 향할게.		神崎，去资料室。	needs_chinese_translation	False
 04859	3.66	3.94	うん。	응.		嗯。	needs_chinese_translation	False
 04860	4.78	6.58	いちいち気にしてても仕方がないわ。	하나하나 신경 써 봤자 소용없어.		一件件在意也没用。	needs_chinese_translation	False
 04861	7.38	10.48	私たちがやらなければ、被害者も増えるだけなんだし。	우리가 하지 않으면 피해자도 늘어날 뿐이니까.		我们不做，受害者只会更多。	needs_chinese_translation	False

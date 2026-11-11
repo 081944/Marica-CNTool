@@ -6,7 +6,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02170	14.54	16.32	な、なに?	뭐, 뭐라고?		什、什么？	needs_chinese_translation	False
 02171	17.0	21.96	ソドムの柱を投下することはおろか、時間を稼ぐこともできませんでした	소돔의 기둥을 투하하기는커녕, 시간을 버는 것도 할 수 없었습니다		别说投下索多玛之柱，连争取时间都没做到	needs_chinese_translation	False
 02172	21.96	28.24	そして、神崎マリカとその一等の足取りは未だつかめておりません	그리고 칸자키 마리카와 그 검사의 행방은 아직 파악하지 못했습니다		而且仍未掌握神崎玛丽卡及其同伴的行踪	needs_chinese_translation	False
-02173	28.24	38.18	したがって工作員を二千名この国の中枢にテレポートさせるサンダーボルト作戦は不可能となりました	따라서 공작원 2000명을 이 나라 중추로 텔레포트시키는 선더볼트 작전은 불가능해졌습니다		因此传送2000工作员的雷霆作战已不可能	needs_chinese_translation	False
+02173	28.24	38.18	したがって工作員を二千名この国の中枢にテレポートさせるサンダーボルト作戦は不可能となりました	따라서 공작원 2000명을 이 나라 중추로 텔레포트시키는 선더볼트 작전은 불가능해졌습니다		因此传送2000特工的雷霆作战已不可能	needs_chinese_translation	False
 02174	38.18	42.06	もう終わりだ	이제 끝이다		完了	needs_chinese_translation	False
 02175	42.06	47.36	この本部に神崎マリカが侵入しないとも限りません	이 본부에 칸자키 마리카가 침입하지 않으리라는 보장도 없습니다		神崎玛丽卡未必不会侵入这本部	needs_chinese_translation	False
 02176	47.36	48.98	こうなれば	이렇게 된 이상		既然这样	needs_chinese_translation	False

@@ -16,10 +16,10 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00752	45.16	45.46	え?	뭐?		诶？	needs_chinese_translation	False
 00753	46.02	48.08	あ、それはいいの	아, 그건 괜찮아		啊，那个不用	needs_chinese_translation	False
 00754	48.08	50.44	私留守番して勉強してるから	나 집 보면서 공부할 거니까		我留下来学习	needs_chinese_translation	False
-00755	50.44	53.28	父さんやアルミたちで行ってきていいんだよ	아빠랑 아루미 일행끼리 다녀와도 돼		爸爸和阿露美他们去就好	needs_chinese_translation	False
+00755	50.44	53.28	父さんやアルミたちで行ってきていいんだよ	아빠랑 아루미 일행끼리 다녀와도 돼		爸爸和晴美他们去就好	needs_chinese_translation	False
 00756	53.28	54.3	でもな	그래도		可是	needs_chinese_translation	False
 00757	54.3	56.54	もう飛行機とか全部取っちゃったんでしょ	이미 비행기도 다 예약해뒀잖아		机票什么都订好了吧	needs_chinese_translation	False
-00758	56.54	58.98	アルミも楽しみにしてたのに	아루미도 기대하고 있었는데		阿露美也很期待	needs_chinese_translation	False
+00758	56.54	58.98	アルミも楽しみにしてたのに	아루미도 기대하고 있었는데		晴美也很期待	needs_chinese_translation	False
 00759	58.98	61.72	ね、行ってきていいんだよ	응, 다녀와도 돼		呐，你们去吧	needs_chinese_translation	False
 00760	61.72	63.52	そ、そうか?	그, 그런가?		是、是吗？	needs_chinese_translation	False
 00761	63.8	64.08	うん	응		嗯	needs_chinese_translation	False

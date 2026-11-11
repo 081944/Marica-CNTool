@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04803	1.12	2.08	ええ	응		嗯	needs_chinese_translation	False
 04804	2.08	5.64	ここまでやって誰も出てこないのはおかしいわね	여기까지 했는데 아무도 안 나오는 건 이상하네		闹到这一步还没人出来，真奇怪	needs_chinese_translation	False
 04805	5.64	7.04	コンピューターはここだけなの?	컴퓨터는 여기뿐이야?		电脑只有这儿有？	needs_chinese_translation	False
-04806	7.04	10.18	いや、あとはデータルームってのがあるらしい	아니, 그 외에는 데이터 룸이라는 게 있는 것 같아		不，另外还有个叫数据室的	needs_chinese_translation	False
-04807	10.18	11.98	データルーム?	데이터 룸?		数据室？	needs_chinese_translation	False
+04806	7.04	10.18	いや、あとはデータルームってのがあるらしい	아니, 그 외에는 데이터 룸이라는 게 있는 것 같아		不，另外还有个叫资料室的	needs_chinese_translation	False
+04807	10.18	11.98	データルーム?	데이터 룸?		资料室？	needs_chinese_translation	False
 04808	11.98	13.18	そこや	거기다		就是那儿	needs_chinese_translation	False
 04809	13.18	15.68	モニターにマップを表示するから、みんな見てくれ	모니터에 지도를 표시할 테니까 다들 봐줘		我把地图显示在屏幕上，大家看	needs_chinese_translation	False

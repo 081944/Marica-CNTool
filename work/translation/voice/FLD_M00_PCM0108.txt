@@ -19,8 +19,8 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00037	55.54	57.78	好きなものいっぱい食べて	좋아하는 거 잔뜩 먹고		吃好多喜欢的东西	needs_chinese_translation	False
 00038	57.78	59.72	面白いゲーム死ぬほどやって	재밌는 게임 죽도록 하고		有趣游戏玩到死	needs_chinese_translation	False
 00039	59.72	60.62	はいはい	네네		好好	needs_chinese_translation	False
-00040	60.62	63.04	稽古のペースに乗ってるよ私	케이코의 페이스를 타고 있네. 나	받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)	我已经进入练功的节奏了	needs_chinese_translation	False
-00041	63.04	67.5	でそういう稽古はどうなのよ	근데 케이코는 어때?	받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)	那那种练功呢？	needs_chinese_translation	False
+00040	60.62	63.04	稽古のペースに乗ってるよ私	케이코의 페이스를 타고 있네. 나	받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)	我已经跟上惠子的节奏了	needs_chinese_translation	False
+00041	63.04	67.5	でそういう稽古はどうなのよ	근데 케이코는 어때?	받아쓰기 오인식 稽古(연습)→ケイコ(케이코) — 하스피 불러 줌(2026-10-25 실기)	那惠子呢？	needs_chinese_translation	False
 00042	67.5	68.88	使えたら	쓸 수 있으면		要是能用的话	needs_chinese_translation	False
 00043	68.88	71.5	うーんそうだな	음, 글쎄		嗯……是啊	needs_chinese_translation	False
 00044	71.5	74.04	正義の味方になる	정의의 편이 될래		当正义的伙伴	needs_chinese_translation	False

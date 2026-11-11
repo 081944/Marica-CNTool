@@ -1,9 +1,9 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05462	0.0	1.74	みーっつけた!	찾았다~!		找——到了！	needs_chinese_translation	False
 05463	1.74	2.88	な、なっ!	뭐, 뭐야!		什、什么！	needs_chinese_translation	False
-05464	2.88	5.38	フッ、三人の才気か!	세 명의 사이키냐! 하필이면	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «サイキ»	呵，三个超能力者吗！	needs_chinese_translation	False
+05464	2.88	5.38	フッ、三人の才気か!	세 명의 사이키냐! 하필이면	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «サイキ»	呵，三个赛琪吗！	needs_chinese_translation	False
 05465	5.38	7.08	よりによって…	하필이면…		偏偏是……	needs_chinese_translation	False
-05466	7.08	10.64	フッ、工作員が三人しかおれへんのか。	흥, 공작원이 세 명밖에 없는 거야?		呵，工作员只有三个人吗。	needs_chinese_translation	False
+05466	7.08	10.64	フッ、工作員が三人しかおれへんのか。	흥, 공작원이 세 명밖에 없는 거야?		呵，特工只有三个人吗。	needs_chinese_translation	False
 05467	10.64	13.68	あなたたち、その布地を渡してくれるんなら、	너희, 그 천을 넘겨준다면,		你们要是把那布料交出来	needs_chinese_translation	False
 05468	13.68	15.32	見逃してあげてもいいことよ。	봐줘도 괜찮을 것 같은데.		放你们一马也可以。	needs_chinese_translation	False
 05469	15.32	19.36	こ、これは、俺が苦労して持ってきた品物だ!	이, 이건 내가 고생해서 가져온 물건이다!		这、这是我辛苦弄来的东西！	needs_chinese_translation	False
@@ -11,7 +11,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05471	21.82	24.8	その苦労、増えるだけやで。	그 고생, 늘어나기만 할걸.		你的辛苦只会更多。	needs_chinese_translation	False
 05472	24.8	27.46	あ、おい、ここは逃げるぞ。	어, 이봐, 여기선 도망치자.		啊，喂，这儿得跑。	needs_chinese_translation	False
 05473	27.46	32.46	いや、どうせまた見つかるに決まってる。だったら…	아니, 어차피 또 발견될 게 뻔해. 그럴 바엔…		不，反正肯定又会被找到。那不如……	needs_chinese_translation	False
-05474	32.46	35.48	こ、工作員だからって馬鹿にするなよ!	고, 공작원이라고 무시하지 마!		别因为是工作员就看不起人！	needs_chinese_translation	False
+05474	32.46	35.48	こ、工作員だからって馬鹿にするなよ!	고, 공작원이라고 무시하지 마!		别因为是特工就看不起人！	needs_chinese_translation	False
 05475	36.18	39.38	そうだ!俺たちだって努力すれば…	그래! 우리도 노력하면…		对！我们只要努力也……	needs_chinese_translation	False
 05476	39.38	43.78	泥棒行為が成功し続けたせいね。自我が肥大化しているわ。	도둑질이 계속 성공한 탓이네. 자아가 비대해졌어.		是因为偷窃一直得手吧。自我膨胀了。	needs_chinese_translation	False
 05477	44.38	45.8	行くぞ、小娘ども!	간다, 계집애들!		上，小丫头们！	needs_chinese_translation	False

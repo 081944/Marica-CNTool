@@ -13,7 +13,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02260	36.18	38.98	数日間は安定するだろう	며칠간은 안정될 거다		几天内会稳定	needs_chinese_translation	False
 02261	38.98	41.58	それでこの作戦は成功する	그걸로 이 작전은 성공한다		这样这作战就成功	needs_chinese_translation	False
 02262	41.58	47.08	しかし自衛隊や米軍が攻撃を仕掛けてきたらどうにもならんぞ	하지만 자위대나 미군이 공격해오면 손쓸 도리가 없다고		但自卫队和美军来攻就没辙了	needs_chinese_translation	False
-02263	47.26	52.46	ホワイトの内部にはコンドリオの爆弾ソドムの柱を搭載させる	화이트 내부에는 콘도르의 폭탄, 소돔의 기둥을 탑재시킨다		白色内部搭载康多里奥炸弹索多玛之柱	needs_chinese_translation	False
+02263	47.26	52.46	ホワイトの内部にはコンドリオの爆弾ソドムの柱を搭載させる	화이트 내부에는 콘도르의 폭탄, 소돔의 기둥을 탑재시킨다		白色内部搭载康多尔炸弹索多玛之柱	needs_chinese_translation	False
 02264	52.46	55.44	な、ソドムの柱を使うのか	뭐, 소돔의 기둥을 쓴다고		什、要用索多玛之柱？	needs_chinese_translation	False
 02265	55.44	59.5	そうだ、ホワイトが故障し落下してもよし	그렇다, 화이트가 고장 나서 추락해도 좋고		没错，白色故障坠落也好	needs_chinese_translation	False
 02266	59.5	62.72	軍隊による攻撃で爆発してもよし	군대의 공격으로 폭발해도 좋다		被军队攻击爆炸也好	needs_chinese_translation	False

@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 00677	0.0	1.38	エッジブット、エッジブット!	에지부트, 에지부트!		埃及埃及！	needs_chinese_translation	False
-00678	1.38	2.58	ほら、アルミ!	봐봐, 아루미!		喂，阿露美！	needs_chinese_translation	False
+00678	1.38	2.58	ほら、アルミ!	봐봐, 아루미!		喂，晴美！	needs_chinese_translation	False
 00679	3.58	5.02	父さん、母さん	아빠, 엄마		爸爸，妈妈	needs_chinese_translation	False
 00680	5.22	5.72	ん?	응?		嗯？	needs_chinese_translation	False
 00681	5.72	6.22	何?	왜?		什么？	needs_chinese_translation	False

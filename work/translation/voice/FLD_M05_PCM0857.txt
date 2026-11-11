@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03048	0.0	2.5	見た!痛たたたたたたたたたた	아얏! 아야야야야야!	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «痛っ»(見た 아님)	看到了吧！痛痛痛痛痛痛痛痛痛	needs_chinese_translation	False
+03048	0.0	2.5	見た!痛たたたたたたたたたた	아얏! 아야야야야야!	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «痛っ»(見た 아님)	好痛！痛痛痛痛痛痛痛痛痛	needs_chinese_translation	False
 03049	3.6	4.4	じいさん	영감		老爷子	needs_chinese_translation	False
 03050	4.9	6.9	なんだ?金本くん	뭔가? 가네모토 군		什么事？金本	needs_chinese_translation	False
 03051	7.5	10.3	これからも武器の研究を続けていくんやろ?	앞으로도 무기 연구를 계속하는 거지?		以后还会继续研究武器吧？	needs_chinese_translation	False

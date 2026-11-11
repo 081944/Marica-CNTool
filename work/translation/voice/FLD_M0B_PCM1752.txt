@@ -2,5 +2,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05031	0.0	2.32	この辺りは敵もあんまりいないんだね	이 근처는 적도 별로 없네		这附近敌人也不多呢	needs_chinese_translation	False
 05032	2.32	5.4	あいつらの目的はまず東京やろ	저놈들 목적은 일단 도쿄 아이가		他们的目标首先是东京吧	needs_chinese_translation	False
 05033	5.4	7.96	田舎じゃ戦術的価値も低いしね	시골은 전술적 가치도 낮고		乡下战术价值也低	needs_chinese_translation	False
-05034	7.96	12.04	でも人口対応の例もあるから油断はできないわ	하지만 인공 태양 같은 예도 있으니까 방심할 순 없어	받아쓰기 대조(2026-10-25 하스피 승인) — C «人工太陽の例»	但也有针对人多地方的例子，不能大意	needs_chinese_translation	False
+05034	7.96	12.04	でも人口対応の例もあるから油断はできないわ	하지만 인공 태양 같은 예도 있으니까 방심할 순 없어	받아쓰기 대조(2026-10-25 하스피 승인) — C «人工太陽の例»	但也有人工太阳的例子，不能大意	needs_chinese_translation	False
 05035	12.04	14.1	カナメは苦労症やな	카나메는 걱정병이다 아이가		卡娜美真是爱操心	needs_chinese_translation	False

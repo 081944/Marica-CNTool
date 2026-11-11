@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02242	0.0	2.0	こ、これは…	이, 이건…		这、这是……	needs_chinese_translation	False
 02243	2.66	4.66	我々はここで待つ	우리는 여기서 기다린다		我们在这里等	needs_chinese_translation	False
-02244	4.88	6.88	神崎マリカと二人の再起因	칸자키 마리카와 두 명의 사이키	받아쓰기 오인식 再起因→サイキ(다시 받아쓰기)	与神崎玛丽卡二人的再次对峙	needs_chinese_translation	False
+02244	4.88	6.88	神崎マリカと二人の再起因	칸자키 마리카와 두 명의 사이키	받아쓰기 오인식 再起因→サイキ(다시 받아쓰기)	神崎玛丽卡和两个赛琪	needs_chinese_translation	False
 02245	7.68	9.68	決着をつけましょう	결판을 내죠		做个了断吧	needs_chinese_translation	False
 02246	10.08	12.08	ここにはトゥルーマンもいるが	여기엔 트루먼도 있다만		楚门也在这里	needs_chinese_translation	False

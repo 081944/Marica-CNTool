@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05424	0.0	1.28	終わったみたいね	끝난 것 같네		好像结束了	needs_chinese_translation	False
-05425	1.28	4.54	ああ、薬も獣神も泡になりよったわ	그래, 약도 수인도 거품이 돼 버렸어	받아쓰기 대조(2026-10-25 하스피 승인) — «獣神/重鎮» = 獣人	嗯，药和兽神都化成泡沫了	needs_chinese_translation	False
+05425	1.28	4.54	ああ、薬も獣神も泡になりよったわ	그래, 약도 수인도 거품이 돼 버렸어	받아쓰기 대조(2026-10-25 하스피 승인) — «獣神/重鎮» = 獣人	嗯，药和兽人都化成泡沫了	needs_chinese_translation	False

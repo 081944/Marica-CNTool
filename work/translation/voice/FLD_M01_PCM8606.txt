@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00918	4.72	7.12	この間の電話、あれもあんただろ?	저번 전화, 그것도 너지?		前几天那通电话，也是你吧？	needs_chinese_translation	False
 00919	8.84	12.26	こっちがどう動いても、連中の尻尾すら掴むことができない。	이쪽이 어떻게 움직여도, 놈들 꼬리조차 잡을 수가 없어.		我们怎么动都抓不到那伙人的尾巴。	needs_chinese_translation	False
 00920	13.26	15.24	だがあんたはあいつらの先手を打っている。	하지만 너는 그놈들보다 한발 앞서 움직이고 있지.		可你总能抢在他们之前。	needs_chinese_translation	False
-00921	16.4	21.06	警察署との銃撃戦、企業化セミナー事件、そして昨日の爆発事件。	경찰서 총격전, 창업가 세미나 사건, 그리고 어제의 폭발 사건.		与警署的枪战、企业化研讨会事件，还有昨天的爆炸案。	needs_chinese_translation	False
+00921	16.4	21.06	警察署との銃撃戦、企業化セミナー事件、そして昨日の爆発事件。	경찰서 총격전, 창업가 세미나 사건, 그리고 어제의 폭발 사건.		与警署的枪战、创业家研讨会事件，还有昨天的爆炸案。	needs_chinese_translation	False
 00922	22.1	22.6	なぜなんだ?	어째서지?		为什么？	needs_chinese_translation	False
 00923	24.3	27.58	話さないと、やっぱりダメですか?	말하지 않으면, 역시 안 되나요?		不说的话，果然不行吗？	needs_chinese_translation	False
 00924	27.58	28.58	当たり前だろう	당연하지		当然	needs_chinese_translation	False

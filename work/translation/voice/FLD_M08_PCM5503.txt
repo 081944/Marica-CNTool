@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04532	0.0	8.78	俺は不定形マニトッド。真実を追求した結果、こんな姿になった。求道者だ。	나는 부정형 마니토드. 진실을 추구한 결과, 이런 모습이 되었다. 구도자다.		我是无定形马尼托德。追寻真实的结果，变成了这副样子。我是求道者。	needs_chinese_translation	False
+04532	0.0	8.78	俺は不定形マニトッド。真実を追求した結果、こんな姿になった。求道者だ。	나는 부정형 마니토드. 진실을 추구한 결과, 이런 모습이 되었다. 구도자다.		我是无定形玛尼托特。追寻真实的结果，变成了这副样子。我是求道者。	needs_chinese_translation	False
 04533	9.2	12.52	ファクト機関も次から次へと人材が豊富なようね。	팩트 기관도 계속해서 인재가 풍부한가 보네.		法克特机关也是人才一个接一个啊。	needs_chinese_translation	False
 04534	13.08	24.02	このホテルを使い、黄色い豚どもを恐怖のどん底に落としてやろうと思っていたのだが、とんだ大物がかかったものだ。	이 호텔을 써서 노란 돼지들을 공포의 밑바닥으로 떨어뜨리려 했건만, 엄청난 대어가 걸렸군.		本想用这酒店把黄皮猪们推入恐怖的深渊，没想到钓上了大鱼。	needs_chinese_translation	False
 04535	24.42	25.66	ちょうどよかったわ。	마침 잘됐네.		正好。	needs_chinese_translation	False

@@ -8,9 +8,9 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02088	18.56	22.48	担当を任された時から、私はあなたの理想に信服し、	담당을 맡게 됐을 때부터, 저는 당신의 이상에 매료되어,		从被委任负责时起，我就信服你的理想	needs_chinese_translation	False
 02089	23.4	26.32	あなたの一部でいられることを幸せに感じているの。	당신의 일부로 있을 수 있다는 걸 행복하게 느끼고 있어요.		能成为你的一部分我很幸福。	needs_chinese_translation	False
 02090	27.46	29.92	そんな弱気は私を苦しめるだけ。	그런 약한 소리는 저를 괴롭게 할 뿐이에요.		那样的软弱只会让我痛苦。	needs_chinese_translation	False
-02091	30.0	32.0	工作員を…	공작원을…		工作员……	needs_chinese_translation	False
+02091	30.0	32.0	工作員を…	공작원을…		特工……	needs_chinese_translation	False
 02092	32.0	33.0	はい?	네?		是？	needs_chinese_translation	False
-02093	33.0	35.0	工作員を二千名!	공작원을 2000명!		工作员两千名！	needs_chinese_translation	False
+02093	33.0	35.0	工作員を二千名!	공작원을 2000명!		特工两千名！	needs_chinese_translation	False
 02094	35.0	39.0	この国の中枢にテレポートさせることはできるか?	이 나라의 중추로 텔레포트시킬 수 있겠나?		能传送到这国家的中心吗？	needs_chinese_translation	False
 02095	39.0	41.0	トゥルーマン…	트루먼…		楚门……	needs_chinese_translation	False
 02096	41.0	44.0	私は崖っぷちに立たされている	나는 벼랑 끝에 몰려 있다		我被逼到悬崖边了	needs_chinese_translation	False
@@ -27,7 +27,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02107	74.12	77.0	私に力を貸してくれ	나에게 힘을 빌려다오		把力量借给我	needs_chinese_translation	False
 02108	77.0	78.94	わかりました	알겠어요		明白了	needs_chinese_translation	False
 02109	78.94	80.5	オルガ	올가		奥尔加	needs_chinese_translation	False
-02110	80.5	85.72	しかし2000名もの工作員を同時に転院するには	하지만 2000명이나 되는 공작원을 동시에 전송하려면		但要同时转移2000名工作员	needs_chinese_translation	False
+02110	80.5	85.72	しかし2000名もの工作員を同時に転院するには	하지만 2000명이나 되는 공작원을 동시에 전송하려면		但要同时转移2000名特工	needs_chinese_translation	False
 02111	85.72	88.92	それなりの力を貯め込む必要があります	그만한 힘을 비축해둘 필요가 있어요		需要积蓄相当的力量	needs_chinese_translation	False
 02112	88.92	92.92	4日間時間を稼いでください	나흘간 시간을 벌어주세요		请争取四天时间	needs_chinese_translation	False
 02113	92.92	96.9	オルガ!素晴らしきオルガ!	올가! 훌륭한 올가!		奥尔加！美妙的奥尔加！	needs_chinese_translation	False

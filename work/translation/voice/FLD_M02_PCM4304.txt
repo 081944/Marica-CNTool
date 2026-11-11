@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01347	0.0	1.36	カラメさん!	카나메 씨!		卡娜美小姐！	needs_chinese_translation	False
 01348	1.36	2.36	えっと…	음…		那个……	needs_chinese_translation	False
-01349	2.36	6.64	ああ、3年の時同級生だった山木信長だよ	아, 3학년 때 동급생이었던 야마키 노부나가야		啊，三年级同班的，山木信长。	needs_chinese_translation	False
+01349	2.36	6.64	ああ、3年の時同級生だった山木信長だよ	아, 3학년 때 동급생이었던 야마키 노부나가야		啊，三年级同班的，八卷信长。	needs_chinese_translation	False
 01350	6.64	10.52	あ、ああええ、そうかいたわね	아, 아아 네, 그런 애가 있었지		啊、啊对，好像是有的	needs_chinese_translation	False
 01351	10.52	11.44	ああ	응		哦	needs_chinese_translation	False
 01352	11.44	12.88	で、何?	그래서, 뭐?		那，什么？	needs_chinese_translation	False

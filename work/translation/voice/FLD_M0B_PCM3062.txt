@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05392	0.0	0.52	カナメさん	카나메 씨		卡娜美	needs_chinese_translation	False
-05393	0.52	3.74	ヤマキ君、眠れないの?	야마키 군, 잠이 안 와?		山木，睡不着？	needs_chinese_translation	False
+05393	0.52	3.74	ヤマキ君、眠れないの?	야마키 군, 잠이 안 와?		八卷，睡不着？	needs_chinese_translation	False
 05394	4.24	7.86	うん、しっかし思い出すな	응, 근데 정말 생각나네		嗯，不过真让人想起啊	needs_chinese_translation	False
 05395	7.86	8.38	え?	응?		咦？	needs_chinese_translation	False
 05396	8.96	10.64	中学3年の修学旅行さ	중학교 3학년 때 수학여행 말이야		初三的修学旅行	needs_chinese_translation	False

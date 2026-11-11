@@ -4,7 +4,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01633	4.7	6.6	中華料理屋の職が決まったんだ	중화요리집에 취직이 정해졌어		我定下了中餐馆的工作	needs_chinese_translation	False
 01634	7.6	8.8	高校も卒業だしな	고등학교도 졸업이고		高中也毕业了	needs_chinese_translation	False
 01635	9.8	10.3	うん	응		嗯	needs_chinese_translation	False
-01636	11.3	13.0	もうマモルには話をつけてやる	마모루한테는 내가 얘기를 끝내 놓을게		守那边我已经说好了	needs_chinese_translation	False
+01636	11.3	13.0	もうマモルには話をつけてやる	마모루한테는 내가 얘기를 끝내 놓을게		阿守那边我已经说好了	needs_chinese_translation	False
 01637	13.8	15.1	グループはお前が引き継ぎ	그룹은 네가 이어받아		集团由你接手	needs_chinese_translation	False
 01638	16.1	16.6	うん	응		嗯	needs_chinese_translation	False
 01639	17.4	18.1	だけどな	그런데 말이야		不过啊	needs_chinese_translation	False
