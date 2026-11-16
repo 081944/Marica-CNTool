@@ -39,6 +39,14 @@ S55_01T～S55_07T 结尾演职员表 7；再保留已有人工编辑的 S50_01T 
 补充字图定义在 `tools/supplemental-images.py`；对应清单都在 `work/imageori/manifests/`。
 普通图有 RGB 预览、P 模式索引图和调色板 CSV；补充字图只保留 P 模式索引 PNG，
 其灰度调色板仅供索引预览，不能作为游戏真彩依据。
+另从 `TITLE.BIN:TITL_WK.DT` 的完整 320×256 标题图层第 192–255 行提取
+`title-publisher` 窗口，包含 Victor 标志及英文标语；它是原图素材，尚无中文改图。
+底部 `©1997 Victor Interactive Software Inc.` 是 `TITL_WK.DT` 偏移
+`0x2F800` 的独立 320×32 纹理。标题菜单另有 `Press Start Button` 及
+New Game / Continue / Option 的 8 个
+VDP1 纹理窗口（`TITL_WK.DT` 偏移 `0x32000`–`0x35FBF`），由模拟器快照与
+原盘解压数据逐字节对应；当前抓图没有显示 Continue，其纹理位于菜单中间的连续区。
+因此补充图清单现为 89 个窗口，历史韩文化覆盖统计的 79 个不变。
 
 ## 保留、清理和重建
 

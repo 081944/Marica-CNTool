@@ -52,7 +52,7 @@ def main():
     # at the locally preserved Korean reference commit cover these 83 windows.
     opening = {'OP_08.CSB', 'OP_15.CSB', 'OP_22.CSB', 'OP_29.CSB'}
     assert opening <= {r['Entry'] for r in normal if r['File'] == 'LAST/O01.D'}
-    assert len(supplemental) == 79
+    assert len(supplemental) == 89
     print(f'OK: {len(normal)} normal + {len(supplemental)} supplemental windows verified against original bytes; all 83 Korean reference windows covered.')
 
 

@@ -6,6 +6,8 @@
 
 !/.gitignore
 !/README.md
+!/build-rom.bat
+!/build-rom.ps1
 !/requirements.txt
 !/requirements-asr.txt
 !/requirements-asr-gpu.txt

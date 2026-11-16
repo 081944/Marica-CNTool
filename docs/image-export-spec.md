@@ -320,8 +320,10 @@ python tools/check-assets.py    # 末尾应有 "Pictures / Image pipeline" 两�
 - **多图容器需要人工指定**：`TITLE.BIN:TITL_WK.DT` 的四张图见 §5.1；`analysis/image-layout.csv`
   里城市 `0x12C00`/调色板 `0x38000`、标题 logo `0x37000`/调色板 `0x38200`，城市窗口经 VDP1
   显存逐字节验证。**没有自动推断窗口偏移**。
-- 标题画面上的「Press Start Button」与底部版权框不在 `TITL_WK.DT` 的图带里，是另外的
-  精灵/文字层，尚未定位。
+- 标题画面上的「Press Start Button」与底部版权框是独立 VDP1 精灵，
+  分别对应 `TITL_WK.DT` 偏移 `0x32000` 的 192×24 和 `0x2F800` 的 320×32
+  纹理；New Game / Continue / Option 紧随其后，窗口定义见
+  `tools/supplemental-images.py`。
 - 少数条目仍读错：`FLD/M0A/MAP025.DAT:FM140A.CB` 导出为棕色纯块（调色板未选中），
   `B1002`/`B1102`/`B1202` 是黑底文本页但文字偏蓝。它们留在清单里待人工核对。
 - **转场遮罩不属于「图」**：`LAST/E01.D` 的 `E09_WK/E12_WK/E16_WK/E17_WK` 是白色多边形与

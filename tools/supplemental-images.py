@@ -34,7 +34,19 @@ def layouts():
     add(source, entry, 'item-suffix', 0x3D20, 48, 16, 8)
     # Backup prompts are a 4bpp plane after an unrelated 160x240 8bpp picture.
     add('TITLE.BIN', 'TITL_WK1.DT', 'backup-prompts', 38400, 320, 963, 4)
+    # VDP1 title sprites, matched byte-for-byte against paused menu/start frames.
+    add('TITLE.BIN', 'TITL_WK.DT', 'title-copyright', 0x2F800, 320, 32, 8)
+    add('TITLE.BIN', 'TITL_WK.DT', 'press-start', 0x32000, 192, 24, 8)
+    add('TITLE.BIN', 'TITL_WK.DT', 'new-game-base', 0x33200, 112, 24, 4)
+    add('TITLE.BIN', 'TITL_WK.DT', 'new-game-text', 0x33740, 96, 24, 4)
+    add('TITLE.BIN', 'TITL_WK.DT', 'new-game-selected', 0x33BC0, 96, 24, 8)
+    add('TITLE.BIN', 'TITL_WK.DT', 'continue-base', 0x344C0, 96, 24, 4)
+    add('TITLE.BIN', 'TITL_WK.DT', 'continue-text', 0x34940, 96, 24, 8)
+    add('TITLE.BIN', 'TITL_WK.DT', 'option-base', 0x35240, 96, 24, 4)
+    add('TITLE.BIN', 'TITL_WK.DT', 'option-text', 0x356C0, 96, 24, 8)
     add('TITLE.BIN', 'TITL_WK.DT', 'title-logo-complete', 0x35FC0, 320, 128, 8)
+    # Rows 192-255 of the 320x256 logo plate include the Victor publisher mark.
+    add('TITLE.BIN', 'TITL_WK.DT', 'title-publisher', 0x46000, 320, 64, 8)
     for number in (7,14,21,28):
         entry = f'OP_{number:02}_WK.DT'
         blob = (ROOT / 'unpacked/japan/LAST/O01.D').read_bytes()
