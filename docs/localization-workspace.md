@@ -38,7 +38,10 @@ S55_01T～S55_07T 结尾演职员表 7；再保留已有人工编辑的 S50_01T 
 普通图选择及提取参数冻结在 `analysis/localization-images.csv`。
 补充字图定义在 `tools/supplemental-images.py`；对应清单都在 `work/imageori/manifests/`。
 普通图有 RGB 预览、P 模式索引图和调色板 CSV；补充字图只保留 P 模式索引 PNG，
-其灰度调色板仅供索引预览，不能作为游戏真彩依据。
+其 P 模式调色板仅供索引编辑，不能作为游戏真彩依据。`TITL_WK.DT`
+的普通预览 PNG 则使用 `TITLE.BIN@0x38200` 的真实 BGR555 色表，
+该 512 B 与标题菜单现场 VDP2 CRAM 的 256 色 bank 逐字节一致；索引 0
+在 VDP1 中透明，单独预览图也保持透明。
 另从 `TITLE.BIN:TITL_WK.DT` 的完整 320×256 标题图层第 192–255 行提取
 `title-publisher` 窗口，包含 Victor 标志及英文标语；它是原图素材，尚无中文改图。
 底部 `©1997 Victor Interactive Software Inc.` 是 `TITL_WK.DT` 偏移

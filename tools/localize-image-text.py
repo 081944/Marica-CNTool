@@ -14,6 +14,7 @@ import importlib.util
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
@@ -106,11 +107,16 @@ def outline(mask, body=1, edge=31):
 
 
 def main():
+    global REPORT
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--imageedit',type=Path,default=ROOT/'work/imageedit')
     ap.add_argument('--refresh-generated',action='store_true',
                     help='refresh only unchanged PNGs recorded by the previous report')
+    ap.add_argument('--only-credits',action='store_true',
+                    help='refresh the five opening-credits captions without touching other artwork')
     args=ap.parse_args()
+    if args.only_credits:
+        REPORT=REPORT/'credits-font-refresh'
     output=args.imageedit.resolve(); REPORT.mkdir(parents=True,exist_ok=True)
     prior={}
     if (REPORT/'report.json').exists():
@@ -258,20 +264,24 @@ def main():
     # Preserve official staff-name pixels. Localize role captions only, avoiding
     # guessed kanji or new pronunciations for names already legible in Chinese.
     credits={
-        'OP_02.CSB':[((50,46,140,79),'企划',22)],
-        'OP_08.CSB':[((30,56,144,105),'角色设计',16),((56,146,145,178),'音乐',22)],
-        'OP_15.CSB':[((25,98,145,131),'程序',20)],
+        'OP_02.CSB':[((50,46,140,79),'企划',25)],
+        'OP_08.CSB':[((30,56,144,105),'角色设计',22),((56,146,145,178),'音乐',25)],
+        'OP_15.CSB':[((25,98,145,131),'程序',18)],
         'OP_22.CSB':[((25,99,160,133),'CG设计',18)],
-        'OP_29.CSB':[((48,119,140,148),'导演',22)]}
+        'OP_29.CSB':[((48,119,140,148),'导演',25)]}
     for entry,changes in credits.items():
         key=('LAST/O01.D',entry,'opening-credits' if entry=='OP_02.CSB' else 'credits')
         im=Image.frombytes('L',(320,240),old(key))
         for (x0,y0,x1,y1),text,size in changes:
-            mask=mask_at(text,x1-x0,y1-y0,size,SIMSUN,bold=True)
+            # Native role captions are a square, heavy bitmap strike, unlike
+            # the thin Song type used by the first generated draft.
+            mask=mask_at(text,x1-x0,y1-y0,size,HEI,bold=True)
             pixels=bytes(64 if v else 255 for v in mask.tobytes())
             im.paste(Image.frombytes('L',mask.size,pixels),(x0,y0))
         add(key,im.tobytes(),dict(chinese=[c[1] for c in changes],staff_names='original pixels retained'),
-            dict(font=SIMSUN,ink_index=64,background_index=255))
+            dict(font=HEI,ink_index=64,background_index=255))
+    if args.only_credits:
+        planned=[p for p in planned if p['row']['label'] in ('credits','opening-credits')]
     # Verify whole entries, including every edit sharing a compressed slot.
     groups=defaultdict(list)
     for p in planned:groups[(p['row']['source'],p['row']['entry'])].append(p)
@@ -317,9 +327,19 @@ def main():
         if target.exists():
             with Image.open(target) as current:
                 if current.mode!='P' or current.size!=image.size or current.tobytes()!=image.tobytes() or current.getpalette()!=image.getpalette():
+                    generated_hash=hashlib.sha256(current.tobytes()).hexdigest()
                     refresh_ok=(args.refresh_generated and current.mode=='P' and current.size==image.size
                                 and current.getpalette()==image.getpalette()
-                                and hashlib.sha256(current.tobytes()).hexdigest()==prior.get(str(target.resolve())))
+                                and generated_hash==prior.get(str(target.resolve())))
+                    if not refresh_ok and args.refresh_generated and r['label'] in ('credits','opening-credits'):
+                        # The previous report can point at an isolated sample.
+                        # A clean tracked PNG is still a safe refresh baseline.
+                        rel=target.relative_to(ROOT).as_posix()
+                        committed=subprocess.run(['git','show',f'HEAD:{rel}'],cwd=ROOT,
+                                                 capture_output=True,check=False)
+                        refresh_ok=(committed.returncode==0 and current.mode=='P'
+                                    and current.size==image.size and current.getpalette()==image.getpalette()
+                                    and target.read_bytes()==committed.stdout)
                     if not refresh_ok:raise ValueError(f'Existing artwork differs; preserving: {target}')
         p['target']=str(target);p['sha256']=hashlib.sha256(image.tobytes()).hexdigest()
         p['palette_sha256']=hashlib.sha256(bytes(image.getpalette())).hexdigest()

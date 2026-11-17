@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from PIL import Image
 from tools.lha_codec import decompress, find_entry, rebuild_with_size, unchanged_outside_entry
+from tools.image_codec import bgr555_palette
 
 MANIFEST = ROOT / 'work/imageori/manifests/supplemental-image-manifest.csv'
 
@@ -90,6 +91,19 @@ def palette(bpp, row=None):
     return [v for colour in colours for v in colour]
 
 
+def preview_image(image, row, source_blob):
+    """Render title VDP1 sprites with their on-disc CRAM; keep P data unchanged."""
+    if row['source'] == 'TITLE.BIN' and row['entry'] == 'TITL_WK.DT':
+        colours = bgr555_palette(source_blob, offset=0x38200)
+        display = image.copy()
+        display.putpalette([v for colour in colours for v in colour])
+        result = display.convert('RGBA')
+        result.putalpha(Image.frombytes('L', image.size,
+                                        bytes(0 if v == 0 else 255 for v in image.tobytes())))
+        return result, 'preview_original_title_cram; indexed_reference_palette'
+    return image.convert('RGB'), 'reference_display_colours_not_live_cram'
+
+
 def export():
     records = []
     for row in layouts():
@@ -106,10 +120,11 @@ def export():
         target.parent.mkdir(parents=True,exist_ok=True)
         indexed = target.with_name(target.name+'-indexed.png')
         image.save(indexed)
-        image.convert('RGB').save(target.with_name(target.name+'.png'))
+        preview, palette_status = preview_image(image, row, blob)
+        preview.save(target.with_name(target.name+'.png'))
         records.append(dict(**row,indexed=str(indexed.relative_to(ROOT)).replace('\\','/'),
                             source_window_sha256=hashlib.sha256(window).hexdigest(),
-                            palette_status='reference_display_colours_not_live_cram'))
+                            palette_status=palette_status))
     MANIFEST.parent.mkdir(parents=True,exist_ok=True)
     with MANIFEST.open('w',encoding='utf-8',newline='') as handle:
         writer=csv.DictWriter(handle,fieldnames=list(records[0]))
