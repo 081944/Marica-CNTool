@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03510	0.0	3.68	コンドルか。まさか開発に成功するとはな。	콘도르인가. 설마 개발에 성공할 줄이야.		康多尔吗。没想到居然开发成功了。	needs_chinese_translation	False
-03511	3.94	4.76	なんやねん、それ。	그게 뭔데?		那是什么啊。	needs_chinese_translation	False
+03510	0.0	3.68	コンドルか。まさか開発に成功するとはな。	콘도르인가. 설마 개발에 성공할 줄이야.		康多尔啊。没想到居然开发成功了。	needs_chinese_translation	False
+03511	3.94	4.76	なんやねん、それ。	그게 뭔데?		那是什么啊？	needs_chinese_translation	False
 03512	5.86	12.36	連中の母体ともいえる賢人同盟の命令によって、俺が設計した爆撃機の名前じゃ。	놈들의 모체라고도 할 수 있는 현인동맹의 명령으로, 내가 설계한 폭격기의 이름이야.		那是按贤人同盟——可以说是那帮人的母体——的命令，由我设计的轰炸机的名字。	needs_chinese_translation	False
 03513	12.76	13.74	賢人同盟?	현인동맹?		贤人同盟？	needs_chinese_translation	False
 03514	14.6	17.96	ファクト機関を設立した世界的秘密結社の名前じゃ。	팩트 기관을 설립한 세계적 비밀결사의 이름이지.		是建立法克特机关的世界性秘密结社的名字。	needs_chinese_translation	False
@@ -16,7 +16,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03524	48.34	51.0	あれにはあらゆる通常兵器が危険	그 녀석한테는 모든 재래식 무기가 위험해		对那东西，任何常规武器都很危险	needs_chinese_translation	False
 03525	51.0	55.52	内部から分解するより他に破壊する方法はない	내부에서 분해하는 것 말고는 파괴할 방법이 없다		除了从内部拆解，没有别的破坏办法	needs_chinese_translation	False
 03526	55.52	56.32	分解?	분해요?		拆解？	needs_chinese_translation	False
-03527	56.32	58.12	バラバラにするんですか	산산조각 낸다는 건가요		是要把它拆成零件吗	needs_chinese_translation	False
+03527	56.32	58.12	バラバラにするんですか	산산조각 낸다는 건가요		是要把它拆成零件吗？	needs_chinese_translation	False
 03528	58.12	61.62	あの頃と設計が変わっておらんのであれば	그때랑 설계가 바뀌지 않았다면		要是设计跟那时候没变	needs_chinese_translation	False
 03529	61.62	63.74	これが役に立つはずじゃ	이게 도움이 될 거다		这个应该能派上用场	needs_chinese_translation	False
 03530	63.74	69.84	このカードはコンドル内部のセキュリティカードになっておる	이 카드는 콘도르 내부의 보안 카드다		这张卡是康多尔内部的安全卡	needs_chinese_translation	False

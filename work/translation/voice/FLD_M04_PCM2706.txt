@@ -18,4 +18,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02631	28.96	31.94	うちみたいな力を持った奴がおるってことや	나 같은 힘을 가진 놈이 있다는 거지		也有像我这样有力量的人	needs_chinese_translation	False
 02632	31.94	36.1	うちはそういうのを探し出して仲間にする	난 그런 애들을 찾아내서 동료로 만들 거야		我要找出他们做同伴	needs_chinese_translation	False
 02633	36.1	37.32	そうね	그렇네		是啊	needs_chinese_translation	False
-02634	37.32	40.98	二人の力だけじゃまだ不安だもんね	둘만의 힘으론 아직 불안하니까		只有两人的力量还不安	needs_chinese_translation	False
+02634	37.32	40.98	二人の力だけじゃまだ不安だもんね	둘만의 힘으론 아직 불안하니까		只靠两个人的力量还是让人不安	needs_chinese_translation	False

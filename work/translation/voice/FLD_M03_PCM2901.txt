@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-02010	0.0	5.94	二人だ。たった二人の少女のために、どれだけの損害が出ておるのか。	둘이다. 고작 두 소녀 때문에, 대체 얼마나 되는 손해가 났단 말인가.		两个人。就为两个少女，损失有多大。	needs_chinese_translation	False
+02010	0.0	5.94	二人だ。たった二人の少女のために、どれだけの損害が出ておるのか。	둘이다. 고작 두 소녀 때문에, 대체 얼마나 되는 손해가 났단 말인가.		两个人。就为两个少女，损失有多大啊。	needs_chinese_translation	False
 02011	7.42	14.18	オルガも暗殺に失敗した。時計男も倒された。どうする?一体どうする?	올가도 암살에 실패했다. 시계남도 쓰러졌다. 어떻게 하지? 대체 어떻게 해야 하나?		奥尔加暗杀失败。钟表男也被打倒。怎么办？到底怎么办？	needs_chinese_translation	False
 02012	14.78	15.54	トゥルーマン。	트루먼.		楚门。	needs_chinese_translation	False
-02013	15.72	17.78	なんだね。フランスを預かる。	뭔가. 프랑소와즈 자네가.		什么。弗朗索瓦兹。	needs_chinese_translation	False
+02013	15.72	17.78	なんだね。フランスを預かる。	뭔가. 프랑소와즈 자네가.		什么？弗朗索瓦兹。	needs_chinese_translation	False
 02014	18.54	24.98	サイキとはいえ、所詮相手は二人。組織的行動力は持っておりません。力は…	사이키라고는 해도, 어차피 상대는 둘뿐입니다. 조직적인 행동력은 없습니다. 힘은…		虽是赛琪，对手终究只有两人。没有组织行动力。力量上……	needs_chinese_translation	False
 02015	24.98	25.3	うん。	음.		嗯。	needs_chinese_translation	False

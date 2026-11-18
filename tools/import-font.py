@@ -38,7 +38,7 @@ def main() -> int:
     ap.add_argument("--target", type=Path, default=TARGET)
     ap.add_argument("--offset", type=lambda x: int(x, 0), default=FONT_OFFSET)
     ap.add_argument("--report", type=Path,
-                    default=ROOT / "work" / "build" / "font-writeback.json")
+                    default=ROOT / "work" / "build" / "reports" / "font-writeback.json")
     ap.add_argument("--title-target", type=Path,
                     help="also update TITLE.BIN's duplicate font bank; automatic for the default target")
     args = ap.parse_args()

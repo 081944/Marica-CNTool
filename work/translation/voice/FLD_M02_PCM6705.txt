@@ -5,6 +5,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01508	5.62	8.76	ああ、先週退院したんだ	응, 지난주에 퇴원했어		嗯，上周出院了	needs_chinese_translation	False
 01509	8.76	9.88	マリカちゃん達は?	마리카 일행은?		玛丽卡她们呢？	needs_chinese_translation	False
 01510	9.88	12.54	説明は後でするさかいに	설명은 나중에 할 낀께		待会儿再说明	needs_chinese_translation	False
-01511	12.54	15.06	また部屋借りてもええやろか	또 방 빌려도 되겠나		还能再借房间吗	needs_chinese_translation	False
+01511	12.54	15.06	また部屋借りてもええやろか	또 방 빌려도 되겠나		还能再借房间吗？	needs_chinese_translation	False
 01512	15.06	17.68	あ、ああ	아, 아아		啊，哦	needs_chinese_translation	False
-01513	17.68	18.84	迷惑はかけへん?	민폐는 안 끼칠 기다		不会添麻烦吧？	needs_chinese_translation	False
+01513	17.68	18.84	迷惑はかけへん?	민폐는 안 끼칠 기다		我不会添麻烦的。	needs_chinese_translation	False

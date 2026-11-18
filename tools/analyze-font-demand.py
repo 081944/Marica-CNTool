@@ -36,7 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from font_codec import glyph_class  # noqa: E402
 
 EVENTS = ROOT / "work" / "translation" / "events"
-AGGREGATE = ROOT / "work" / "build" / "translations.csv"
+AGGREGATE = ROOT / "work" / "build" / "data" / "translations.csv"
 FONT_MAP = ROOT / "work" / "fonts" / "original" / "font-map.csv"
 OUT_DIR = ROOT / "work" / "fonts" / "chinese"
 
@@ -105,7 +105,7 @@ def load_font() -> tuple[list[dict], set[str]]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--from-aggregate", action="store_true",
-                    help="read work/build/translations.csv instead of the "
+                    help="read work/build/data/translations.csv instead of the "
                          "per-resource events files")
     ap.add_argument("--font-map", type=Path, default=FONT_MAP)
     ap.add_argument("--out-dir", type=Path, default=OUT_DIR)
@@ -120,7 +120,7 @@ def main() -> int:
     drift = ""
     other = read_events() if args.from_aggregate else read_aggregate()
     if other and Counter("".join(lines)) != Counter("".join(other)):
-        drift = ("WARNING: per-resource events and build/translations.csv "
+        drift = ("WARNING: per-resource events and build/data/translations.csv "
                  "disagree - run tools/assemble-translations.py first")
 
     raw = Counter(ch for line in lines for ch in line)

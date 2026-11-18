@@ -1,9 +1,9 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02836	0.0	2.86	あ、げんにぃ…	아, 겐니…	받아쓰기 «あ、げんにぃ…» 를 아키라로 옮김 → 겐니	啊，源哥……	needs_chinese_translation	False
-02837	2.86	8.56	突然だけど、この店に厄介になるのも今日で最後なんだ	갑작스럽지만, 이 가게 신세 지는 것도 오늘이 마지막이야		突然说，今天是在这店借住的最后一天	needs_chinese_translation	False
+02837	2.86	8.56	突然だけど、この店に厄介になるのも今日で最後なんだ	갑작스럽지만, 이 가게 신세 지는 것도 오늘이 마지막이야		虽然很突然，今天是在这店借住的最后一天	needs_chinese_translation	False
 02838	8.56	9.7	え?	어?		诶？	needs_chinese_translation	False
 02839	9.7	13.52	怪我も全開したしな、新しい仕事も見つけにゃいかん	상처도 다 나았고, 새 일도 찾아야 되고		伤也好了，得找新工作	needs_chinese_translation	False
 02840	13.52	15.92	そ、そやな	그, 그렇네		是、是啊	needs_chinese_translation	False
-02841	15.92	21.64	でな、ちょっといいか、話があるんだ	그래서, 잠깐 괜찮아? 할 얘기가 있어		那个，能谈谈吗	needs_chinese_translation	False
+02841	15.92	21.64	でな、ちょっといいか、話があるんだ	그래서, 잠깐 괜찮아? 할 얘기가 있어		那个，能谈谈吗？	needs_chinese_translation	False
 02842	21.64	25.12	いいだろ、ここじゃ話しづらい	됐어, 여기선 얘기하기 힘들어		行吧，这里不好说	needs_chinese_translation	False
 02843	25.12	27.8	え、ええよ	으, 응 좋아		好、好啊	needs_chinese_translation	False

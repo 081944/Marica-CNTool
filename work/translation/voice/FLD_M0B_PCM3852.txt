@@ -10,7 +10,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05448	25.02	28.66	この国は金も物も余ってるからな	이 나라는 돈도 물건도 남아도니까		这国家钱和东西都多得是	needs_chinese_translation	False
 05449	28.66	30.42	しかし緑の葉	그런데 초록 잎		不过，绿叶	needs_chinese_translation	False
 05450	30.42	33.72	物取りもこれぐらいにしておいたほうがいいな	도둑질도 이쯤에서 그만두는 게 좋겠어		偷东西也该到此为止了	needs_chinese_translation	False
-05451	33.72	34.48	なぜ	왜		为什么	needs_chinese_translation	False
+05451	33.72	34.48	なぜ	왜		为什么？	needs_chinese_translation	False
 05452	34.48	35.54	バカ	바보		笨蛋	needs_chinese_translation	False
 05453	35.54	38.4	こんなことがフランソワーズ様に知れてみろ	이런 일이 프랑수아즈 님께 알려지면 어쩔 거야		这种事要是被弗朗索瓦丝大人知道	needs_chinese_translation	False
 05454	38.4	40.76	足から泡にされるぞ	발끝부터 물거품이 되고 말 거다		会从脚开始化成泡沫	needs_chinese_translation	False

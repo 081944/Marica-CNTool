@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03312	0.0	2.62	どこに逃げるつもりや	어디로 도망칠 셈이야		你打算逃去哪儿	needs_chinese_translation	False
-03313	2.62	5.24	パパママのおる家か	아빠 엄마 있는 집이냐		爸妈在的家吗	needs_chinese_translation	False
+03313	2.62	5.24	パパママのおる家か	아빠 엄마 있는 집이냐		爸妈在的家吗？	needs_chinese_translation	False
 03314	5.24	6.92	そないなとこに逃げ込んでも	그런 데로 도망쳐 봤자		就算逃进那种地方	needs_chinese_translation	False
 03315	6.92	8.18	しゃあないんやで	소용없단 말이야		也没用的	needs_chinese_translation	False
 03316	8.18	9.56	だけど僕	하지만 난		可是我	needs_chinese_translation	False

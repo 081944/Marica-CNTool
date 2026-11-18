@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04780	0.0	6.56	この地下に、あいつらの収容施設があったのよ。どうする?地下鉄の線路から行ってもいいし。	이 지하에 그 녀석들의 수용 시설이 있었어. 어떻게 할래? 지하철 선로로 가도 되고.		这底下有他们的收容设施。怎么办？也可以从地铁线路过去。	needs_chinese_translation	False
 04781	7.08	11.16	備えな手間はごめんや。カナメ、この真下なんやろ?	쓸데없는 수고는 질색이다 아이가. 카나메, 바로 이 밑이제?		绕路太麻烦。卡娜美，就在这正下方吧？	needs_chinese_translation	False
-04782	11.62	14.1	ええ。地下に30メートルくらいかしら。	응. 지하 30미터쯤일까.		是。地下大概三十米吧。	needs_chinese_translation	False
+04782	11.62	14.1	ええ。地下に30メートルくらいかしら。	응. 지하 30미터쯤일까.		是。地下大概三十米吧？	needs_chinese_translation	False
 04783	14.96	16.68	テレポルで?ええな。	텔레포트로? 좋네.		用传送？行啊。	needs_chinese_translation	False

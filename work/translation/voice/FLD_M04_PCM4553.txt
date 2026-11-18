@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02719	0.0	2.0	作戦は必ず成功させる	작전은 반드시 성공시킨다		作战一定成功	needs_chinese_translation	False
-02720	2.9	6.0	トゥルーマ、成功をお祈りください	트루마 님, 성공을 기원하옵니다		楚门，请祈祷成功	needs_chinese_translation	False
+02720	2.9	6.0	トゥルーマ、成功をお祈りください	트루마 님, 성공을 기원하옵니다		楚门大人，请为成功祈祷	needs_chinese_translation	False

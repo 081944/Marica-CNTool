@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04077	0.0	3.2	新聞でもファクトの事件がいっぱい載るようになったな	신문에도 팩트 사건이 잔뜩 실리게 됐네		报纸上也登了好多法克特的事件	needs_chinese_translation	False
 04078	3.2	5.5	どんな取り扱い方なのかしら	어떤 식으로 다루고 있을까		不知道是怎么报道的	needs_chinese_translation	False
-04079	5.5	8.88	うんほらあいつら泡になっちゃうでしょ	응, 있잖아 그놈들은 거품이 돼서 사라지잖아		嗯，你看那帮人不是会变成泡沫吗	needs_chinese_translation	False
+04079	5.5	8.88	うんほらあいつら泡になっちゃうでしょ	응, 있잖아 그놈들은 거품이 돼서 사라지잖아		嗯，你看那帮人不是会变成泡沫吗？	needs_chinese_translation	False
 04080	8.88	13.28	証拠が全然残ってないから謎のテロ集団ってことになってる	증거가 전혀 남지 않아서 정체불명의 테러 집단이라고 돼 있어		因为完全没留下证据，就成了神秘恐怖组织	needs_chinese_translation	False
 04081	13.28	17.08	ファクションオブトゥルーとかファクトって名前は出てないね	팩션 오브 트루스라든가 팩트라는 이름은 나오지 않았네		真实派或者法克特这名字都没出现	needs_chinese_translation	False
 04082	17.08	17.92	へえ	호오		哦——	needs_chinese_translation	False

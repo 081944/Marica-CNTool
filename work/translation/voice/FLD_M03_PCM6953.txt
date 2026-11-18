@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-02411	0.0	2.42	飛べて、二人が限界か。	날 수 있는 건, 둘이 한계인가.		一次只能送两人吗。	needs_chinese_translation	False
+02411	0.0	2.42	飛べて、二人が限界か。	날 수 있는 건, 둘이 한계인가.		一次只能送两人吗？	needs_chinese_translation	False

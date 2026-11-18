@@ -2,17 +2,17 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02946	0.0	3.32	素晴らしいだろう	대단하지?		很棒吧	needs_chinese_translation	False
 02947	3.32	6.0	俺は気に入ったパーツを集めて	나는 마음에 든 부위를 모아서		我要把中意的部件收集起来	needs_chinese_translation	False
 02948	6.0	8.0	究極の少女になるんだ	궁극의 소녀가 될 거야		成为究极的少女	needs_chinese_translation	False
-02949	8.0	11.7	胸なんかはお前の娘のものだ	가슴은 네 딸의 것이야		胸口什么的，就是你女儿的	needs_chinese_translation	False
+02949	8.0	11.7	胸なんかはお前の娘のものだ	가슴은 네 딸의 것이야		胸口什么的，就是你女儿的东西	needs_chinese_translation	False
 02950	11.7	16.1	素晴らしい	훌륭해		太棒了	needs_chinese_translation	False
 02951	16.1	18.26	なんという造形	이 무슨 조형미인가		多么完美的造型	needs_chinese_translation	False
 02952	18.26	22.02	今までこれといったフェイスには出会えなかったが	지금까지 이렇다 할 얼굴을 못 만났는데		至今都没遇到一张像样的脸，不过	needs_chinese_translation	False
 02953	22.02	26.14	私は今まで	나는 지금까지		我以前	needs_chinese_translation	False
 02954	26.14	30.42	これほどあんたたちを殺してやろうと思ったことはなかったわ	이렇게까지 너희를 죽여 버리고 싶었던 적은 없었어		从没这么想杀掉你们	needs_chinese_translation	False
-02955	30.42	31.88	何を言っている	무슨 소리 하는 거야		你在说什么	needs_chinese_translation	False
+02955	30.42	31.88	何を言っている	무슨 소리 하는 거야		你在说什么？	needs_chinese_translation	False
 02956	31.88	34.78	お前は友達がいのない奴だな	넌 친구가 없어서 안됐다		你这人真是没朋友啊	needs_chinese_translation	False
 02957	34.78	38.82	これは誰のパーツだと思う	이게 누구 부위일 것 같아		你猜这是谁的部件	needs_chinese_translation	False
 02958	38.82	40.46	そう	그래		没错	needs_chinese_translation	False
-02959	40.46	44.32	お前の友人、ハイジマケイコのものだ	너의 친구, 하이지마 케이코의 것이다		是你朋友，羽岛惠子的	needs_chinese_translation	False
+02959	40.46	44.32	お前の友人、ハイジマケイコのものだ	너의 친구, 하이지마 케이코의 것이다		是你朋友羽岛惠子的东西	needs_chinese_translation	False
 02960	44.32	47.9	つまりお前のフェイスが俺のものとなれば	다시 말해 네 얼굴이 내 것이 되면		也就是说，等你的脸归我所有	needs_chinese_translation	False
 02961	47.9	51.16	お前は友人と同化することができる	너는 친구와 동화될 수 있다		你就能和朋友同化一体	needs_chinese_translation	False
 02962	51.16	53.76	これが真実の友情だろう	이것이 진정한 우정이겠지		这才是真正的友情吧	needs_chinese_translation	False

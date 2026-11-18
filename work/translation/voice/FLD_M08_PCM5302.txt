@@ -2,7 +2,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04436	0.0	4.54	ねえ一つ目のアイディアはダメなのかい逃げるっていう	있잖아, 첫 번째 아이디어는 안 되는 거야? 도망친다는 거		喂，第一个主意不行吗，逃走的那个	needs_chinese_translation	False
 04437	4.54	7.82	アホたれ備えの場所どこにあるちゅんや	바보야, 그런 데가 어디 있다는 기고	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «そないな場所»	傻瓜，哪有那种地方啊	needs_chinese_translation	False
 04438	7.82	9.08	外国とか	외국이라든가		比如外国	needs_chinese_translation	False
-04439	9.08	14.4	仮にあるとしていつまでやポリがトゥルーマンをパクるまでか	설령 있다 쳐도 언제까지냐, 경찰이 트루먼을 잡아들일 때까지냐		就算有，要躲到什么时候，躲到警察抓了楚门吗	needs_chinese_translation	False
+04439	9.08	14.4	仮にあるとしていつまでやポリがトゥルーマンをパクるまでか	설령 있다 쳐도 언제까지냐, 경찰이 트루먼을 잡아들일 때까지냐		就算有，要躲到什么时候，躲到警察抓了楚门为止吗？	needs_chinese_translation	False
 04440	14.4	15.28	それは	그건		那……	needs_chinese_translation	False
 04441	15.28	20.98	うちらはどの道を打って出るしかないんや敵を叩き潰して	우린 어차피 나가서 싸우는 수밖에 없어, 적을 때려 부수고		我们只有一条路，就是把敌人打垮	needs_chinese_translation	False
 04442	20.98	26.4	元の生活に戻るんはその手しかあらへん	원래 생활로 돌아가려면 그 방법밖에 없어		要回到原来的生活，只有这一条路	needs_chinese_translation	False

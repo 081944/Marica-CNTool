@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01433	0.0	4.16	原因と結果をすり替えて自分たちの主張をすり込む	원인과 결과를 바꿔치기해서 자기들의 주장을 주입하고		偷换因果，把自己的主张灌进去	needs_chinese_translation	False
-01434	4.16	7.18	最後は洗脳CDで仕上げか	마지막은 세뇌 CD로 마무리인가		最后用洗脑ＣＤ收尾吗	needs_chinese_translation	False
+01434	4.16	7.18	最後は洗脳CDで仕上げか	마지막은 세뇌 CD로 마무리인가		最后用洗脑ＣＤ收尾吗？	needs_chinese_translation	False
 01435	7.18	10.36	道理でブロックがきついわけだわ	어쩐지 블록이 강하더라		难怪阻隔这么强	needs_chinese_translation	False
 01436	10.36	11.72	何が見えたの?	뭐가 보였어?		看到什么了？	needs_chinese_translation	False
 01437	12.14	13.42	セミナーの様子よ	세미나 모습이야		研讨会的样子	needs_chinese_translation	False

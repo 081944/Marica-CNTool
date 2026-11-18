@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00237	0.0	4.94	駒か。国家権力にアレが渡ってはまずい。ソロモン!	고마인가. 국가 권력한테 그게 넘어가면 곤란하지. 솔로몬!		是棋子吗。那东西落到国家手里可不妙。所罗门！	needs_chinese_translation	False
+00237	0.0	4.94	駒か。国家権力にアレが渡ってはまずい。ソロモン!	고마인가. 국가 권력한테 그게 넘어가면 곤란하지. 솔로몬!		是棋子啊。那东西落到国家手里可不妙。所罗门！	needs_chinese_translation	False
 00238	4.94	14.38	うあああああああああ。俺はソロモン。得意ソロモン!	우우우우! 나는 솔로몬! 나쁜 솔로몬!	받아쓰기 대조(2026-10-25 하스피 승인) — A·C «悪いソロモン»(得意 아님)	呜啊啊啊。我是所罗门。坏蛋所罗门！	needs_chinese_translation	False

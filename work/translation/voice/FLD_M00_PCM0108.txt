@@ -24,16 +24,16 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00042	67.5	68.88	使えたら	쓸 수 있으면		要是能用的话	needs_chinese_translation	False
 00043	68.88	71.5	うーんそうだな	음, 글쎄		嗯……是啊	needs_chinese_translation	False
 00044	71.5	74.04	正義の味方になる	정의의 편이 될래		当正义的伙伴	needs_chinese_translation	False
-00045	74.04	75.52	何よそれ	뭐야 그게		那是什么啊	needs_chinese_translation	False
-00046	75.52	78.82	ほら最近嫌な事件がいっぱい起きてるでしょ	봐 봐, 요즘 안 좋은 사건이 잔뜩 일어나잖아		你看，最近不是出了很多糟心事吗	needs_chinese_translation	False
+00045	74.04	75.52	何よそれ	뭐야 그게		那是什么啊？	needs_chinese_translation	False
+00046	75.52	78.82	ほら最近嫌な事件がいっぱい起きてるでしょ	봐 봐, 요즘 안 좋은 사건이 잔뜩 일어나잖아		你看，最近不是出了很多糟心事吗？	needs_chinese_translation	False
 00047	78.82	81.18	爆弾テロに毒ガステロ	폭탄 테러에 독가스 테러		炸弹袭击还有毒气袭击	needs_chinese_translation	False
 00048	81.18	83.3	悪いのは偉い人にもいるよ	나쁜 놈은 높은 사람 중에도 있다고		干坏事的里也有大人物哦	needs_chinese_translation	False
-00049	83.3	84.46	捕食とか	착취라든가		还有贪污之类	needs_chinese_translation	False
+00049	83.3	84.46	捕食とか	착취라든가		还有剥削之类	needs_chinese_translation	False
 00050	84.46	85.68	まあね	뭐 그렇지		也是	needs_chinese_translation	False
 00051	85.68	90.5	だからね私正義の超能力でそんな悪い奴らをやっつけるのよ	그러니까 말이야, 나는 정의의 초능력으로 그런 나쁜 놈들을 해치울 거야		所以我要用正义的超能力，打垮那些坏蛋	needs_chinese_translation	False
 00052	90.5	93.04	サイコキネシスにテレパシー	사이코키네시스에 텔레파시		念动力加上心灵感应	needs_chinese_translation	False
 00053	93.04	94.94	超能力を使うとき	초능력을 쓸 때는		使用超能力的时候	needs_chinese_translation	False
 00054	94.94	97.22	排除もけこの瞳を燃える	배제도, 이 눈동자를 불태우고		排除邪恶　惠子的双眸燃起火焰	needs_chinese_translation	False
-00055	97.22	98.88	なんなのよそれは	뭔데 그게		那是什么啊	needs_chinese_translation	False
+00055	97.22	98.88	なんなのよそれは	뭔데 그게		那是什么啊？	needs_chinese_translation	False
 00056	98.88	100.38	不満なやつこ見れないの	불만인 녀석은 못 봐주는 거야		我容不下让人不爽的家伙	needs_chinese_translation	False
 00057	100.38	104.02	そうなったらかっこいいだろうな	그렇게 되면 멋있겠지		那样一定很帅吧	needs_chinese_translation	False

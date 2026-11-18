@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 00844	0.0	1.66	テレポーションバスターも読まれてる?	텔레포테이션 버스터도 읽혔어?		传送破坏也被看穿了？	needs_chinese_translation	False
 00845	2.62	6.62	触れたものを空間から消滅させ、敵の頭上に出現させる。	닿은 것을 공간에서 소멸시켜 적의 머리 위에 출현시킨다.		让接触之物从空间消灭，再出现在敌人头顶。	needs_chinese_translation	False
-00846	7.6	11.72	工作員レベルであれば効果的でも、5世の私には通用しない。	공작원 수준이라면 효과적일지 몰라도, 5대째인 나에겐 통하지 않아.		对特工级别有效，对我五世却不管用。	needs_chinese_translation	False
+00846	7.6	11.72	工作員レベルであれば効果的でも、5世の私には通用しない。	공작원 수준이라면 효과적일지 몰라도, 5대째인 나에겐 통하지 않아.		对特工级别有效，对我这个第五代却不管用。	needs_chinese_translation	False

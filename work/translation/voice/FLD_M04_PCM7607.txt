@@ -20,5 +20,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02891	40.06	46.06	だが俺は	하지만 나는		可是我	needs_chinese_translation	False
 02892	46.06	49.06	差別した連中を	차별했던 그놈들을		歧视我的那些人	needs_chinese_translation	False
 02893	49.94	52.06	決して許さない	절대 용서하지 않는다		绝不原谅	needs_chinese_translation	False
-02894	52.66	55.14	嘘か	거짓말이었나		骗人吗	needs_chinese_translation	False
+02894	52.66	55.14	嘘か	거짓말이었나		骗人吗？	needs_chinese_translation	False
 02895	58.06	88.04	それではまた	그럼 또 보자		那就再见	needs_chinese_translation	True

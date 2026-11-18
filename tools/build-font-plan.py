@@ -7,9 +7,11 @@ Decision (2026-11-09):
   alphanumerics, roman numerals and kana.  ``0256 = Ⅳ``, ``0257 = 愛``.
 * slots ``257..1376`` are fully redrawn: **no Japanese kanji survives**;
   every slot there becomes a new simplified-Chinese bitmap.
-* unused prefix cells can be reassigned. When the original bank is full,
-  append canonical CP932 codes above its final code E8F2. Native text and
-  subtitles share this extended DRAM bank and its sorted lookup tables.
+* prefix cells are never reassigned: the engine's own UI strings reference
+  them directly (e.g. the item screen's ``#0×00`` template), so their
+  original glyphs must survive. Overflow goes into canonical CP932 codes
+  above the bank's final code E8F2. Native text and subtitles share this
+  extended DRAM bank and its sorted lookup tables.
 
 Outputs (``work/fonts/chinese/``):
 
@@ -39,7 +41,7 @@ from font_codec import glyph_class  # noqa: E402
 
 EVENTS = ROOT / "work" / "translation" / "events"
 VOICE = ROOT / "work" / "translation" / "voice"
-AGGREGATE = ROOT / "work" / "build" / "translations.csv"
+AGGREGATE = ROOT / "work" / "build" / "data" / "translations.csv"
 FONT_MAP = ROOT / "work" / "fonts" / "original" / "font-map.csv"
 OUT_DIR = ROOT / "work" / "fonts" / "chinese"
 
@@ -83,22 +85,6 @@ def read_texts(use_aggregate: bool) -> list[str]:
     return lines
 
 
-def borrow_rank(ch: str) -> tuple[int, int]:
-    """Lower rank is borrowed first; kana is never reached at 57 slots."""
-    o = ord(ch)
-    if 0xFF41 <= o <= 0xFF5A:
-        return (0, o)          # fullwidth lowercase a-z
-    if 0xFF10 <= o <= 0xFF19:
-        return (1, o)          # unused fullwidth digits
-    if 0xFF21 <= o <= 0xFF3A:
-        return (2, o)          # unused fullwidth uppercase
-    if ch in ("・", "ー"):
-        return (4, o)          # punctuation-like, keep as last non-kana
-    if 0x3040 <= o <= 0x30FF:
-        return (5, o)          # kana: last resort
-    return (3, o)              # other symbols
-
-
 def read_font() -> list[dict]:
     with FONT_MAP.open(encoding="utf-8-sig", newline="") as fh:
         rows = list(csv.DictReader(fh))
@@ -129,7 +115,7 @@ def read_existing(path: Path) -> dict[str, int]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--from-aggregate", action="store_true",
-                    help="read work/build/translations.csv")
+                    help="read work/build/data/translations.csv")
     ap.add_argument("--out-dir", type=Path, default=OUT_DIR)
     ap.add_argument("--reset", action="store_true",
                     help="discard an existing charset-plan.csv and re-assign")
@@ -155,9 +141,7 @@ def main() -> int:
 
     han_slots = [i for i in range(HAN_START, len(font))
                  if len(by_index[i]["char"]) == 1]
-    borrow_slots = sorted(
-        (i for i in range(HAN_START) if by_index[i]["char"] not in slot_chars),
-        key=lambda i: borrow_rank(by_index[i]["char"]))
+    borrow_slots: list[int] = []   # prefix glyphs are engine-visible, never borrow
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     plan_path = args.out_dir / "charset-plan.csv"
@@ -275,9 +259,6 @@ def main() -> int:
     print(f"Prefix glyphs kept : {len(keep_prefix)}")
     print(f"Unused kanji slots : {original_han_slots - in_han}")
     print(f"Output             : {plan_path}")
-    if len(borrowed) > 57:
-        print("WARNING: borrowing more than the 57 non-kana prefix slots - "
-              "kana glyphs are being overwritten")
     return 0
 
 

@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00592	0.0	3.24	選択したてではない。 替えの寝巻き?	방금 갈아입은 게 아니군. 여벌 잠옷?		不是刚挑的。是换的睡衣？	needs_chinese_translation	False
+00592	0.0	3.24	選択したてではない。 替えの寝巻き?	방금 갈아입은 게 아니군. 여벌 잠옷?		不是刚换上的。是备用的睡衣？	needs_chinese_translation	False
 00593	3.24	6.96	違うな。 しかし寝息は聞こえる。	아니군. 하지만 숨소리는 들린다.		不对。但能听到呼吸声。	needs_chinese_translation	False
 00594	6.96	12.92	ということは、狸寝入り。 外出できる格好で寝たふりをして…	그렇다면, 자는 척. 외출할 수 있는 차림으로 자는 척을 하고…		那就是装睡。穿着能外出的衣服装睡……	needs_chinese_translation	False
-00595	12.92	20.38	待て、小娘の仲間という可能性もある。 だが、それにしてはあいぬ。	잠깐, 꼬맹이의 동료일 가능성도 있다. 하지만, 그치고는 너무 어리군.		等等，也可能是她的同伙。但那样就对不上了。	needs_chinese_translation	False
+00595	12.92	20.38	待て、小娘の仲間という可能性もある。 だが、それにしてはあいぬ。	잠깐, 꼬맹이의 동료일 가능성도 있다. 하지만, 그치고는 너무 어리군.		等等，也可能是她的同伙。但那样的话也太年轻了。	needs_chinese_translation	False
 00596	20.38	27.06	二重の罠か? 目の前で寝ているこいつ、実は本人で…	이중 함정인가? 눈앞에서 자고 있는 이놈, 실은 본인이고…		双重陷阱？眼前睡着的这个，其实就是本人……	needs_chinese_translation	False
 00597	27.06	32.76	まあいい。まずはこいつを殺す。違っていたら探し出すまでのことだ。	뭐 됐다. 일단 이놈을 죽인다. 아니라면 찾아내면 될 일이다.		算了。先杀了这个。不对的话再找出来就是。	needs_chinese_translation	False

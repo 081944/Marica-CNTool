@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-01300	0.0	5.7	不思議なやっちゃ。普段はお嬢さん面しよるのに、なんちゅさっきや。	신기한 녀석이야. 평소엔 아가씨 행세하면서, 아까는 무슨 기세였냐고.		真是个奇怪的家伙。平时一副大小姐样，刚才那算什么。	needs_chinese_translation	False
+01300	0.0	5.7	不思議なやっちゃ。普段はお嬢さん面しよるのに、なんちゅさっきや。	신기한 녀석이야. 평소엔 아가씨 행세하면서, 아까는 무슨 기세였냐고.		真是个奇怪的家伙。平时一副大小姐样，刚才那算什么？	needs_chinese_translation	False

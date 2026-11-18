@@ -2,5 +2,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02037	0.0	3.1	その行動は、装備申請の一環か?	그 행동은 장비 신청의 일환인가?		那行动是装备申请的一环吗？	needs_chinese_translation	False
 02038	3.66	5.4	であれば私は構わんが。	그렇다면 나는 상관없다만.		那样我无所谓。	needs_chinese_translation	False
 02039	5.5	8.0	あ、いや、冗談だ。	아, 아니, 농담이다.		啊，不，开玩笑。	needs_chinese_translation	False
-02040	8.1	11.2	そうか。ならば準備に取り掛かってくれ。	그런가. 그럼 준비에 착수해라.		是吗。那就开始准备。	needs_chinese_translation	False
+02040	8.1	11.2	そうか。ならば準備に取り掛かってくれ。	그런가. 그럼 준비에 착수해라.		这样啊。那就开始准备。	needs_chinese_translation	False
 02041	11.6	12.4	了解。	알겠다.		明白。	needs_chinese_translation	False

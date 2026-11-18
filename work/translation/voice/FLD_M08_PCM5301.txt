@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04415	2.0	3.4	そやな	글쎄		是啊	needs_chinese_translation	False
 04416	3.4	7.32	カオスがここを見つけるのは時間の問題や	카오스가 여기를 찾아내는 건 시간 문제야		混沌找到这里只是时间问题	needs_chinese_translation	False
 04417	7.32	11.32	迷惑かける前に出て行った方が良さそうやな	폐 끼치기 전에 나가는 게 좋겠어		最好在给人家添麻烦之前离开	needs_chinese_translation	False
-04418	11.32	12.5	そうかしら	그럴까		是吗	needs_chinese_translation	False
+04418	11.32	12.5	そうかしら	그럴까		是吗？	needs_chinese_translation	False
 04419	12.5	16.88	カオスにしても警察の目から逃げながら動き回っているはずよ	카오스도 경찰의 눈을 피해 움직이고 있을 거야		混沌也一样，应该是边躲警察边行动的	needs_chinese_translation	False
 04420	16.88	21.42	ここでじっとしていれば外に出るより時間は稼げると思うわ	여기서 가만히 있으면 밖에 나가는 것보다 시간을 벌 수 있다고 생각해		我觉得待在这儿不动，比出去更能争取时间	needs_chinese_translation	False
 04421	21.42	26.18	ならこれからどうするかを話し合おうよ	그럼 앞으로 어떻게 할지 의논하자		那就商量接下来怎么办吧	needs_chinese_translation	False

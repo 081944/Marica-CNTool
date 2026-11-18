@@ -1,8 +1,8 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03235	0.0	1.04	おう、マリカ。	오, 마리카.		哦，玛丽卡。	needs_chinese_translation	False
 03236	1.5	2.62	変なことされなかった?	이상한 짓 안 당했어?		没被怎么样吧？	needs_chinese_translation	False
-03237	2.98	6.68	ううん。それより、調子に飛んでくれないかしら。	아니. 그것보다, 조시로 순간이동해 줄 수 없을까.		没有。倒是……能不能带我去调子一趟？	needs_chinese_translation	False
-03238	7.22	9.3	調子?千葉やな。	조시? 지바 말이지.		调子？千叶那边啊。	needs_chinese_translation	False
+03237	2.98	6.68	ううん。それより、調子に飛んでくれないかしら。	아니. 그것보다, 조시로 순간이동해 줄 수 없을까.		没有。倒是……能不能带我去铫子一趟？	needs_chinese_translation	False
+03238	7.22	9.3	調子?千葉やな。	조시? 지바 말이지.		铫子？千叶那边啊。	needs_chinese_translation	False
 03239	9.92	10.1	うん。	응.		嗯。	needs_chinese_translation	False
 03240	10.62	12.08	そこに敵の本拠地があるの?	거기에 적의 본거지가 있어?		敌人的据点在那里？	needs_chinese_translation	False
 03241	12.48	18.38	ううん。でも、私たちがファクト機関を倒すために必要なものがあるかもしれないの。	아니. 하지만 우리가 팩트 기관을 쓰러뜨리는 데 필요한 게 있을지도 몰라.		不是。但那里或许有我们打倒法克特机关需要的东西。	needs_chinese_translation	False

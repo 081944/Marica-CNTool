@@ -1,10 +1,10 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00262	0.0	1.6	ここに間違いないんだな	여기 틀림없는 거지		就是这儿没错吧	needs_chinese_translation	False
+00262	0.0	1.6	ここに間違いないんだな	여기 틀림없는 거지		就是这儿没错吧？	needs_chinese_translation	False
 00263	1.6	6.84	ああ、匂いがする	아아, 냄새가 난다		嗯，有味道	needs_chinese_translation	False
 00264	6.84	10.22	小娘の乳癖匂いがな	계집애의 젖내 냄새가 말이야		那小丫头的奶味	needs_chinese_translation	False
-00265	10.22	11.5	そうか	그런가		是吗	needs_chinese_translation	False
+00265	10.22	11.5	そうか	그런가		这样啊。	needs_chinese_translation	False
 00266	11.5	13.64	あそこだ	저기다		在那边	needs_chinese_translation	False
-00267	13.64	15.06	公衆便所か	공중화장실인가		公共厕所吗	needs_chinese_translation	False
+00267	13.64	15.06	公衆便所か	공중화장실인가		公共厕所吗？	needs_chinese_translation	False
 00268	15.06	17.34	デザートにしちまっていいんだな	디저트로 해 버려도 되는 거지		可以当甜点吃掉吧	needs_chinese_translation	False
 00269	17.34	20.74	ああ、ディスクとバルブを処分すれば	아아, 디스크랑 밸브를 처분하면		嗯，只要处理掉光盘和阀	needs_chinese_translation	False
 00270	20.74	23.12	あの娘に用はねえ	그 애한테 볼일은 없어		那丫头就没用了	needs_chinese_translation	False

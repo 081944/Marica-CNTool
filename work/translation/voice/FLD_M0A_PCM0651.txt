@@ -6,7 +6,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04825	6.84	10.16	神崎さん どうする?	칸자키 씨, 어떻게 할래?		神崎，怎么办？	needs_chinese_translation	False
 04826	10.84	11.98	敵が多すぎるわ	적이 너무 많아		敌人太多了	needs_chinese_translation	False
 04827	11.98	13.06	明さん	아키라 씨		明	needs_chinese_translation	False
-04828	13.06	14.78	どっかにテレポルシカ	어디로든 텔레포트하는 수밖에 없겠네	받아쓰기 대조(2026-10-25 하스피 승인) — C «テレポるしかあらへん»	想传送也没处可去	needs_chinese_translation	False
+04828	13.06	14.78	どっかにテレポルシカ	어디로든 텔레포트하는 수밖에 없겠네	받아쓰기 대조(2026-10-25 하스피 승인) — C «テレポるしかあらへん»	只好往随便什么地方传送了	needs_chinese_translation	False
 04829	14.78	15.72	あらへんな	없다 아이가		确实没有	needs_chinese_translation	False
 04830	15.72	17.0	逃げるつもり?	도망칠 생각이야?		想逃？	needs_chinese_translation	False
 04831	17.46	20.1	お前たちの欲しい情報はすぐそこにあるのだぞ	너희가 원하는 정보는 바로 저기에 있다		你们想要的情报就在眼前	needs_chinese_translation	False

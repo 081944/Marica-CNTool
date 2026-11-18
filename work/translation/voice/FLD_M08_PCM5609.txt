@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04569	0.0	9.02	そのブロンズ像の発光が貴様の脳にビジョンをインプリントさせた	그 청동상의 발광이 네 뇌에 비전을 각인시켰다		那尊铜像的光，把你的影像印进了脑子里	needs_chinese_translation	False
+04569	0.0	9.02	そのブロンズ像の発光が貴様の脳にビジョンをインプリントさせた	그 청동상의 발광이 네 뇌에 비전을 각인시켰다		那尊铜像的光，在你的脑子里印下了幻象	needs_chinese_translation	False
 04570	9.02	15.44	何度空間に飛んでもこのホテルから出ることはできん	몇 번을 공간 이동해도 이 호텔에서는 나갈 수 없다		不管你跳到哪个空间，都出不了这间酒店	needs_chinese_translation	False
-04571	15.44	16.98	誰か	누구 없나		有人吗	needs_chinese_translation	False
+04571	15.44	16.98	誰か	누구 없나		有人吗？	needs_chinese_translation	False

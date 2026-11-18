@@ -1,6 +1,6 @@
 """Write translated text back into disc modules without moving any offset.
 
-    python tools/import-text.py --translations work/build/translations.csv
+    python tools/import-text.py --translations work/build/data/translations.csv
 
 Input   ``work/text/catalog/text-catalog.csv`` supplies the record layout
         (source, offset, data_offset, length, original).  A row is written only
@@ -295,7 +295,7 @@ def main() -> int:
     ap.add_argument("--catalog", type=Path,
                     default=ROOT / "work/text/catalog/text-catalog.csv")
     ap.add_argument("--translations", type=Path,
-                    default=ROOT / "work" / "build" / "translations.csv",
+                    default=ROOT / "work" / "build" / "data" / "translations.csv",
                     help="CSV with id,original,translation assembled from "
                          "work/translation/events by assemble-translations.py")
     ap.add_argument("--code-map", type=Path,
@@ -304,7 +304,7 @@ def main() -> int:
     ap.add_argument("--out", type=Path, default=ROOT / "work/build/japan",
                     help="patched modules; an existing module is used as the base")
     ap.add_argument("--report", type=Path,
-                    default=ROOT / "work/build/text-writeback.csv")
+                    default=ROOT / "work/build/data/text-writeback.csv")
     ap.add_argument("--summary", type=Path,
                     default=ROOT / "work/extracted/text-writeback-report.json")
     args = ap.parse_args()

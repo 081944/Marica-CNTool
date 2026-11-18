@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03840	0.0	6.24	茨博士、久美子さん、ほとぼりが冷めたら、きっとうちに招待しますね。	이바라 박사님, 쿠미코 씨, 소란이 가라앉으면, 꼭 저희 집에 초대할게요.		茨博士、久美子，等风声过了，我一定请你们来我家。	needs_chinese_translation	False
-03841	7.28	11.0	せっちゃんの娘さんの手料理か。楽しみじゃの。	셋짱의 따님이 해주는 요리라, 기대되는구먼.		小节女儿亲手做的菜吗。真期待啊。	needs_chinese_translation	False
+03841	7.28	11.0	せっちゃんの娘さんの手料理か。楽しみじゃの。	셋짱의 따님이 해주는 요리라, 기대되는구먼.		是小节女儿亲手做的菜啊。真期待啊。	needs_chinese_translation	False
 03842	11.88	13.5	ええ、博士。	네, 박사님.		嗯，博士。	needs_chinese_translation	False
 03843	14.98	16.96	皆さんはこれからどうするんですか?	여러분은 앞으로 어떻게 하실 건가요?		你们今后打算怎么办？	needs_chinese_translation	False
 03844	17.6	23.1	いつになるかはわからんが、賢人同盟はいずれまたこの国を狙ってくる。	언제가 될지는 모르겠지만, 현인동맹은 언젠가 또 이 나라를 노릴 거다.		不知是什么时候，但贤人同盟迟早还会盯上这个国家。	needs_chinese_translation	False

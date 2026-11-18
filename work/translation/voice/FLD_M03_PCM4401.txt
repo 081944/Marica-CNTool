@@ -10,7 +10,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02062	35.58	40.6	そうだな、こうなれば競争だ、キャツラと我々の	그렇군, 이렇게 된 이상 경쟁이다, 그놈들과 우리의		是啊，这样就是竞争了，他们和我们	needs_chinese_translation	False
 02063	40.6	41.24	はい	네		是	needs_chinese_translation	False
 02064	41.24	43.82	で、フランソワズ君、例の作戦	그래서, 프랑소와즈 군, 그 작전		那么弗朗索瓦兹，那个作战	needs_chinese_translation	False
-02065	43.82	47.32	起業家セミナーエレグイ作戦の進行状況はどうなのだ	창업가 세미나 입질 작전의 진행 상황은 어떤가		企业家研讨会“埃雷吉”作战进展如何	needs_chinese_translation	False
+02065	43.82	47.32	起業家セミナーエレグイ作戦の進行状況はどうなのだ	창업가 세미나 입질 작전의 진행 상황은 어떤가		创业家研讨会诱捕作战的进展如何	needs_chinese_translation	False
 02066	47.32	51.38	準備は万全、あとは実行あるのみです	준비는 완벽합니다, 이제 실행만 남았습니다		准备万全，只待执行	needs_chinese_translation	False
-02067	51.38	57.52	そうか、半世紀にわたる矛盾の代償を支払う時が来たのだ	그런가, 반세기에 걸친 모순의 대가를 치를 때가 왔구나		是吗，付出半世纪矛盾代价的时候到了	needs_chinese_translation	False
-02068	57.52	61.1	黄色い猿どもめ、覚悟しておけよ	노란 원숭이 놈들, 각오해두거라		黄皮猴子们，做好准备	needs_chinese_translation	False
+02067	51.38	57.52	そうか、半世紀にわたる矛盾の代償を支払う時が来たのだ	그런가, 반세기에 걸친 모순의 대가를 치를 때가 왔구나		这样啊，付出半世纪矛盾代价的时候到了。	needs_chinese_translation	False
+02068	57.52	61.1	黄色い猿どもめ、覚悟しておけよ	노란 원숭이 놈들, 각오해두거라		黄皮猴子们，做好觉悟吧	needs_chinese_translation	False

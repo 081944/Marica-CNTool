@@ -6,4 +6,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01922	18.02	20.48	それで、国家権力の動きはどうか?	그래서 국가 권력의 움직임은 어떤가?		那么国家权力的动向如何？	needs_chinese_translation	False
 01923	20.48	26.3	はい、CDと精神障害の因果関係が立証されていない以上	네, CD와 정신 장애의 인과관계가 입증되지 않은 이상		是，既然ＣＤ与精神障碍的因果未获证明	needs_chinese_translation	False
 01924	26.3	30.5	当作戦の進行を妨げようとする動きはございません	본 작전의 진행을 방해하려는 움직임은 없습니다		就没有阻碍作战推进的动向	needs_chinese_translation	False
-01925	30.5	37.98	因果関係、奴らはそうして傷口が広がるのに気づかんのだ、愚か者め	인과관계지, 그놈들은 그렇게 상처가 커지는 줄도 모르는 거다, 어리석은 것들		因果关系，他们就那样没注意到伤口扩大，愚货	needs_chinese_translation	False
+01925	30.5	37.98	因果関係、奴らはそうして傷口が広がるのに気づかんのだ、愚か者め	인과관계지, 그놈들은 그렇게 상처가 커지는 줄도 모르는 거다, 어리석은 것들		因果关系，他们就那样没注意到伤口扩大，蠢货	needs_chinese_translation	False

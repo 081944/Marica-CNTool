@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05245	0.0	0.48	何ですか?	무슨 일이세요?		什么事？	needs_chinese_translation	False
-05246	1.26	4.54	先生の不安なんです。握手させてもらえませんか?	선생님의 팬입니다. 악수해 주실 수 있을까요?		是老师的不安。能让我握个手吗？	needs_chinese_translation	False
+05246	1.26	4.54	先生の不安なんです。握手させてもらえませんか?	선생님의 팬입니다. 악수해 주실 수 있을까요?		我是老师的粉丝。能让我握个手吗？	needs_chinese_translation	False
 05247	4.96	6.06	あ、ええ。	아, 네.		啊，好。	needs_chinese_translation	False

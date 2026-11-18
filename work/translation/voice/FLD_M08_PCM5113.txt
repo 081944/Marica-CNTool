@@ -3,5 +3,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04375	3.04	6.18	まるでお姫様になった気分や	마치 공주님이 된 기분이야		简直像成了公主	needs_chinese_translation	False
 04376	6.18	7.78	ああ	아아		是啊	needs_chinese_translation	False
 04377	7.78	10.4	この気分が当然やと思うと	이런 기분이 당연하다고 생각하게 되면		一想到把这当成理所当然	needs_chinese_translation	False
-04378	10.4	13.38	要の奴みたいになるんやな	카나메 같은 녀석이 되는 거구나		就会变成要那家伙那样	needs_chinese_translation	False
+04378	10.4	13.38	要の奴みたいになるんやな	카나메 같은 녀석이 되는 거구나		就会变成卡娜美那样	needs_chinese_translation	False
 04379	13.38	15.32	用心用心	조심 조심		小心小心	needs_chinese_translation	False

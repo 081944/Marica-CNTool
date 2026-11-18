@@ -5,7 +5,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01610	6.0	10.0	なぁお嬢ちゃん、こんなことでこの街を嫌いにならないでくれよ	저기 아가씨, 이런 일로 이 거리를 싫어하게 되진 말아 줘		喂小姑娘，别因为这种事讨厌这镇子	needs_chinese_translation	False
 01611	11.0	13.0	こんな奴ばっかりじゃないんだ	이런 놈들만 있는 건 아니야		不全是这种家伙	needs_chinese_translation	False
 01612	14.0	18.0	いや、こいつだって初めからこうだったわけじゃないんだろうしな	아니, 이 녀석도 처음부터 이랬던 건 아닐 테고 말이야		不，这家伙也不是一开始就这样	needs_chinese_translation	False
-01613	19.0	20.0	お嬢ちゃんやらへん?	아가씨 아이다		不是娇小姐？	needs_chinese_translation	False
+01613	19.0	20.0	お嬢ちゃんやらへん?	아가씨 아이다		我不是娇小姐。	needs_chinese_translation	False
 01614	21.0	22.0	え?	어?		诶？	needs_chinese_translation	False
 01615	22.0	24.0	うちは金本明	내는 가네모토 아키라		我是金本明	needs_chinese_translation	False
-01616	24.0	26.0	お嬢ちゃんやらへん?	아가씨 아이라꼬		不是娇小姐？	needs_chinese_translation	True
+01616	24.0	26.0	お嬢ちゃんやらへん?	아가씨 아이라꼬		都说了我不是娇小姐。	needs_chinese_translation	True

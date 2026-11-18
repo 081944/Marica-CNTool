@@ -2,5 +2,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01538	0.0	0.8	ヤマキくん	야마키		八卷	needs_chinese_translation	False
 01539	0.8	1.68	ああ、マスター	아, 마스터		啊，老板	needs_chinese_translation	False
 01540	1.68	3.52	スパゲッティできてるよ	스파게티 다 됐어		意面做好了	needs_chinese_translation	False
-01541	3.52	5.26	君の好きなボンゴレ	네가 좋아하는 봉골레		你喜欢的蛤蜊味	needs_chinese_translation	False
+01541	3.52	5.26	君の好きなボンゴレ	네가 좋아하는 봉골레		你喜欢的蛤蜊意面	needs_chinese_translation	False
 01542	5.26	6.46	ごめんなさい	죄송해요		对不起	needs_chinese_translation	False

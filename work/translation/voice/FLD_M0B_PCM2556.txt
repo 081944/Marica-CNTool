@@ -13,9 +13,9 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05259	50.46	52.66	うまくは言えないんだけどさ	잘 설명은 못 하겠지만		我说不太好	needs_chinese_translation	False
 05260	52.66	54.3	今はいいよ	지금은 괜찮아		现在还好	needs_chinese_translation	False
 05261	54.3	57.62	まだ影響力の薄い人たちしか洗脳されてないみたいだし	아직 영향력이 약한 사람들만 세뇌당한 것 같으니까		好像被洗脑的还都是影响力小的人	needs_chinese_translation	False
-05262	57.62	59.94	でもこれからはどうだろう	하지만 앞으로는 어떨까		但以后会怎样呢	needs_chinese_translation	False
+05262	57.62	59.94	でもこれからはどうだろう	하지만 앞으로는 어떨까		但以后会怎样呢？	needs_chinese_translation	False
 05263	59.94	64.4	パソツーなんかでも普通の人が結構ファクトを支持し始めてるんだ	PC통신 같은 데서도 평범한 사람들이 꽤 팩트를 지지하기 시작했어		网络论坛上也有些普通人开始支持法克特了	needs_chinese_translation	False
-05264	64.4	68.58	例えばすごく有名な人があんな風に喋り出したら	예를 들어 아주 유명한 사람이 저렇게 말하기 시작하면		比如非常有名的开始那样讲话	needs_chinese_translation	False
+05264	64.4	68.58	例えばすごく有名な人があんな風に喋り出したら	예를 들어 아주 유명한 사람이 저렇게 말하기 시작하면		比如非常有名的人那样一开口	needs_chinese_translation	False
 05265	68.58	70.48	どうなるかわからないよ	어떻게 될지 몰라		就不知道会怎样了	needs_chinese_translation	False
 05266	70.48	73.58	その有名人を特定できひんやろくんぽげ	그 유명인을 특정할 수 없잖아		可也确定不了那个名人是谁啊	needs_chinese_translation	False
 05267	73.58	74.86	それはそうだけど	그건 그렇지만		话是这么说	needs_chinese_translation	False

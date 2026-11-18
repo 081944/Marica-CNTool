@@ -12,7 +12,7 @@
 [0007] @0x0040e0 len=14 kind=ui_label | 　　思　考　　 | 　　思　考　　
 [0008] @0x0040f1 len=14 kind=ui_label | 　オプション　 | 　　选　项　　
 [0009] @0x004102 len=14 kind=ui_label | 　　移　動　　 | 　　移　动　　
-[0010] @0x004113 len=14 kind=ui_label | セーブ・ロード | 存档·读档
+[0010] @0x004113 len=14 kind=ui_label | セーブ・ロード |   存档·读档
 [0011] @0x004124 len=10 kind=ui_label | 神崎まりか | 神崎玛丽卡
 [0012] @0x004131 len=10 kind=ui_label | 金本あきら | 金本明
 [0013] @0x00413e len=10 kind=ui_label | 東堂かなめ | 东堂卡娜美
@@ -86,8 +86,8 @@
 [0081] @0x0045a2 len=14 kind=ui_label | 終　　　　　了 | 结　　　　　束
 [0082] @0x0045b3 len=8 kind=ui_label | ステレオ | 立体声
 [0083] @0x0045be len=8 kind=ui_label | モノラル | 单声道
-[0084] @0x0045c9 len=6 kind=ui_label | Ｏ　Ｎ | Ｏ　Ｎ
-[0085] @0x0045d2 len=6 kind=ui_label | ＯＦＦ | ＯＦＦ
+[0084] @0x0045c9 len=6 kind=ui_label | Ｏ　Ｎ | 开启
+[0085] @0x0045d2 len=6 kind=ui_label | ＯＦＦ | 关闭
 [0086] @0x0041f8 len=12 kind=literal | 渋谷ハチ公口 | 涩谷八公口
 [0087] @0x004206 len=12 kind=literal | 　渋谷東口　 | 　涩谷东口　
 [0088] @0x004214 len=12 kind=literal | 　錦 糸 町　 | 　锦 丝 町　
@@ -640,10 +640,10 @@
 [0639] @0x01d610 len=8 kind=fixed_text | 催眠音波 | 催眠声波
 [0640] @0x01d690 len=12 kind=fixed_text | ＰＫフロート | ＰＫ浮游
 [0641] @0x01d6b0 len=24 kind=fixed_text | 念動力により身体を浮かし | 以念动力浮起身体
-[0642] @0x01d6ca len=36 kind=fixed_text | 素早さを20%増す能力　　　　　　 #1全 | 使敏捷提升20%的能力　　　　　　#1全
+[0642] @0x01d6ca len=36 kind=fixed_text | 素早さを20%増す能力　　　　　　 #1全 | 使速度提升20%的能力　　　　　　#1全
 [0643] @0x01d710 len=14 kind=fixed_text | フルコンタクト | 全接触
 [0644] @0x01d730 len=26 kind=fixed_text | 精神を集中し　超能力効果と | 集中精神　使超能力效果
-[0645] @0x01d74c len=36 kind=fixed_text | 素早さを40%増す能力　　　　　　 #1全 | 使敏捷提升40%的能力　　　　　　#1全
+[0645] @0x01d74c len=36 kind=fixed_text | 素早さを40%増す能力　　　　　　 #1全 | 使速度提升40%的能力　　　　　　#1全
 [0646] @0x01d790 len=6 kind=fixed_text | 身達心 | 身达心
 [0647] @0x01d7b0 len=16 kind=fixed_text | 完命流秘技の一つ | 完命流秘技之一
 [0648] @0x01d7c2 len=36 kind=fixed_text | 攻撃力を30%増す技　　　　　　　 #1全 | 使攻击力提升30%的招式　　　　　#1全
@@ -655,7 +655,7 @@
 [0654] @0x01d8c2 len=36 kind=fixed_text | 防御力と攻撃力を30%増す技　　　 #1全 | 使防御力与攻击力提升30%的招式　#1全
 [0655] @0x01d910 len=4 kind=fixed_text | 水鳥 | 水鸟
 [0656] @0x01d930 len=16 kind=fixed_text | 完命流秘技の一つ | 完命流秘技之一
-[0657] @0x01d942 len=36 kind=fixed_text | 素早さを50%増す技　　　　　　　 #1全 | 使敏捷提升50%的招式　　　　　　#1全
+[0657] @0x01d942 len=36 kind=fixed_text | 素早さを50%増す技　　　　　　　 #1全 | 使速度提升50%的招式　　　　　　#1全
 [0658] @0x01d990 len=6 kind=fixed_text | 必鮮達 | 必鲜达
 [0659] @0x01d9b0 len=16 kind=fixed_text | 完命流秘技の一つ | 完命流秘技之一
 [0660] @0x01d9c2 len=36 kind=fixed_text | 命中を200%増す技　　　　　　　　#1全 | 使命中提升200%的招式　　　　　　#1全
@@ -701,10 +701,10 @@
 [0700] @0x01e2d0 len=36 kind=fixed_text | 命中を20%下げる能力　　　　　　 #1全 | 使命中降低20%的能力　　　　　　#1全
 [0701] @0x01e310 len=10 kind=fixed_text | ＰＫネスト | ＰＫ牢笼
 [0702] @0x01e330 len=26 kind=fixed_text | 念動力により敵の動きを封じ | 以念动力封锁敌人行动
-[0703] @0x01e34e len=36 kind=fixed_text | 素早さを20%下げる能力　　　　　 #1単 | 使敏捷降低20%的能力　　　　　　#1単
+[0703] @0x01e34e len=36 kind=fixed_text | 素早さを20%下げる能力　　　　　 #1単 | 使速度降低20%的能力　　　　　　#1単
 [0704] @0x01e390 len=10 kind=fixed_text | ＡＬネスト | ＡＬ牢笼
 [0705] @0x01e3b0 len=14 kind=fixed_text | まりか＋かなめ | 玛丽卡＋卡娜美
-[0706] @0x01e3c0 len=36 kind=fixed_text | 素早さを50%下げる能力　　　　　 #1全 | 使敏捷降低50%的能力　　　　　　#1全
+[0706] @0x01e3c0 len=36 kind=fixed_text | 素早さを50%下げる能力　　　　　 #1全 | 使速度降低50%的能力　　　　　　#1全
 [0707] @0x01e410 len=6 kind=fixed_text | 降防心 | 降防心
 [0708] @0x01e430 len=16 kind=fixed_text | 完命流秘技の一つ | 完命流秘技之一
 [0709] @0x01e442 len=36 kind=fixed_text | 防御を30%下げる能力　　　　　　 #1単 | 使防御降低30%的能力　　　　　　#1単
@@ -771,16 +771,16 @@
 [0770] @0x01f310 len=16 kind=fixed_text | アウトフィールド | 脱出场
 [0771] @0x01f330 len=32 kind=fixed_text | 空間転移の超能力　敵の基地等から | 空间转移超能力　可从敌基地
 [0772] @0x01f352 len=14 kind=fixed_text | 外に脱出できる | 等处脱出到外面
-[0773] @0x020020 len=6 kind=fixed_text | 回復薬 | 回复药
+[0773] @0x020020 len=6 kind=fixed_text | 回復薬 | 恢复药
 [0774] @0x020040 len=18 kind=fixed_text | 応急処置用の医薬品 | 应急处理的医药品
 [0775] @0x020054 len=36 kind=fixed_text | ＨＰが７０回復　　　　　　　　　#1単 | ＨＰ回复７０　　　　　　　　　　#1単
 [0776] @0x0200b0 len=6 kind=fixed_text | 特効薬 | 特效药
-[0777] @0x0200d0 len=20 kind=fixed_text | 回復薬を上回る治癒力 | 治愈力高于回复药
+[0777] @0x0200d0 len=20 kind=fixed_text | 回復薬を上回る治癒力 | 治愈力高于恢复药
 [0778] @0x0200e6 len=36 kind=fixed_text | ＨＰが３００回復　　　　　　　　#1単 | ＨＰ回复３００　　　　　　　　　#1単
 [0779] @0x020140 len=16 kind=fixed_text | メディカルマシン | 医疗机
 [0780] @0x020160 len=36 kind=fixed_text | 医療用のハンディマシーン　複数回使用 | 医疗用便携机　可多次使用
 [0781] @0x020186 len=36 kind=fixed_text | ＨＰが１４０回復　　　　　　　　#1単 | ＨＰ回复１４０　　　　　　　　　#1単
-[0782] @0x0201d0 len=8 kind=fixed_text | 気付け薬 | 苏醒药
+[0782] @0x0201d0 len=8 kind=fixed_text | 気付け薬 | 提神药
 [0783] @0x0201f0 len=24 kind=fixed_text | 疲弊した精神力を癒す薬品 | 治愈疲惫精神力的药品
 [0784] @0x02020a len=36 kind=fixed_text | ＳＰが４０回復　　　　　　　　　#1単 | ＳＰ回复４０　　　　　　　　　　#1単
 [0785] @0x020260 len=10 kind=fixed_text | 茨の総合薬 | 茨的综合药
@@ -804,7 +804,7 @@
 [0803] @0x0205c0 len=10 kind=fixed_text | メンソーレ | 曼索雷
 [0804] @0x0205e0 len=34 kind=fixed_text | 医薬品だが、まぶたに塗ることにより | 虽是药品　但涂在眼皮上
 [0805] @0x020604 len=36 kind=fixed_text | 催眠状態が回復　　　　　　　　　#1単 | 催眠状态回复　　　　　　　　　　#1単
-[0806] @0x020650 len=10 kind=fixed_text | 精神安定剤 | 精神安定剂
+[0806] @0x020650 len=10 kind=fixed_text | 精神安定剤 | 镇静剂
 [0807] @0x020670 len=34 kind=fixed_text | ショック状態を癒すトランキライザー | 治愈休克状态的镇静剂
 [0808] @0x020694 len=36 kind=fixed_text | 混乱状態が回復　　　　　　　　　#1単 | 混乱状态回复　　　　　　　　　　#1単
 [0809] @0x0206e0 len=14 kind=fixed_text | バトルドラッグ | 战斗药剂
@@ -816,13 +816,13 @@
 [0815] @0x020800 len=6 kind=fixed_text | 手榴弾 | 手榴弹
 [0816] @0x020820 len=30 kind=fixed_text | 時限信管式手榴弾で攻撃力は絶大 | 定时引信手榴弹　威力极大
 [0817] @0x020840 len=36 kind=fixed_text | １６０のダメージ　　　使いきり　#1全 | 造成１６０点伤害　用完即弃　　　#1全
-[0818] @0x020890 len=6 kind=fixed_text | 肉包丁 | 剁肉刀
+[0818] @0x020890 len=6 kind=fixed_text | 肉包丁 | 切肉刀
 [0819] @0x0208b0 len=22 kind=fixed_text | 肉を切るための出刃包丁 | 切肉用的厚刃菜刀
 [0820] @0x0208c8 len=36 kind=fixed_text | ５０のダメージ　　　　使いきり　#1単 | 造成５０点伤害　用完即弃　　　　#1単
 [0821] @0x020920 len=6 kind=fixed_text | ナイフ | 小刀
 [0822] @0x020940 len=10 kind=fixed_text | 海軍用短剣 | 海军用短剑
 [0823] @0x02094c len=36 kind=fixed_text | ７０のダメージ　　　　使いきり　#1単 | 造成７０点伤害　用完即弃　　　　#1単
-[0824] @0x0209b0 len=8 kind=fixed_text | バーナー | 燃烧器
+[0824] @0x0209b0 len=8 kind=fixed_text | バーナー | 喷灯
 [0825] @0x0209d0 len=24 kind=fixed_text | 小型の内臓カートリッヂ式 | 小型内置气罐式
 [0826] @0x0209ea len=36 kind=fixed_text | １００のダメージ　　　使いきり　#1単 | 造成１００点伤害　用完即弃　　　#1単
 [0827] @0x020a40 len=10 kind=fixed_text | 火炎放射器 | 火焰喷射器
@@ -837,7 +837,7 @@
 [0836] @0x020bf0 len=16 kind=fixed_text | フィッシュツリー | 鱼树
 [0837] @0x020c10 len=34 kind=fixed_text | 敵を麻痺状態にする有毒植物　ただし | 使敌人麻痹的有毒植物　但
 [0838] @0x020c34 len=36 kind=fixed_text | 強力な敵にはきかない　使いきり　#1単 | 对强敌无效　用完即弃　　　　　　#1単
-[0839] @0x020c80 len=8 kind=fixed_text | ディバン | 迪班
+[0839] @0x020c80 len=8 kind=fixed_text | ディバン | 折叠床
 [0840] @0x020ca0 len=34 kind=fixed_text | 敵を催眠状態にする有毒植物　ただし | 使敌人入睡的有毒植物　但
 [0841] @0x020cc4 len=36 kind=fixed_text | 強力な敵にはきかない　使いきり　#1単 | 对强敌无效　用完即弃　　　　　　#1単
 [0842] @0x020d10 len=12 kind=fixed_text | ガリーナの笛 | 加莉娜之笛
@@ -846,12 +846,12 @@
 [0845] @0x020da0 len=4 kind=fixed_text | 香水 | 香水
 [0846] @0x020dc0 len=12 kind=fixed_text | 日本製の安物 | 日本产便宜货
 [0847] @0x020dce len=36 kind=fixed_text | 魅力が30%上昇　　　　　　　　　 #1単 | 魅力提升30%　　　　　　　　　　#1単
-[0848] @0x020e30 len=6 kind=fixed_text | 強壮剤 | 强身剂
+[0848] @0x020e30 len=6 kind=fixed_text | 強壮剤 | 强壮剂
 [0849] @0x020e50 len=12 kind=fixed_text | 興奮剤の一種 | 一种兴奋剂
 [0850] @0x020e5e len=36 kind=fixed_text | 攻撃力が30%上昇　　　　　　　　 #1単 | 攻击力提升30%　　　　　　　　　#1単
-[0851] @0x020ec0 len=12 kind=fixed_text | ドーピング剤 | 禁药
+[0851] @0x020ec0 len=12 kind=fixed_text | ドーピング剤 | 兴奋剂
 [0852] @0x020ee0 len=32 kind=fixed_text | スポーツ選手も使っているという噂 | 据说运动员也在使用
-[0853] @0x020f02 len=36 kind=fixed_text | 素早さが50%上昇　　　　　　　　 #1単 | 敏捷提升50%　　　　　　　　　　#1単
+[0853] @0x020f02 len=36 kind=fixed_text | 素早さが50%上昇　　　　　　　　 #1単 | 速度提升50%　　　　　　　　　　#1単
 [0854] @0x020f50 len=10 kind=fixed_text | バーサーク | 狂暴
 [0855] @0x020f70 len=36 kind=fixed_text | 攻撃力が30%上昇　　　　　 複数回使用 | 攻击力提升30%　可多次使用
 [0856] @0x020f96 len=36 kind=fixed_text | ハーミオンの遺品　　　　　　　　#1単 | 哈敏的遗物　　　　　　　　　　　#1単
@@ -861,7 +861,7 @@
 [0860] @0x021070 len=14 kind=fixed_text | オルガのマント | 奥尔加的斗篷
 [0861] @0x021090 len=36 kind=fixed_text | 防御力が40%上昇　　　　　 複数回使用 | 防御力提升40%　可多次使用
 [0862] @0x0210b6 len=36 kind=fixed_text | オルガが着用しているもの　　　　#1単 | 奥尔加所穿的装备　　　　　　　　#1単
-[0863] @0x021100 len=14 kind=fixed_text | アーミーネット | 军用网衣
+[0863] @0x021100 len=14 kind=fixed_text | アーミーネット | 军用网
 [0864] @0x021120 len=36 kind=fixed_text | 防御力が20%上昇　　　　　 複数回使用 | 防御力提升20%　可多次使用
 [0865] @0x021146 len=36 kind=fixed_text | 軍用品　　　　　　　　　　　　　#1単 | 军用品　　　　　　　　　　　　　#1単
 [0866] @0x021190 len=14 kind=fixed_text | 耐冷フィールド | 耐冷力场
@@ -870,173 +870,173 @@
 [0869] @0x021220 len=14 kind=fixed_text | 耐熱フィールド | 耐热力场
 [0870] @0x021240 len=36 kind=fixed_text | 火炎防御が上昇　　　　　　複数回使用 | 火炎防御提升　可多次使用
 [0871] @0x021266 len=36 kind=fixed_text | 耐熱フィルムの一種　　　　　　　#1単 | 一种耐热薄膜　　　　　　　　　　#1単
-[0872] @0x0212b0 len=14 kind=fixed_text | まりかのリボン | 玛丽卡的缎带
-[0873] @0x0212d0 len=36 kind=fixed_text | まりかが小学生の頃に使っていたリボン | 玛丽卡小学时用过的缎带
-[0874] @0x0212f6 len=36 kind=fixed_text | 能力伝導効率は悪い　　　　#1ま　５８ | 能力传导效率较差　　　　　#1ま　５８
-[0875] @0x021340 len=12 kind=fixed_text | 丈夫なリボン | 结实的缎带
-[0876] @0x021360 len=26 kind=fixed_text | 丈夫な繊維で作られたリボン | 用结实纤维制成的缎带
-[0877] @0x0213d0 len=10 kind=fixed_text | 高級リボン | 高级缎带
+[0872] @0x0212b0 len=14 kind=fixed_text | まりかのリボン | 玛丽卡的丝带
+[0873] @0x0212d0 len=36 kind=fixed_text | まりかが小学生の頃に使っていたリボン | 玛丽卡小学时用过的丝带
+[0874] @0x0212f6 len=36 kind=fixed_text | 能力伝導効率は悪い　　　　#1ま　５８ | 能力传导效率较差　　　　　#1玛　５８
+[0875] @0x021340 len=12 kind=fixed_text | 丈夫なリボン | 结实的丝带
+[0876] @0x021360 len=26 kind=fixed_text | 丈夫な繊維で作られたリボン | 用结实纤维制成的丝带
+[0877] @0x0213d0 len=10 kind=fixed_text | 高級リボン | 高级丝带
 [0878] @0x0213f0 len=18 kind=fixed_text | 能力伝達効率が良く | 能力传导效率良好
-[0879] @0x021404 len=36 kind=fixed_text | クリティカル率が若干高い　#1ま　１６ | 暴击率略高　　　　　　　　#1ま　１６
-[0880] @0x021460 len=10 kind=fixed_text | 毒のリボン | 毒之缎带
-[0881] @0x021480 len=26 kind=fixed_text | リボンの先に毒が塗ってある | 缎带前端涂有毒物
-[0882] @0x02149c len=36 kind=fixed_text | ただし限界レベルは低い　　#1ま　１８ | 但极限等级较低　　　　　　#1ま　１８
-[0883] @0x0214f0 len=14 kind=fixed_text | 母さんのリボン | 妈妈的缎带
-[0884] @0x021510 len=26 kind=fixed_text | 母、永美が持っていたリボン | 母亲永美曾持有的缎带
-[0885] @0x021580 len=12 kind=fixed_text | 祖母のリボン | 祖母的缎带
+[0879] @0x021404 len=36 kind=fixed_text | クリティカル率が若干高い　#1ま　１６ | 暴击率略高　　　　　　　　#1玛　１６
+[0880] @0x021460 len=10 kind=fixed_text | 毒のリボン | 毒之丝带
+[0881] @0x021480 len=26 kind=fixed_text | リボンの先に毒が塗ってある | 丝带前端涂有毒物
+[0882] @0x02149c len=36 kind=fixed_text | ただし限界レベルは低い　　#1ま　１８ | 但极限等级较低　　　　　　#1玛　１８
+[0883] @0x0214f0 len=14 kind=fixed_text | 母さんのリボン | 妈妈的丝带
+[0884] @0x021510 len=26 kind=fixed_text | 母、永美が持っていたリボン | 母亲永美曾持有的丝带
+[0885] @0x021580 len=12 kind=fixed_text | 祖母のリボン | 祖母的丝带
 [0886] @0x0215a0 len=32 kind=fixed_text | 祖母がサイドウエポンとして使って | 祖母曾把它当作副武器
-[0887] @0x0215c2 len=36 kind=fixed_text | いたらしいリボン　　　　　#1ま　３６ | 使用的缎带　　　　　　　　#1ま　３６
-[0888] @0x021610 len=10 kind=fixed_text | 茨のリボン | 茨的缎带
+[0887] @0x0215c2 len=36 kind=fixed_text | いたらしいリボン　　　　　#1ま　３６ | 使用的丝带　　　　　　　　#1玛　３６
+[0888] @0x021610 len=10 kind=fixed_text | 茨のリボン | 茨的丝带
 [0889] @0x021630 len=32 kind=fixed_text | 能力伝達効率の高い素材で作られた | 用传导效率极高的素材制成
-[0890] @0x021652 len=36 kind=fixed_text | リボン　高い戦闘力を誇る　#1ま　４１ | 缎带　战斗力出众　　　　　#1ま　４１
-[0891] @0x0216a0 len=12 kind=fixed_text | 非情のリボン | 无情之缎带
-[0892] @0x0216c0 len=36 kind=fixed_text | 毒のリボンを改良した護身用　戒厳令下 | 改良毒缎带制成的护身用　在戒严令下
-[0893] @0x0216e6 len=36 kind=fixed_text | の女子高生達に人気の一品　#1ま　４２ | 的女高中生中颇受欢迎　　　#1ま　４２
-[0894] @0x021730 len=10 kind=fixed_text | 硬質リボン | 硬质缎带
-[0895] @0x021750 len=30 kind=fixed_text | 金属繊維によって作られたリボン | 用金属纤维制成的缎带
-[0896] @0x021770 len=36 kind=fixed_text | 敵を麻痺させる　　　　　　#1ま　４６ | 使敌人麻痹　　　　　　　　#1ま　４６
-[0897] @0x0217c0 len=14 kind=fixed_text | 軽やかなリボン | 轻盈的缎带
-[0898] @0x0217e0 len=34 kind=fixed_text | ビニール素材によって作られたリボン | 用塑料素材制成的缎带
-[0899] @0x021804 len=36 kind=fixed_text | 軽量のため連続攻撃が可能　#1ま　４４ | 重量轻　可连续攻击　　　　#1ま　４４
-[0900] @0x021850 len=14 kind=fixed_text | リラルルリボン | 莉拉露露缎带
-[0901] @0x021870 len=20 kind=fixed_text | 魔女っ娘が使うリボン | 魔法少女使用的缎带
-[0902] @0x0218e0 len=14 kind=fixed_text | はるみのリボン | 晴美的缎带
-[0903] @0x021900 len=24 kind=fixed_text | はるみが使っていたリボン | 晴美曾使用的缎带
-[0904] @0x02191a len=36 kind=fixed_text | すごく弱い　　　　　　　　#1ま　５８ | 非常弱　　　　　　　　　　#1ま　５８
-[0905] @0x021970 len=12 kind=fixed_text | 最後のリボン | 最后的缎带
-[0906] @0x021990 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的缎带
-[0907] @0x0219b2 len=36 kind=fixed_text | 伝達率５０％　　　　　　　#1ま　５４ | 传导率５０％　　　　　　　#1ま　５４
-[0908] @0x021a00 len=12 kind=fixed_text | 最後のリボン | 最后的缎带
-[0909] @0x021a20 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的缎带
-[0910] @0x021a42 len=36 kind=fixed_text | 伝達率７０％　　　　　　　#1ま　５５ | 传导率７０％　　　　　　　#1ま　５５
-[0911] @0x021a90 len=12 kind=fixed_text | 最後のリボン | 最后的缎带
-[0912] @0x021ab0 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的缎带
-[0913] @0x021ad2 len=36 kind=fixed_text | 伝達率８５％　　　　　　　#1ま　５６ | 传导率８５％　　　　　　　#1ま　５６
-[0914] @0x021b20 len=12 kind=fixed_text | 最後のリボン | 最后的缎带
-[0915] @0x021b40 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的缎带
-[0916] @0x021b62 len=36 kind=fixed_text | 伝達率９１％　　　　　　　#1ま　５７ | 传导率９１％　　　　　　　#1ま　５７
-[0917] @0x021bb0 len=12 kind=fixed_text | 最後のリボン | 最后的缎带
-[0918] @0x021bd0 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的缎带
-[0919] @0x021bf2 len=36 kind=fixed_text | 伝達率９５％　　　　　　　#1ま　５８ | 传导率９５％　　　　　　　#1ま　５８
+[0890] @0x021652 len=36 kind=fixed_text | リボン　高い戦闘力を誇る　#1ま　４１ | 丝带　战斗力出众　　　　　#1玛　４１
+[0891] @0x0216a0 len=12 kind=fixed_text | 非情のリボン | 无情之丝带
+[0892] @0x0216c0 len=36 kind=fixed_text | 毒のリボンを改良した護身用　戒厳令下 | 改良毒丝带制成的护身用　在戒严令下
+[0893] @0x0216e6 len=36 kind=fixed_text | の女子高生達に人気の一品　#1ま　４２ | 的女高中生中颇受欢迎　　　#1玛　４２
+[0894] @0x021730 len=10 kind=fixed_text | 硬質リボン | 硬质丝带
+[0895] @0x021750 len=30 kind=fixed_text | 金属繊維によって作られたリボン | 用金属纤维制成的丝带
+[0896] @0x021770 len=36 kind=fixed_text | 敵を麻痺させる　　　　　　#1ま　４６ | 使敌人麻痹　　　　　　　　#1玛　４６
+[0897] @0x0217c0 len=14 kind=fixed_text | 軽やかなリボン | 轻盈的丝带
+[0898] @0x0217e0 len=34 kind=fixed_text | ビニール素材によって作られたリボン | 用塑料素材制成的丝带
+[0899] @0x021804 len=36 kind=fixed_text | 軽量のため連続攻撃が可能　#1ま　４４ | 重量轻　可连续攻击　　　　#1玛　４４
+[0900] @0x021850 len=14 kind=fixed_text | リラルルリボン | 莉拉露露丝带
+[0901] @0x021870 len=20 kind=fixed_text | 魔女っ娘が使うリボン | 魔法少女使用的丝带
+[0902] @0x0218e0 len=14 kind=fixed_text | はるみのリボン | 晴美的丝带
+[0903] @0x021900 len=24 kind=fixed_text | はるみが使っていたリボン | 晴美曾使用的丝带
+[0904] @0x02191a len=36 kind=fixed_text | すごく弱い　　　　　　　　#1ま　５８ | 非常弱　　　　　　　　　　#1玛　５８
+[0905] @0x021970 len=12 kind=fixed_text | 最後のリボン | 最后的丝带
+[0906] @0x021990 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的丝带
+[0907] @0x0219b2 len=36 kind=fixed_text | 伝達率５０％　　　　　　　#1ま　５４ | 传导率５０％　　　　　　　#1玛　５４
+[0908] @0x021a00 len=12 kind=fixed_text | 最後のリボン | 最后的丝带
+[0909] @0x021a20 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的丝带
+[0910] @0x021a42 len=36 kind=fixed_text | 伝達率７０％　　　　　　　#1ま　５５ | 传导率７０％　　　　　　　#1玛　５５
+[0911] @0x021a90 len=12 kind=fixed_text | 最後のリボン | 最后的丝带
+[0912] @0x021ab0 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的丝带
+[0913] @0x021ad2 len=36 kind=fixed_text | 伝達率８５％　　　　　　　#1ま　５６ | 传导率８５％　　　　　　　#1玛　５６
+[0914] @0x021b20 len=12 kind=fixed_text | 最後のリボン | 最后的丝带
+[0915] @0x021b40 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的丝带
+[0916] @0x021b62 len=36 kind=fixed_text | 伝達率９１％　　　　　　　#1ま　５７ | 传导率９１％　　　　　　　#1玛　５７
+[0917] @0x021bb0 len=12 kind=fixed_text | 最後のリボン | 最后的丝带
+[0918] @0x021bd0 len=32 kind=fixed_text | 思考伝達チップを埋め込んだリボン | 内置思维传导芯片的丝带
+[0919] @0x021bf2 len=36 kind=fixed_text | 伝達率９５％　　　　　　　#1ま　５８ | 传导率９５％　　　　　　　#1玛　５８
 [0920] @0x021c40 len=12 kind=fixed_text | 加藤のバット | 加藤的球棒
 [0921] @0x021c60 len=34 kind=fixed_text | あきら愛用の一品　スポーツ用品店で | 明爱用之物　在体育用品店
-[0922] @0x021c84 len=36 kind=fixed_text | 万引きしたバット　　　　　#1あ　５８ | 偷来的球棒　　　　　　　　#1あ　５８
+[0922] @0x021c84 len=36 kind=fixed_text | 万引きしたバット　　　　　#1あ　５８ | 偷来的球棒　　　　　　　　#1明　５８
 [0923] @0x021cd0 len=12 kind=fixed_text | 甲子園バット | 甲子园球棒
 [0924] @0x021cf0 len=32 kind=fixed_text | 高校球児が勧める飛距離ＮＯ，１の | 高中球员推荐　飞行距离第一的
-[0925] @0x021d12 len=36 kind=fixed_text | 金属バット　　　　　　　　#1あ　１５ | 金属球棒　　　　　　　　　#1あ　１５
+[0925] @0x021d12 len=36 kind=fixed_text | 金属バット　　　　　　　　#1あ　１５ | 金属球棒　　　　　　　　　#1明　１５
 [0926] @0x021d60 len=14 kind=fixed_text | ショックバット | 电击球棒
 [0927] @0x021d80 len=30 kind=fixed_text | 重心を高めに設定したことにより | 因重心设定得较高
-[0928] @0x021da0 len=36 kind=fixed_text | 麻痺攻撃の特性も　　　　　#1あ　１７ | 兼具麻痹攻击特性　　　　　#1あ　１７
+[0928] @0x021da0 len=36 kind=fixed_text | 麻痺攻撃の特性も　　　　　#1あ　１７ | 兼具麻痹攻击特性　　　　　#1明　１７
 [0929] @0x021df0 len=14 kind=fixed_text | キングスバット | 王者球棒
 [0930] @0x021e10 len=34 kind=fixed_text | ホームランキング御用達のブランド品 | 本垒打王御用的品牌货
-[0931] @0x021e34 len=36 kind=fixed_text | 高い攻撃力を誇る　　　　　#1あ　２１ | 攻击力出众　　　　　　　　#1あ　２１
+[0931] @0x021e34 len=36 kind=fixed_text | 高い攻撃力を誇る　　　　　#1あ　２１ | 攻击力出众　　　　　　　　#1明　２１
 [0932] @0x021e80 len=10 kind=fixed_text | 職人バット | 匠人球棒
 [0933] @0x021ea0 len=34 kind=fixed_text | 富山のバット職人が精魂込めて作った | 富山球棒匠人倾注心血
-[0934] @0x021ec4 len=36 kind=fixed_text | 一品　　　　　　　　　　　#1あ　２７ | 制成的精品　　　　　　　　#1あ　２７
+[0934] @0x021ec4 len=36 kind=fixed_text | 一品　　　　　　　　　　　#1あ　２７ | 制成的精品　　　　　　　　#1明　２７
 [0935] @0x021f10 len=10 kind=fixed_text | 茨のバット | 茨的球棒
 [0936] @0x021f30 len=34 kind=fixed_text | 強化セラミックにより作られたバット | 用强化陶瓷制成的球棒
-[0937] @0x021f54 len=36 kind=fixed_text | 軽く使いやすい　　　　　　#1あ　３５ | 轻便好用　　　　　　　　　#1あ　３５
+[0937] @0x021f54 len=36 kind=fixed_text | 軽く使いやすい　　　　　　#1あ　３５ | 轻便好用　　　　　　　　　#1明　３５
 [0938] @0x021fa0 len=14 kind=fixed_text | 凪ぎ倒しバット | 横扫球棒
 [0939] @0x021fc0 len=32 kind=fixed_text | 軽く丈夫なため、全体攻撃の特性を | 轻便结实　具备全体攻击
-[0940] @0x021fe2 len=36 kind=fixed_text | 持つ　　　　　　　　　　　#1あ　３４ | 特性　　　　　　　　　　　#1あ　３４
+[0940] @0x021fe2 len=36 kind=fixed_text | 持つ　　　　　　　　　　　#1あ　３４ | 特性　　　　　　　　　　　#1明　３４
 [0941] @0x022030 len=16 kind=fixed_text | マスコットバット | 吉祥物球棒
 [0942] @0x022050 len=28 kind=fixed_text | 練習用のおもりがついたバット | 带练习配重的球棒
 [0943] @0x0220c0 len=10 kind=fixed_text | 究極バット | 究极球棒
 [0944] @0x0220e0 len=34 kind=fixed_text | 富山のバット職人が作ったという一品 | 富山球棒匠人制作的精品
-[0945] @0x022104 len=36 kind=fixed_text | 気絶攻撃の特性を持つ　　　#1あ　４６ | 具备昏厥攻击特性　　　　　#1あ　４６
+[0945] @0x022104 len=36 kind=fixed_text | 気絶攻撃の特性を持つ　　　#1あ　４６ | 具备昏厥攻击特性　　　　　#1明　４６
 [0946] @0x022150 len=8 kind=fixed_text | ハリセン | 纸扇
 [0947] @0x022170 len=24 kind=fixed_text | ないてるビーストも一撃で | 连哭闹的野兽也能一击
-[0948] @0x02218a len=36 kind=fixed_text | おとなしくなる一品　　　　#1あ　５８ | 使其安静下来的物品　　　　#1あ　５８
+[0948] @0x02218a len=36 kind=fixed_text | おとなしくなる一品　　　　#1あ　５８ | 使其安静下来的物品　　　　#1明　５８
 [0949] @0x0221e0 len=12 kind=fixed_text | 最後のバット | 最后的球棒
 [0950] @0x022200 len=32 kind=fixed_text | 思考伝達チップを埋め込んだバット | 内置思维传导芯片的球棒
-[0951] @0x022222 len=36 kind=fixed_text | 伝達率６９％　　　　　　　#1あ　５５ | 传导率６９％　　　　　　　#1あ　５５
+[0951] @0x022222 len=36 kind=fixed_text | 伝達率６９％　　　　　　　#1あ　５５ | 传导率６９％　　　　　　　#1明　５５
 [0952] @0x022270 len=12 kind=fixed_text | 最後のバット | 最后的球棒
 [0953] @0x022290 len=32 kind=fixed_text | 思考伝達チップを埋め込んだバット | 内置思维传导芯片的球棒
-[0954] @0x0222b2 len=36 kind=fixed_text | 伝達率８５％　　　　　　　#1あ　５６ | 传导率８５％　　　　　　　#1あ　５６
+[0954] @0x0222b2 len=36 kind=fixed_text | 伝達率８５％　　　　　　　#1あ　５６ | 传导率８５％　　　　　　　#1明　５６
 [0955] @0x022300 len=12 kind=fixed_text | 最後のバット | 最后的球棒
 [0956] @0x022320 len=32 kind=fixed_text | 思考伝達チップを埋め込んだバット | 内置思维传导芯片的球棒
-[0957] @0x022342 len=36 kind=fixed_text | 伝達率９２％　　　　　　　#1あ　５７ | 传导率９２％　　　　　　　#1あ　５７
+[0957] @0x022342 len=36 kind=fixed_text | 伝達率９２％　　　　　　　#1あ　５７ | 传导率９２％　　　　　　　#1明　５７
 [0958] @0x022390 len=12 kind=fixed_text | 最後のバット | 最后的球棒
 [0959] @0x0223b0 len=32 kind=fixed_text | 思考伝達チップを埋め込んだバット | 内置思维传导芯片的球棒
-[0960] @0x0223d2 len=36 kind=fixed_text | 伝達率９５％　　　　　　　#1あ　５８ | 传导率９５％　　　　　　　#1あ　５８
+[0960] @0x0223d2 len=36 kind=fixed_text | 伝達率９５％　　　　　　　#1あ　５８ | 传导率９５％　　　　　　　#1明　５８
 [0961] @0x022420 len=16 kind=fixed_text | かなめのグローブ | 卡娜美的手套
 [0962] @0x022440 len=30 kind=fixed_text | 完命流柔術の習拳者に配布される | 发放给完命流柔术习拳者的
-[0963] @0x022460 len=36 kind=fixed_text | グローブ　　　　　　　　　#1か　５８ | 手套　　　　　　　　　　　#1か　５８
+[0963] @0x022460 len=36 kind=fixed_text | グローブ　　　　　　　　　#1か　５８ | 手套　　　　　　　　　　　#1卡　５８
 [0964] @0x0224b0 len=16 kind=fixed_text | シュートグローブ | 射门手套
 [0965] @0x0224d0 len=34 kind=fixed_text | もとマスクマンも愛用しているという | 据说原蒙面摔角手也爱用
-[0966] @0x0224f4 len=36 kind=fixed_text | 新格闘技用グローブ　　　　#1か　１５ | 新型格斗手套　　　　　　　#1か　１５
+[0966] @0x0224f4 len=36 kind=fixed_text | 新格闘技用グローブ　　　　#1か　１５ | 新型格斗手套　　　　　　　#1卡　１５
 [0967] @0x022540 len=12 kind=fixed_text | 柔術グローブ | 柔术手套
 [0968] @0x022560 len=28 kind=fixed_text | ブラジル製の格闘技用グローブ | 巴西产格斗用手套
 [0969] @0x0225d0 len=16 kind=fixed_text | スチールグローブ | 钢制手套
 [0970] @0x0225f0 len=16 kind=fixed_text | 金属製のグローブ | 金属制手套
 [0971] @0x022660 len=12 kind=fixed_text | 茨のグローブ | 茨的手套
 [0972] @0x022680 len=36 kind=fixed_text | 特殊な合成皮によって作られたグローブ | 用特殊合成皮制成的手套
-[0973] @0x0226a6 len=36 kind=fixed_text | 限界レベルが高い　　　　　#1か　３２ | 极限等级较高　　　　　　　#1か　３２
+[0973] @0x0226a6 len=36 kind=fixed_text | 限界レベルが高い　　　　　#1か　３２ | 极限等级较高　　　　　　　#1卡　３２
 [0974] @0x0226f0 len=16 kind=fixed_text | カスタムグローブ | 定制手套
 [0975] @0x022710 len=36 kind=fixed_text | 高名な柔術家がストリートファイト用に | 著名柔术家为街头格斗
-[0976] @0x022736 len=36 kind=fixed_text | 改造したグローブ　　　　　#1か　３７ | 改造的手套　　　　　　　　#1か　３７
+[0976] @0x022736 len=36 kind=fixed_text | 改造したグローブ　　　　　#1か　３７ | 改造的手套　　　　　　　　#1卡　３７
 [0977] @0x022780 len=16 kind=fixed_text | フィットグローブ | 贴合手套
 [0978] @0x0227a0 len=36 kind=fixed_text | かなめの手のサイズに合わせたグローブ | 按卡娜美手型定做的手套
-[0979] @0x0227c6 len=36 kind=fixed_text | 連続攻撃の特性を持つ　　　#1か　３８ | 具备连续攻击特性　　　　　#1か　３８
+[0979] @0x0227c6 len=36 kind=fixed_text | 連続攻撃の特性を持つ　　　#1か　３８ | 具备连续攻击特性　　　　　#1卡　３８
 [0980] @0x022810 len=12 kind=fixed_text | 究極グローブ | 究极手套
 [0981] @0x022830 len=34 kind=fixed_text | バーリトゥード大会優勝者が使用して | 无规则格斗大赛冠军使用过
-[0982] @0x022854 len=36 kind=fixed_text | いたという一品　　　　　　#1か　４４ | 的精品　　　　　　　　　　#1か　４４
+[0982] @0x022854 len=36 kind=fixed_text | いたという一品　　　　　　#1か　４４ | 的精品　　　　　　　　　　#1卡　４４
 [0983] @0x0228a0 len=20 kind=fixed_text | チャンピオングローブ | 冠军手套
 [0984] @0x0228c0 len=24 kind=fixed_text | 世界チャンピオンの愛用品 | 世界冠军的爱用品
 [0985] @0x022930 len=14 kind=fixed_text | 最後のグローブ | 最后的手套
 [0986] @0x022950 len=34 kind=fixed_text | 思考伝達チップを埋め込んだグローブ | 内置思维传导芯片的手套
-[0987] @0x022974 len=36 kind=fixed_text | 伝達率７２％　　　　　　　#1か　５５ | 传导率７２％　　　　　　　#1か　５５
+[0987] @0x022974 len=36 kind=fixed_text | 伝達率７２％　　　　　　　#1か　５５ | 传导率７２％　　　　　　　#1卡　５５
 [0988] @0x0229c0 len=14 kind=fixed_text | 最後のグローブ | 最后的手套
 [0989] @0x0229e0 len=34 kind=fixed_text | 思考伝達チップを埋め込んだグローブ | 内置思维传导芯片的手套
-[0990] @0x022a04 len=36 kind=fixed_text | 伝達率８５％　　　　　　　#1か　５６ | 传导率８５％　　　　　　　#1か　５６
+[0990] @0x022a04 len=36 kind=fixed_text | 伝達率８５％　　　　　　　#1か　５６ | 传导率８５％　　　　　　　#1卡　５６
 [0991] @0x022a50 len=14 kind=fixed_text | 最後のグローブ | 最后的手套
 [0992] @0x022a70 len=34 kind=fixed_text | 思考伝達チップを埋め込んだグローブ | 内置思维传导芯片的手套
-[0993] @0x022a94 len=36 kind=fixed_text | 伝達率９１％　　　　　　　#1か　５７ | 传导率９１％　　　　　　　#1か　５７
+[0993] @0x022a94 len=36 kind=fixed_text | 伝達率９１％　　　　　　　#1か　５７ | 传导率９１％　　　　　　　#1卡　５７
 [0994] @0x022ae0 len=14 kind=fixed_text | 最後のグローブ | 最后的手套
 [0995] @0x022b00 len=34 kind=fixed_text | 思考伝達チップを埋め込んだグローブ | 内置思维传导芯片的手套
-[0996] @0x022b24 len=36 kind=fixed_text | 伝達率９５％　　　　　　　#1か　５８ | 传导率９５％　　　　　　　#1か　５８
+[0996] @0x022b24 len=36 kind=fixed_text | 伝達率９５％　　　　　　　#1か　５８ | 传导率９５％　　　　　　　#1卡　５８
 [0997] @0x022b70 len=4 kind=fixed_text | 制服 | 制服
-[0998] @0x022b90 len=30 kind=fixed_text | 学校の制服　防御力は極めて低い | 校服　防御力极低
-[0999] @0x022c00 len=10 kind=fixed_text | ボンテージ | 束缚皮衣
+[0998] @0x022b90 len=30 kind=fixed_text | 学校の制服　防御力は極めて低い | 防御力极低
+[0999] @0x022c00 len=10 kind=fixed_text | ボンテージ | 皮绳装
 [1000] @0x022c20 len=32 kind=fixed_text | 皮製のボディスーツ　防御力は低い | 皮质紧身衣　防御力低
 [1001] @0x022c90 len=10 kind=fixed_text | ブランド服 | 品牌服装
 [1002] @0x022cb0 len=26 kind=fixed_text | ブランド物のエプロンドレス | 名牌围裙式连衣裙
-[1003] @0x022d20 len=10 kind=fixed_text | ジャケット | 夹克
+[1003] @0x022d20 len=10 kind=fixed_text | ジャケット | 外套
 [1004] @0x022d40 len=32 kind=fixed_text | デザインはイマイチだが動きやすい | 设计一般　但便于活动
 [1005] @0x022db0 len=6 kind=fixed_text | 作業着 | 工作服
 [1006] @0x022dd0 len=36 kind=fixed_text | 工員用の作業服　防御力はそれなりだが | 工人用工作服　防御力尚可
-[1007] @0x022df6 len=36 kind=fixed_text | 魅力が下がる　　　#1ま　あ　　　　９ | 但魅力下降　　　　#1ま　あ　　　　９
+[1007] @0x022df6 len=36 kind=fixed_text | 魅力が下がる　　　#1ま　あ　　　　９ | 但魅力下降　　　　#1玛　明　　　　９
 [1008] @0x022e40 len=6 kind=fixed_text | 修行着 | 修行服
-[1009] @0x022e60 len=24 kind=fixed_text | 完命流柔術のユニフォーム | 完命流柔术制服
+[1009] @0x022e60 len=24 kind=fixed_text | 完命流柔術のユニフォーム | 完命流柔术服
 [1010] @0x022ed0 len=8 kind=fixed_text | 西洋の鎧 | 西式铠甲
-[1011] @0x022ef0 len=36 kind=fixed_text | 西洋の甲冑　防御力を重視しているため | 西式甲胄　因重视防御
-[1012] @0x022f16 len=36 kind=fixed_text | 素早さが低下　　　　　#1あ　か　１０ | 敏捷下降　　　　　　　#1あ　か　１０
-[1013] @0x022f60 len=8 kind=fixed_text | 和風の鎧 | 和式铠甲
-[1014] @0x022f80 len=36 kind=fixed_text | 日本の甲冑　防御力を重視しているため | 日式甲胄　因重视防御
-[1015] @0x022fa6 len=36 kind=fixed_text | 素早さが低下　　　#1ま　　　か　　８ | 敏捷下降　　　　　#1ま　　　か　　８
-[1016] @0x022ff0 len=16 kind=fixed_text | 真実のジャケット | 真实夹克
+[1011] @0x022ef0 len=36 kind=fixed_text | 西洋の甲冑　防御力を重視しているため | 以防御为重
+[1012] @0x022f16 len=36 kind=fixed_text | 素早さが低下　　　　　#1あ　か　１０ | 速度下降　　　　　　　#1明　卡　１０
+[1013] @0x022f60 len=8 kind=fixed_text | 和風の鎧 | 日式铠甲
+[1014] @0x022f80 len=36 kind=fixed_text | 日本の甲冑　防御力を重視しているため | 以防御为重
+[1015] @0x022fa6 len=36 kind=fixed_text | 素早さが低下　　　#1ま　　　か　　８ | 速度下降　　　　　#1玛　　　卡　　８
+[1016] @0x022ff0 len=16 kind=fixed_text | 真実のジャケット | 真实外套
 [1017] @0x023010 len=36 kind=fixed_text | 工作員の着ている装備　魅力は下がるが | 特工所穿的装备　魅力下降
-[1018] @0x023036 len=36 kind=fixed_text | 防御力が高い　　　　　#1あ　か　１３ | 但防御力高　　　　　　#1あ　か　１３
-[1019] @0x023080 len=14 kind=fixed_text | 防弾ジャケット | 防弹夹克
-[1020] @0x0230a0 len=34 kind=fixed_text | 砲弾効果と防御力に優れたジャケット | 炮弹抗性与防御力优异的夹克
+[1018] @0x023036 len=36 kind=fixed_text | 防御力が高い　　　　　#1あ　か　１３ | 但防御力高　　　　　　#1明　卡　１３
+[1019] @0x023080 len=14 kind=fixed_text | 防弾ジャケット | 防弹外套
+[1020] @0x0230a0 len=34 kind=fixed_text | 砲弾効果と防御力に優れたジャケット | 炮弹抗性与防御力优异的外套
 [1021] @0x023110 len=4 kind=fixed_text | 水着 | 泳装
 [1022] @0x023130 len=28 kind=fixed_text | 夏といえば海　海といえば水着 | 夏天就是海　海边就是泳装
 [1023] @0x0231a0 len=12 kind=fixed_text | ハイレグ水着 | 高开衩泳装
 [1024] @0x0231c0 len=30 kind=fixed_text | 少し前に流行ったデザインの水着 | 前阵子流行的款式泳装
-[1025] @0x0231e2 len=36 kind=fixed_text | 魅力が大きく上昇　　　#1あ　か　　５ | 魅力大幅提升　　　　　#1あ　か　　５
+[1025] @0x0231e2 len=36 kind=fixed_text | 魅力が大きく上昇　　　#1あ　か　　５ | 魅力大幅提升　　　　　#1明　卡　　５
 [1026] @0x023230 len=10 kind=fixed_text | 幼稚な水着 | 幼稚泳装
 [1027] @0x023250 len=34 kind=fixed_text | 幼児が着るような水着　一部で支持者 | 像幼儿穿的泳装　在部分人
-[1028] @0x023274 len=36 kind=fixed_text | もいる　　　　　　　　#1あ　か　　５ | 中也有支持者　　　　　#1あ　か　　５
+[1028] @0x023274 len=36 kind=fixed_text | もいる　　　　　　　　#1あ　か　　５ | 中也有支持者　　　　　#1明　卡　　５
 [1029] @0x0232c0 len=14 kind=fixed_text | チャイナドレス | 旗袍
-[1030] @0x0232e0 len=28 kind=fixed_text | 中国製のドレス　防御力は低い | 中国产连衣裙　防御力低
+[1030] @0x0232e0 len=28 kind=fixed_text | 中国製のドレス　防御力は低い | 中国产旗袍　防御力低
 [1031] @0x023350 len=6 kind=fixed_text | 特攻服 | 特攻服
 [1032] @0x023370 len=26 kind=fixed_text | 作業ツナギを改造した暴走族 | 用工装裤改造的飙车族
-[1033] @0x02338c len=36 kind=fixed_text | コスチューム　　　　　#1あ　　　　９ | 服装　　　　　　　　　#1あ　　　　９
+[1033] @0x02338c len=36 kind=fixed_text | コスチューム　　　　　#1あ　　　　９ | 服装　　　　　　　　　#1明　　　　９
 [1034] @0x0233e0 len=4 kind=fixed_text | 道着 | 道服
 [1035] @0x023400 len=28 kind=fixed_text | 完命流の師範代が着用する装備 | 完命流师范代所穿的装备
-[1036] @0x02341e len=36 kind=fixed_text | 混乱しづらくなる　　　　　#1か　１３ | 不易陷入混乱　　　　　　　#1か　１３
-[1037] @0x023470 len=12 kind=fixed_text | Ｓジャケット | Ｓ夹克
-[1038] @0x023490 len=32 kind=fixed_text | レジャー用のサバイバルジャケット | 休闲用生存夹克
+[1036] @0x02341e len=36 kind=fixed_text | 混乱しづらくなる　　　　　#1か　１３ | 不易陷入混乱　　　　　　　#1卡　１３
+[1037] @0x023470 len=12 kind=fixed_text | Ｓジャケット | Ｓ外套
+[1038] @0x023490 len=32 kind=fixed_text | レジャー用のサバイバルジャケット | 休闲用生存外套
 [1039] @0x023500 len=6 kind=fixed_text | 防寒服 | 防寒服
 [1040] @0x023520 len=28 kind=fixed_text | 冷気攻撃に圧倒的防御力を誇る | 对冷气攻击防御力极强
 [1041] @0x023590 len=14 kind=fixed_text | レーサースーツ | 赛车服
@@ -1045,107 +1045,107 @@
 [1044] @0x023640 len=34 kind=fixed_text | 派手なドレス　魅力が大きく上昇する | 华丽连衣裙　魅力大幅提升
 [1045] @0x0236b0 len=14 kind=fixed_text | ブランドドレス | 名牌连衣裙
 [1046] @0x0236d0 len=24 kind=fixed_text | フランス製品の高級ドレス | 法国产高级连衣裙
-[1047] @0x023740 len=12 kind=fixed_text | プロテクター | 护甲
+[1047] @0x023740 len=12 kind=fixed_text | プロテクター | 护具
 [1048] @0x023760 len=22 kind=fixed_text | 砲弾に対して高い防御力 | 对炮弹防御力高
 [1049] @0x0237d0 len=14 kind=fixed_text | アーミースーツ | 军装
 [1050] @0x0237f0 len=34 kind=fixed_text | 陸軍用装備　砲弾に対して高い防御力 | 陆军装备　对炮弹防御力高
 [1051] @0x023860 len=8 kind=fixed_text | 茨の制服 | 茨的制服
 [1052] @0x023880 len=28 kind=fixed_text | 特殊繊維によって作られた制服 | 特殊纤维制成的制服
-[1053] @0x0238f0 len=14 kind=fixed_text | 茨のボンテージ | 茨的束缚皮衣
+[1053] @0x0238f0 len=14 kind=fixed_text | 茨のボンテージ | 茨的皮绳装
 [1054] @0x023910 len=24 kind=fixed_text | 合成皮によって作られた服 | 合成皮制成的衣服
-[1055] @0x02392a len=36 kind=fixed_text | 毒状態になりにくい　　#1あ　　　３３ | 不易陷入中毒　　　　　#1あ　　　３３
+[1055] @0x02392a len=36 kind=fixed_text | 毒状態になりにくい　　#1あ　　　３３ | 不易陷入中毒　　　　　#1明　　　３３
 [1056] @0x023980 len=14 kind=fixed_text | 茨のブランド服 | 茨的品牌服装
 [1057] @0x0239a0 len=30 kind=fixed_text | 特殊繊維によって作られた高級服 | 特殊纤维制成的高级服装
-[1058] @0x0239c0 len=36 kind=fixed_text | 催眠状態になりにくい　　　#1か　３３ | 不易陷入催眠　　　　　　　#1か　３３
-[1059] @0x023a10 len=16 kind=fixed_text | 軍用プロテクター | 军用护甲
-[1060] @0x023a30 len=36 kind=fixed_text | ボディプロテクター　砲弾攻撃に対して | 身躯护甲　对炮弹攻击
-[1061] @0x023a56 len=36 kind=fixed_text | 高い防御力　　　　#1ま　あ　　　３２ | 防御力高　　　　　#1ま　あ　　　３２
-[1062] @0x023aa0 len=8 kind=fixed_text | アーマー | 装甲
-[1063] @0x023ac0 len=36 kind=fixed_text | プロテクターの強化版　砲弾を除く特殊 | 护甲的强化版　对炮弹以外
-[1064] @0x023ae6 len=36 kind=fixed_text | 攻撃に高い防御力　#1ま　あ　　　３６ | 的特殊攻击防御力高#1ま　あ　　　３６
+[1058] @0x0239c0 len=36 kind=fixed_text | 催眠状態になりにくい　　　#1か　３３ | 不易陷入催眠　　　　　　　#1卡　３３
+[1059] @0x023a10 len=16 kind=fixed_text | 軍用プロテクター | 军用护具
+[1060] @0x023a30 len=36 kind=fixed_text | ボディプロテクター　砲弾攻撃に対して | 身躯护具　对炮弹攻击
+[1061] @0x023a56 len=36 kind=fixed_text | 高い防御力　　　　#1ま　あ　　　３２ | 防御力高　　　　　#1玛　明　　　３２
+[1062] @0x023aa0 len=8 kind=fixed_text | アーマー | 护甲
+[1063] @0x023ac0 len=36 kind=fixed_text | プロテクターの強化版　砲弾を除く特殊 | 护具的强化版　对炮弹以外
+[1064] @0x023ae6 len=36 kind=fixed_text | 攻撃に高い防御力　#1ま　あ　　　３６ | 的特殊攻击防御力高#1玛　明　　　３６
 [1065] @0x023b30 len=16 kind=fixed_text | メディカルスーツ | 医疗服
 [1066] @0x023b50 len=36 kind=fixed_text | 細菌部隊用の装備　酸　麻痺　毒攻撃に | 细菌部队装备　对酸　麻痹
-[1067] @0x023b76 len=36 kind=fixed_text | 高い防御力　　　　#1ま　　　か　３６ | 毒攻击防御力高　　#1ま　　　か　３６
-[1068] @0x023bc0 len=14 kind=fixed_text | ヘビーアーマー | 重型装甲
+[1067] @0x023b76 len=36 kind=fixed_text | 高い防御力　　　　#1ま　　　か　３６ | 毒攻击防御力高　　#1玛　　　卡　３６
+[1068] @0x023bc0 len=14 kind=fixed_text | ヘビーアーマー | 重型护甲
 [1069] @0x023be0 len=32 kind=fixed_text | 装甲姉妹の着用している装備　気絶 | 装甲姐妹所穿的装备　不易
-[1070] @0x023c02 len=36 kind=fixed_text | しづらい　　　　　#1ま　あ　か　４１ | 昏厥　　　　　　　#1ま　あ　か　４１
+[1070] @0x023c02 len=36 kind=fixed_text | しづらい　　　　　#1ま　あ　か　４１ | 昏厥　　　　　　　#1玛　明　卡　４１
 [1071] @0x023c50 len=14 kind=fixed_text | アサシンスーツ | 刺客服
 [1072] @0x023c70 len=36 kind=fixed_text | 装甲アサシンの着用している装備　気絶 | 装甲刺客所穿的装备　不易
-[1073] @0x023c96 len=36 kind=fixed_text | しづらい　　　　　#1ま　あ　か　４２ | 昏厥　　　　　　　#1ま　あ　か　４２
-[1074] @0x023ce0 len=16 kind=fixed_text | アサシンアーマー | 刺客装甲
+[1073] @0x023c96 len=36 kind=fixed_text | しづらい　　　　　#1ま　あ　か　４２ | 昏厥　　　　　　　#1玛　明　卡　４２
+[1074] @0x023ce0 len=16 kind=fixed_text | アサシンアーマー | 刺客护甲
 [1075] @0x023d00 len=32 kind=fixed_text | ムハマドの着用している装備　気絶 | 穆罕默德所穿的装备　不易
-[1076] @0x023d22 len=36 kind=fixed_text | しづらい　　　　　#1ま　あ　か　４４ | 昏厥　　　　　　　#1ま　あ　か　４４
+[1076] @0x023d22 len=36 kind=fixed_text | しづらい　　　　　#1ま　あ　か　４４ | 昏厥　　　　　　　#1玛　明　卡　４４
 [1077] @0x023d70 len=6 kind=fixed_text | 耐火服 | 防火服
 [1078] @0x023d90 len=34 kind=fixed_text | 火炎攻撃に対して絶大な防御力を誇る | 对火炎攻击防御力极强
-[1079] @0x023e00 len=14 kind=fixed_text | 真実のアーマー | 真实装甲
+[1079] @0x023e00 len=14 kind=fixed_text | 真実のアーマー | 真实护甲
 [1080] @0x023e20 len=34 kind=fixed_text | あらゆるステータス攻撃を受けづらい | 不易受到各类状态攻击
-[1081] @0x023e90 len=16 kind=fixed_text | 医療プロテクター | 医疗护甲
+[1081] @0x023e90 len=16 kind=fixed_text | 医療プロテクター | 医疗护具
 [1082] @0x023eb0 len=32 kind=fixed_text | 火炎　冷気　麻痺　毒に高い防御力 | 对火炎　冷气　麻痹　毒防御力高
-[1083] @0x023f20 len=12 kind=fixed_text | 究極アーマー | 究极装甲
+[1083] @0x023f20 len=12 kind=fixed_text | 究極アーマー | 究极护甲
 [1084] @0x023f40 len=36 kind=fixed_text | 対真実の徒用に国家機関が開発した装備 | 国家机关为对抗真实之徒开发的装备
-[1085] @0x023fb0 len=16 kind=fixed_text | お気に入りの制服 | 中意的制服
-[1086] @0x023fd0 len=32 kind=fixed_text | まりかの高校の制服を改良したもの | 玛丽卡高中校服的改良版
-[1087] @0x023ff2 len=36 kind=fixed_text | 混乱しづらい　　　#1ま　　　　　５８ | 不易混乱　　　　　#1ま　　　　　５８
-[1088] @0x024040 len=16 kind=fixed_text | 貴重なボンテージ | 珍贵的束缚皮衣
+[1085] @0x023fb0 len=16 kind=fixed_text | お気に入りの制服 | 心爱的制服
+[1086] @0x023fd0 len=32 kind=fixed_text | まりかの高校の制服を改良したもの | 玛丽卡高中制服的改良版
+[1087] @0x023ff2 len=36 kind=fixed_text | 混乱しづらい　　　#1ま　　　　　５８ | 不易混乱　　　　　#1玛　　　　　５８
+[1088] @0x024040 len=16 kind=fixed_text | 貴重なボンテージ | 贵重皮绳装
 [1089] @0x024060 len=24 kind=fixed_text | あきらの服を改良したもの | 明的服装改良版
-[1090] @0x02407a len=36 kind=fixed_text | 毒を受けづらい　　　　#1あ　　　５８ | 不易中毒　　　　　　　#1あ　　　５８
-[1091] @0x0240d0 len=8 kind=fixed_text | 形見の服 | 遗物服装
+[1090] @0x02407a len=36 kind=fixed_text | 毒を受けづらい　　　　#1あ　　　５８ | 不易中毒　　　　　　　#1明　　　５８
+[1091] @0x0240d0 len=8 kind=fixed_text | 形見の服 | 遗物衣服
 [1092] @0x0240f0 len=24 kind=fixed_text | かなめの服を改良したもの | 卡娜美的服装改良版
-[1093] @0x02410a len=36 kind=fixed_text | 催眠しづらい　　　　　　　#1か　５８ | 不易被催眠　　　　　　　　#1か　５８
+[1093] @0x02410a len=36 kind=fixed_text | 催眠しづらい　　　　　　　#1か　５８ | 不易被催眠　　　　　　　　#1卡　５８
 [1094] @0x024160 len=10 kind=fixed_text | 祖母の写真 | 祖母的照片
 [1095] @0x024180 len=20 kind=fixed_text | 祖母の三条セツの写真 | 祖母三条节的照片
-[1096] @0x024196 len=28 kind=fixed_text | 防御力が60上昇　　　　　#1ま | 防御力提升60　　　　　　#1ま
+[1096] @0x024196 len=28 kind=fixed_text | 防御力が60上昇　　　　　#1ま | 防御力提升60　　　　　　#1玛
 [1097] @0x0241f0 len=10 kind=fixed_text | 祖母の日記 | 祖母的日记
 [1098] @0x024210 len=28 kind=fixed_text | 祖母の三条セツの日記　攻撃と | 祖母三条节的日记　攻击与
-[1099] @0x02422e len=28 kind=fixed_text | 超能力効果が20上昇　　　#1ま | 超能力效果提升20　　　　#1ま
+[1099] @0x02422e len=28 kind=fixed_text | 超能力効果が20上昇　　　#1ま | 超能力效果提升20　　　　#1玛
 [1100] @0x024280 len=14 kind=fixed_text | 母さんへの手紙 | 给妈妈的信
 [1101] @0x0242a0 len=28 kind=fixed_text | 祖母が母にあてた手紙　攻撃と | 祖母写给母亲的信　攻击与
-[1102] @0x0242be len=28 kind=fixed_text | 超能力効果が90上昇　　　#1ま | 超能力效果提升90　　　　#1ま
+[1102] @0x0242be len=28 kind=fixed_text | 超能力効果が90上昇　　　#1ま | 超能力效果提升90　　　　#1玛
 [1103] @0x024310 len=10 kind=fixed_text | 祖母のクシ | 祖母的梳子
 [1104] @0x024330 len=20 kind=fixed_text | 祖母が使っていた武器 | 祖母曾使用的武器
-[1105] @0x024346 len=28 kind=fixed_text | 超能力効果が60上昇　　　#1ま | 超能力效果提升60　　　　#1ま
+[1105] @0x024346 len=28 kind=fixed_text | 超能力効果が60上昇　　　#1ま | 超能力效果提升60　　　　#1玛
 [1106] @0x0243a0 len=10 kind=fixed_text | 恵子の眼鏡 | 惠子的眼镜
-[1107] @0x0243c0 len=30 kind=fixed_text | 恵子の遺品　素早さは低下するが | 惠子的遗物　敏捷下降　但
-[1108] @0x0243e0 len=28 kind=fixed_text | クリティカルが10上昇　　#1ま | 暴击提升10　　　　　　　#1ま
-[1109] @0x024430 len=14 kind=fixed_text | ウルフのまわし | 狼的兜裆布
+[1107] @0x0243c0 len=30 kind=fixed_text | 恵子の遺品　素早さは低下するが | 惠子的遗物　速度下降　但
+[1108] @0x0243e0 len=28 kind=fixed_text | クリティカルが10上昇　　#1ま | 暴击提升10　　　　　　　#1玛
+[1109] @0x024430 len=14 kind=fixed_text | ウルフのまわし | 狼的腰带
 [1110] @0x024450 len=28 kind=fixed_text | １０００勝力士が愛用していた | 千胜力士曾爱用的
-[1111] @0x02446e len=36 kind=fixed_text | まわし　攻撃が80上昇　　#1ま　あ　か | 兜裆布　攻击提升80　　　#1ま　あ　か
+[1111] @0x02446e len=36 kind=fixed_text | まわし　攻撃が80上昇　　#1ま　あ　か | 腰带　攻击提升80　　　#1玛　明　卡
 [1112] @0x0244c0 len=6 kind=fixed_text | 鉄の釘 | 铁钉
 [1113] @0x0244e0 len=32 kind=fixed_text | バットに取り付けるクギ　攻撃が10 | 装在球棒上的钉子　攻击10
-[1114] @0x024502 len=32 kind=fixed_text | クリティカルが６上昇　　　　#1あ | 暴击提升６　　　　　　　　　#1あ
+[1114] @0x024502 len=32 kind=fixed_text | クリティカルが６上昇　　　　#1あ | 暴击提升６　　　　　　　　　#1明
 [1115] @0x024550 len=10 kind=fixed_text | ダイヤの釘 | 钻石钉
 [1116] @0x024570 len=32 kind=fixed_text | バットに取り付けるクギ　攻撃が20 | 装在球棒上的钉子　攻击20
-[1117] @0x024592 len=32 kind=fixed_text | クリティカルが10上昇　　　　#1あ | 暴击提升10　　　　　　　　　#1あ
+[1117] @0x024592 len=32 kind=fixed_text | クリティカルが10上昇　　　　#1あ | 暴击提升10　　　　　　　　　#1明
 [1118] @0x0245e0 len=8 kind=fixed_text | チェーン | 锁链
 [1119] @0x024600 len=26 kind=fixed_text | バットに巻き付けるチェーン | 缠在球棒上的锁链
-[1120] @0x02461c len=32 kind=fixed_text | 攻撃力が25上昇　　　　　　　#1あ | 攻击力提升25　　　　　　　　#1あ
+[1120] @0x02461c len=32 kind=fixed_text | 攻撃力が25上昇　　　　　　　#1あ | 攻击力提升25　　　　　　　　#1明
 [1121] @0x024670 len=8 kind=fixed_text | 有刺鉄線 | 带刺铁丝
 [1122] @0x024690 len=22 kind=fixed_text | バットに巻き付ける鉄線 | 缠在球棒上的铁丝
-[1123] @0x0246a8 len=32 kind=fixed_text | 攻撃力が10上昇　　　　　　　#1あ | 攻击力提升10　　　　　　　　#1あ
+[1123] @0x0246a8 len=32 kind=fixed_text | 攻撃力が10上昇　　　　　　　#1あ | 攻击力提升10　　　　　　　　#1明
 [1124] @0x024700 len=8 kind=fixed_text | グリップ | 握把
 [1125] @0x024720 len=26 kind=fixed_text | バットに取り付けるグリップ | 装在球棒上的握把
-[1126] @0x02473c len=32 kind=fixed_text | 攻撃が５　命中が２上昇　　　#1あ | 攻击提升５　命中提升２　　　#1あ
+[1126] @0x02473c len=32 kind=fixed_text | 攻撃が５　命中が２上昇　　　#1あ | 攻击提升５　命中提升２　　　#1明
 [1127] @0x024790 len=12 kind=fixed_text | 高級グリップ | 高级握把
 [1128] @0x0247b0 len=36 kind=fixed_text | バットに取り付けるグリップ　攻撃が10 | 装在球棒上的握把　攻击10
-[1129] @0x0247d6 len=32 kind=fixed_text | 命中とクリティカルが５上昇　#1あ | 命中与暴击提升５　　　　　　#1あ
-[1130] @0x024820 len=20 kind=fixed_text | リーディンググリップ | 领先握把
+[1129] @0x0247d6 len=32 kind=fixed_text | 命中とクリティカルが５上昇　#1あ | 命中与暴击提升５　　　　　　#1明
+[1130] @0x024820 len=20 kind=fixed_text | リーディンググリップ | 引导握把
 [1131] @0x024840 len=36 kind=fixed_text | バットに取り付けるグリップ　攻撃が15 | 装在球棒上的握把　攻击15
-[1132] @0x024866 len=32 kind=fixed_text | 命中とクリティカルが10上昇　#1あ | 命中与暴击提升10　　　　　　#1あ
+[1132] @0x024866 len=32 kind=fixed_text | 命中とクリティカルが10上昇　#1あ | 命中与暴击提升10　　　　　　#1明
 [1133] @0x0248b0 len=20 kind=fixed_text | ダイヤモンドナックル | 钻石指节
 [1134] @0x0248d0 len=20 kind=fixed_text | グローブに取り付ける | 装在手套上的
-[1135] @0x0248e6 len=36 kind=fixed_text | 攻撃が20　クリティカルが３上昇　#1か | 攻击提升20　暴击提升３　　　　　#1か
+[1135] @0x0248e6 len=36 kind=fixed_text | 攻撃が20　クリティカルが３上昇　#1か | 攻击提升20　暴击提升３　　　　　#1卡
 [1136] @0x024940 len=16 kind=fixed_text | 賢人のエンブレム | 贤者徽章
 [1137] @0x024960 len=28 kind=fixed_text | オルガの付けていたエンブレム | 奥尔加佩戴过的徽章
-[1138] @0x02497e len=28 kind=fixed_text | 超能力効果が９０上昇　　#1ま | 超能力效果提升９０　　　#1ま
+[1138] @0x02497e len=28 kind=fixed_text | 超能力効果が９０上昇　　#1ま | 超能力效果提升９０　　　#1玛
 [1139] @0x0249d0 len=6 kind=fixed_text | 柔術書 | 柔术书
 [1140] @0x0249f0 len=32 kind=fixed_text | 完命流入門書　防御パラメーターが | 完命流入门书　防御参数
-[1141] @0x024a12 len=36 kind=fixed_text | 全般的に上昇　　　　　　　　　　#1か | 全面提升　　　　　　　　　　　　#1か
+[1141] @0x024a12 len=36 kind=fixed_text | 全般的に上昇　　　　　　　　　　#1か | 全面提升　　　　　　　　　　　　#1卡
 [1142] @0x024a60 len=6 kind=fixed_text | 極意書 | 极意书
 [1143] @0x024a80 len=32 kind=fixed_text | 完命流極意書　攻撃パラメーターが | 完命流极意书　攻击参数
-[1144] @0x024aa2 len=36 kind=fixed_text | 全般的に上昇　　　　　　　　　　#1か | 全面提升　　　　　　　　　　　　#1か
+[1144] @0x024aa2 len=36 kind=fixed_text | 全般的に上昇　　　　　　　　　　#1か | 全面提升　　　　　　　　　　　　#1卡
 [1145] @0x024af0 len=6 kind=fixed_text | 秘伝書 | 秘传书
 [1146] @0x024b10 len=34 kind=fixed_text | 完命流秘伝書　超能力パラメーターが | 完命流秘传书　超能力参数
-[1147] @0x024b34 len=36 kind=fixed_text | 全般的に上昇　　　　　　　　　　#1か | 全面提升　　　　　　　　　　　　#1か
+[1147] @0x024b34 len=36 kind=fixed_text | 全般的に上昇　　　　　　　　　　#1か | 全面提升　　　　　　　　　　　　#1卡
 [1148] @0x024b80 len=8 kind=fixed_text | スカーフ | 围巾
 [1149] @0x024ba0 len=24 kind=fixed_text | 魅力が15　防御力が３上昇 | 魅力提升15　防御力提升３
 [1150] @0x024c10 len=6 kind=fixed_text | ピアス | 耳钉
@@ -1154,91 +1154,91 @@
 [1153] @0x024cc0 len=12 kind=fixed_text | 魅力が15上昇 | 魅力提升15
 [1154] @0x024d30 len=14 kind=fixed_text | 増幅イヤリング | 增幅耳环
 [1155] @0x024d50 len=32 kind=fixed_text | 超能力効果を上昇させるイヤリング | 提升超能力效果的耳环
-[1156] @0x024d72 len=36 kind=fixed_text | 40上昇　　　　　　　　　#1ま　あ　か | 提升40　　　　　　　　　#1ま　あ　か
+[1156] @0x024d72 len=36 kind=fixed_text | 40上昇　　　　　　　　　#1ま　あ　か | 提升40　　　　　　　　　#1玛　明　卡
 [1157] @0x024dc0 len=8 kind=fixed_text | スコープ | 瞄准镜
 [1158] @0x024de0 len=12 kind=fixed_text | 軍用スコープ | 军用瞄准镜
-[1159] @0x024dee len=36 kind=fixed_text | 命中が５上昇　　　　　　#1ま　あ　か | 命中提升５　　　　　　　#1ま　あ　か
+[1159] @0x024dee len=36 kind=fixed_text | 命中が５上昇　　　　　　#1ま　あ　か | 命中提升５　　　　　　　#1玛　明　卡
 [1160] @0x024e50 len=12 kind=fixed_text | ルチャマスク | 摔角面罩
 [1161] @0x024e70 len=20 kind=fixed_text | 覆面レスラーのマスク | 蒙面摔角手的面罩
-[1162] @0x024e86 len=32 kind=fixed_text | 攻撃力が10上昇　　　　　#1ま　あ | 攻击力提升10　　　　　　#1ま　あ
+[1162] @0x024e86 len=32 kind=fixed_text | 攻撃力が10上昇　　　　　#1ま　あ | 攻击力提升10　　　　　　#1玛　明
 [1163] @0x024ee0 len=14 kind=fixed_text | ホッケーマスク | 冰球面罩
 [1164] @0x024f00 len=16 kind=fixed_text | ホッケー用マスク | 冰球用面罩
-[1165] @0x024f12 len=32 kind=fixed_text | 魅力が30低下　　　　　　　　#1あ | 魅力降低30　　　　　　　　　#1あ
+[1165] @0x024f12 len=32 kind=fixed_text | 魅力が30低下　　　　　　　　#1あ | 魅力降低30　　　　　　　　　#1明
 [1166] @0x024f70 len=12 kind=fixed_text | ホラーマスク | 恐怖面罩
 [1167] @0x024f90 len=28 kind=fixed_text | 恐怖映画のキャラクターマスク | 恐怖电影角色面罩
-[1168] @0x024fae len=28 kind=fixed_text | 魅力が60低下　　　　　　#1ま | 魅力降低60　　　　　　　#1ま
+[1168] @0x024fae len=28 kind=fixed_text | 魅力が60低下　　　　　　#1ま | 魅力降低60　　　　　　　#1玛
 [1169] @0x025000 len=4 kind=fixed_text | お面 | 面具
 [1170] @0x025020 len=24 kind=fixed_text | アニメのキャラクターお面 | 动画角色面具
-[1171] @0x02503a len=36 kind=fixed_text | 魅力が15低下　　　　　　#1ま　あ　か | 魅力降低15　　　　　　　#1ま　あ　か
+[1171] @0x02503a len=36 kind=fixed_text | 魅力が15低下　　　　　　#1ま　あ　か | 魅力降低15　　　　　　　#1玛　明　卡
 [1172] @0x025090 len=16 kind=fixed_text | 真実の人のマスク | 真实之人面具
 [1173] @0x0250b0 len=36 kind=fixed_text | 真実の人を模したマスク　魅力は下がる | 仿照真实之人的面具　魅力下降
-[1174] @0x0250d6 len=36 kind=fixed_text | が防御が25上昇　　　　　#1ま　あ　か | 但防御提升25　　　　　　#1ま　あ　か
+[1174] @0x0250d6 len=36 kind=fixed_text | が防御が25上昇　　　　　#1ま　あ　か | 但防御提升25　　　　　　#1玛　明　卡
 [1175] @0x025120 len=6 kind=fixed_text | 髪飾り | 发饰
 [1176] @0x025140 len=12 kind=fixed_text | 魅力が15上昇 | 魅力提升15
 [1177] @0x0251b0 len=8 kind=fixed_text | バンダナ | 头巾
 [1178] @0x0251d0 len=22 kind=fixed_text | 魅力が10　命中が２上昇 | 魅力提升10　命中提升２
 [1179] @0x025240 len=8 kind=fixed_text | はちまき | 头带
 [1180] @0x025260 len=10 kind=fixed_text | 気合が入り | 提起干劲
-[1181] @0x02526c len=32 kind=fixed_text | 攻撃が20上昇　　　　　　　　#1あ | 攻击提升20　　　　　　　　　#1あ
+[1181] @0x02526c len=32 kind=fixed_text | 攻撃が20上昇　　　　　　　　#1あ | 攻击提升20　　　　　　　　　#1明
 [1182] @0x0252d0 len=10 kind=fixed_text | ヘルメット | 头盔
 [1183] @0x0252f0 len=30 kind=fixed_text | フルフェイスタイプのヘルメット | 全罩式头盔
-[1184] @0x025310 len=32 kind=fixed_text | 防御が20上昇　　　　　　#1ま　あ | 防御提升20　　　　　　　#1ま　あ
-[1185] @0x025360 len=14 kind=fixed_text | 茨のヘッドギア | 茨的护头
-[1186] @0x025380 len=30 kind=fixed_text | 超能力増幅ヘッドギア　攻撃が20 | 超能力增幅护头　攻击20
-[1187] @0x0253a0 len=36 kind=fixed_text | 超能力効果が80上昇　　　#1ま　あ　か | 超能力效果提升80　　　　#1ま　あ　か
-[1188] @0x0253f0 len=14 kind=fixed_text | クリスタルギア | 水晶护头
+[1184] @0x025310 len=32 kind=fixed_text | 防御が20上昇　　　　　　#1ま　あ | 防御提升20　　　　　　　#1玛　明
+[1185] @0x025360 len=14 kind=fixed_text | 茨のヘッドギア | 茨的头盔
+[1186] @0x025380 len=30 kind=fixed_text | 超能力増幅ヘッドギア　攻撃が20 | 超能力增幅头盔　攻击20
+[1187] @0x0253a0 len=36 kind=fixed_text | 超能力効果が80上昇　　　#1ま　あ　か | 超能力效果提升80　　　　#1玛　明　卡
+[1188] @0x0253f0 len=14 kind=fixed_text | クリスタルギア | 水晶头盔
 [1189] @0x025410 len=16 kind=fixed_text | 強化クリスタル製 | 强化水晶制
-[1190] @0x025422 len=36 kind=fixed_text | 防御が30上昇　　　　　　#1ま　あ　か | 防御提升30　　　　　　　#1ま　あ　か
-[1191] @0x025480 len=16 kind=fixed_text | 真実のヘッドギア | 真实护头
-[1192] @0x0254a0 len=26 kind=fixed_text | 真実の徒幹部用のヘッドギア | 真实之徒干部用护头
-[1193] @0x0254bc len=36 kind=fixed_text | 攻撃が28　防御が25上昇　#1ま　あ　か | 攻击提升28　防御提升25　#1ま　あ　か
+[1190] @0x025422 len=36 kind=fixed_text | 防御が30上昇　　　　　　#1ま　あ　か | 防御提升30　　　　　　　#1玛　明　卡
+[1191] @0x025480 len=16 kind=fixed_text | 真実のヘッドギア | 真实头盔
+[1192] @0x0254a0 len=26 kind=fixed_text | 真実の徒幹部用のヘッドギア | 真实之徒干部用头盔
+[1193] @0x0254bc len=36 kind=fixed_text | 攻撃が28　防御が25上昇　#1ま　あ　か | 攻击提升28　防御提升25　#1玛　明　卡
 [1194] @0x025510 len=8 kind=fixed_text | ソックス | 袜子
-[1195] @0x025530 len=30 kind=fixed_text | くつした　素早さが１　防御が２ | 短袜　敏捷提升１　防御提升２
-[1196] @0x025550 len=36 kind=fixed_text | 魅力が５上昇　　　　　　#1ま　あ　か | 魅力提升５　　　　　　　#1ま　あ　か
+[1195] @0x025530 len=30 kind=fixed_text | くつした　素早さが１　防御が２ | 速度提升１　防御提升２
+[1196] @0x025550 len=36 kind=fixed_text | 魅力が５上昇　　　　　　#1ま　あ　か | 魅力提升５　　　　　　　#1玛　明　卡
 [1197] @0x0255a0 len=8 kind=fixed_text | 網タイツ | 网袜
-[1198] @0x0255c0 len=24 kind=fixed_text | 素早さが１　魅力が10上昇 | 敏捷提升１　魅力提升10
+[1198] @0x0255c0 len=24 kind=fixed_text | 素早さが１　魅力が10上昇 | 速度提升１　魅力提升10
 [1199] @0x025630 len=12 kind=fixed_text | ストッキング | 长袜
-[1200] @0x025650 len=24 kind=fixed_text | 素早さが１　魅力が10上昇 | 敏捷提升１　魅力提升10
+[1200] @0x025650 len=24 kind=fixed_text | 素早さが１　魅力が10上昇 | 速度提升１　魅力提升10
 [1201] @0x0256c0 len=2 kind=fixed_text | 靴 | 鞋
-[1202] @0x0256e0 len=14 kind=fixed_text | 素早さが２上昇 | 敏捷提升２
+[1202] @0x0256e0 len=14 kind=fixed_text | 素早さが２上昇 | 速度提升２
 [1203] @0x025750 len=6 kind=fixed_text | 運動靴 | 运动鞋
-[1204] @0x025770 len=14 kind=fixed_text | 素早さが６上昇 | 敏捷提升６
+[1204] @0x025770 len=14 kind=fixed_text | 素早さが６上昇 | 速度提升６
 [1205] @0x0257e0 len=10 kind=fixed_text | ハイヒール | 高跟鞋
 [1206] @0x025800 len=12 kind=fixed_text | 魅力が15上昇 | 魅力提升15
 [1207] @0x025870 len=6 kind=fixed_text | ブーツ | 长靴
 [1208] @0x025890 len=12 kind=fixed_text | 皮製のブーツ | 皮质长靴
-[1209] @0x02589e len=36 kind=fixed_text | 防御力が５　素早さが４上昇　#1あ　か | 防御提升５　敏捷提升４　　　#1あ　か
+[1209] @0x02589e len=36 kind=fixed_text | 防御力が５　素早さが４上昇　#1あ　か | 防御提升５　速度提升４　　　#1明　卡
 [1210] @0x025900 len=14 kind=fixed_text | シュートブーツ | 射门长靴
 [1211] @0x025920 len=14 kind=fixed_text | 格闘技用ブーツ | 格斗用长靴
-[1212] @0x025930 len=36 kind=fixed_text | 防御力が７　素早さが６上昇　#1あ　か | 防御提升７　敏捷提升６　　　#1あ　か
+[1212] @0x025930 len=36 kind=fixed_text | 防御力が７　素早さが６上昇　#1あ　か | 防御提升７　速度提升６　　　#1明　卡
 [1213] @0x025990 len=14 kind=fixed_text | アーミーブーツ | 军靴
-[1214] @0x0259b0 len=22 kind=fixed_text | 軍用ブーツ　防御力が12 | 军用长靴　防御12
-[1215] @0x0259c8 len=32 kind=fixed_text | 素早さが６上昇　　　　　#1ま　あ | 敏捷提升６　　　　　　　#1ま　あ
+[1214] @0x0259b0 len=22 kind=fixed_text | 軍用ブーツ　防御力が12 | 防御12
+[1215] @0x0259c8 len=32 kind=fixed_text | 素早さが６上昇　　　　　#1ま　あ | 速度提升６　　　　　　　#1玛　明
 [1216] @0x025a20 len=12 kind=fixed_text | 真実のブーツ | 真实长靴
-[1217] @0x025a40 len=30 kind=fixed_text | 真実の徒工作員が履いているもの | 真实之徒特工穿的靴子
-[1218] @0x025a60 len=36 kind=fixed_text | 防御力が16上昇　　　　　　　#1あ　か | 防御力提升16　　　　　　　　#1あ　か
+[1217] @0x025a40 len=30 kind=fixed_text | 真実の徒工作員が履いているもの | 真实之徒特工穿的长靴
+[1218] @0x025a60 len=36 kind=fixed_text | 防御力が16上昇　　　　　　　#1あ　か | 防御力提升16　　　　　　　　#1明　卡
 [1219] @0x025ab0 len=10 kind=fixed_text | 茨のブーツ | 茨的长靴
 [1220] @0x025ad0 len=30 kind=fixed_text | 茨が開発したブーツ　防御力が16 | 茨开发的长靴　防御力16
-[1221] @0x025af0 len=36 kind=fixed_text | 素早さが５上昇　　　　　#1ま　あ　か | 敏捷提升５　　　　　　　#1ま　あ　か
+[1221] @0x025af0 len=36 kind=fixed_text | 素早さが５上昇　　　　　#1ま　あ　か | 速度提升５　　　　　　　#1玛　明　卡
 [1222] @0x025b40 len=6 kind=fixed_text | ボール | 球
 [1223] @0x025b60 len=32 kind=fixed_text | 金属製の球体　メカニックな印象を | 金属球体　外观很有机械感
 [1224] @0x025b82 len=18 kind=fixed_text | 受けるが正体は不明 | 但真身不明
-[1225] @0x025bd0 len=8 kind=fixed_text | ディスク | 光碟
-[1226] @0x025bf0 len=30 kind=fixed_text | ＭＯディスク　今のところ内容を | ＭＯ光碟　目前内容
+[1225] @0x025bd0 len=8 kind=fixed_text | ディスク | 光盘
+[1226] @0x025bf0 len=30 kind=fixed_text | ＭＯディスク　今のところ内容を | ＭＯ光盘　目前内容
 [1227] @0x025c10 len=22 kind=fixed_text | 調べることはできない… | 还无法查明……
 [1228] @0x025c60 len=10 kind=fixed_text | 真実の世界 | 真实世界
 [1229] @0x025c80 len=26 kind=fixed_text | ＣＤ　これを聴いてつよしは | ＣＤ　强听过之后
 [1230] @0x025c9c len=12 kind=fixed_text | 発狂したが… | 发狂了……
-[1231] @0x025cf0 len=8 kind=fixed_text | 父の書類 | 父的文件
+[1231] @0x025cf0 len=8 kind=fixed_text | 父の書類 | 父亲文件
 [1232] @0x025d10 len=28 kind=fixed_text | 父博人が家に置き忘れた書類と | 父亲博人忘在家里的文件
 [1233] @0x025d2e len=10 kind=fixed_text | そのケース | 那个公文包
-[1234] @0x025d80 len=8 kind=fixed_text | おみやげ | 伴手礼
-[1235] @0x025da0 len=26 kind=fixed_text | 父さんからもらったおみやげ | 父亲给我的伴手礼
+[1234] @0x025d80 len=8 kind=fixed_text | おみやげ | 土特产
+[1235] @0x025da0 len=26 kind=fixed_text | 父さんからもらったおみやげ | 父亲给我的土特产
 [1236] @0x025dbc len=22 kind=fixed_text | 母さんにわたさないと… | 得交给妈妈才行……
 [1237] @0x025e10 len=12 kind=fixed_text | オカルト雑誌 | 神秘学杂志
 [1238] @0x025e30 len=30 kind=fixed_text | 超常現象を取り扱っている月刊誌 | 刊载超常现象的月刊
 [1239] @0x025e50 len=32 kind=fixed_text | 記事の大半がインチキか捏造だろう | 文章大半是骗人或捏造的吧
-[1240] @0x025ea0 len=12 kind=fixed_text | リボンの素材 | 缎带素材
+[1240] @0x025ea0 len=12 kind=fixed_text | リボンの素材 | 丝带材料
 [1241] @0x025ec0 len=10 kind=fixed_text | 武器の素材 | 武器素材
 [1242] @0x025f30 len=16 kind=fixed_text | 久美子のメモ・１ | 久美子的笔记·１
 [1243] @0x025f50 len=26 kind=fixed_text | 東堂さんの素材は新宿東口の | 东堂小姐的素材在新宿东口
@@ -1253,25 +1253,25 @@
 [1252] @0x026100 len=32 kind=fixed_text | 装甲姉妹のアジトは西馬込にあるよ | 装甲姐妹的据点在西马込
 [1253] @0x026170 len=14 kind=fixed_text | 信長のメモ・２ | 信长的笔记·２
 [1254] @0x026190 len=30 kind=fixed_text | 茨博士の研究所は南千住にあるよ | 茨博士的研究所在南千住
-[1255] @0x026200 len=12 kind=fixed_text | バットの素材 | 球棒素材
+[1255] @0x026200 len=12 kind=fixed_text | バットの素材 | 球棒材料
 [1256] @0x026220 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1257] @0x026290 len=18 kind=fixed_text | バットの素材６９％ | 球棒素材６９％
+[1257] @0x026290 len=18 kind=fixed_text | バットの素材６９％ | 球棒材料６９％
 [1258] @0x0262b0 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1259] @0x026320 len=18 kind=fixed_text | バットの素材８５％ | 球棒素材８５％
+[1259] @0x026320 len=18 kind=fixed_text | バットの素材８５％ | 球棒材料８５％
 [1260] @0x026340 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1261] @0x0263b0 len=18 kind=fixed_text | バットの素材９２％ | 球棒素材９２％
+[1261] @0x0263b0 len=18 kind=fixed_text | バットの素材９２％ | 球棒材料９２％
 [1262] @0x0263d0 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1263] @0x026440 len=18 kind=fixed_text | バットの素材９５％ | 球棒素材９５％
+[1263] @0x026440 len=18 kind=fixed_text | バットの素材９５％ | 球棒材料９５％
 [1264] @0x026460 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1265] @0x0264d0 len=14 kind=fixed_text | グローブの素材 | 手套素材
+[1265] @0x0264d0 len=14 kind=fixed_text | グローブの素材 | 手套材料
 [1266] @0x0264f0 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1267] @0x026560 len=20 kind=fixed_text | グローブの素材７２％ | 手套素材７２％
+[1267] @0x026560 len=20 kind=fixed_text | グローブの素材７２％ | 手套材料７２％
 [1268] @0x026580 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1269] @0x0265f0 len=20 kind=fixed_text | グローブの素材８５％ | 手套素材８５％
+[1269] @0x0265f0 len=20 kind=fixed_text | グローブの素材８５％ | 手套材料８５％
 [1270] @0x026610 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1271] @0x026680 len=20 kind=fixed_text | グローブの素材９１％ | 手套素材９１％
+[1271] @0x026680 len=20 kind=fixed_text | グローブの素材９１％ | 手套材料９１％
 [1272] @0x0266a0 len=10 kind=fixed_text | 武器の素材 | 武器素材
-[1273] @0x026710 len=20 kind=fixed_text | グローブの素材９５％ | 手套素材９５％
+[1273] @0x026710 len=20 kind=fixed_text | グローブの素材９５％ | 手套材料９５％
 [1274] @0x026730 len=10 kind=fixed_text | 武器の素材 | 武器素材
 [1275] @0x0267a0 len=4 kind=fixed_text | 牛肉 | 牛肉
 [1276] @0x0267c0 len=14 kind=fixed_text | シチューの牛肉 | 炖菜用牛肉
@@ -1302,39 +1302,39 @@
 [1301] @0x026df0 len=20 kind=fixed_text | 有名歌手の直筆サイン | 名歌手的亲笔签名
 [1302] @0x026e60 len=20 kind=fixed_text | スポーツ選手のサイン | 运动员签名
 [1303] @0x026e80 len=20 kind=fixed_text | 有名野球の直筆サイン | 名棒球选手的亲笔签名
-[1304] @0x026ef0 len=10 kind=fixed_text | 古ぼけた皿 | 陈旧的盘子
-[1305] @0x026f10 len=34 kind=fixed_text | 古ぼけた皿　いい仕事かどうかは不明 | 陈旧盘子　不知是否为真品
+[1304] @0x026ef0 len=10 kind=fixed_text | 古ぼけた皿 | 旧盘子
+[1305] @0x026f10 len=34 kind=fixed_text | 古ぼけた皿　いい仕事かどうかは不明 | 不知是否为真品
 [1306] @0x026f80 len=8 kind=fixed_text | 奇麗な皿 | 漂亮盘子
-[1307] @0x026fa0 len=32 kind=fixed_text | 奇麗な皿　いい仕事かどうかは不明 | 漂亮盘子　不知是否为真品
-[1308] @0x027010 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1309] @0x027030 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1307] @0x026fa0 len=32 kind=fixed_text | 奇麗な皿　いい仕事かどうかは不明 | 不知是否为真品
+[1308] @0x027010 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1309] @0x027030 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1310] @0x02704e len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1311] @0x0270a0 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1312] @0x0270c0 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1311] @0x0270a0 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1312] @0x0270c0 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1313] @0x0270de len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1314] @0x027130 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1315] @0x027150 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1314] @0x027130 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1315] @0x027150 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1316] @0x02716e len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1317] @0x0271c0 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1318] @0x0271e0 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1317] @0x0271c0 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1318] @0x0271e0 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1319] @0x0271fe len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1320] @0x027250 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1321] @0x027270 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1320] @0x027250 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1321] @0x027270 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1322] @0x02728e len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1323] @0x0272e0 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1324] @0x027300 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1323] @0x0272e0 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1324] @0x027300 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1325] @0x02731e len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1326] @0x027370 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1327] @0x027390 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1326] @0x027370 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1327] @0x027390 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1328] @0x0273ae len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1329] @0x027400 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1330] @0x027420 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1329] @0x027400 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1330] @0x027420 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1331] @0x02743e len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1332] @0x027490 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1333] @0x0274b0 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1332] @0x027490 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1333] @0x0274b0 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1334] @0x0274ce len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1335] @0x027520 len=12 kind=fixed_text | リボンキット | 缎带套件
-[1336] @0x027540 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 缎带改造工具　对缎带
+[1335] @0x027520 len=12 kind=fixed_text | リボンキット | 丝带套件
+[1336] @0x027540 len=28 kind=fixed_text | リボンの改造ツール　リボンに | 丝带改造工具　对丝带
 [1337] @0x02755e len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
 [1338] @0x0275b0 len=12 kind=fixed_text | バットツール | 球棒工具
 [1339] @0x0275d0 len=28 kind=fixed_text | バットの改造ツール　バットに | 球棒改造工具　对球棒
@@ -1366,34 +1366,34 @@
 [1365] @0x027ac0 len=12 kind=fixed_text | バットツール | 球棒工具
 [1366] @0x027ae0 len=28 kind=fixed_text | バットの改造ツール　バットに | 球棒改造工具　对球棒
 [1367] @0x027afe len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1368] @0x027b50 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1368] @0x027b50 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1369] @0x027b70 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1370] @0x027b92 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1371] @0x027be0 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1371] @0x027be0 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1372] @0x027c00 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1373] @0x027c22 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1374] @0x027c70 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1374] @0x027c70 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1375] @0x027c90 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1376] @0x027cb2 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1377] @0x027d00 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1377] @0x027d00 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1378] @0x027d20 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1379] @0x027d42 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1380] @0x027d90 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1380] @0x027d90 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1381] @0x027db0 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1382] @0x027dd2 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1383] @0x027e20 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1383] @0x027e20 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1384] @0x027e40 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1385] @0x027e62 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1386] @0x027eb0 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1386] @0x027eb0 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1387] @0x027ed0 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1388] @0x027ef2 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1389] @0x027f40 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1389] @0x027f40 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1390] @0x027f60 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1391] @0x027f82 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1392] @0x027fd0 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1392] @0x027fd0 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1393] @0x027ff0 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1394] @0x028012 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
-[1395] @0x028060 len=14 kind=fixed_text | グローブプラス | 手套强化件
+[1395] @0x028060 len=14 kind=fixed_text | グローブプラス | 强化手套
 [1396] @0x028080 len=32 kind=fixed_text | グローブの改造ツール　グローブに | 手套改造工具　对手套
 [1397] @0x0280a2 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
 [1398] @0x0280f0 len=12 kind=fixed_text | アップツール | 强化工具
@@ -1424,48 +1424,87 @@
 [1423] @0x028590 len=18 kind=fixed_text | 改造ツール　防具に | 改造工具　对防具
 [1424] @0x0285a4 len=32 kind=fixed_text | 使用することによりレベルが１上昇 | 使用后等级提升１
 [1425] @0x028600 len=20 kind=fixed_text | 制服　　　　　#1済#0 | 制服　　　　　#1済#0
-[1426] @0x028620 len=30 kind=fixed_text | 学校の制服　防御力は極めて低い | 校服　防御力极低
-[1427] @0x028640 len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　か　５８ | 已装备　　　　　　#1ま　　　か　５８
-[1428] @0x028690 len=20 kind=fixed_text | ボンテージ　　#1済#0 | 束缚皮衣　　　#1済#0
+[1426] @0x028620 len=30 kind=fixed_text | 学校の制服　防御力は極めて低い | 防御力极低
+[1427] @0x028640 len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　か　５８ | 已装备　　　　　　#1玛　　　卡　５８
+[1428] @0x028690 len=20 kind=fixed_text | ボンテージ　　#1済#0 | 皮绳装　　　#1済#0
 [1429] @0x0286b0 len=32 kind=fixed_text | 皮製のボディスーツ　防御力は低い | 皮质紧身衣　防御力低
-[1430] @0x0286d2 len=36 kind=fixed_text | 着用済み　　　　　　　#1あ　　　５８ | 已装备　　　　　　　　#1あ　　　５８
+[1430] @0x0286d2 len=36 kind=fixed_text | 着用済み　　　　　　　#1あ　　　５８ | 已装备　　　　　　　　#1明　　　５８
 [1431] @0x028720 len=20 kind=fixed_text | 水着　　　　　#1済#0 | 泳装　　　　　#1済#0
 [1432] @0x028740 len=34 kind=fixed_text | 着用済み水着　防御力は皆無に等しい | 已装备泳装　防御力几乎为零
 [1433] @0x0287b0 len=20 kind=fixed_text | ハイレグ水着　#1済#0 | 高开衩泳装　　#1済#0
 [1434] @0x0287d0 len=12 kind=fixed_text | 着用済み水着 | 已装备泳装
-[1435] @0x0287de len=36 kind=fixed_text | 魅力が大きく上昇　　　#1あ　か　　５ | 魅力大幅提升　　　　　#1あ　か　　５
+[1435] @0x0287de len=36 kind=fixed_text | 魅力が大きく上昇　　　#1あ　か　　５ | 魅力大幅提升　　　　　#1明　卡　　５
 [1436] @0x028840 len=20 kind=fixed_text | 幼稚な水着　　#1済#0 | 幼稚泳装　　　#1済#0
 [1437] @0x028860 len=12 kind=fixed_text | 着用済み水着 | 已装备泳装
-[1438] @0x02886e len=36 kind=fixed_text | 防御力は皆無　　　　　#1あ　か　　５ | 防御力全无　　　　　　#1あ　か　　５
+[1438] @0x02886e len=36 kind=fixed_text | 防御力は皆無　　　　　#1あ　か　　５ | 防御力全无　　　　　　#1明　卡　　５
 [1439] @0x0288d0 len=20 kind=fixed_text | チャイナ　　　#1済#0 | 旗袍　　　　　#1済#0
-[1440] @0x0288f0 len=28 kind=fixed_text | 中国製のドレス　防御力は低い | 中国产连衣裙　防御力低
-[1441] @0x02890e len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　か　　５ | 已装备　　　　　　#1ま　　　か　　５
+[1440] @0x0288f0 len=28 kind=fixed_text | 中国製のドレス　防御力は低い | 中国产旗袍　防御力低
+[1441] @0x02890e len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　か　　５ | 已装备　　　　　　#1玛　　　卡　　５
 [1442] @0x028960 len=20 kind=fixed_text | 茨の制服　　　#1済#0 | 茨的制服　　　#1済#0
 [1443] @0x028980 len=28 kind=fixed_text | 特殊繊維によって作られた制服 | 特殊纤维制成的制服
-[1444] @0x02899e len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　か　３３ | 已装备　　　　　　#1ま　　　か　３３
-[1445] @0x0289f0 len=20 kind=fixed_text | 茨のボンテー　#1済#0 | 茨束缚皮衣　　#1済#0
+[1444] @0x02899e len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　か　３３ | 已装备　　　　　　#1玛　　　卡　３３
+[1445] @0x0289f0 len=20 kind=fixed_text | 茨のボンテー　#1済#0 | 茨的皮绳装　　#1済#0
 [1446] @0x028a10 len=24 kind=fixed_text | 合成皮によって作られた服 | 合成皮制成的衣服
-[1447] @0x028a2a len=36 kind=fixed_text | 着用済み　　　　　　　　#1あ　　３３ | 已装备　　　　　　　　　#1あ　　３３
-[1448] @0x028a80 len=20 kind=fixed_text | お気に入り　　#1済#0 | 中意的制服　　#1済#0
-[1449] @0x028aa0 len=32 kind=fixed_text | まりかの高校の制服を改良したもの | 玛丽卡高中校服的改良版
-[1450] @0x028ac2 len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　　　５８ | 已装备　　　　　　#1ま　　　　　５８
-[1451] @0x028b10 len=20 kind=fixed_text | 貴重なボンテ　#1済#0 | 珍贵束缚衣　　#1済#0
+[1447] @0x028a2a len=36 kind=fixed_text | 着用済み　　　　　　　　#1あ　　３３ | 已装备　　　　　　　　　#1明　　３３
+[1448] @0x028a80 len=20 kind=fixed_text | お気に入り　　#1済#0 | 心爱的制服　　#1済#0
+[1449] @0x028aa0 len=32 kind=fixed_text | まりかの高校の制服を改良したもの | 玛丽卡高中制服的改良版
+[1450] @0x028ac2 len=36 kind=fixed_text | 着用済み　　　　　#1ま　　　　　５８ | 已装备　　　　　　#1玛　　　　　５８
+[1451] @0x028b10 len=20 kind=fixed_text | 貴重なボンテ　#1済#0 | 贵重皮绳装　　#1済#0
 [1452] @0x028b30 len=24 kind=fixed_text | あきらの服を改良したもの | 明的服装改良版
-[1453] @0x028b4a len=36 kind=fixed_text | 着用済み　　　　　　　#1あ　　　５８ | 已装备　　　　　　　　#1あ　　　５８
+[1453] @0x028b4a len=36 kind=fixed_text | 着用済み　　　　　　　#1あ　　　５８ | 已装备　　　　　　　　#1明　　　５８
 [1454] @0x028ba0 len=20 kind=fixed_text | ソックス　　　#1済#0 | 袜子　　　　　#1済#0
-[1455] @0x028bc0 len=22 kind=fixed_text | 素早さが上昇　着用済み | 敏捷提升　已装备
+[1455] @0x028bc0 len=22 kind=fixed_text | 素早さが上昇　着用済み | 速度提升　已装备
 [1456] @0x028c30 len=20 kind=fixed_text | 網タイツ　　　#1済#0 | 网袜　　　　　#1済#0
-[1457] @0x028c50 len=12 kind=fixed_text | 素早さが上昇 | 敏捷提升
-[1458] @0x028c5e len=36 kind=fixed_text | 着用済み　　　　　　　　#1ま　あ　か | 已装备　　　　　　　　　#1ま　あ　か
+[1457] @0x028c50 len=12 kind=fixed_text | 素早さが上昇 | 速度提升
+[1458] @0x028c5e len=36 kind=fixed_text | 着用済み　　　　　　　　#1ま　あ　か | 已装备　　　　　　　　　#1玛　明　卡
 [1459] @0x028cc0 len=20 kind=fixed_text | ストッキング　#1済#0 | 长袜　　　　　#1済#0
-[1460] @0x028ce0 len=12 kind=fixed_text | 素早さが上昇 | 敏捷提升
-[1461] @0x028cee len=36 kind=fixed_text | 着用済み　　　　　　　　#1ま　あ　か | 已装备　　　　　　　　　#1ま　あ　か
+[1460] @0x028ce0 len=12 kind=fixed_text | 素早さが上昇 | 速度提升
+[1461] @0x028cee len=36 kind=fixed_text | 着用済み　　　　　　　　#1ま　あ　か | 已装备　　　　　　　　　#1玛　明　卡
 [1462] @0x028d50 len=10 kind=fixed_text | 靴　#1済#0 | 鞋　#1済#0
-[1463] @0x028d70 len=12 kind=fixed_text | 素早さが上昇 | 敏捷提升
-[1464] @0x028d7e len=36 kind=fixed_text | 着用済み　　　　　　　　#1ま　　　か | 已装备　　　　　　　　　#1ま　　　か
+[1463] @0x028d70 len=12 kind=fixed_text | 素早さが上昇 | 速度提升
+[1464] @0x028d7e len=36 kind=fixed_text | 着用済み　　　　　　　　#1ま　　　か | 已装备　　　　　　　　　#1玛　　　卡
 [1465] @0x028de0 len=20 kind=fixed_text | 運動靴　　　　#1済#0 | 运动鞋　　　　#1済#0
-[1466] @0x028e00 len=12 kind=fixed_text | 素早さが上昇 | 敏捷提升
-[1467] @0x028e0e len=32 kind=fixed_text | 着用済み　　　　　　　　#1ま　あ | 已装备　　　　　　　　　#1ま　あ
+[1466] @0x028e00 len=12 kind=fixed_text | 素早さが上昇 | 速度提升
+[1467] @0x028e0e len=32 kind=fixed_text | 着用済み　　　　　　　　#1ま　あ | 已装备　　　　　　　　　#1玛　明
 [1468] @0x028e70 len=20 kind=fixed_text | ハイヒール　　#1済#0 | 高跟鞋　　　　#1済#0
 [1469] @0x028e90 len=10 kind=fixed_text | 魅力が上昇 | 魅力提升
-[1470] @0x028e9c len=36 kind=fixed_text | 着用済み　　　　　　　　　　　　#1か | 已装备　　　　　　　　　　　　　#1か
+[1470] @0x028e9c len=36 kind=fixed_text | 着用済み　　　　　　　　　　　　#1か | 已装备　　　　　　　　　　　　　#1卡
+[1471] @0x021386 len=36 kind=fixed_text | 　　　　　　　　　　　　　#1ま　１１ | 　　　　　　　　　　　　　#1玛　１１
+[1472] @0x021536 len=36 kind=fixed_text | 　　　　　　　　　　　　　#1ま　２５ | 　　　　　　　　　　　　　#1玛　２５
+[1473] @0x021886 len=36 kind=fixed_text | 　　　　　　　　　　　　　#1ま　５８ | 　　　　　　　　　　　　　#1玛　５８
+[1474] @0x022076 len=36 kind=fixed_text | 　　　　　　　　　　　　　#1あ　４２ | 　　　　　　　　　　　　　#1明　４２
+[1475] @0x02257e len=36 kind=fixed_text | 　　　　　　　　　　　　　#1か　２１ | 　　　　　　　　　　　　　#1卡　２１
+[1476] @0x022616 len=36 kind=fixed_text | 　　　　　　　　　　　　　#1か　２７ | 　　　　　　　　　　　　　#1卡　２７
+[1477] @0x0228da len=36 kind=fixed_text | 　　　　　　　　　　　　　#1か　５８ | 　　　　　　　　　　　　　#1卡　５８
+[1478] @0x022bb0 len=36 kind=fixed_text | 　　　　　　　　　#1ま　　　か　５８ | 　　　　　　　　　#1玛　　　卡　５８
+[1479] @0x022c42 len=36 kind=fixed_text | 　　　　　　　　　　　#1あ　　　５８ | 　　　　　　　　　　　#1明　　　５８
+[1480] @0x022ccc len=36 kind=fixed_text | 　　　　　　　　　#1ま　　　か　５８ | 　　　　　　　　　#1玛　　　卡　５８
+[1481] @0x022d62 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　　６ | 　　　　　　　　　#1玛　明　卡　　６
+[1482] @0x022e7a len=36 kind=fixed_text | 　　　　　　　　　　　　　#1か　　９ | 　　　　　　　　　　　　　#1卡　　９
+[1483] @0x0230c4 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　１４ | 　　　　　　　　　#1玛　明　卡　１４
+[1484] @0x02314e len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　　５ | 　　　　　　　　　#1玛　明　卡　　５
+[1485] @0x0232fe len=36 kind=fixed_text | 　　　　　　　　　#1ま　　　か　　５ | 　　　　　　　　　#1玛　　　卡　　５
+[1486] @0x0234b2 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　　　１３ | 　　　　　　　　　#1玛　明　　　１３
+[1487] @0x02353e len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　１６ | 　　　　　　　　　#1玛　明　卡　１６
+[1488] @0x0235c8 len=36 kind=fixed_text | 　　　　　　　　　　　#1あ　　　２１ | 　　　　　　　　　　　#1明　　　２１
+[1489] @0x023664 len=36 kind=fixed_text |  　　　　 　　　　#1ま　　　　　１０ |  　　　　 　　　　#1玛　　　　　１０
+[1490] @0x0236ea len=36 kind=fixed_text | 　　　　　　　　　　　　　#1か　１０ | 　　　　　　　　　　　　　#1卡　１０
+[1491] @0x023778 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　２２ | 　　　　　　　　　#1玛　明　卡　２２
+[1492] @0x023814 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　　　２７ | 　　　　　　　　　#1玛　明　　　２７
+[1493] @0x02389e len=36 kind=fixed_text | 　　　　　　　　　#1ま　　　か　３３ | 　　　　　　　　　#1玛　　　卡　３３
+[1494] @0x023db4 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　４０ | 　　　　　　　　　#1玛　明　卡　４０
+[1495] @0x023e44 len=36 kind=fixed_text | 　　　　　　　　　　　#1あ　か　４６ | 　　　　　　　　　　　#1明　卡　４６
+[1496] @0x023ed2 len=36 kind=fixed_text | 　　　　　　　　　#1ま　　　か　４５ | 　　　　　　　　　#1玛　　　卡　４５
+[1497] @0x023f66 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　４９ | 　　　　　　　　　#1玛　明　卡　４９
+[1498] @0x024bba len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　あ　か | 　　　　　　　　　　　　#1玛　明　卡
+[1499] @0x024c3e len=36 kind=fixed_text | 　　　　　　　　　　　　　　#1あ　か | 　　　　　　　　　　　　　　#1明　卡
+[1500] @0x024cce len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　あ　か | 　　　　　　　　　　　　#1玛　明　卡
+[1501] @0x02514e len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　　　か | 　　　　　　　　　　　　#1玛　　　卡
+[1502] @0x0251e8 len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　　　か | 　　　　　　　　　　　　#1玛　　　卡
+[1503] @0x0255da len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　あ　か | 　　　　　　　　　　　　#1玛　明　卡
+[1504] @0x02566a len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　あ　か | 　　　　　　　　　　　　#1玛　明　卡
+[1505] @0x0256f0 len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　　　か | 　　　　　　　　　　　　#1玛　　　卡
+[1506] @0x025780 len=32 kind=fixed_text | 　　　　　　　　　　　　#1ま　あ | 　　　　　　　　　　　　#1玛　明
+[1507] @0x02580e len=36 kind=fixed_text | 　　　　　　　　　　　　　　　　#1か | 　　　　　　　　　　　　　　　　#1卡
+[1508] @0x028764 len=36 kind=fixed_text | 　　　　　　　　　#1ま　あ　か　　５ | 　　　　　　　　　#1玛　明　卡　　５
+[1509] @0x028bd8 len=36 kind=fixed_text | 　　　　　　　　　　　　#1ま　あ　か | 　　　　　　　　　　　　#1玛　明　卡

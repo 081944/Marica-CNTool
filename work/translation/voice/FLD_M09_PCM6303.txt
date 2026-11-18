@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04707	0.0	2.82	なんや?ゴッツでかい風船やな	뭐꼬? 엄청 큰 풍선이네		什么？好大的气球啊	needs_chinese_translation	False
 04708	2.82	5.12	神崎さん、あれは?	칸자키 씨, 저건?		神崎，那是什么？	needs_chinese_translation	False
-04709	5.96	9.32	オルガ、とどめを刺そうと思えばできたのに	올가, 숨통을 끊으려면 끊을 수 있었는데		奥尔加，明明想给我致命一击也是能做到的	needs_chinese_translation	False
+04709	5.96	9.32	オルガ、とどめを刺そうと思えばできたのに	올가, 숨통을 끊으려면 끊을 수 있었는데		奥尔加，你明明可以给我致命一击的	needs_chinese_translation	False

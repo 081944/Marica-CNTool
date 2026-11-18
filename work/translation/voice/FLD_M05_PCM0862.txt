@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03115	0.0	2.78	今日は休んでいくといいわ。部屋を用意しておいたから。	오늘은 쉬다 가도록 해. 방을 준비해 뒀으니까.		今天就在这儿休息吧。房间已经准备好了。	needs_chinese_translation	False
+03115	0.0	2.78	今日は休んでいくといいわ。部屋を用意しておいたから。	오늘은 쉬다 가도록 해. 방을 준비해 뒀으니까.		今天就在这儿休息吧，房间已经准备好了。	needs_chinese_translation	False

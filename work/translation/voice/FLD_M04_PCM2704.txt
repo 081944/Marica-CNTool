@@ -5,13 +5,13 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02601	5.16	8.4	真実を追求し真実そのものとなった男	진실을 추구하고, 진실 그 자체가 된 남자		追求真实并成为真实本身的男人	needs_chinese_translation	False
 02602	8.4	10.3	アホの親玉やな	바보 두목이구나		蠢货头目啊	needs_chinese_translation	False
 02603	10.3	14.64	私の名曲、その製造工場を破壊し	내 명곡, 그 제조 공장을 파괴하고		破坏我的名曲制造工厂	needs_chinese_translation	False
-02604	14.64	18.28	天津さえ可愛い部下を倒したお前たちを私は許さん	아마츠조차 귀여운 부하를 쓰러뜨린 너희를 난 용서하지 않는다		还打倒我可爱的部下，我绝不饶恕你们	needs_chinese_translation	False
-02605	18.28	19.84	何言うてんねん	뭔 소리야		说什么呢	needs_chinese_translation	False
+02604	14.64	18.28	天津さえ可愛い部下を倒したお前たちを私は許さん	아마츠조차 귀여운 부하를 쓰러뜨린 너희를 난 용서하지 않는다		你们连我可爱的部下都打倒了，我绝不饶恕你们	needs_chinese_translation	False
+02605	18.28	19.84	何言うてんねん	뭔 소리야		说什么呢？	needs_chinese_translation	False
 02606	19.84	22.4	真実の追求を妨げる者は	진실 추구를 방해하는 자는		妨碍追求真实者	needs_chinese_translation	False
 02607	22.4	25.6	我々ファクションオブトゥルーが抹殺する	우리 팩션 오브 트루가 말살한다		由我们真实派抹杀	needs_chinese_translation	False
 02608	25.6	28.64	お前たちは逃れることはできない	너희는 도망칠 수 없다		你们逃不掉	needs_chinese_translation	False
 02609	28.64	31.0	戦線布告やな	선전포고네		是宣战布告啊	needs_chinese_translation	False
 02610	31.0	31.3	うん	응		嗯	needs_chinese_translation	False
 02611	31.3	34.02	うちらは甘く見とったらあかんで	우린 얕보면 안 돼		可别小看我们	needs_chinese_translation	False
-02612	34.02	38.06	仲間増やしてお前らを絶対ぶっ潰したる	동료 늘려서 너희 꼭 박살 내 줄 거야		增加同伴一定打垮你们	needs_chinese_translation	False
-02613	38.06	43.32	お前たちはいたずらに我々と関わった事実を悔やむであろう	너희는 쓸데없이 우리와 엮인 사실을 후회하게 될 것이다		你们会后悔与我们牵扯	needs_chinese_translation	False
+02612	34.02	38.06	仲間増やしてお前らを絶対ぶっ潰したる	동료 늘려서 너희 꼭 박살 내 줄 거야		我会多拉同伴，把你们彻底打垮	needs_chinese_translation	False
+02613	38.06	43.32	お前たちはいたずらに我々と関わった事実を悔やむであろう	너희는 쓸데없이 우리와 엮인 사실을 후회하게 될 것이다		你们会后悔无端与我们扯上关系	needs_chinese_translation	False

@@ -2,7 +2,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01930	0.0	3.22	トゥルーマン、心が荒れているわね。	트루먼, 마음이 거칠어지셨군요.		楚门，你的心很乱呢。	needs_chinese_translation	False
 01932	5.68	10.52	安心して。神崎マリカは私が必ず仕留めるから。	안심하세요. 칸자키 마리카는 제가 반드시 처리할 테니까요.		放心。神崎玛丽卡我一定解决。	needs_chinese_translation	False
 01933	10.96	13.24	アルカ、そなたは!	올가, 그대는!	받아쓰기 오인식 アルカ→オルガ(다시 받아쓰기)	奥尔加，你！	needs_chinese_translation	False
-01934	13.52	16.38	判断が早かったかしら。ごめんなさい。	제 판단이 성급했나요. 죄송해요.		是不是判断太快了。抱歉。	needs_chinese_translation	False
+01934	13.52	16.38	判断が早かったかしら。ごめんなさい。	제 판단이 성급했나요. 죄송해요.		是不是判断太快了？抱歉。	needs_chinese_translation	False
 01935	17.3	23.36	でも私たちの目的を遂げるためには、障害は早急に取り払わないと。ね?	하지만 우리 목적을 이루려면, 장애물은 서둘러 치워야죠. 그렇죠?		但为了达成目的，障碍得赶紧清除。对吧？	needs_chinese_translation	False
 01936	24.02	29.3	アルカ、そなただけだ!私の心を穏やかにするのは…	올가, 그대뿐이다! 내 마음을 평온하게 해주는 건…	받아쓰기 오인식 アルカ→オルガ(다시 받아쓰기)	奥尔加，只有你！能让我的心平静的……	needs_chinese_translation	False
 01937	29.3	29.98	トゥルーマン…	트루먼…		楚门……	needs_chinese_translation	False

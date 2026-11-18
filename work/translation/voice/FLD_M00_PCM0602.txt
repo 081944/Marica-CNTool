@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00335	0.0	1.64	ちょっといいですかね	잠깐 괜찮을까요		能打扰一下吗	needs_chinese_translation	False
+00335	0.0	1.64	ちょっといいですかね	잠깐 괜찮을까요		能打扰一下吗？	needs_chinese_translation	False
 00336	1.64	3.92	ああ、刑事さん	아, 형사님		啊，刑警先生	needs_chinese_translation	False
 00337	3.92	7.74	まあ、似たようなもんですが、刑事じゃありません	뭐, 비슷한 거지만, 형사는 아닙니다		算是类似吧，不过我不是刑警	needs_chinese_translation	False

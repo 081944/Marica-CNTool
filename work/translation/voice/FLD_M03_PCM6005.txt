@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02289	0.0	5.3	そうだな。この作戦を完遂できたら、少しは話してやろう。	그렇군. 이 작전을 완수하면, 조금은 얘기해주지.		也是。这作战完成的话，就说一点。	needs_chinese_translation	False
-02290	6.54	11.46	餌をぶら下げられるようになるとは、バルシの死神も押しぶれたもんだぜ。	먹잇감을 매달아놓을 처지가 되다니, 바르시의 사신도 많이 기세가 꺾였구먼.		居然能被吊饵，巴尔奇的死神也不行啊。	needs_chinese_translation	False
+02290	6.54	11.46	餌をぶら下げられるようになるとは、バルシの死神も押しぶれたもんだぜ。	먹잇감을 매달아놓을 처지가 되다니, 바르시의 사신도 많이 기세가 꺾였구먼.		居然落到拿诱饵钓人的地步，巴尔奇的死神也不行啊。	needs_chinese_translation	False

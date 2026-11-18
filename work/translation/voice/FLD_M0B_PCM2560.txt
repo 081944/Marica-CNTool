@@ -5,7 +5,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05316	18.1	18.42	はい。	네.		是。	needs_chinese_translation	False
 05317	21.18	23.54	くだらん、くだらなすぎる。	시시하군, 너무나 시시해.		无聊，太无聊了。	needs_chinese_translation	False
 05318	24.14	28.3	連中が目的を果たすのには、戦争を仕掛けなければならないのだぞ。	놈들이 목적을 이루려면, 전쟁을 일으켜야 한단 말이다.		那帮人要达成目的，就得发动战争。	needs_chinese_translation	False
-05319	28.3	31.54	それほどの武力があるとでも思っているのかね	그 정도의 무력이 있다고 생각하는 건가		你以为他们有那种武力吗	needs_chinese_translation	False
+05319	28.3	31.54	それほどの武力があるとでも思っているのかね	그 정도의 무력이 있다고 생각하는 건가		你以为他们有那种武力吗？	needs_chinese_translation	False
 05320	31.54	34.18	えー議論が白熱しておりますが	으음, 논의가 뜨겁게 달아오르고 있습니다만		呃，讨论很热烈，不过	needs_chinese_translation	False
 05321	34.18	36.9	番組もそろそろお別れの時間となってしまいました	프로그램도 이제 작별할 시간이 되어 버렸습니다		节目也快到结束的时间了	needs_chinese_translation	False
 05322	36.9	41.16	ファクションオブトゥルーについては現在のところ何も分かっていることがありません	팩션 오브 트루스에 대해서는 현재로서는 알려진 것이 아무것도 없습니다		关于真实派，目前什么都不清楚	needs_chinese_translation	False

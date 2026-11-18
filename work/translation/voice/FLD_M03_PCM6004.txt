@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02280	0.0	1.42	なあ、フランソワーズ殿。	있잖아, 프랑소와즈 전.		喂，弗朗索瓦兹大人。	needs_chinese_translation	False
-02281	2.08	2.44	なんだ。	뭐냐.		什么。	needs_chinese_translation	False
-02282	3.08	6.02	あんた、どういう戦いでこの組織に参加したんだ?	당신, 어떤 사연으로 이 조직에 들어온 거야?		你是怎么战斗才加入这组织的？	needs_chinese_translation	False
+02281	2.08	2.44	なんだ。	뭐냐.		什么？	needs_chinese_translation	False
+02282	3.08	6.02	あんた、どういう戦いでこの組織に参加したんだ?	당신, 어떤 사연으로 이 조직에 들어온 거야?		你是经过什么战斗才加入这组织的？	needs_chinese_translation	False
 02283	6.76	8.1	話す必要があるのか?	말할 필요가 있나?		有说的必要吗？	needs_chinese_translation	False
 02284	8.56	11.7	まあ、あんたには興味があるんでね。	뭐, 당신한테는 관심이 있어서 말이지.		我对你有点兴趣。	needs_chinese_translation	False
 02285	12.48	16.4	残念だが、私の貴様に対しての興味はゼロだ。	유감이지만, 네놈에 대한 내 관심은 제로다.		可惜我对你的兴趣是零。	needs_chinese_translation	False

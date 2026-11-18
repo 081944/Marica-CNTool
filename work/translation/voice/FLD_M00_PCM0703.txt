@@ -4,7 +4,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00393	1.9	2.98	おはよう	잘 잤어		早上好	needs_chinese_translation	False
 00394	2.98	4.94	大工さん来てるんだ	목수 아저씨 오셨어		木匠来了啊	needs_chinese_translation	False
 00395	4.94	9.32	ああ保険が降りるのを待ってたらお客さんを呼べないからな	아, 보험금 나오는 거 기다렸다간 손님을 못 부르니까		嗯，等保险下来再修就没法招待客人了	needs_chinese_translation	False
-00396	9.32	12.36	昨日のは一体何だったんでしょうね	어제 있었던 일, 대체 뭐였을까요		昨天那到底是什么呢	needs_chinese_translation	False
+00396	9.32	12.36	昨日のは一体何だったんでしょうね	어제 있었던 일, 대체 뭐였을까요		昨天那到底是什么呢？	needs_chinese_translation	False
 00397	12.36	16.18	カブラギさんが言ってたよ例のテロリストじゃないかって	가부라기 씨 말로는 그 테러리스트 아니냐더라		镝木先生说可能就是那伙恐怖分子	needs_chinese_translation	False
 00398	16.18	21.02	でも私煙くじゃらでとても人間には見えなかったわ	근데 난 연기투성이라 도저히 사람으로는 안 보였는데		可我看着一团烟雾，根本不像人	needs_chinese_translation	False
 00399	21.02	24.58	僕は見てないからわからないけど	난 못 봐서 모르겠지만		我没看到所以不知道	needs_chinese_translation	False

@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04303	0.0	3.4	イン・フォー・オーバー。しばらく気絶しているわ。	인 포 오버. 한동안 기절해 있을 거야.		一、二、三、四。他得昏一阵子。	needs_chinese_translation	False
-04304	3.8	10.4	くっ、くっ、三人のサイキどもめ。なぜここの場所が分かったのだ。	큭, 큭, 세 명의 사이키 놈들. 어떻게 이곳을 알아낸 거냐.		唔、唔，你们三个赛琪。怎么知道这地方的。	needs_chinese_translation	False
+04304	3.8	10.4	くっ、くっ、三人のサイキどもめ。なぜここの場所が分かったのだ。	큭, 큭, 세 명의 사이키 놈들. 어떻게 이곳을 알아낸 거냐.		唔、唔，你们三个赛琪，怎么知道这地方的？	needs_chinese_translation	False
 04305	10.7	15.3	私たちがいつまでも責められっぱなしって?これからは違うわ。	우리가 언제까지고 당하기만 할 줄 알았어? 이제부턴 달라.		你以为我们会一直挨打？以后不一样了。	needs_chinese_translation	False
 04306	15.7	21.5	マリカ、どないする?見たとこ、このおっさん、うちらとやりあう玉とちゃうようやで。	마리카, 어쩔래? 보아하니, 이 아저씨, 우리랑 붙을 만한 그릇이 아닌 것 같은데.		玛丽卡，怎么办？看样子这大叔不像能跟我们打的货色。	needs_chinese_translation	False
 04307	21.9	25.4	ソロモンども!この小娘どもを追い返せ!	솔로몬들! 이 계집애들을 쫓아내라!		所罗门！把这几个小丫头赶出去！	needs_chinese_translation	False

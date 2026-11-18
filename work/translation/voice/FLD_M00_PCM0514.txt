@@ -10,7 +10,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00286	20.32	22.56	無理な相談だな	무리한 부탁이군		这要求办不到	needs_chinese_translation	False
 00287	22.56	25.7	貴様は俺たちの存在を知ってしまった	네놈은 우리 존재를 알아 버렸다		你已经知道了我们的存在	needs_chinese_translation	False
 00288	25.7	27.62	生かしておくわけにはいかん	살려 둘 수는 없지		不能让你活着	needs_chinese_translation	False
-00289	27.62	29.96	そんなの知らないよ	그런 거 몰라		我根本不想知道啊	needs_chinese_translation	False
+00289	27.62	29.96	そんなの知らないよ	그런 거 몰라		我根本不知道那种事啊	needs_chinese_translation	False
 00290	29.96	33.96	兄貴、こいつ本当にただの小娘だな	형님, 이 녀석 정말 그냥 계집애네		大哥，这家伙真的只是个小姑娘	needs_chinese_translation	False
 00291	33.96	37.58	ああ、影踏みも罪なことするもんだ	그래, 그림자밟기도 죄 많은 짓을 하는구나		是啊，影踏也干坏事啊	needs_chinese_translation	False
 00292	37.58	39.86	そうだ、これ返す	그래, 이거 돌려준다		对了，这个还你	needs_chinese_translation	False

@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04038	0.0	3.0	くっ、くっ、くっ、くっ	갑옷 때문에 부러뜨리진 못했지만	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «鎧が»(くっくっ 아님)	铠甲……	needs_chinese_translation	False
+04038	0.0	3.0	くっ、くっ、くっ、くっ	갑옷 때문에 부러뜨리진 못했지만	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «鎧が»(くっくっ 아님)	唔、唔、唔、唔……	needs_chinese_translation	False
 04039	3.0	5.38	鎧が邪魔で折ることはできなかったけど	갑옷이 방해돼서 부러뜨리지는 못했지만		铠甲碍事，没能折断，不过	needs_chinese_translation	False
 04040	5.38	8.58	東道カナメを甘く見ないことね	토도 카나메를 얕보지 마	받아쓰기 대조(2026-10-25 하스피 승인) — A·B «東堂カナメ»	可别小看东堂卡娜美	needs_chinese_translation	False

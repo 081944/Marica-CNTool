@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04141	0.0	3.3	神崎マリカは、じきっ子の部屋にやってくる。	칸자키 마리카는 나오코의 방에 찾아온다.	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «直子»	神崎玛丽卡来到了直子的房间。	needs_chinese_translation	False
-04142	4.64	9.58	オルガ様でも苦戦したあのサイキに、私は勝つことができるのだろうか。	올가 님도 고전했던 저 사이키에게, 나는 이길 수 있을까.		连奥尔加大人都苦战的那个赛琪，我能赢吗。	needs_chinese_translation	False
+04142	4.64	9.58	オルガ様でも苦戦したあのサイキに、私は勝つことができるのだろうか。	올가 님도 고전했던 저 사이키에게, 나는 이길 수 있을까.		连奥尔加大人都苦战的那个赛琪，我能赢吗？	needs_chinese_translation	False
 04143	11.98	13.58	だがやらねばならない。	하지만 해야만 한다.		但必须做。	needs_chinese_translation	False
 04144	14.92	19.62	テレパスを使うサイキがいる以上、完全な隠密作戦は取れないのだ。	텔레파시를 쓰는 사이키가 있는 이상, 완전한 은밀 작전은 쓸 수 없다.		既然有会用心灵感应的赛琪，就没办法完全隐秘行动。	needs_chinese_translation	False
 04145	21.06	25.68	であれば連中より早く作戦を完遂させるか、倒すしかない。	그렇다면 그놈들보다 빨리 작전을 완수하거나, 쓰러뜨리는 수밖에 없다.		那就只能比那帮人更快完成作战，或者打倒他们。	needs_chinese_translation	False

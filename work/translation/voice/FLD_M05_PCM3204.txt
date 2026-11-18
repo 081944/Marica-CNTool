@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03331	0.0	6.42	金本明。触れたものを空間に消し、自由に出現させることのできる能力者。	가네모토 아키라. 만진 것을 공간으로 사라지게 하고 자유롭게 출현시킬 수 있는 능력자.		金本明。能把碰到的东西消入空间、并自由使其出现的能力者。	needs_chinese_translation	False
+03331	0.0	6.42	金本明。触れたものを空間に消し、自由に出現させることのできる能力者。	가네모토 아키라. 만진 것을 공간으로 사라지게 하고 자유롭게 출현시킬 수 있는 능력자.		金本明。能把碰到的东西藏进空间、并自由使其出现的能力者。	needs_chinese_translation	False
 03332	6.76	7.24	せや!	그래!		没错！	needs_chinese_translation	False
 03333	7.68	8.3	ならば!	그렇다면!		那就！	needs_chinese_translation	False

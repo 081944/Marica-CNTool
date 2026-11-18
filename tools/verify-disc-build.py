@@ -161,7 +161,7 @@ def main() -> int:
             else:
                 print(f"Font     : {len(bank)} shared DRAM font bytes match the Chinese bank")
 
-        complete_path = build_root / 'complete-text-writeback.json'
+        complete_path = build_root / 'data' / 'complete-text-writeback.json'
         if complete_path.exists():
             complete = json.loads(complete_path.read_text(encoding='utf-8'))
             cached = {}
@@ -172,12 +172,12 @@ def main() -> int:
                 raw = cached[rel][record['data_offset']:record['data_offset']+record['length']]
                 if hashlib.sha256(raw).hexdigest() != record['sha256']:
                     errors.append(f'{record["id"]}: relocated translation differs in final image')
-            with (build_root/'translations.csv').open(encoding='utf-8-sig',newline='') as f:
+            with (build_root/'data'/'translations.csv').open(encoding='utf-8-sig',newline='') as f:
                 translations = {r['id']:r['translation'] for r in csv.DictReader(f) if r['translation']}
             if set(translations) != {r['id'] for r in complete['records']}:
                 errors.append('Final text verification manifest does not cover all translations')
             print(f'Text     : {len(complete["records"])} translations verified at final relocated offsets, including control tags')
-            runtime_report = json.loads((build_root/'shared-runtime-patches.json').read_text(encoding='utf-8'))
+            runtime_report = json.loads((build_root/'reports'/'shared-runtime-patches.json').read_text(encoding='utf-8'))
             for rel, edits in runtime_report['files'].items():
                 shipped = disc.read(by_rel[rel])
                 for edit in edits:
@@ -192,7 +192,7 @@ def main() -> int:
 
         # 5. Translated records must decode back to Chinese out of the image.
         reverse = load_reverse_map(root / "work" / "fonts" / "chinese" / "code-map.csv")
-        with (root / "work" / "build" / "translations.csv").open(
+        with (root / "work" / "build" / "data" / "translations.csv").open(
                 encoding="utf-8", newline="") as fh:
             translations = {r["id"]: r["translation"] for r in csv.DictReader(fh)}
         cached: dict[str, bytes] = {}

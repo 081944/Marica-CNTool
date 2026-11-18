@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-02291	0.0	3.76	ああ、ここってカズマ神島じゃないか	아, 여기 카즈마 신섬 아니야?		啊，这不是风间神岛吗	needs_chinese_translation	False
+02291	0.0	3.76	ああ、ここってカズマ神島じゃないか	아, 여기 카즈마 신섬 아니야?		啊，这不是风间神岛吗？	needs_chinese_translation	False
 02292	3.76	8.86	カズマ神島って15年前に海底火山の噴火で現れた?	카즈마 신섬이면 15년 전에 해저 화산 분화로 생겨난?		风间神岛是15年前海底火山喷发出现的？	needs_chinese_translation	False
 02293	9.3	10.2	うち知らへんで	난 모르는데		我不知道	needs_chinese_translation	False
 02294	10.2	12.66	こんなところに本拠地があったんだ	이런 곳에 본거지가 있었다니		据点居然在这种地方	needs_chinese_translation	False
@@ -10,7 +10,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02299	22.16	25.42	茨のとっちゃんは海外のスポンサーって言うてたけど	이바라 아저씨는 해외 스폰서라고 했었는데		茨大叔说赞助者在海外	needs_chinese_translation	False
 02300	25.42	27.98	ちょっとぶっ飛びすぎとらへんか?	좀 너무 황당하지 않아?		是不是太离谱了？	needs_chinese_translation	False
 02301	28.52	29.22	簡単よ	간단해		简单	needs_chinese_translation	False
-02302	29.22	30.2	何よ	뭔데		什么	needs_chinese_translation	False
+02302	29.22	30.2	何よ	뭔데		什么？	needs_chinese_translation	False
 02303	30.2	34.2	政府の中にも敵と繋がっている連中がいるのよ	정부 안에도 적과 손잡은 놈들이 있는 거야		政府里也有和敌人勾结的人	needs_chinese_translation	False
 02304	34.2	36.72	日本って私たちが思っているより	일본은 우리가 생각하는 것보다		日本比我们想的	needs_chinese_translation	False
 02305	36.72	39.12	遥かに外の国から狙われているし	훨씬 더 외국에게 노려지고 있고		被外国盯得更厉害	needs_chinese_translation	False

@@ -9,7 +9,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02023	19.0	23.54	おまけにそのうちの一人は、例のバルブをオーバーブローさせたほどの存在だ。	게다가 그중 한 명은, 그 밸브를 오버블로우시킬 정도의 존재다.		而且其中一人还让那个阀过载了。	needs_chinese_translation	False
 02024	24.8	26.82	これは結構しんどい仕事になりそうだな。	이거 꽤 힘든 일이 되겠는걸.		看来这活儿挺费劲。	needs_chinese_translation	False
 02025	26.82	32.52	だが、現在動かせる戦力は貴様らを置いて他におらん	하지만 지금 움직일 수 있는 전력은 네놈들 말고는 없다		但现在能动的战力只有你们	needs_chinese_translation	False
-02026	32.52	37.36	トゥルーマンはバルチの死神を余剰兵力にするつもりはないそうだ	트루먼은 바르치의 사신을 잉여 전력으로 둘 생각은 없는 모양이다		楚门不打算把“巴尔奇的死神”当余力	needs_chinese_translation	False
+02026	32.52	37.36	トゥルーマンはバルチの死神を余剰兵力にするつもりはないそうだ	트루먼은 바르치의 사신을 잉여 전력으로 둘 생각은 없는 모양이다		楚门不打算把“巴尔奇的死神”当剩余兵力	needs_chinese_translation	False
 02027	37.36	38.18	わかってる	알고 있다		我知道	needs_chinese_translation	False
 02028	38.18	42.22	しかしその異名で呼ばれるのも久しぶりだな	하지만 그 별명으로 불리는 것도 오랜만이군		不过好久没被这么叫了	needs_chinese_translation	False
 02029	42.22	46.88	私は貴様たちの働きに個人的には期待をしている	나는 네놈들의 활약에 개인적으로 기대하고 있다		我个人很期待你们的表现	needs_chinese_translation	False
@@ -18,5 +18,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02032	51.46	52.14	助かる	고맙군		那就好	needs_chinese_translation	False
 02033	52.14	55.9	それとやり方はカオス流を通させてもらうぞ	그리고 방식은 카오스식으로 하겠다		还有，我们按混沌的做法来	needs_chinese_translation	False
 02034	55.9	59.18	札幌の大臣暗殺作戦の時のように	삿포로 대신 암살 작전 때처럼		就像札幌大臣暗杀作战时那样	needs_chinese_translation	False
-02035	59.18	61.58	手稼い足稼いは困る	어설픈 수법은 곤란해		手忙脚乱可不行	needs_chinese_translation	False
+02035	59.18	61.58	手稼い足稼いは困る	어설픈 수법은 곤란해		马虎的手法可不行	needs_chinese_translation	False
 02036	61.58	63.0	それも問題ない	그것도 문제없다		那也没问题	needs_chinese_translation	False

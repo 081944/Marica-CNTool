@@ -2,11 +2,11 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01716	0.0	1.0	あきらちゃん	아키라		明	needs_chinese_translation	False
 01717	1.0	2.0	なんや?	와?		什么？	needs_chinese_translation	False
 01718	2.0	5.0	加藤君の怪我、どうなんだい?	가토 상처는 어때?		加藤的伤怎么样了？	needs_chinese_translation	False
-01719	5.0	9.0	ああ、もう治ってきてるんやろうけど	응, 이제 낫고 있을 텐데		啊，应该在好了	needs_chinese_translation	False
+01719	5.0	9.0	ああ、もう治ってきてるんやろうけど	응, 이제 낫고 있을 텐데		啊，应该快好了吧	needs_chinese_translation	False
 01720	9.0	11.0	ん?	응?		嗯？	needs_chinese_translation	False
 01721	11.0	15.0	げんにぃ、あんまり怪我見せてくれへんねや	겐니가 상처를 잘 안 보여 준다 아이가		源哥不太让我看伤口	needs_chinese_translation	False
 01722	15.0	18.0	手当ても自分でするって言うて	치료도 자기가 한다 카고		说包扎也自己来	needs_chinese_translation	False
-01723	18.0	19.0	そうかい	그렇구나		是吗	needs_chinese_translation	False
+01723	18.0	19.0	そうかい	그렇구나		这样啊。	needs_chinese_translation	False
 01724	19.0	24.0	そやけど、初めにうちが手当てした日から考えても	그란데 처음에 내가 치료한 날부터 따져 봐도		不过从我第一次给他包扎那天算起	needs_chinese_translation	False
 01725	24.0	29.0	あの程度の怪我やったら、もう治ってもおかしないはずやで	그 정도 상처면 벌써 나았어도 이상하지 않을 텐데		那种程度的伤早该好了	needs_chinese_translation	False
 01726	29.0	33.0	治ったら、加藤君、ここから出て行くよ。	나으면 가토는 여기서 나갈 거야.		伤好了，加藤就会离开这里。	needs_chinese_translation	False

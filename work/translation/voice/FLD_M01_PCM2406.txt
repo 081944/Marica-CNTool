@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00790	0.0	3.48	言ったでしょ。私はあなたと同じサイキ。	말했잖아. 난 너랑 같은 사이키.		说过了吧。我和你一样是赛琪。	needs_chinese_translation	False
+00790	0.0	3.48	言ったでしょ。私はあなたと同じサイキ。	말했잖아. 난 너랑 같은 사이키.		我说过了吧。我和你一样是赛琪。	needs_chinese_translation	False
 00791	4.02	5.3	超能力者ってこと?	초능력자란 거?		就是超能力者？	needs_chinese_translation	False
 00792	5.78	11.02	そう。まあ座って。いろいろと話を聞いておきたいの。	맞아. 자, 앉아. 여러모로 얘기를 들어두고 싶거든.		对。坐下吧。我想听你说很多事。	needs_chinese_translation	False
 00793	11.44	14.94	ふざけないでよ!あなた、私を殺しに来たんでしょ?	웃기지 마! 너, 날 죽이러 온 거잖아?		别开玩笑了！你是来杀我的吧？	needs_chinese_translation	False

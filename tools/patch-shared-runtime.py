@@ -51,7 +51,8 @@ def patch_files():
         assert len(result) == len(original)
         target.write_bytes(result)
         report[rel] = patched
-    (ROOT / 'work/build/shared-runtime-patches.json').write_text(json.dumps(dict(
+    reports = ROOT / 'work/build/reports'; reports.mkdir(parents=True, exist_ok=True)
+    (reports / 'shared-runtime-patches.json').write_text(json.dumps(dict(
         payload=info,files=report,runtime=meta['runtime']),indent=2)+'\n',encoding='utf-8')
     print(f'Shared runtime: {count} glyphs, native TITLE/SEN pointers, 2 voice constructors, SSND readiness, VBlank rendering')
 

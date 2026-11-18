@@ -2,5 +2,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00369	0.0	2.0	それにしても無事でよかった	그나저나 무사해서 다행이야		话说回来，你没事太好了	needs_chinese_translation	False
 00370	2.0	3.0	うん	응		嗯	needs_chinese_translation	False
 00371	3.0	10.0	カブラギさんの話だと、うちを襲った連中、どうやら例の工場放火犯らしいんだ	가부라기 씨 말로는, 우리 집 습격한 놈들, 아무래도 그 공장 방화범인 것 같아		听镝木先生说，袭击我们家的那伙人，好像是工厂纵火案的犯人	needs_chinese_translation	False
-00372	10.0	12.0	そ、そうなんだ	그, 그렇구나		是、是吗	needs_chinese_translation	False
+00372	10.0	12.0	そ、そうなんだ	그, 그렇구나		是、这样啊。	needs_chinese_translation	False
 00373	13.0	18.0	あいつら死んじゃったのって、刑事さん達に分かるのかしら?	그 사람들 죽어버린 거, 형사님들은 아시려나?		那些家伙死了，刑警他们能查出来吗？	needs_chinese_translation	True

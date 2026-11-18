@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05482	0.0	2.88	これよこれ!すごい伝導率だわ!	이거야 이거! 엄청난 전도율이야!		就是这个！传导率好厉害！	needs_chinese_translation	False
-05483	3.3	6.0	そやけど、ファクトは給料安いんやろか。	근데, 팩트는 월급이 짠 걸까.		不过法克特的工资低吗。	needs_chinese_translation	False
+05483	3.3	6.0	そやけど、ファクトは給料安いんやろか。	근데, 팩트는 월급이 짠 걸까.		不过法克特的工资低吗？	needs_chinese_translation	False
 05484	6.34	13.36	知らないわ、そんなこと。だけどこいつらの全員が高い志を持っているわけじゃないって。わかったわ。	몰라, 그런 건. 하지만 이놈들 전부가 높은 뜻을 가지고 있는 건 아니라는 건 알았어.		那种事我不知道。但这些家伙并不是全都有高远志向。我明白了。	needs_chinese_translation	False
 05485	13.96	15.2	そんなのは一部なんだね。	그런 건 일부인 거구나.		那种只是部分人啊。	needs_chinese_translation	False

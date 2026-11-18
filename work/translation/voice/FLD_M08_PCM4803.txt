@@ -10,7 +10,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04266	24.64	26.22	まあな	뭐 그렇지		是啊	needs_chinese_translation	False
 04267	26.22	31.12	なるほど だからお前が来たのか	그렇군, 그래서 네가 온 건가		原来如此，所以妳才来了	needs_chinese_translation	False
 04268	31.12	33.82	そこをしまいでぃん	거기를 끝으로…		就在那里做个了结吧	needs_chinese_translation	False
-04269	33.82	36.58	私には失敗した妹のフォローがある	나는 실패한 동생의 뒷수습이 있어		我还得给失败的妹妹收拾	needs_chinese_translation	False
+04269	33.82	36.58	私には失敗した妹のフォローがある	나는 실패한 동생의 뒷수습이 있어		我还得给失败的妹妹善后	needs_chinese_translation	False
 04270	36.58	40.92	ガードマンとして 改造獣人ソロモン2世を連れてきたわ	경호원으로 개조 수인 솔로몬 2세를 데려왔어		作为保镖，我把改造兽人所罗门二世带来了	needs_chinese_translation	False
 04271	40.92	45.68	うん それより本日の受講者は	응, 그보다 오늘의 수강생은		嗯。比起这个，今天的听课者	needs_chinese_translation	False
 04272	45.68	47.86	隣の企業室に来てるみたいよ	옆 기업실에 와 있는 것 같아		好像已经到隔壁的企业室了	needs_chinese_translation	False

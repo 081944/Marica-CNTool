@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05007	0.0	2.3	どうだった私の泳ぎは	내 수영은 어땠어		我的泳姿如何	needs_chinese_translation	False
 05008	2.3	5.14	素敵だったわトゥルーマン	멋졌어요, 트루먼		很棒，楚门	needs_chinese_translation	False
-05009	5.14	6.62	ああそうか	아아 그런가		啊，是吗	needs_chinese_translation	False
+05009	5.14	6.62	ああそうか	아아 그런가		啊，这样啊。	needs_chinese_translation	False
 05010	6.62	10.74	どれ君たちも私に泳ぎを披露してくれんかね	자, 너희도 나에게 수영을 보여주지 않겠나		那么，你们也给我展示一下泳姿吧	needs_chinese_translation	False
 05011	10.74	11.28	はい	네		是	needs_chinese_translation	False

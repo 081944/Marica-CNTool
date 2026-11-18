@@ -5,5 +5,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01491	4.86	7.62	強盗のおっさんがやられて	강도 아저씨가 당하고		抢劫的大叔被打倒了	needs_chinese_translation	False
 01492	7.62	12.1	僕だけなんとか逃げ出せたんだけど	나만 간신히 도망쳤는데		只有我勉强逃出来	needs_chinese_translation	False
 01493	12.1	12.6	マスター	마스터		老板	needs_chinese_translation	False
-01494	12.6	15.52	マスターはどないしたん	마스터는 우째 됐노		老板怎么了	needs_chinese_translation	False
+01494	12.6	15.52	マスターはどないしたん	마스터는 우째 됐노		老板怎么了？	needs_chinese_translation	False
 01495	15.52	18.04	怪我して警察に運ばれたよ	다쳐서 경찰에 실려 갔어		受伤被警察送走了	needs_chinese_translation	False

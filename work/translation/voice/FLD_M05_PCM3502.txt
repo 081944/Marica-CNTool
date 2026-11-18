@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03367	0.0	1.8	聴取は当分無理ですな。	청취는 당분간 무리겠군요.		问话暂时是不行了。	needs_chinese_translation	False
 03368	2.3	3.12	だろうな。	그렇겠지.		是啊。	needs_chinese_translation	False
-03369	3.74	6.42	錯乱が収まるまで、しばらくの時間が必要です。	착란이 가라앉을 때까지 한동안 시간이 필요합니다.		得等他的混乱平息下来，需要一些时间。	needs_chinese_translation	False
+03369	3.74	6.42	錯乱が収まるまで、しばらくの時間が必要です。	착란이 가라앉을 때까지 한동안 시간이 필요합니다.		得等他的精神错乱平息下来，需要一些时间。	needs_chinese_translation	False
 03370	7.12	9.54	遺体の第一発見者が彼なんだろ?	시신의 제1발견자가 저 아이잖아?		尸体的第一发现人是他吧？	needs_chinese_translation	False
 03371	9.82	10.08	はい。	네.		是。	needs_chinese_translation	False
 03372	11.02	13.52	16歳のガキには、ちとこくだったらな。	열여섯 살 아이에게는 좀 가혹했겠지.		对十六岁的孩子来说，是有点太狠了。	needs_chinese_translation	False
@@ -16,7 +16,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03381	32.9	34.84	寝ている最中	자고 있는 도중에		睡着的时候	needs_chinese_translation	False
 03382	34.84	38.06	上言のように繰り返していた言葉があったのです	헛소리처럼 반복하던 말이 있었습니다		他像说梦话一样反复念着一句话	needs_chinese_translation	False
 03383	38.06	41.46	神崎さん金本さんと	칸자키 씨, 가네모토 씨라고		神崎、金本	needs_chinese_translation	False
-03384	41.46	42.38	なんだと	뭐라고		什么	needs_chinese_translation	False
+03384	41.46	42.38	なんだと	뭐라고		什么？	needs_chinese_translation	False
 03385	42.38	44.88	神崎って言ったんだな	칸자키라고 했단 말이지		他说了神崎？	needs_chinese_translation	False
 03386	44.88	46.52	はい間違いありません	네, 틀림없습니다		是，没错	needs_chinese_translation	False
 03387	46.52	48.1	あの娘	그 아가씨		那女孩	needs_chinese_translation	False

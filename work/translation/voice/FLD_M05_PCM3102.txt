@@ -3,9 +3,9 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03290	5.52	8.12	日本壊滅を企む秘密結社?	일본 괴멸을 꾀하는 비밀결사?		企图毁灭日本的秘密结社？	needs_chinese_translation	False
 03291	8.96	11.96	そんな話を僕が信じるとでも思ってるのかい?	그런 얘기를 내가 믿을 거라고 생각해?		你觉得我会信这种话？	needs_chinese_translation	False
 03292	12.1	16.08	でも本当だよ。それに私たちの力も見たでしょ?	하지만 진짜야. 게다가 우리 힘도 봤잖아?		但这是真的。而且你也看到我们的力量了吧？	needs_chinese_translation	False
-03293	16.9	18.3	悪い夢なら覚めてくれ。	나쁜 꿈이라면 깨어 줘.		要是恶梦就快醒吧。	needs_chinese_translation	False
-03294	18.88	22.22	王女際の悪いやっちゃな。名前がなくて。	끝까지 포기를 못 하는 녀석이네. 이름도 없고.		真不吉利啊。连名字都没有。	needs_chinese_translation	False
-03295	22.64	27.14	だけど、命を狙われてるのは君たちだろ。僕には関係ない。	하지만 목숨을 노리는 건 너희잖아. 나랑은 상관없어.		可是，被盯上性命的是你们吧。跟我无关。	needs_chinese_translation	False
+03293	16.9	18.3	悪い夢なら覚めてくれ。	나쁜 꿈이라면 깨어 줘.		要是恶梦就快醒醒吧。	needs_chinese_translation	False
+03294	18.88	22.22	王女際の悪いやっちゃな。名前がなくて。	끝까지 포기를 못 하는 녀석이네. 이름도 없고.		真是个不肯死心的家伙。连名字都没有。	needs_chinese_translation	False
+03295	22.64	27.14	だけど、命を狙われてるのは君たちだろ。僕には関係ない。	하지만 목숨을 노리는 건 너희잖아. 나랑은 상관없어.		可是，被盯上性命的是你们吧，跟我无关。	needs_chinese_translation	False
 03296	27.14	33.14	なに言うてんねん!あんたも能力者やろ?ファクトが見逃してくれるわけあらへん!	무슨 소리야! 너도 능력자잖아? 팩트가 그냥 넘어갈 리 없어!		你说什么话！你也是能力者吧？法克特怎么可能放过你！	needs_chinese_translation	False
 03297	33.14	38.14	今世紀最大の超能力者、連中だって知ってるでしょうね	금세기 최대의 초능력자, 그놈들도 알고 있을걸		本世纪最强的超能力者，那帮人也是知道的吧	needs_chinese_translation	False
 03298	39.14	43.14	うちらも命を狙われて、状況は最悪なんや	우리도 목숨을 노려지고 있고, 상황은 최악이야		我们也被盯上性命，情况糟透了	needs_chinese_translation	False

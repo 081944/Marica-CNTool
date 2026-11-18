@@ -1148,9 +1148,49 @@ TITLE.BIN,0x67069,14,バトル・オルガ,02215
 TITLE.BIN,0x6707f,20,バトル・三人のサイキ,02216
 TITLE.BIN,0x6709d,18,バトル・真実の刺客,02217
 TITLE.BIN,0x670b9,18,バトル・究極日本人,02218
+TITLE.BIN,0x67109,6,Ｏ　Ｎ,00882
 TITLE.BIN,0x67112,6,ＯＦＦ,00883
 TITLE.BIN,0x6711b,26,ファイル1 1999.12.31-23:12,02221
 TITLE.BIN,0x67138,25,ファイル1  未    使    用,02222
 TITLE.BIN,0x67154,25,ファイル1  壊 れ て い る,02223
 TITLE.BIN,0x67170,25,ファイル1  使  用  不  可,02224
 TITLE.BIN,0x6718c,34,まりかLV00  あきらLV00  かなめLV00,02225
+SEN/SEN_DATA.DAT,0x21386,36,　　　　　　　　　　　　　#1ま　１１,
+SEN/SEN_DATA.DAT,0x21536,36,　　　　　　　　　　　　　#1ま　２５,
+SEN/SEN_DATA.DAT,0x21886,36,　　　　　　　　　　　　　#1ま　５８,
+SEN/SEN_DATA.DAT,0x22076,36,　　　　　　　　　　　　　#1あ　４２,
+SEN/SEN_DATA.DAT,0x2257e,36,　　　　　　　　　　　　　#1か　２１,
+SEN/SEN_DATA.DAT,0x22616,36,　　　　　　　　　　　　　#1か　２７,
+SEN/SEN_DATA.DAT,0x228da,36,　　　　　　　　　　　　　#1か　５８,
+SEN/SEN_DATA.DAT,0x22bb0,36,　　　　　　　　　#1ま　　　か　５８,
+SEN/SEN_DATA.DAT,0x22c42,36,　　　　　　　　　　　#1あ　　　５８,
+SEN/SEN_DATA.DAT,0x22ccc,36,　　　　　　　　　#1ま　　　か　５８,
+SEN/SEN_DATA.DAT,0x22d62,36,　　　　　　　　　#1ま　あ　か　　６,
+SEN/SEN_DATA.DAT,0x22e7a,36,　　　　　　　　　　　　　#1か　　９,
+SEN/SEN_DATA.DAT,0x230c4,36,　　　　　　　　　#1ま　あ　か　１４,
+SEN/SEN_DATA.DAT,0x2314e,36,　　　　　　　　　#1ま　あ　か　　５,
+SEN/SEN_DATA.DAT,0x232fe,36,　　　　　　　　　#1ま　　　か　　５,
+SEN/SEN_DATA.DAT,0x234b2,36,　　　　　　　　　#1ま　あ　　　１３,
+SEN/SEN_DATA.DAT,0x2353e,36,　　　　　　　　　#1ま　あ　か　１６,
+SEN/SEN_DATA.DAT,0x235c8,36,　　　　　　　　　　　#1あ　　　２１,
+SEN/SEN_DATA.DAT,0x23664,36, 　　　　 　　　　#1ま　　　　　１０,
+SEN/SEN_DATA.DAT,0x236ea,36,　　　　　　　　　　　　　#1か　１０,
+SEN/SEN_DATA.DAT,0x23778,36,　　　　　　　　　#1ま　あ　か　２２,
+SEN/SEN_DATA.DAT,0x23814,36,　　　　　　　　　#1ま　あ　　　２７,
+SEN/SEN_DATA.DAT,0x2389e,36,　　　　　　　　　#1ま　　　か　３３,
+SEN/SEN_DATA.DAT,0x23db4,36,　　　　　　　　　#1ま　あ　か　４０,
+SEN/SEN_DATA.DAT,0x23e44,36,　　　　　　　　　　　#1あ　か　４６,
+SEN/SEN_DATA.DAT,0x23ed2,36,　　　　　　　　　#1ま　　　か　４５,
+SEN/SEN_DATA.DAT,0x23f66,36,　　　　　　　　　#1ま　あ　か　４９,
+SEN/SEN_DATA.DAT,0x24bba,36,　　　　　　　　　　　　#1ま　あ　か,
+SEN/SEN_DATA.DAT,0x24c3e,36,　　　　　　　　　　　　　　#1あ　か,
+SEN/SEN_DATA.DAT,0x24cce,36,　　　　　　　　　　　　#1ま　あ　か,
+SEN/SEN_DATA.DAT,0x2514e,36,　　　　　　　　　　　　#1ま　　　か,
+SEN/SEN_DATA.DAT,0x251e8,36,　　　　　　　　　　　　#1ま　　　か,
+SEN/SEN_DATA.DAT,0x255da,36,　　　　　　　　　　　　#1ま　あ　か,
+SEN/SEN_DATA.DAT,0x2566a,36,　　　　　　　　　　　　#1ま　あ　か,
+SEN/SEN_DATA.DAT,0x256f0,36,　　　　　　　　　　　　#1ま　　　か,
+SEN/SEN_DATA.DAT,0x25780,32,　　　　　　　　　　　　#1ま　あ,
+SEN/SEN_DATA.DAT,0x2580e,36,　　　　　　　　　　　　　　　　#1か,
+SEN/SEN_DATA.DAT,0x28764,36,　　　　　　　　　#1ま　あ　か　　５,
+SEN/SEN_DATA.DAT,0x28bd8,36,　　　　　　　　　　　　#1ま　あ　か,

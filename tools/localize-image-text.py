@@ -106,6 +106,41 @@ def outline(mask, body=1, edge=31):
                  for v,e in zip(mask.tobytes(),expanded.tobytes()))
 
 
+def title_label_pixels(text, w, h, style, size):
+    """Draw a title-menu VDP1 label in its native index scheme.
+
+    Dark 4bpp labels use one solid ink index; selected 8bpp labels keep the
+    original white body / grey edge / black outline; the start prompt reuses
+    the sprite's yellow-to-orange strike with a red outline.
+    """
+    smooth=style=='selected'
+    while size>8:
+        shape=ink(text,size,HEI,bold=True,gap=1,smooth=smooth)
+        if shape.width<=w-4 and shape.height<=h-4: break
+        size-=1
+    else: raise ValueError(f'Title label does not fit {w}x{h}: {text}')
+    canvas=Image.new('L',(w,h))
+    x=(w-shape.width)//2;y=(h-shape.height)//2
+    canvas.paste(shape,(x,y))
+    values=canvas.tobytes()
+    if style=='dark':
+        return bytes(15 if v>=128 else 0 for v in values)
+    body=bytes(255 if v>=(60 if smooth else 128) else 0 for v in values)
+    ring=Image.frombytes('L',(w,h),body).filter(ImageFilter.MaxFilter(3)).tobytes()
+    if style=='selected':
+        return bytes(1 if v>=170 else 28 if v>=60 else 255 if r else 0
+                     for v,r in zip(values,ring))
+    gradient=(48,48,51,51,52,52,56,64,92)
+    result=bytearray(w*h)
+    for row in range(h):
+        t=min(1,max(0,(row-y)/max(1,shape.height-1)))
+        ink_index=gradient[round(t*(len(gradient)-1))]
+        for col in range(w):
+            i=row*w+col
+            result[i]=ink_index if values[i]>=128 else 132 if ring[i] else 0
+    return bytes(result)
+
+
 def main():
     global REPORT
     ap=argparse.ArgumentParser(description=__doc__)
@@ -114,9 +149,13 @@ def main():
                     help='refresh only unchanged PNGs recorded by the previous report')
     ap.add_argument('--only-credits',action='store_true',
                     help='refresh the five opening-credits captions without touching other artwork')
+    ap.add_argument('--only-title',action='store_true',
+                    help='write only the title-menu VDP1 labels, leaving existing artwork untouched')
     args=ap.parse_args()
     if args.only_credits:
         REPORT=REPORT/'credits-font-refresh'
+    if args.only_title:
+        REPORT=REPORT/'title-menu'
     output=args.imageedit.resolve(); REPORT.mkdir(parents=True,exist_ok=True)
     prior={}
     if (REPORT/'report.json').exists():
@@ -280,6 +319,23 @@ def main():
             im.paste(Image.frombytes('L',mask.size,pixels),(x0,y0))
         add(key,im.tobytes(),dict(chinese=[c[1] for c in changes],staff_names='original pixels retained'),
             dict(font=HEI,ink_index=64,background_index=255))
+    # Title menu sprites: VDP1 windows added by supplemental-images.py.
+    # The copyright line and Victor publisher mark stay in their original form.
+    title_labels=[('new-game-text','新游戏','dark',16),
+                  ('new-game-selected','新游戏','selected',16),
+                  ('continue-base','继续游戏','dark',16),
+                  ('continue-text','继续游戏','selected',16),
+                  ('option-base','选项','dark',16),
+                  ('option-text','选项','selected',16),
+                  ('press-start','按START键开始','gradient',20)]
+    for label,text,style,size in title_labels:
+        key=('TITLE.BIN','TITL_WK.DT',label);r=items[key]
+        add(key,title_label_pixels(text,r['width'],r['height'],style,size),
+            dict(chinese=text,source={'new-game-text':'New Game','new-game-selected':'New Game',
+                                      'continue-base':'Continue','continue-text':'Continue',
+                                      'option-base':'Option','option-text':'Option',
+                                      'press-start':'Press Start Button'}[label]),
+            dict(font=HEI,size=size,style=style,palette='native title VDP1 indices'))
     if args.only_credits:
         planned=[p for p in planned if p['row']['label'] in ('credits','opening-credits')]
     # Verify whole entries, including every edit sharing a compressed slot.
@@ -318,6 +374,9 @@ def main():
                                   outside_windows_unchanged=True,
                                   base_sha256=hashlib.sha256(base).hexdigest(),
                                   patched_sha256=hashlib.sha256(patched).hexdigest()))
+    if args.only_title:
+        labels={row[0] for row in title_labels}
+        accepted=[p for p in accepted if p['row']['label'] in labels]
     # Existing different artwork is protected. Re-running identical output is safe.
     for p in accepted:
         r=p['row'];original=ROOT/r['indexed'];relative=original.relative_to(ROOT/'work/imageori')

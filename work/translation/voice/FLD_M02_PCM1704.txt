@@ -2,4 +2,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01140	0.0	2.0	おぉ、アキラちゃん	오오, 아키라		哦，明	needs_chinese_translation	False
 01141	3.0	5.0	ツヨシなら来てるよ	츠요시라면 와 있어		阿刚已经来了	needs_chinese_translation	False
 01142	6.0	7.0	ほら、奥だ	저기, 안쪽이야		你看，在里面	needs_chinese_translation	False
-01143	7.0	8.0	お気に	고마워		挺中意的嘛	needs_chinese_translation	False
+01143	7.0	8.0	お気に	고마워		谢啦	needs_chinese_translation	False

@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04282	0.0	2.24	座標が連れ寄ったか	좌표가 어긋났나	받아쓰기 대조(2026-10-25 하스피 승인) — A «ずれ寄った» = ずれよった	坐标错位了吗	needs_chinese_translation	False
+04282	0.0	2.24	座標が連れ寄ったか	좌표가 어긋났나	받아쓰기 대조(2026-10-25 하스피 승인) — A «ずれ寄った» = ずれよった	坐标错位了吗？	needs_chinese_translation	False
 04283	2.24	4.06	この建物なんでしょう	이 건물이겠지		就是这栋楼吧	needs_chinese_translation	False
 04284	4.06	5.2	行きましょう	가요		走吧	needs_chinese_translation	False
 04285	5.2	5.8	そうね	그래		是啊	needs_chinese_translation	False

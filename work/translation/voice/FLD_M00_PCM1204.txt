@@ -1,9 +1,9 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 00485	0.0	2.88	珍しいのね、マリカが父さんの書斎にいるなんて。	신기하네, 마리카가 아빠 서재에 있다니.		真少见，玛丽卡居然在爸爸的书房。	needs_chinese_translation	False
 00486	3.24	6.72	え?うん。ちょっと調べることがあって。	응? 아, 좀 알아볼 게 있어서.		诶？嗯，有点事要查。	needs_chinese_translation	False
-00487	7.1	9.18	そうなんだ。ねえマリカ。	그렇구나. 근데 마리카.		这样啊。呐玛丽卡。	needs_chinese_translation	False
+00487	7.1	9.18	そうなんだ。ねえマリカ。	그렇구나. 근데 마리카.		这样啊。喂，玛丽卡。	needs_chinese_translation	False
 00488	9.64	9.96	何?	왜?		什么？	needs_chinese_translation	False
 00489	10.44	13.9	悪いんだけど、これを父さんの事務所に届けて欲しいんだ。	미안한데, 이걸 아빠 사무소에 전해줬으면 해.		不好意思，能把这个送到爸爸的事务所吗？	needs_chinese_translation	False
 00490	14.66	15.24	忘れ物?	두고 간 거?		忘东西了？	needs_chinese_translation	False
-00491	15.6	20.84	ええ、そうよ。重要な書類だって。でも忘れちゃってね。ごめん。	응, 맞아. 중요한 서류래. 근데 깜빡해서. 미안.		是啊。说是重要文件。可我忘了。抱歉。	needs_chinese_translation	False
+00491	15.6	20.84	ええ、そうよ。重要な書類だって。でも忘れちゃってね。ごめん。	응, 맞아. 중요한 서류래. 근데 깜빡해서. 미안.		是啊，说是重要文件，可我忘了，抱歉。	needs_chinese_translation	False
 00492	20.84	23.3	うん。いいよ。今日は暇だから。	응. 괜찮아. 오늘 한가하니까.		嗯，好啊。今天正好有空。	needs_chinese_translation	False

@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 00833	0.0	1.0	空間が割れる?	공간이 갈라져?		空间裂开了？	needs_chinese_translation	False
-00834	2.46	4.0	グダグダとやかましわい!	구질구질 시끄럽다!		磨磨蹭蹭吵死了！	needs_chinese_translation	False
+00834	2.46	4.0	グダグダとやかましわい!	구질구질 시끄럽다!		啰啰嗦嗦吵死了！	needs_chinese_translation	False
 00835	4.48	5.74	人が昼寝してるとこ!	사람이 낮잠 자는데!		人家正在午睡！	needs_chinese_translation	False

@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02732	0.0	5.24	バケモノどもが	괴물 녀석들이		怪物们	needs_chinese_translation	False
-02733	5.24	8.28	洗脳電波でボートを作り出す	세뇌 전파로 표를 만들어 낸다		用洗脑电波造“船”	needs_chinese_translation	False
+02733	5.24	8.28	洗脳電波でボートを作り出す	세뇌 전파로 표를 만들어 낸다		用洗脑电波制造选票	needs_chinese_translation	False
 02734	8.28	11.44	全く恐ろしい作戦を考えつくものね	정말 무서운 작전을 생각해 내네		真能想出可怕的作战	needs_chinese_translation	False
 02735	11.44	13.76	日本人にそんなこと言わせないよ	일본인한테 그런 소린 안 시켜		不会让日本人说那种话	needs_chinese_translation	False

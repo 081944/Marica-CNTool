@@ -76,7 +76,7 @@ def main():
             for j,view in enumerate((direct,semantic)):
                 x,y=j*600,i*240;d.text((x+12,y+10),titles[i*2+j],font=f,fill='white')
                 sheet.paste(view.resize((576,192),Image.Resampling.NEAREST),(x+12,y+40))
-    out=ROOT/'work/build/image-edge-audit';out.mkdir(parents=True,exist_ok=True)
+    out=ROOT/'work/build/reports/image-edge-audit';out.mkdir(parents=True,exist_ok=True)
     sheet.save(out/'palette-comparison.png')
     result=dict(compressed_entries_checked=len(checks),entries=checks,
                 indexed_palette_issue='fixed by supplemental reference display palettes; runtime CRAM not captured',

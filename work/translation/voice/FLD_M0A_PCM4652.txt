@@ -8,5 +8,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04882	24.8	27.62	暴動作戦のこと 教えてくれるんだったら	폭동 작전에 대해 알려주면		要是肯告诉我们暴动作战的事	needs_chinese_translation	False
 04883	27.62	30.0	命までは取らないわ	목숨까지는 안 가져갈게		就不取你们性命	needs_chinese_translation	False
 04884	30.0	33.8	ぼーっと…ど、どぐれ?	멍하니…어, 어떡해?		愣、愣着……哪、哪儿？	needs_chinese_translation	False
-04885	35.12	38.62	ブレイクプラスの非作戦のことを言っているんだ	브레이크 플러스의 비작전을 말하는 거다		我是在说“破坏加码”作战	needs_chinese_translation	False
+04885	35.12	38.62	ブレイクプラスの非作戦のことを言っているんだ	브레이크 플러스의 비작전을 말하는 거다		我是在说“破坏加强”作战	needs_chinese_translation	False
 04886	38.62	42.6	この二人、あの作戦に関わってるんだ	이 두 사람, 그 작전에 관여하고 있어		这两个人跟那个作战有关	needs_chinese_translation	False

@@ -2,4 +2,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04133	0.0	1.94	アキラさん!	아키라 씨!		明！	needs_chinese_translation	False
 04134	1.94	5.3	アキラさん、この人まだ生きてるよ!	아키라 씨, 이 사람 아직 살아 있어!		明，这人还活着！	needs_chinese_translation	False
 04135	5.3	8.36	生きてる…	살아 있다…		活着……	needs_chinese_translation	False
-04136	8.36	11.44	そっか、そりゃ良かったな	그래, 그거 다행이네		是吗，那太好了	needs_chinese_translation	False
+04136	8.36	11.44	そっか、そりゃ良かったな	그래, 그거 다행이네		这样啊，那太好了。	needs_chinese_translation	False

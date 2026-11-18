@@ -16,7 +16,7 @@ HUD 和较长敌名用面积覆盖缩窄，避免最近邻缩放丢掉单像素�
 `tools/test-image-codecs.py` 的四组回归检查通过，覆盖短流、完整尾部、CRC、
 固定槽位、不同缓冲区初值及 13 个原盘条目与韩文化独立解码器的对应。
 原盘资产检查及 94 个导出窗口逐像素校验通过。
-当前旧稿备份在 `work/build/image-edge-fix-backup/`，没有打包镜像。
+当前旧稿备份在 `work/build/archive/image-edge-fix-backup/`，没有打包镜像。
 
 下面保留修复前的只读诊断，供追溯；其中“当前问题”指修复前的版本。
 
@@ -72,8 +72,8 @@ CMD_DATA、OP_07、OP_21、OP_28、TITL_WK1 的输出会变化。
 ## 本轮证据与后续修复范围
 
 - `python tools/audit-image-edges.py` 可复现只读检查。
-- `work/build/image-edge-audit/report.json` 保存逐条目解码及初值依赖结果。
-- `work/build/image-edge-audit/palette-comparison.png` 比较同一组索引在不同预览配色下的效果。
+- `work/build/reports/image-edge-audit/report.json` 保存逐条目解码及初值依赖结果。
+- `work/build/reports/image-edge-audit/palette-comparison.png` 比较同一组索引在不同预览配色下的效果。
 - 前一轮的 83 张格式检查与 55 个模块一致性检查只证明现有工具内部一致，
   不能作为独立正确性或视觉质量验收。本次发现已覆盖其结论边界。
 - 修复应先处理压缩边界及安全编码，再提供正确的分类预览配色，最后修订小字号字体、

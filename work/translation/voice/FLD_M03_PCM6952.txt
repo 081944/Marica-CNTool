@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02404	3.92	4.58	誰なの?	누구야?		谁？	needs_chinese_translation	False
 02405	5.54	9.46	私はフランソワーズ。トゥルーマンの秘書を務めている。	나는 프랑소와즈. 트루먼의 비서를 맡고 있다.		我是弗朗索瓦兹。担任楚门的秘书。	needs_chinese_translation	False
 02406	10.3	11.7	まだ敵がいたんかいな。	아직 적이 있었나.		还有敌人啊。	needs_chinese_translation	False
-02407	13.06	19.58	この組織はもうおしまい。だけど、あなたたちも道連れにしていく。	이 조직은 이제 끝이야. 하지만, 너희들도 길동무로 삼아주지.		这组织完了。但你们也要一起。	needs_chinese_translation	False
+02407	13.06	19.58	この組織はもうおしまい。だけど、あなたたちも道連れにしていく。	이 조직은 이제 끝이야. 하지만, 너희들도 길동무로 삼아주지.		这组织完了。但你们也要一起上路。	needs_chinese_translation	False
 02408	21.24	26.22	残った最後のソドムの柱、その起爆装置をセットしたわ。	남은 마지막 소돔의 기둥, 그 기폭 장치를 세팅했어.		剩下最后一根索多玛之柱，我设好了起爆装置。	needs_chinese_translation	False
 02409	26.22	31.18	この施設はあと10分で爆発する	이 시설은 앞으로 10분 후 폭발한다		这设施10分钟后爆炸	needs_chinese_translation	False
 02410	31.18	32.12	10分	10분		10分钟	needs_chinese_translation	False

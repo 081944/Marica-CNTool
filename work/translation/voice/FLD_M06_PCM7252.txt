@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03869	0.0	1.26	トゥルーマンは生きていた	트루먼은 살아 있었다		楚门还活着	needs_chinese_translation	False
-03870	1.26	6.6	もはやこれまでか	이제 여기까지인가		到此为止了吗	needs_chinese_translation	False
+03870	1.26	6.6	もはやこれまでか	이제 여기까지인가		到此为止了吗？	needs_chinese_translation	False
 03871	6.6	9.0	新崎ミノル	신자키 미노루		新崎实	needs_chinese_translation	False
 03872	9.0	12.3	君は完全に包囲されている	너는 완전히 포위됐다		你已被完全包围	needs_chinese_translation	False
 03873	12.3	14.3	おとなしく投稿せよ	얌전히 투항해라		乖乖投降吧	needs_chinese_translation	False

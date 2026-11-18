@@ -5,8 +5,10 @@ The first translation pass mirrored the Japanese line breaks verbatim.  Japanese
 and Chinese break at different places, so many units end a line on a function
 word (「抽出了 / 《…》」) or have wildly uneven line widths.  The engine renders
 each record as one line, so the fix is to redistribute the *Chinese text* over
-the same number of records, keeping local ids, row order, indentation, control
-tags and quotes intact.
+the same number of records, keeping local ids, row order, control tags and
+quotes intact.  Continuation-line padding is recomputed from the Chinese first
+line: the Japanese pass copied the Japanese speaker-label width, which shifts
+when the Chinese label is longer or shorter.
 
 By default this tool only writes a proposal table.  ``--apply`` backs up the
 affected worksheets and rewrites the last field of the matching rows.
@@ -28,7 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 CATALOG = ROOT / "work/text/catalog/text-catalog.csv"
-TRANSLATIONS = ROOT / "work/build/translations.csv"
+TRANSLATIONS = ROOT / "work/build/data/translations.csv"
 GROUPS = ROOT / "analysis/translation-sentence-groups.csv"
 EVENTS = ROOT / "work/translation/events"
 CTRL = re.compile(r"#[0-9]")
@@ -67,6 +69,26 @@ def split_leading(text: str) -> tuple[str, str]:
     while i < len(text) and text[i] in "　 ":
         i += 1
     return text[:i], text[i:]
+
+
+def quote_prefix(text: str) -> str | None:
+    clean = CTRL.sub("", text)
+    for mark in "“「":
+        pos = clean.find(mark)
+        if pos >= 0:
+            return clean[:pos + 1]
+    return None
+
+
+def normalize_indents(lines: list[str], unit_type: str) -> list[str]:
+    """Pad continuation lines to the first line's quoted-text column."""
+    if unit_type != "quote" or len(lines) < 2:
+        return list(lines)
+    prefix = quote_prefix(lines[0])
+    if prefix is None or width(prefix) % 2:
+        return list(lines)
+    pad = "　" * (width(prefix) // 2)
+    return [lines[0]] + [pad + line.lstrip("　 ") for line in lines[1:]]
 
 
 def protected_spans(body: str) -> list[tuple[int, int]]:
@@ -150,7 +172,7 @@ def apply_map(issues: list[dict], groups: dict, trans: dict,
         if not m:
             skipped.append((unit, "kept: accepted line break"))
             continue
-        after = list(m["after"])
+        after = normalize_indents(m["after"], groups[unit].get("unit_type", ""))
         if len(before) != len(after) or not all(after):
             raise SystemExit(f"{unit}: map line count mismatch")
         if CTRL.findall("".join(before)) != CTRL.findall("".join(after)):

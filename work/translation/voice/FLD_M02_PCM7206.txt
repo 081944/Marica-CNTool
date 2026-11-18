@@ -2,5 +2,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01696	0.0	1.5	痛っ! 痛てててて!	아야! 아야야야!		痛！痛痛痛！	needs_chinese_translation	False
 01697	1.5	3.5	そんなのとちゃう!	그런 거 아이다!		不是那样！	needs_chinese_translation	False
 01698	3.5	6.5	なんや、たまに優しゅうしよう思たら	뭐고, 모처럼 상냥하게 해 줄라 캤더니		什么嘛，难得想温柔点	needs_chinese_translation	False
-01699	6.5	9.5	何が僕は代わりなんかじゃないや	"뭐가 ""나는 대신이 아니다""고"		什么我不是替代品	needs_chinese_translation	False
+01699	6.5	9.5	何が僕は代わりなんかじゃないや	"뭐가 ""나는 대신이 아니다""고"		说什么我不是替代品	needs_chinese_translation	False
 01700	9.5	12.5	このクソボケ! 殺すぞホンマ!	이 멍청한 자식! 진짜 죽여 뿔라!		这蠢货！真杀了你！	needs_chinese_translation	False

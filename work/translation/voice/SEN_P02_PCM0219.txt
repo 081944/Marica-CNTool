@@ -1,9 +1,9 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05815	0.0	1.86	へへへへへへ	헤헤헤헤헤헤		嘿嘿嘿嘿嘿嘿	needs_chinese_translation	False
 05816	1.86	6.36	なんだ、なぜ姿が変わらん	뭐야, 왜 모습이 안 바뀌는 거냐		什么，为什么样子没变	needs_chinese_translation	False
-05817	6.36	8.22	柔術感銘流	유술 간메이류		柔术感铭流	needs_chinese_translation	False
+05817	6.36	8.22	柔術感銘流	유술 간메이류		柔术贯命流	needs_chinese_translation	False
 05818	8.22	11.8	あなたはもうその姿から変わることができない	넌 이제 그 모습에서 변할 수 없어		你已经无法从那形态变回来了	needs_chinese_translation	False
 05819	11.8	14.04	なに	뭐		什么	needs_chinese_translation	False
 05820	14.04	16.86	東道カナメを甘く見ないことね	토다 카나메를 얕보지 않는 게 좋을 거야		可别小看东堂卡娜美	needs_chinese_translation	False
 05821	16.86	18.4	くそ	젠장		可恶	needs_chinese_translation	False
-05822	18.4	21.24	小作詞が柵に溺れたわね	잔꾀가 제 꾀에 빠졌네		小丫头自投罗网了	needs_chinese_translation	False
+05822	18.4	21.24	小作詞が柵に溺れたわね	잔꾀가 제 꾀에 빠졌네		小聪明反被聪明误	needs_chinese_translation	False

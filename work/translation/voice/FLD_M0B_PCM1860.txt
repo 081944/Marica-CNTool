@@ -5,12 +5,12 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05108	18.74	20.34	でもソビエトの例があるわ。	하지만 소련의 예가 있어요.		可苏联就是个例子。	needs_chinese_translation	False
 05109	20.76	23.66	あれは使える土地の実際が少なすぎますから。	그건 실제로 쓸 수 있는 땅이 너무 적기 때문입니다.		那是因为可用的土地实际太少了。	needs_chinese_translation	False
 05110	23.66	27.2	無論中国のことも引き合いに出すのでしょうが	물론 중국도 예로 드시겠지만		当然你也会举中国的例子	needs_chinese_translation	False
-05111	27.2	34.26	どちらにしてもこの両国は国土を利用するのに必要な国力が弱すぎるため反映しないのです	어느 쪽이든 이 두 나라는 국토를 이용하는 데 필요한 국력이 너무 약해서 번영하지 못하는 겁니다		但不管怎样，这两国都因为利用国土所需的国力太弱，所以没有反映出来	needs_chinese_translation	False
+05111	27.2	34.26	どちらにしてもこの両国は国土を利用するのに必要な国力が弱すぎるため反映しないのです	어느 쪽이든 이 두 나라는 국토를 이용하는 데 필요한 국력이 너무 약해서 번영하지 못하는 겁니다		但不管怎样，这两国都因为利用国土所需的国力太弱，所以无法富强	needs_chinese_translation	False
 05112	34.26	36.84	しかしこの国は違う	하지만 이 나라는 다릅니다		但这个国家不同	needs_chinese_translation	False
 05113	36.84	41.3	こんな狭い国土だというのに経済は目覚ましく発展し	이렇게 좁은 국토인데도 경제는 눈부시게 발전했고		这么狭窄的国土，经济却显著发展	needs_chinese_translation	False
 05114	41.3	45.76	その影響力は世界に対し計り知れないものとなった	그 영향력은 세계에 대해 헤아릴 수 없는 것이 되었습니다		其影响力对世界变得不可估量	needs_chinese_translation	False
 05115	45.76	49.32	だがそこには常に歪さがつきまといます	하지만 거기에는 항상 일그러짐이 따라붙습니다		但那里总是伴随着扭曲	needs_chinese_translation	False
 05116	49.62	53.1	つまり発展と人の心が合致しないのです	즉 발전과 사람의 마음이 맞아떨어지지 않는 겁니다		也就是说，发展与人心不相符	needs_chinese_translation	False
 05117	53.1	56.0	これは悪魔的な進歩と言えましょう	이것은 악마적인 진보라고 할 수 있겠지요		这可以说是恶魔般的进步	needs_chinese_translation	False
-05118	56.0	61.12	この国は一度あの頃に戻るべきなのです	이 나라는 한 번 그때로 돌아가야 합니다		这个国家应该回到那个时代一次	needs_chinese_translation	False
+05118	56.0	61.12	この国は一度あの頃に戻るべきなのです	이 나라는 한 번 그때로 돌아가야 합니다		这个国家应该重回那个时代	needs_chinese_translation	False
 05119	61.12	65.0	廃墟とカバネが並ぶあの51年前に	폐허와 시체가 늘어서 있던 그 51년 전으로		回到废墟与尸骸并列的那51年前	needs_chinese_translation	False

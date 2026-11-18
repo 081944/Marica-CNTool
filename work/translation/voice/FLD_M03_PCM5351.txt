@@ -13,7 +13,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02135	33.84	36.94	私が一つ懸念するのは	제가 한 가지 걱정되는 건		我有一点担心	needs_chinese_translation	False
 02136	36.94	40.32	神崎マリカたちの動向です	칸자키 마리카 일행의 동향입니다		神崎玛丽卡她们的动向	needs_chinese_translation	False
 02137	40.32	44.2	当然この機内にテレポートしてくるでしょう	당연히 이 기내로 텔레포트해 올 겁니다		她们当然会传送到这里	needs_chinese_translation	False
-02138	44.2	50.46	あやつらの力はオルガ様でも引き分けるほどと聞きます	그놈들의 힘은 올가 님조차 무승부에 그칠 정도라고 들었습니다		听说她们的力量连奥尔加大人只能打平	needs_chinese_translation	False
+02138	44.2	50.46	あやつらの力はオルガ様でも引き分けるほどと聞きます	그놈들의 힘은 올가 님조차 무승부에 그칠 정도라고 들었습니다		听说她们的力量连奥尔加大人也只能打平	needs_chinese_translation	False
 02139	50.46	56.2	その上イバラとの協調もあるのなら侮れません	게다가 이바라와의 협력까지 있다면 얕볼 수 없습니다		再加上与茨合作就不可小看	needs_chinese_translation	False
 02140	56.2	62.52	君の部下をもってしても食い止めるのが難しいと言いたいのだな	자네 부하들로도 막아내기 어렵다는 말을 하고 싶은 거군		你是说就算你的部下也难挡住	needs_chinese_translation	False
 02141	62.52	63.06	はい	네		是	needs_chinese_translation	False
@@ -27,7 +27,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02149	82.3	83.46	なるほど	과연		原来如此	needs_chinese_translation	False
 02150	83.46	87.42	もうあの化け物どもに対抗できる戦力などありはせんのだ	이제 그 괴물들에게 대항할 전력 따위는 없는 것이다		已经没有能对抗那些怪物的战力	needs_chinese_translation	False
 02151	87.42	90.62	であればこの国を滅ぼし	그렇다면 이 나라를 멸망시키고		那就毁灭这国家	needs_chinese_translation	False
-02152	90.62	95.92	我々の制圧下に置くことで勝利を収める他に生き延びる方法はない	우리 제압 아래 두어 승리를 거두는 것 외에는 살아남을 방법이 없다		置于我们统治下取胜，别无生路	needs_chinese_translation	False
+02152	90.62	95.92	我々の制圧下に置くことで勝利を収める他に生き延びる方法はない	우리 제압 아래 두어 승리를 거두는 것 외에는 살아남을 방법이 없다		只有把国家置于我们统治下并取胜，才能活命	needs_chinese_translation	False
 02153	95.92	96.96	はい	네		是	needs_chinese_translation	False
 02154	96.96	98.96	実を言うとな	실은 말이다		说实话	needs_chinese_translation	False
 02155	98.96	102.96	賢人同盟の動向も気になるのだ	현인동맹의 동향도 신경 쓰인다		我也在意贤人同盟的动向	needs_chinese_translation	False

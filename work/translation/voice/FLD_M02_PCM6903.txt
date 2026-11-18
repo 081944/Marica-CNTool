@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01543	0.0	0.88	どうだい?	어때?		怎么样？	needs_chinese_translation	False
 01544	0.88	2.84	うん、美味しいです	응, 맛있어요		嗯，很好吃	needs_chinese_translation	False
-01545	2.84	4.56	そうか	그래		是吗	needs_chinese_translation	False
+01545	2.84	4.56	そうか	그래		这样啊。	needs_chinese_translation	False
 01546	4.56	9.22	しかし、加藤君があいつらに命を狙われていたとはね	그건 그렇고 가토가 그 녀석들한테 목숨을 노려지고 있었다니		不过，加藤居然被他们盯上性命	needs_chinese_translation	False
 01547	9.22	10.18	ん?	응?		嗯？	needs_chinese_translation	False
 01548	10.18	14.02	あ、マスター、あの男のことを知ってるんですか?	아, 마스터, 그 남자에 대해 아세요?		啊，老板，你知道那男人？	needs_chinese_translation	False

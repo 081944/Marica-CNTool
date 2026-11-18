@@ -11,4 +11,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01107	33.24	38.46	それにあの辺りは繁華街が近く野良犬も多い	게다가 그 근처는 번화가가 가깝고 들개도 많아		而且那一带靠近闹市，野狗也多	needs_chinese_translation	False
 01108	38.46	39.9	そんなことって	그런 일이		怎么会这样	needs_chinese_translation	False
 01109	39.9	41.58	異常な犯罪者だ	이상한 범죄자다		是异常的罪犯	needs_chinese_translation	False
-01110	41.58	45.12	その真理を君が理解できないのも当然だろうが	그 심리를 자네가 이해 못 하는 것도 당연하겠지만		你无法理解这种真实也正常	needs_chinese_translation	False
+01110	41.58	45.12	その真理を君が理解できないのも当然だろうが	그 심리를 자네가 이해 못 하는 것도 당연하겠지만		你无法理解这种心理也正常	needs_chinese_translation	False

@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02461	0.0	2.94	私、敵の施設を一つ知っているわ。	나, 적의 시설을 하나 알고 있어.		我知道一个敌人的设施。	needs_chinese_translation	False
 02462	3.36	3.68	本当?	정말?		真的？	needs_chinese_translation	False
-02463	4.12	9.0	警察にも連絡していないから、あれからどうなってるかわからないけど、どうかしら。	경찰에도 연락 안 했으니까 그 뒤로 어떻게 됐는지는 모르지만, 어떨까.		也没报警，不知后来怎样，去看看吗。	needs_chinese_translation	False
+02463	4.12	9.0	警察にも連絡していないから、あれからどうなってるかわからないけど、どうかしら。	경찰에도 연락 안 했으니까 그 뒤로 어떻게 됐는지는 모르지만, 어떨까.		也没报警，不知后来怎样，去看看吗？	needs_chinese_translation	False
 02464	9.68	10.14	せやな。	그렇네.		是啊。	needs_chinese_translation	False
-02465	10.94	13.94	場所は西孫目、地下の工事現場よ。	장소는 니시마고메, 지하 공사 현장이야.		地点在西孙目，地下工地。	needs_chinese_translation	False
+02465	10.94	13.94	場所は西孫目、地下の工事現場よ。	장소는 니시마고메, 지하 공사 현장이야.		地点在西马込，地下工地。	needs_chinese_translation	False

@@ -4,7 +4,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02846	4.3	4.8	え?	어?		诶？	needs_chinese_translation	False
 02847	5.7	8.5	ここは前から、うちらのアジトやったやろ?	여기 예전부터, 우리 아지트였잖아?		这里一直是我们的据点吧？	needs_chinese_translation	False
 02848	9.6	11.1	マモルもツヨシもいた	마모루도 츠요시도 있었어		阿守和阿刚都在	needs_chinese_translation	False
-02849	12.4	15.4	なんで誰もおれへんのを、不思議に思えへんのや?	근데 왜 아무도 없는 걸 이상하다고 생각 안 하는 거야?		为什么没人在你不觉得奇怪？	needs_chinese_translation	False
+02849	12.4	15.4	なんで誰もおれへんのを、不思議に思えへんのや?	근데 왜 아무도 없는 걸 이상하다고 생각 안 하는 거야?		为什么一个人都没有，你不觉得奇怪吗？	needs_chinese_translation	False
 02850	16.0	16.8	アキラ…	아키라…		明……	needs_chinese_translation	False
 02851	17.4	21.1	うちを騙すんやったら、もっとマシな方法があるやろ?	나 속이려면, 더 나은 방법이 있잖아?		要骗我也该有更好的法子吧？	needs_chinese_translation	False
 02852	21.2	22.2	何を言ってるんだ?	무슨 소릴 하는 거야?		你在说什么？	needs_chinese_translation	False
@@ -14,4 +14,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02856	29.96	32.48	あれはマスターから	그건 마스터한테서		那是从老板	needs_chinese_translation	False
 02857	32.48	34.82	他の客から聞いて	다른 손님한테 들어서		从别的客人那听的	needs_chinese_translation	False
 02858	34.82	35.6	もう	이제		够了	needs_chinese_translation	False
-02859	35.6	38.26	その上塗りはやめてえな	그 덧칠은 그만해		别再往上糊了	needs_chinese_translation	False
+02859	35.6	38.26	その上塗りはやめてえな	그 덧칠은 그만해		别再找借口了	needs_chinese_translation	False

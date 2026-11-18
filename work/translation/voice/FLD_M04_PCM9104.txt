@@ -1,11 +1,11 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02917	0.0	3.92	ごちそうさま	잘 먹었다		我吃好了	needs_chinese_translation	False
-02918	3.92	8.52	誰だ人の食事の最中にうるさいのは	누구야, 남 식사 중에 시끄럽게		谁啊，人家吃饭时吵什么	needs_chinese_translation	False
+02918	3.92	8.52	誰だ人の食事の最中にうるさいのは	누구야, 남 식사 중에 시끄럽게		谁啊，人家吃饭时吵什么？	needs_chinese_translation	False
 02919	8.52	13.48	クリスバンガニアだな	크리스 방가니아구나		是克里斯·伯恩·加尼亚吧	needs_chinese_translation	False
 02920	13.48	16.08	そう名乗ったこともあるが	그렇게 이름 댄 적도 있지만		虽然也这样自称过	needs_chinese_translation	False
 02921	16.08	19.44	俺はファクションオブトゥルー	나는 팩션 오브 트루		我是真实派	needs_chinese_translation	False
 02922	19.44	21.48	食人鬼ラブフレストだ	식인귀 러브프레스트다		食人鬼拉布·弗雷斯特	needs_chinese_translation	False
-02923	21.48	26.66	カンザキマリカとカブラギとかいうやつか	칸자키 마리카랑 카부라기라던가 하는 녀석인가		神崎玛丽卡和叫镝木的家伙吗	needs_chinese_translation	False
+02923	21.48	26.66	カンザキマリカとカブラギとかいうやつか	칸자키 마리카랑 카부라기라던가 하는 녀석인가		神崎玛丽卡和叫镝木的家伙吗？	needs_chinese_translation	False
 02924	26.66	29.82	嗅ぎつけるのが早いな	냄새 맡는 게 빠르네		追查得真快	needs_chinese_translation	False
 02925	29.82	30.86	ふざけやなって	까불지 마		别开玩笑了	needs_chinese_translation	False
 02926	30.86	35.72	あんたの神さんと娘はおいしくいただかせてもらったよ	네 엄마랑 딸, 맛있게 잘 먹었어		你的老婆和女儿我美味地享用了	needs_chinese_translation	False
@@ -16,7 +16,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02931	49.8	53.08	そんなに怒るなよ	그렇게 화내지 마		别那么生气	needs_chinese_translation	False
 02932	53.08	55.24	安心しろ	안심해		放心	needs_chinese_translation	False
 02933	55.24	58.62	神さんの方はババアでどうしようもなかったが	엄마 쪽은 할망구라 영 별로였지만		老婆那边是个老太婆，没法办	needs_chinese_translation	False
-02934	58.62	62.06	娘の方は体操美しくてな	딸 쪽은 몸매가 예쁘더라고		女儿这边呢，体操练得漂亮得很	needs_chinese_translation	False
+02934	58.62	62.06	娘の方は体操美しくてな	딸 쪽은 몸매가 예쁘더라고		女儿这边呢，身材漂亮得很	needs_chinese_translation	False
 02935	62.06	67.5	へへへへ、そう、特に胸のあたりが最高だった	헤헤헤헤, 그래, 특히 가슴이 최고였어		嘿嘿嘿嘿，对，尤其是胸口那带最棒了	needs_chinese_translation	False
 02936	67.5	70.1	だからそこは食わなかった	그래서 거긴 안 먹었어		所以那地方我没吃	needs_chinese_translation	False
 02937	70.1	75.96	俺は女のホルモンを摂取しないと死んでしまう体なんだ	난 여성 호르몬을 섭취하지 않으면 죽는 몸이거든		我这身体，不摄取女人的荷尔蒙就会死	needs_chinese_translation	False

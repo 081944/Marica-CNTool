@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05463	1.74	2.88	な、なっ!	뭐, 뭐야!		什、什么！	needs_chinese_translation	False
 05464	2.88	5.38	フッ、三人の才気か!	세 명의 사이키냐! 하필이면	받아쓰기 대조(2026-10-25 하스피 승인) — 셋 다 «サイキ»	呵，三个赛琪吗！	needs_chinese_translation	False
 05465	5.38	7.08	よりによって…	하필이면…		偏偏是……	needs_chinese_translation	False
-05466	7.08	10.64	フッ、工作員が三人しかおれへんのか。	흥, 공작원이 세 명밖에 없는 거야?		呵，特工只有三个人吗。	needs_chinese_translation	False
+05466	7.08	10.64	フッ、工作員が三人しかおれへんのか。	흥, 공작원이 세 명밖에 없는 거야?		呵，特工只有三个人吗？	needs_chinese_translation	False
 05467	10.64	13.68	あなたたち、その布地を渡してくれるんなら、	너희, 그 천을 넘겨준다면,		你们要是把那布料交出来	needs_chinese_translation	False
 05468	13.68	15.32	見逃してあげてもいいことよ。	봐줘도 괜찮을 것 같은데.		放你们一马也可以。	needs_chinese_translation	False
 05469	15.32	19.36	こ、これは、俺が苦労して持ってきた品物だ!	이, 이건 내가 고생해서 가져온 물건이다!		这、这是我辛苦弄来的东西！	needs_chinese_translation	False

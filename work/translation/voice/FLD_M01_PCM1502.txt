@@ -2,4 +2,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00621	0.0	2.3	公園で待つ、だと?	공원에서 기다린다고?		在公园等？	needs_chinese_translation	False
 00622	2.9	4.1	急がねばならんな。	서둘러야겠군.		得赶紧了。	needs_chinese_translation	False
 00623	5.8	7.7	かなり慌てて飛び出したな。	상당히 허둥대며 뛰쳐나갔군.		跑得相当慌张。	needs_chinese_translation	False
-00624	8.0	10.3	さて、どこに逃げたものか。	자, 어디로 도망쳤으려나.		那么，逃到哪去了。	needs_chinese_translation	False
+00624	8.0	10.3	さて、どこに逃げたものか。	자, 어디로 도망쳤으려나.		那么，逃到哪去了？	needs_chinese_translation	False

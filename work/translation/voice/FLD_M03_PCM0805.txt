@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-01755	0.0	7.78	ふぅ、三人は何をやっとるのだ。命令の遂行もしておらんのに民家を襲撃するなどと。	후우, 세 명은 뭘 하고 있는 거냐. 명령 수행도 안 하면서 민가를 습격하다니.		唉，那三个人在干什么。命令都没执行还去袭击民宅。	needs_chinese_translation	False
+01755	0.0	7.78	ふぅ、三人は何をやっとるのだ。命令の遂行もしておらんのに民家を襲撃するなどと。	후우, 세 명은 뭘 하고 있는 거냐. 명령 수행도 안 하면서 민가를 습격하다니.		唉，那三个人在干什么？命令都没执行还去袭击民宅。	needs_chinese_translation	False
 01756	8.44	9.3	トゥルーマン。	트루먼.		楚门。	needs_chinese_translation	False
 01757	10.16	12.64	フランソワーズ君か。入りたまえ。	프랑수아즈 군인가. 들어오게.		是弗朗索瓦兹啊。进来。	needs_chinese_translation	False

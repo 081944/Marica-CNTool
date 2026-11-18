@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05751	0.0	5.06	PKですか。やはりあなたはサイキ。	PK입니까. 역시 당신은 사이키군요.		念力吗。你果然是赛琪。	needs_chinese_translation	False
+05751	0.0	5.06	PKですか。やはりあなたはサイキ。	PK입니까. 역시 당신은 사이키군요.		念力吗？你果然是赛琪。	needs_chinese_translation	False
 05752	5.84	7.52	だったらどうだっていうのよ。	그렇다면 어쩌라는 거야.		那又怎样。	needs_chinese_translation	False
 05753	8.24	11.74	我々組織としては極めて危険な存在。	우리 조직으로서는 극히 위험한 존재다.		对我们组织来说是极其危险的存在。	needs_chinese_translation	False
-05754	11.98	13.74	組織って何なのよ。	조직이라니 그게 뭐야.		什么组织啊。	needs_chinese_translation	False
+05754	11.98	13.74	組織って何なのよ。	조직이라니 그게 뭐야.		什么组织啊？	needs_chinese_translation	False
 05755	13.98	21.94	それは秘密の結社。あなたのような一般…いや、すでに一般ではないか。	그건 비밀 결사야. 너 같은 일반인…아니, 이미 일반인이 아니려나.		那是秘密结社。像你这样的普通……不，已经不算普通了。	needs_chinese_translation	False

@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00070	0.0	6.0	軍服みたいなの着て、コスプレかしら。やばいなあ、こいつ。	군복 같은 거 입고, 코스프레인가. 위험한데, 이 녀석.		穿着像军服的衣服，是在玩角色扮演吗。这家伙有点不妙啊。	needs_chinese_translation	False
+00070	0.0	6.0	軍服みたいなの着て、コスプレかしら。やばいなあ、こいつ。	군복 같은 거 입고, 코스프레인가. 위험한데, 이 녀석.		穿着像军服的衣服，是在玩角色扮演吗？这家伙有点不妙啊。	needs_chinese_translation	False
 00071	7.0	9.0	お前、高校生か?	너, 고등학생이냐?		你是高中生吗？	needs_chinese_translation	False
 00072	9.0	11.0	そ、そうですけど。	그, 그런데요.		是、是的。	needs_chinese_translation	False
 00073	12.0	14.0	どうする?	어떡할까?		怎么办？	needs_chinese_translation	False

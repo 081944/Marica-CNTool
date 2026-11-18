@@ -1,8 +1,8 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04177	0.0	8.64	ファクト機関の工作員が、任務の途中小遣い補正に泥棒をしたみたい。	팩트 기관의 공작원이, 임무 도중 용돈 벌이로 도둑질을 한 모양이야.		法克特机关的特工，好像在任务途中顺手偷了东西。	needs_chinese_translation	False
-04178	9.86	11.36	なんなのよ、まったく。	대체 뭐야, 정말.		真是的，什么啊。	needs_chinese_translation	False
+04178	9.86	11.36	なんなのよ、まったく。	대체 뭐야, 정말.		真是的，什么啊？	needs_chinese_translation	False
 04179	12.3	13.48	カノメさん、大丈夫かい?	카나메 씨, 괜찮아?	받아쓰기 오인식 カノメ→カナメ(다시 받아쓰기)	卡娜美，没事吧？	needs_chinese_translation	False
-04180	13.74	19.86	平気なわけないでしょ。骨やら、メス犬やら、動物の心を読むなんて勘弁よ。	괜찮을 리 없잖아. 뼈다귀니 암캐니, 동물 마음을 읽는 건 사양이야.		怎么可能没事。什么公狗母狗的，读动物的心，饶了我吧。	needs_chinese_translation	False
+04180	13.74	19.86	平気なわけないでしょ。骨やら、メス犬やら、動物の心を読むなんて勘弁よ。	괜찮을 리 없잖아. 뼈다귀니 암캐니, 동물 마음을 읽는 건 사양이야.		怎么可能没事。什么骨头母狗的，读动物的心，饶了我吧。	needs_chinese_translation	False
 04181	20.42	22.72	犯人がどこに逃げたか、わかった?	범인이 어디로 도망쳤는지 알았어?		犯人逃到哪去了，知道吗？	needs_chinese_translation	False
 04182	23.46	26.84	群馬の三国山、隠れ家に戻るって言っていたわ。	군마의 미쿠니야마, 은신처로 돌아간다고 했어.		他说要回群马的三国山藏身处。	needs_chinese_translation	False
 04183	27.72	28.18	行きましょう。	가요.		走吧。	needs_chinese_translation	False

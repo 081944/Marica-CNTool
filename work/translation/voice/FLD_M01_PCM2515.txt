@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00868	0.0	5.38	誰が力が出えへん	왠지 힘이 안 나네		谁说力量使不出来	needs_chinese_translation	False
+00868	0.0	5.38	誰が力が出えへん	왠지 힘이 안 나네		总觉得使不出力气	needs_chinese_translation	False
 00869	5.38	6.66	戦いの後だもの	싸운 뒤니까 그럴 만도 하지		刚打完嘛	needs_chinese_translation	False
 00870	6.66	10.06	あのオルガってやつ強いし	그 올가라는 녀석, 강하기도 하고		那个叫奥尔加的挺强	needs_chinese_translation	False
 00871	10.06	13.4	私はマリカ	난 마리카		我是玛丽卡	needs_chinese_translation	False
 00872	13.4	15.24	神崎マリカ	칸자키 마리카		神崎玛丽卡	needs_chinese_translation	False
-00873	15.24	18.38	信じてもらえるかしら	믿어줄지 모르겠지만		你能相信我吗	needs_chinese_translation	False
+00873	15.24	18.38	信じてもらえるかしら	믿어줄지 모르겠지만		你能相信我吗？	needs_chinese_translation	False

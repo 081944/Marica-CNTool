@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-02384	0.0	6.72	神崎さん、こいつまだやる気よ。とどめさすか。こいつ、泡にはならんようや。	칸자키 씨, 이놈 아직 싸울 생각이에요. 마무리 지을까요. 이놈, 거품이 되진 않는 모양이네요.		神崎，这家伙还有干劲。要补刀吗。他好像不会化泡。	needs_chinese_translation	False
+02384	0.0	6.72	神崎さん、こいつまだやる気よ。とどめさすか。こいつ、泡にはならんようや。	칸자키 씨, 이놈 아직 싸울 생각이에요. 마무리 지을까요. 이놈, 거품이 되진 않는 모양이네요.		神崎，这家伙还有干劲。要补刀吗？他好像不会变成泡沫。	needs_chinese_translation	False
 02385	7.24	11.44	こ、こんなことで、私は!	이, 이런 걸로, 나는!		就、就这种程度，我！	needs_chinese_translation	False

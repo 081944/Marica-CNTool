@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05152	0.0	3.54	すまないなぁ。鍋の準備をしていただいて。	미안하구나. 전골 준비를 해 주다니.		不好意思啊。还让你们准备锅。	needs_chinese_translation	False
+05152	0.0	3.54	すまないなぁ。鍋の準備をしていただいて。	미안하구나. 전골 준비를 해 주다니.		不好意思啊。还让你们准备火锅。	needs_chinese_translation	False
 05153	3.54	7.96	かまへんかまへん。止めてもらえる、せめて物を返しや。	괜찮아 괜찮아. 재워 주시는데, 이 정도는 보답해야지.		不碍事不碍事。让我们住下，至少让我们出点力。	needs_chinese_translation	False
 05154	7.96	12.02	材料も提供してもらっているんだし、お爺様は気になさらないで。	재료도 제공해 주셨으니, 할아버님은 신경 쓰지 마세요.		材料也是您提供的，老爷子别在意。	needs_chinese_translation	False

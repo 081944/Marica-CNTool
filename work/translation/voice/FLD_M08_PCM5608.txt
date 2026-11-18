@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04568	0.0	2.38	なんで外に出れへんのや!	와 밖으로 못 나가노!		为什么出不去外面！	needs_chinese_translation	False
+04568	0.0	2.38	なんで外に出れへんのや!	와 밖으로 못 나가노!		为什么出不去！	needs_chinese_translation	False

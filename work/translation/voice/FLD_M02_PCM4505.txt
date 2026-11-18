@@ -4,10 +4,10 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01394	3.5	6.5	大丈夫。ブロックがきつすぎて。	괜찮아. 블록이 너무 강해서.		没事。阻隔太强了。	needs_chinese_translation	False
 01395	6.5	7.5	ブロック?	블록?		阻隔？	needs_chinese_translation	False
 01396	7.5	13.5	ええ。何かこう、何重にも壁があって、心の奥が読めないのよ。	응. 뭐랄까, 몇 겹이나 벽이 있어서 마음속 깊은 곳을 읽을 수가 없어.		嗯。好像有好几重墙，读不到心底。	needs_chinese_translation	False
-01397	13.5	17.5	私も迂闊だったけど、こんなの初めてだわ。	나도 방심했지만, 이런 건 처음이야.		我也大意了，这种事第一次。	needs_chinese_translation	False
+01397	13.5	17.5	私も迂闊だったけど、こんなの初めてだわ。	나도 방심했지만, 이런 건 처음이야.		我也大意了，这种事还是第一次遇到。	needs_chinese_translation	False
 01398	19.0	25.0	壁は、人為的に作られたもの。難しい言葉でできた壁。	벽은 인위적으로 만들어진 거야. 어려운 말로 만들어진 벽.		墙是人造的。用难懂的话筑成的墙。	needs_chinese_translation	False
 01399	25.0	28.0	洗脳を受けた場所のビジョンは微かに見えたけど、	세뇌를 받은 장소의 비전은 희미하게 보였지만,		被洗脑场所的影像隐约看到了	needs_chinese_translation	False
-01400	28.0	29.96	それ以上の情報は拾えなかったわ	그 이상의 정보는 건지지 못했어		但更多信息捡不到	needs_chinese_translation	False
+01400	28.0	29.96	それ以上の情報は拾えなかったわ	그 이상의 정보는 건지지 못했어		但没能获取更多信息	needs_chinese_translation	False
 01401	29.96	31.18	洗脳?	세뇌?		洗脑？	needs_chinese_translation	False
 01402	31.82	33.12	そうかもしれないわ	그럴지도 몰라		也许吧	needs_chinese_translation	False
 01403	33.12	35.52	ううん、そうね	으음, 그래		不，是啊	needs_chinese_translation	False

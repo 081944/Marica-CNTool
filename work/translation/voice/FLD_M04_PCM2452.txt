@@ -10,7 +10,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02534	33.94	39.06	その目的は一般民意をさらに煽ろうとしたものである	그 목적은 일반 여론을 더 선동하려는 거였어		目的是进一步煽动民意	needs_chinese_translation	False
 02535	39.06	41.52	マリカはそう確信した	마리카는 그렇게 확신했다		玛丽卡如此确信	needs_chinese_translation	False
 02536	41.52	45.64	ファクト機関はわざと周りの感情を煽ってる	팩트 기관은 일부러 주변 감정을 선동하고 있어		法克特故意煽动周围情绪	needs_chinese_translation	False
-02537	45.64	47.4	ボートを作り出すため?	표를 만들어 내기 위해서?		为了造“船”？	needs_chinese_translation	False
+02537	45.64	47.4	ボートを作り出すため?	표를 만들어 내기 위해서?		为了拉票？	needs_chinese_translation	False
 02538	47.98	49.28	そうかもしれないわ	그럴지도 몰라		也许吧	needs_chinese_translation	False
 02539	49.28	51.74	パソツーなんてオタクのやってるもんや	컴퓨터 글질 같은 건 오타쿠나 하는 짓이야		电脑通信是宅男玩的	needs_chinese_translation	False
 02540	51.74	54.12	そないなもんで暴れ出したりはせえへんやろ	그런 걸로 날뛰거나 하진 않을걸		那种东西不会让人暴动吧	needs_chinese_translation	False

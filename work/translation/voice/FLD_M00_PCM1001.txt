@@ -2,8 +2,8 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00452	0.0	6.4	出荷って言っても丸焼けってことじゃないのね	출하라고 해도 홀랑 타버린다는 뜻은 아니구나		说是出货，也不是烧光的意思啊	needs_chinese_translation	False
 00453	6.4	11.9	ベックっていう犬と影踏みって人	벡이라는 개랑 카게부미라는 사람		一只叫贝克的狗和叫影踏的人	needs_chinese_translation	False
 00454	11.9	14.72	裏切り者	배신자		叛徒	needs_chinese_translation	False
-00455	14.72	17.36	何を裏切ったの	뭘 배신한 거야		背叛了什么	needs_chinese_translation	False
+00455	14.72	17.36	何を裏切ったの	뭘 배신한 거야		背叛了什么？	needs_chinese_translation	False
 00456	17.36	19.86	テロリスト	테러리스트		恐怖分子	needs_chinese_translation	False
 00457	19.86	24.56	そうだわきっとテロリストから逃げた人だったんだ	맞아 분명 테러리스트한테서 도망친 사람이었던 거야		对了，他一定是从恐怖分子那逃出来的	needs_chinese_translation	False
 00458	24.56	27.98	だけど普通のテロリストじゃない	근데 보통 테러리스트가 아니야		但不是普通恐怖分子	needs_chinese_translation	False
-00459	27.98	29.98	おまわりさんを食べたりして	경찰 아저씨를 잡아먹기도 하고		还吃警察	needs_chinese_translation	False
+00459	27.98	29.98	おまわりさんを食べたりして	경찰 아저씨를 잡아먹기도 하고		还吃警察什么的	needs_chinese_translation	False

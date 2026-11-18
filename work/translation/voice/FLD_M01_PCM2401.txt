@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 00765	0.0	1.26	戦いに備えよう	싸움에 대비하자		为战斗做准备吧	needs_chinese_translation	False
 00766	1.26	5.3	あの力はそのまま使うと疲れすぎちゃう	그 힘은 그대로 쓰면 너무 지쳐버려		那股力量直接使用太累了	needs_chinese_translation	False
-00767	5.3	8.32	でもバットとか何か手に持って	근데 배트 같은 걸 손에 들고		但拿球棒什么在手上	needs_chinese_translation	False
-00768	8.32	12.72	それに軽く力を込めれば十分な武器になるかも	거기에 가볍게 힘을 담으면 충분한 무기가 될지도		轻轻灌注力量也许就是足够的武器	needs_chinese_translation	False
+00767	5.3	8.32	でもバットとか何か手に持って	근데 배트 같은 걸 손에 들고		但把球棒之类拿在手上	needs_chinese_translation	False
+00768	8.32	12.72	それに軽く力を込めれば十分な武器になるかも	거기에 가볍게 힘을 담으면 충분한 무기가 될지도		再轻轻灌注力量，也许就是足够的武器	needs_chinese_translation	False
 00769	12.72	14.72	うちにいい道具はないかしら	우리 집에 좋은 도구 없으려나		家里有没有好用的东西	needs_chinese_translation	False

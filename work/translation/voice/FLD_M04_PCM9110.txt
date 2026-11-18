@@ -1,8 +1,8 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02977	0.0	4.7	友人の手によって息の根を止められる	친구의 손에 숨통이 끊기다니		死在朋友手里，断了气	needs_chinese_translation	False
 02978	4.7	8.9	悲しくて美しきかなこの友情よ	슬프고도 아름답구나, 이 우정이여		何其悲哀又何其美丽的友情啊	needs_chinese_translation	False
-02979	8.9	12.62	言いたいことはそれだけ	하고 싶은 말은 그게 다냐		想说的就这些吗	needs_chinese_translation	False
-02980	12.62	13.74	何	뭐		什么	needs_chinese_translation	False
+02979	8.9	12.62	言いたいことはそれだけ	하고 싶은 말은 그게 다냐		想说的就这些吗？	needs_chinese_translation	False
+02980	12.62	13.74	何	뭐		什么？	needs_chinese_translation	False
 02981	13.74	17.06	それはもう稽古じゃない	그건 이제 케이코가 아니야	받아쓰기 오인식 稽古→ケイコ — 앞 음성 «하이지마 케이코의 것»(2026-10-25 하스피 승인)	那已经不是惠子了	needs_chinese_translation	False
-02982	17.06	18.92	それはただの手	그건 그냥 손놀림일 뿐이야		那只是手	needs_chinese_translation	False
+02982	17.06	18.92	それはただの手	그건 그냥 손놀림일 뿐이야		那只是一只手	needs_chinese_translation	False
 02983	18.92	20.54	稽古じゃない	케이코가 아니야	받아쓰기 오인식 稽古→ケイコ(2026-10-25 하스피 승인)	不是惠子	needs_chinese_translation	False

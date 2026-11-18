@@ -5,7 +5,7 @@
 > 白字及一像素黑色描边，字号、位置与时轴保持原有设置。
 > `test-shared-runtime.py` 验证了 1,214 个语音查询、15 个目录的首屏绘制、
 > 4 项边界绘制和播放停止清除；本次尚未做模拟器冷启动或实机验收。
-> 本地预览：`work/build/subtitle-runtime-preview.png`。
+> 本地预览：`work/build/previews/subtitle-runtime-preview.png`。
 
 > **2026-11-10 成品更新：当前实现见 [打包验收记录](release-validation.md)。**
 > 已完成 MDRS v2 改盘冷启动、共享扩展字库和真实语音字幕显示验证。
@@ -36,7 +36,7 @@
 > 屏幕没字"的一项原因；补丁自身另有栈恢复错误，已在 §10 修正。
 >
 > 各程序的基址、语音构造器、渲染器位置见[多程序覆盖架构](overlay-architecture.md)，
-> 机器可读版在 `work/build/program-map.json`。
+> 机器可读版在 `work/build/data/program-map.json`。
 
 本文回答一个问题：**怎么让《Marica》在播语音时显示字幕**。结论是可行的，但它是给引擎新增一条原版不存在的渲染路径，不是"补翻"。方案复用 `DarkSavior-CNTool` 已验证的 CD→DRAM 加载器与 1M/4M 卡识别，Marica 侧的关键地址已在本轮实测定位。
 

@@ -5,7 +5,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01450	4.84	7.14	ウチがそこにテレポればいいんや	내가 거기로 텔레포트하면 되는 기라		我传送过去就行	needs_chinese_translation	False
 01451	7.14	8.6	ふーん	흐음		哦～	needs_chinese_translation	False
 01452	8.6	12.32	あなたの空間跳躍ってどういう理屈でやれるの?	네 공간 도약은 무슨 원리로 되는 거야?		你的空间跳跃是什么原理？	needs_chinese_translation	False
-01453	12.32	15.36	ウチが行ったことある場所は確実やろ?	내가 가 본 적 있는 장소는 확실하제?		我去过的地方是确定的吧	needs_chinese_translation	False
+01453	12.32	15.36	ウチが行ったことある場所は確実やろ?	내가 가 본 적 있는 장소는 확실하제?		我去过的地方是确定的吧？	needs_chinese_translation	False
 01454	15.36	17.24	あとは見えてる場所	그리고 보이는 장소		还有看得见的地方	needs_chinese_translation	False
 01455	17.24	20.32	それと、ある程度予測できるんやったら	그리고 어느 정도 예측할 수 있으면		以及能一定程度预测的地方	needs_chinese_translation	False
 01456	20.32	22.86	家の外から中なんかは楽勝や	집 밖에서 안으로는 식은 죽 먹기다		从屋外到屋里很轻松	needs_chinese_translation	False

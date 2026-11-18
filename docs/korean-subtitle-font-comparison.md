@@ -72,7 +72,7 @@ DRAM 更有容量余地，但会带来扩展卡依赖；本项目目前仅验过
 
 构建时 `tools/subdata.py` 读取统一的 `work/tr/voice.tsv`，按语音资源路径分组，把每个资源的字幕时间段和字符索引写成 `MSUB` 块，再由 `insert_chunk()` 插入对应 AIF 的 `COMM` 块之后。`tools/build_kr.py` 最终把资源写回游戏光盘中的 `/FLD/M00/PCM0101.AIF` 这类原音频文件；运行时从音频资源一起取得字幕块，不需要另建全局字幕目录。
 
-这个组织方式对中文有参考价值，尤其是“编辑表”和“游戏资源内嵌数据”分层：保留可读的逐音频 TSV/文本工作表，构建时再按完整资源路径生成字幕块并写入对应 AIF。当前中文项目已经采用同样方向：`work/translation/voice/` 是编辑层，`tools/assemble-voice-subtitles.py` 生成 `work/build/voice-subtitles.json`，后续应继续以 `audio_id`/资源路径绑定，不能只按 `PCM` 数字合并。
+这个组织方式对中文有参考价值，尤其是“编辑表”和“游戏资源内嵌数据”分层：保留可读的逐音频 TSV/文本工作表，构建时再按完整资源路径生成字幕块并写入对应 AIF。当前中文项目已经采用同样方向：`work/translation/voice/` 是编辑层，`tools/assemble-voice-subtitles.py` 生成 `work/build/data/voice-subtitles.json`，后续应继续以 `audio_id`/资源路径绑定，不能只按 `PCM` 数字合并。
 
 不建议照搬韩文化的批次文件名或 `work/tr/voice.tsv` 单一总表。中文项目已有逐资源工作表、停用记录和来源清单，保留这些元数据更适合多人补译，也能避免同名资源覆盖。经过 DRAM 方案评估后，中文项目的最终构建形态应进一步调整为：**数据轨空闲区保存一个统一字幕包，开机或首次初始化时整体读入 DRAM；字幕包内包含共享字库、字宽表、完整资源路径哈希索引和各资源的 MSUB 数据。运行时直接查 DRAM，不再为每条语音从 AIF 尾部读取字幕。**
 

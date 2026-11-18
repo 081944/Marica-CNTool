@@ -12,11 +12,11 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04902	15.94	18.76	な、なぜそれを!	어, 어떻게 그걸!		为、为什么知道！	needs_chinese_translation	False
 04903	18.82	20.48	な、なんだ?	뭐, 뭐야?		什、什么？	needs_chinese_translation	False
 04904	20.56	22.92	具体的な情報を引き出そうとすると	구체적인 정보를 끌어내려고 하면		想套出具体情报的话	needs_chinese_translation	False
-04905	23.0	25.0	こいつら淡いになるでしょう?	이 녀석들은 거품이 되잖아?		这些家伙会变淡吧？	needs_chinese_translation	False
+04905	23.0	25.0	こいつら淡いになるでしょう?	이 녀석들은 거품이 되잖아?		这些家伙会变成泡沫吧？	needs_chinese_translation	False
 04906	25.06	26.46	でもきっかけを与えて	하지만 계기를 주고		但只要给个由头	needs_chinese_translation	False
 04907	26.52	28.6	心の反応を探るだけなら	마음의 반응을 살피기만 하면		只探他们心里的反应	needs_chinese_translation	False
 04908	28.6	29.78	何の問題もないわ	아무 문제 없어		就完全没问题	needs_chinese_translation	False
-04909	29.78	31.34	ああ、それでいきめよう	아, 그걸로 가자		啊，原来是这招	needs_chinese_translation	False
+04909	29.78	31.34	ああ、それでいきめよう	아, 그걸로 가자		啊，那就这么办	needs_chinese_translation	False
 04910	31.34	35.92	ええ、単純な連中だけにあっけなくキーワードが拾えたわ	응, 단순한 녀석들이라 허무하게 키워드를 건졌어		是啊，正因为是些单纯的家伙，关键词一下子就捞到了	needs_chinese_translation	False
 04911	35.92	38.04	そしてこのうろたえよ	그리고 이 당황하는 꼴		而且这么慌张	needs_chinese_translation	False
 04912	38.04	39.22	アキラさん	아키라 씨		明	needs_chinese_translation	False

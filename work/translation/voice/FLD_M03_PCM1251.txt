@@ -7,7 +7,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01873	12.66	15.14	しかしそうなると私も忙しくなる	하지만 그렇게 되면 나도 바빠진다		但这样一来我也忙了	needs_chinese_translation	False
 01874	15.14	15.7	はい	네		是	needs_chinese_translation	False
 01875	15.7	19.9	そこでだな、最後の休暇を取ろうと思うのだよ	그래서 말인데, 마지막 휴가를 가질까 한다		所以我想休最后一次假	needs_chinese_translation	False
-01876	19.9	24.44	海、生命発祥の我らが故郷	바다, 생명의 발상지인 우리의 고향		大海，生命发祥的我们的故乡	needs_chinese_translation	False
+01876	19.9	24.44	海、生命発祥の我らが故郷	바다, 생명의 발상지인 우리의 고향		大海，生命发祥地，我们的故乡	needs_chinese_translation	False
 01877	24.44	29.04	私はその海に抱かれ生命の真実を見極めるのだ	나는 그 바다에 안겨 생명의 진실을 확인하겠다		我要被那海拥抱，看清生命的真实	needs_chinese_translation	False
 01878	29.04	31.48	日程はいかがなされます	일정은 어떻게 하실 건가요		日程怎么安排	needs_chinese_translation	False
 01879	31.48	35.12	10日程度が理想だな	열흘 정도가 이상적이다		十天左右最理想	needs_chinese_translation	False
@@ -15,9 +15,9 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01881	37.86	40.96	実務はムハマドに任せればよい	실무는 무하마드에게 맡기면 된다		实务交给穆罕默德就好	needs_chinese_translation	False
 01882	40.96	42.38	はいトゥルーマン	네, 트루먼		是，楚门	needs_chinese_translation	False
 01883	42.38	44.64	ボディガードとしてオルガも連れて行く	경호원으로 올가도 데려간다		奥尔加也作为保镖带去	needs_chinese_translation	False
-01884	44.64	48.4	水着を持ってこさせるよう伝えておいてくれ	수영복을 챙겨 오게 하라고 전해 두게		让人带上泳装	needs_chinese_translation	False
+01884	44.64	48.4	水着を持ってこさせるよう伝えておいてくれ	수영복을 챙겨 오게 하라고 전해 두게		转告他们带上泳装	needs_chinese_translation	False
 01885	48.4	50.3	はいトゥルーマン	네, 트루먼		是，楚门	needs_chinese_translation	False
-01886	50.3	52.58	水着は私もですか	수영복은 저도입니까		我也要泳装吗	needs_chinese_translation	False
-01887	52.58	54.4	あるのか	있나		有吗	needs_chinese_translation	False
+01886	50.3	52.58	水着は私もですか	수영복은 저도입니까		我也要泳装吗？	needs_chinese_translation	False
+01887	52.58	54.4	あるのか	있나		有吗？	needs_chinese_translation	False
 01888	54.4	54.74	はい	네		有	needs_chinese_translation	False
 01889	54.74	57.52	持ってこい	가져와라		带来	needs_chinese_translation	False

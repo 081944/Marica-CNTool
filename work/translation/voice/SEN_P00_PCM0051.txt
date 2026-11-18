@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 05634	0.0	2.56	つあああああ	츠아아아아아		呜啊啊啊啊	needs_chinese_translation	False
 05635	2.56	3.74	カンメイリュウ	칸메이류		贯命流！	needs_chinese_translation	False
-05636	3.74	4.4	カンメイリュウ 不明さん	칸메이류 (성명 불명)		贯命流，不明先生	needs_chinese_translation	False
+05636	3.74	4.4	カンメイリュウ 不明さん	칸메이류 (성명 불명)		贯命流，姓名不详	needs_chinese_translation	False

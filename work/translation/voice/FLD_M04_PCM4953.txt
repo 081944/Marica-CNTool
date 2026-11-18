@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02773	0.0	4.24	私たちが潰した作戦、ほとんどがこの内容に当てはまるね。	우리가 박살 낸 작전, 대부분 이 내용에 들어맞네.		我们破坏的作战大多符合这内容。	needs_chinese_translation	False
 02774	4.6	7.14	なら連中も、もう撃つ手がないやろ。	그럼 그놈들도, 이제 쓸 수 있는 방법이 없는 거겠지.		那他们也没招了。	needs_chinese_translation	False
-02775	7.88	12.64	コンドルが気になるわね。文面からすると、爆撃機か何かじゃない?	콘도르가 신경 쓰이네. 문면으로 보면, 폭격기 같은 거 아닐까?		在意康多尔。从文字看是轰炸机之类？	needs_chinese_translation	False
-02776	13.06	17.68	そやけど、積むはずの爆弾も全部うちらが始末したんや。何もできへんで。	그래도, 실어야 할 폭탄도 전부 우리가 처리했잖아. 아무것도 못 해.		可要装的炸弹全被我们处理了。他们做不了什么。	needs_chinese_translation	False
+02775	7.88	12.64	コンドルが気になるわね。文面からすると、爆撃機か何かじゃない?	콘도르가 신경 쓰이네. 문면으로 보면, 폭격기 같은 거 아닐까?		我很在意康多尔。从文字看是轰炸机之类的？	needs_chinese_translation	False
+02776	13.06	17.68	そやけど、積むはずの爆弾も全部うちらが始末したんや。何もできへんで。	그래도, 실어야 할 폭탄도 전부 우리가 처리했잖아. 아무것도 못 해.		而且要装的炸弹全被我们处理了。他们做不了什么。	needs_chinese_translation	False

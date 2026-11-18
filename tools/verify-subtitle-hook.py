@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE = 0x06002000
 SEN = ROOT / "work" / "build" / "japan" / "SEN.BIN"
 SEN_SRC = ROOT / "unpacked" / "japan" / "SEN.BIN"
-REPORT = ROOT / "work" / "build" / "subtitle-hook.json"
+REPORT = ROOT / "work" / "build" / "reports" / "subtitle-hook.json"
 
 HOOK_ADDR = 0x0600FB5C
 RESUME_ADDR = 0x0600FB68

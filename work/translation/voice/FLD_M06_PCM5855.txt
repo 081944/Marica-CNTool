@@ -9,15 +9,15 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03736	23.5	26.5	偉人になったらてこでも動かんかっきゃで	위인이 되면 무슨 수를 써도 안 움직일 녀석이었다고		一旦自己定了主意，就怎么都不肯改	needs_chinese_translation	False
 03737	26.5	30.0	貴様みたいな労務者の言うことを誰が信じるか	당신 같은 노무자의 말을 누가 믿는다는 거냐		谁会信你这种工人说的话	needs_chinese_translation	False
 03738	30.0	31.7	信じんでも構えへんけど	안 믿어도 상관없는데		不信也无所谓	needs_chinese_translation	False
-03739	31.7	35.68	今は親同士で揉めとる場合ちゃうんとちゃうか	지금은 부모끼리 다툴 때가 아니지 않나		现在不是当爹的互相争吵的时候吧	needs_chinese_translation	False
+03739	31.7	35.68	今は親同士で揉めとる場合ちゃうんとちゃうか	지금은 부모끼리 다툴 때가 아니지 않나		现在不是当爹的互相争吵的时候吧？	needs_chinese_translation	False
 03740	35.68	37.22	揉めておるのではない	다투는 게 아니다		我不是在争吵	needs_chinese_translation	False
 03741	37.22	39.56	責任を追求しているのだ	책임을 추궁하는 거지		我是在追究责任	needs_chinese_translation	False
 03742	39.56	42.16	ならワイは関係ないな	그럼 나랑은 상관없는 일이네		那我可没关系	needs_chinese_translation	False
 03743	42.16	46.3	アキラはワイを捨てて東京に行きよった	아키라는 날 버리고 도쿄로 가 버렸어		明丢下我跑去东京了	needs_chinese_translation	False
 03744	46.3	51.6	あんたみたいな親なら捨てられても仕方ないな	당신 같은 부모라면 버림받아도 어쩔 수 없겠네		有你这样的爹，被丢下也是活该	needs_chinese_translation	False
-03745	51.6	53.5	さよかさよか	그런가 그런가		是吗是吗	needs_chinese_translation	False
+03745	51.6	53.5	さよかさよか	그런가 그런가		这样啊这样啊。	needs_chinese_translation	False
 03746	53.5	56.9	ま、そんな言われてもしゃあないな	뭐, 그런 말 들어도 할 말이 없긴 하지		嘛，被这么说也没办法	needs_chinese_translation	False
 03747	56.9	59.38	そやけどな、神崎は	근데 말이지, 카나자키는		不过啊，神崎	needs_chinese_translation	False
-03748	59.38	60.72	な、なんだ	뭐, 뭐냐		什、什么	needs_chinese_translation	False
+03748	59.38	60.72	な、なんだ	뭐, 뭐냐		什、什么？	needs_chinese_translation	False
 03749	60.72	64.62	超能力の話はほんまや	초능력 얘기는 진짜야		超能力的事是真的	needs_chinese_translation	False
 03750	64.62	68.74	これやから肩には困んねえ	이러니 어깨가 안 쑤실 수가 없지		所以说我从来不发愁	needs_chinese_translation	False

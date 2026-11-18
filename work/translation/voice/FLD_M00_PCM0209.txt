@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00081	0.0	1.0	なにこれ	이게 뭔데		这是什么	needs_chinese_translation	False
+00081	0.0	1.0	なにこれ	이게 뭔데		这是什么？	needs_chinese_translation	False
 00082	1.76	2.76	それは	그건		那个是	needs_chinese_translation	False

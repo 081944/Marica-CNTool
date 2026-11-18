@@ -6,7 +6,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00861	10.62	10.96	え?	어?		诶？	needs_chinese_translation	False
 00862	11.74	12.58	こないな力	이런 힘을		这种力量	needs_chinese_translation	False
 00863	12.58	15.02	肩着が持ってるわけあれへん	평범한 사람이 가졌을 리가 없잖아		普通人不可能有	needs_chinese_translation	False
-00864	15.02	16.22	あんたもファクトやろ	너도 팩트지?		你也是法克特吧	needs_chinese_translation	False
+00864	15.02	16.22	あんたもファクトやろ	너도 팩트지?		你也是法克特吧？	needs_chinese_translation	False
 00865	16.22	17.0	違うわ	아니야		不是	needs_chinese_translation	False
 00866	17.0	19.96	私もあいつらに命を狙われてるのよ	나도 저놈들한테 목숨을 노려지고 있어		我也被他们盯上性命	needs_chinese_translation	False
 00867	19.96	21.08	うちは信じへんで	난 안 믿어		我不信	needs_chinese_translation	False

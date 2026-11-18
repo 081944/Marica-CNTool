@@ -8,11 +8,11 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01001	19.68	23.04	もっともエウシホン絡みには違いないだろうな	어쨌든 FC-1 관련인 건 틀림없을 거다		不过肯定和ＦＣ有关	needs_chinese_translation	False
 01002	23.04	23.9	そうですね	그렇네요		是的	needs_chinese_translation	False
 01003	23.9	28.62	でなこっちの方はどうやら容疑者を特定できそうなんだ	그런데 이쪽은 아무래도 용의자를 특정할 수 있을 것 같아		然后这边好像能锁定嫌疑人了	needs_chinese_translation	False
-01004	29.12	29.84	本当ですか	정말요?		真的吗	needs_chinese_translation	False
+01004	29.12	29.84	本当ですか	정말요?		真的吗？	needs_chinese_translation	False
 01005	29.84	33.88	ああ 明日には連絡できる それまで待っていてくれ	그래, 내일엔 연락할 수 있어. 그때까지 기다려줘		嗯，明天就能联系你，等着	needs_chinese_translation	False
-01006	33.88	37.68	わかりました なんか刑事ドラマみたい	알겠어요. 왠지 형사 드라마 같네요		明白了。好像刑警剧	needs_chinese_translation	False
+01006	33.88	37.68	わかりました なんか刑事ドラマみたい	알겠어요. 왠지 형사 드라마 같네요		明白了。好像刑警剧一样。	needs_chinese_translation	False
 01007	37.68	41.5	俺は刑事じゃないんだがな	난 형사가 아니다만		不过我不是刑警	needs_chinese_translation	False
-01008	41.5	45.52	内閣なんとかって警察とは違うんですか	내각 뭐라던가 하는 건 경찰과 다른가요?		内阁什么的和警察不一样吗	needs_chinese_translation	False
+01008	41.5	45.52	内閣なんとかって警察とは違うんですか	내각 뭐라던가 하는 건 경찰과 다른가요?		内阁什么的和警察不一样吗？	needs_chinese_translation	False
 01009	45.52	50.4	ああ 俺のセクションは海外のテロリスト専門でな	그래, 내 부서는 해외 테러리스트 전문이거든		嗯，我的部门专门负责海外恐怖分子	needs_chinese_translation	False
 01010	50.4	53.7	一応警察より上の権限を持たされている	일단 경찰보다 위의 권한을 부여받고 있어		权限比警察高一些	needs_chinese_translation	False
 01011	53.7	56.84	だからこんな個人行動が取れるのさ	그래서 이런 개인 행동도 할 수 있는 거지		所以才能这样单独行动	needs_chinese_translation	False

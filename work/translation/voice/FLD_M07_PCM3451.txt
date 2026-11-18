@@ -37,13 +37,13 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03932	81.36	84.76	あなたたちに最強の武器を作ってあげることができるわ	너희한테 최강의 무기를 만들어 줄 수 있어		就能为你们做出最强的武器	needs_chinese_translation	False
 03933	84.76	85.7	わー	와―		哇——	needs_chinese_translation	False
 03934	85.7	88.24	なんかいいなそういうのって	뭔가 좋은데, 그런 거		那种感觉真好啊	needs_chinese_translation	False
-03935	88.24	92.16	でねまずは神崎さんのリボンに必要な布地	그래서 먼저 카나자키 씨 리본에 필요한 천		首先，是神崎的缎带需要的布料	needs_chinese_translation	False
+03935	88.24	92.16	でねまずは神崎さんのリボンに必要な布地	그래서 먼저 카나자키 씨 리본에 필요한 천		首先，是神崎的丝带需要的布料	needs_chinese_translation	False
 03936	92.16	95.46	それから金本さんのバット用の金属	그다음 카네모토 씨 배트용 금속		然后，是金本的球棒用的金属	needs_chinese_translation	False
 03937	95.46	98.74	そして東道さんのグローブに必要な革	그리고 토도 씨 글러브에 필요한 가죽		还有，东堂的手套需要的皮革	needs_chinese_translation	False
 03938	98.74	101.16	場所はこのメモに書いてあるわ	장소는 이 메모에 적혀 있어		地点都写在这张便条上	needs_chinese_translation	False
 03939	101.16	101.96	あの	저기		那个	needs_chinese_translation	False
 03940	101.96	103.4	何東道さん	뭔데, 토도 씨		什么？东堂	needs_chinese_translation	False
-03941	103.4	107.34	この3つの素材って美咲さんが集めるのは無理なんですか	이 세 가지 재료 말인데요, 미사키 씨가 모아오는 건 무리인가요		这三样素材，三崎小姐去收集不行吗	needs_chinese_translation	False
+03941	103.4	107.34	この3つの素材って美咲さんが集めるのは無理なんですか	이 세 가지 재료 말인데요, 미사키 씨가 모아오는 건 무리인가요		这三样素材，三崎小姐去收集不行吗？	needs_chinese_translation	False
 03942	107.34	109.86	別にそうしても構わないんだけど	딱히 그래도 상관없긴 한데		也不是不行	needs_chinese_translation	False
 03943	109.86	111.86	最強の武器を作るには	최강의 무기를 만들려면		但要做出最强的武器	needs_chinese_translation	False
 03944	112.04	115.04	その素材をあなたたちが自分の手に取って	그 재료를 너희가 직접 손에 들고		得你们亲手去拿那些素材	needs_chinese_translation	False

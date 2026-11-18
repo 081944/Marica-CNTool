@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-01139	0.0	8.9	一つの問題、それはグループの仲間強氏が、ここ数日姿を見せないという事実であった。	한 가지 문제, 그것은 그룹 동료 츠요시가 며칠째 모습을 보이지 않는다는 사실이었다.		一个问题，就是同伴强已经好几天没露面。	needs_chinese_translation	False
+01139	0.0	8.9	一つの問題、それはグループの仲間強氏が、ここ数日姿を見せないという事実であった。	한 가지 문제, 그것은 그룹 동료 츠요시가 며칠째 모습을 보이지 않는다는 사실이었다.		一个问题，就是同伴阿刚已经好几天没露面。	needs_chinese_translation	False

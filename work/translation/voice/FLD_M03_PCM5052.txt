@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-02082	0.0	2.24	何でしょうか、トゥルーマン。	무슨 일이신가요, 트루먼.		什么事，楚门。	needs_chinese_translation	False
+02082	0.0	2.24	何でしょうか、トゥルーマン。	무슨 일이신가요, 트루먼.		什么事，楚门？	needs_chinese_translation	False
 02083	3.12	4.0	オルガン、	올가,		奥尔加，	needs_chinese_translation	False
 02084	4.98	6.38	御性でありながら、	본디 그런 품성이면서도,		虽是圣性之身	needs_chinese_translation	False
 02085	6.92	10.52	私などという癒やしい人間を愛してくれる女神よ。	나 같은 비천한 인간을 사랑해주는 여신이여.		却爱着我这样卑贱之人的女神啊。	needs_chinese_translation	False
@@ -19,9 +19,9 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02099	51.0	54.0	ここに神崎マリカが来てからでは遅いのだ	여기에 칸자키 마리카가 오고 나서는 늦다		等神崎玛丽卡来了就晚了	needs_chinese_translation	False
 02100	54.0	57.0	その前にこの国を制圧せんことには	그 전에 이 나라를 제압해두지 않으면		必须在那之前压制这个国家	needs_chinese_translation	False
 02101	57.0	59.0	私はあのお方に消される!	나는 그분께 지워지고 만다!		我会被那位大人抹消！	needs_chinese_translation	False
-02102	59.0	63.0	痛恨にして恐怖の対象であるあのお方に	통한이자 공포의 대상인 그분에게		被那位痛恨又恐惧的大人	needs_chinese_translation	False
+02102	59.0	63.0	痛恨にして恐怖の対象であるあのお方に	통한이자 공포의 대상인 그분에게		被那位令人痛恨又恐惧的大人	needs_chinese_translation	False
 02103	63.0	69.6	このままでは私は人間以下であったあの生活に戻ってしまう	이대로라면 나는 인간 이하였던 그 생활로 되돌아가고 만다		这样下去我会回到那种不如人的生活	needs_chinese_translation	False
-02104	69.6	71.3	それだけは嫌だ	그것만은 싫다		只有那个我不要再	needs_chinese_translation	False
+02104	69.6	71.3	それだけは嫌だ	그것만은 싫다		唯独那个我不要	needs_chinese_translation	False
 02105	71.3	72.52	頼む	부탁한다		求你	needs_chinese_translation	False
 02106	72.52	74.12	頼むオルガ	부탁한다, 올가		求你，奥尔加	needs_chinese_translation	False
 02107	74.12	77.0	私に力を貸してくれ	나에게 힘을 빌려다오		把力量借给我	needs_chinese_translation	False

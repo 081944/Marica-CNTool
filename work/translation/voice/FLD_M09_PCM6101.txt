@@ -5,6 +5,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04669	5.76	7.7	ほんまのとこつらいね	솔직히 힘들다 아이가		说实话挺难熬的	needs_chinese_translation	False
 04670	7.7	9.64	どっかで飯でも食わへんか?	어디서 밥이라도 안 먹을래?		找个地方吃饭吧？	needs_chinese_translation	False
 04671	9.64	10.9	食事?	식사?		吃饭？	needs_chinese_translation	False
-04672	10.9	12.66	さっき食べたばっかりじゃない	아까 막 먹었잖아		不是刚吃过吗	needs_chinese_translation	False
+04672	10.9	12.66	さっき食べたばっかりじゃない	아까 막 먹었잖아		不是刚吃过吗？	needs_chinese_translation	False
 04673	12.66	14.36	何十キロも飛んだんや	몇십 킬로나 날았다 아이가		飞了几十公里啊	needs_chinese_translation	False
 04674	14.36	15.7	しゃあないやろ	어쩔 수 없다 아이가		没办法吧	needs_chinese_translation	False

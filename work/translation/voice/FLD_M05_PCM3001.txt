@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03250	0.0	1.84	いつ帰ってくんねやろか	언제 돌아올까		什么时候才回来啊	needs_chinese_translation	False
+03250	0.0	1.84	いつ帰ってくんねやろか	언제 돌아올까		什么时候才回来啊？	needs_chinese_translation	False
 03251	1.84	5.44	そうね、今4時でしょ?	글쎄, 지금 4시지?		是啊，现在4点吧？	needs_chinese_translation	False
 03252	5.44	7.72	もうそろそろだと思うけど	이제 슬슬 올 때가 됐다고 생각하는데		我觉得快了吧	needs_chinese_translation	False
 03253	7.72	11.04	信長君が姿見せたら早速仕掛けんで	노부나가 군이 모습을 보이면 바로 시험해 볼 거야		信长一露面就马上动手	needs_chinese_translation	False

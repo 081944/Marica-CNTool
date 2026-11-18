@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04851	0.0	4.1	サイキロの方がパワーアップしているのか	사이키 쪽이 파워업했나		赛琪这边变强了吗	needs_chinese_translation	False
+04851	0.0	4.1	サイキロの方がパワーアップしているのか	사이키 쪽이 파워업했나		赛琪这边变强了吗？	needs_chinese_translation	False
 04852	4.1	5.2	姉さん	언니		姐姐	needs_chinese_translation	False
 04853	5.2	7.4	さあどうするの	자, 어떻게 할래		那么，怎么办	needs_chinese_translation	False
 04854	7.4	10.04	雑魚がいくら出てきても同じなんだから	잡졸이 아무리 나와도 마찬가지니까		杂鱼来多少都一样	needs_chinese_translation	False

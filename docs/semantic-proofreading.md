@@ -19,7 +19,7 @@
 | 游戏文本 | `work/translation/events/*.txt` 最后一个 `" | "` 之后的中文 | `[0000] @0x… len=… kind=… \| 原文 \| 译文`，CRLF |
 | 语音字幕 | `work/translation/voice/*.txt` 的 `chinese` 列 | 9 列 UTF-8 TSV，CRLF |
 
-`work/build/translations.csv`、`voice-subtitles.json`、`text-writeback.csv`、
+`work/build/data/translations.csv`、`voice-subtitles.json`、`text-writeback.csv`、
 字库码表和镜像一律由工具重建，禁止手改。
 
 ## 2. 证据优先级

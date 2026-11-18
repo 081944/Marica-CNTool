@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01674	0.0	2.0	加藤君は、目を覚ましたかい?	가토는 깨어났어?		加藤醒了吗？	needs_chinese_translation	False
 01675	3.0	3.5	うん。	응.		嗯。	needs_chinese_translation	False
-01676	5.6	7.9	信長連れて、今日も狩りに出るわ。	노부나가 데리고 오늘도 사냥 나갈게.		带信长今天也去狩猎。	needs_chinese_translation	False
+01676	5.6	7.9	信長連れて、今日も狩りに出るわ。	노부나가 데리고 오늘도 사냥 나갈게.		今天也带信长去狩猎。	needs_chinese_translation	False
 01677	9.3	9.9	マスター。	마스터.		老板。	needs_chinese_translation	False
 01678	10.4	10.9	何だい?	왜?		什么？	needs_chinese_translation	False
 01679	11.9	16.0	ファクトのことは、源兄には秘密にしておいて欲しいんやけど。	팩트에 대해서는 겐 오빠한테 비밀로 해 줬으면 싶은데.		法克特的事希望对源哥保密。	needs_chinese_translation	False

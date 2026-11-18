@@ -1,11 +1,11 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01289	0.0	3.48	アキラは、マリカに信長の真実を語った。	아키라는 마리카에게 노부나가의 진실을 이야기했다.		明把信长的真相告诉了玛丽卡。	needs_chinese_translation	False
 01290	5.12	6.16	じゃあ…	그럼…		那……	needs_chinese_translation	False
-01291	6.16	11.38	ああ、僕は家に帰ってママに慰めてもらうんですってな。	그래, '난 집에 가서 엄마한테 위로받을 거야'라나.		嗯，我要回家让妈妈安慰我。	needs_chinese_translation	False
-01292	12.12	13.22	とっとと帰り寄ったわ。	냉큼 돌아가 버렸어.		快滚吧。	needs_chinese_translation	False
+01291	6.16	11.38	ああ、僕は家に帰ってママに慰めてもらうんですってな。	그래, '난 집에 가서 엄마한테 위로받을 거야'라나.		嗯，他说要回家找妈妈安慰呢。	needs_chinese_translation	False
+01292	12.12	13.22	とっとと帰り寄ったわ。	냉큼 돌아가 버렸어.		他倒是很快就回去了。	needs_chinese_translation	False
 01293	13.76	14.76	ダメだよアキラさん!	안 돼요, 아키라 씨!		不行啊明！	needs_chinese_translation	False
 01294	15.22	15.64	なんや?	뭐야?		什么？	needs_chinese_translation	False
-01295	15.92	19.2	あのカオスって連中、きっとヤマキ君の命も狙ってるわ!	그 카오스라는 놈들, 분명 야마키의 목숨도 노리고 있어!		那伙叫混沌的，一定也盯上山的命了！	needs_chinese_translation	False
+01295	15.92	19.2	あのカオスって連中、きっとヤマキ君の命も狙ってるわ!	그 카오스라는 놈들, 분명 야마키의 목숨도 노리고 있어!		那伙叫混沌的，一定也盯上八卷的命了！	needs_chinese_translation	False
 01296	19.38	20.26	せやけど…	그치만…		可是……	needs_chinese_translation	False
 01297	20.26	21.28	南千住に行きましょう!	미나미센주로 가요!		去南千住吧！	needs_chinese_translation	False
 01298	21.84	23.6	うちはあんがきにかまんはややで!	난 저 꼬맹이 상대하는 건 싫다고!	받아쓰기 대조(2026-10-25 하스피 승인) — «かまんはややで» = 構うのは嫌や	我可不想管那小子！	needs_chinese_translation	False

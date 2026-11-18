@@ -3,5 +3,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03634	1.36	3.56	なや、信長かいな	뭐야, 노부나가잖아		什么啊，是信长啊	needs_chinese_translation	False
 03635	3.56	7.08	渋谷に飛ぶんだろ?僕も連れてってくれよ	시부야로 날아가는 거지? 나도 데려가 줘		要飞去涩谷吧？也带上我啊	needs_chinese_translation	False
 03636	7.08	9.56	あかんて言うても、ついてきそうやな	안 된다고 해도, 따라올 것 같네		就算说不，你也会跟着来吧	needs_chinese_translation	False
-03637	9.56	13.08	まだ街は安全じゃない。ボディーガードが必要だ	아직 거리는 안전하지 않아. 보디가드가 필요해		街上还不安全。需要保镖	needs_chinese_translation	False
+03637	9.56	13.08	まだ街は安全じゃない。ボディーガードが必要だ	아직 거리는 안전하지 않아. 보디가드가 필요해		街上还不安全。需要保镖。	needs_chinese_translation	False
 03638	13.08	15.6	アホ、それはうちのセリフや	바보야, 그건 내 대사야		笨蛋，那是我的台词	needs_chinese_translation	False

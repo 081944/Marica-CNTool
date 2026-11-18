@@ -3,12 +3,12 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04624	4.22	4.4	え?	어?		咦？	needs_chinese_translation	False
 04625	5.6	10.1	犯行を目撃している人間が一人だけいるかもしれません	범행을 목격한 사람이 한 명 있을지도 모릅니다		或许有一个人目击了作案	needs_chinese_translation	False
 04626	10.1	11.58	どういうことなの?	무슨 소리야?		怎么回事？	needs_chinese_translation	False
-04627	12.08	14.18	上な言い回し失礼しました	돌려 말해서 실례했습니다		刚才说法失礼了	needs_chinese_translation	False
-04628	14.18	18.8	いえ、犯行時間にトンネル出口の公園で	아니, 범행 시각에 터널 출구 공원에서		不，作案时间在隧道出口的公园	needs_chinese_translation	False
+04627	12.08	14.18	上な言い回し失礼しました	돌려 말해서 실례했습니다		抱歉，我说得太绕了	needs_chinese_translation	False
+04628	14.18	18.8	いえ、犯行時間にトンネル出口の公園で	아니, 범행 시각에 터널 출구 공원에서		不，在作案时间，隧道出口的公园里	needs_chinese_translation	False
 04629	18.8	22.14	二歳になる子供が母親の目から離れ	두 살 된 아이가 어머니의 눈을 벗어나		一个两岁的孩子离开了母亲的视线	needs_chinese_translation	False
 04630	22.14	25.38	一人トンネルの中に入っていったそうなのです	혼자 터널 안으로 들어갔다고 합니다		一个人走进了隧道	needs_chinese_translation	False
 04631	25.38	26.46	子供が?	아이가?		孩子？	needs_chinese_translation	False
-04632	26.46	33.04	はい母親が見つけ出した時も子供はトンネル内にいたそうです	네, 어머니가 찾았을 때도 아이는 터널 안에 있었다고 합니다		是。据说母亲找到他时，孩子还在隧道里	needs_chinese_translation	False
+04632	26.46	33.04	はい母親が見つけ出した時も子供はトンネル内にいたそうです	네, 어머니가 찾았을 때도 아이는 터널 안에 있었다고 합니다		是。据说母亲找到他时，孩子还在隧道里。	needs_chinese_translation	False
 04633	33.04	36.2	時間的にもバスが消えた直後ですから	시간적으로도 버스가 사라진 직후니까		从时间上看，正好是大巴消失之后	needs_chinese_translation	False
 04634	36.2	40.58	あるいはこの子供が犯行を目撃している可能性がございます	어쩌면 이 아이가 범행을 목격했을 가능성이 있습니다		这个孩子有可能目击了作案	needs_chinese_translation	False
 04635	40.58	44.68	警察も2歳の子供じゃ証言の取りようもないわね	경찰도 두 살 아이로는 증언을 받을 수가 없겠네		警察也没法向两岁的孩子取证吧	needs_chinese_translation	False

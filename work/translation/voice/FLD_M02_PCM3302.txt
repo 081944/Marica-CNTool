@@ -7,11 +7,11 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01250	20.42	23.06	せ、せやけど雑誌に?	그, 그치만 잡지에?		可、可杂志上？	needs_chinese_translation	False
 01251	23.94	26.2	あれは、全部トリックだ。	그건 전부 트릭이야.		那些全是把戏。	needs_chinese_translation	False
 01252	26.76	28.64	せやけど、スプーンを?	그래도 숟가락을?		可勺子呢？	needs_chinese_translation	False
-01253	28.64	32.3	曲がったスプーンと絵だけのスプーンを2本用意するのさ	구부러진 숟가락과 손잡이만 있는 숟가락, 두 개를 준비하는 거야		准备一把弯的和一把只有图案的	needs_chinese_translation	False
+01253	28.64	32.3	曲がったスプーンと絵だけのスプーンを2本用意するのさ	구부러진 숟가락과 손잡이만 있는 숟가락, 두 개를 준비하는 거야		准备一把弯的和一把只有勺把的	needs_chinese_translation	False
 01254	32.3	35.38	古典的なトリックだよ	고전적인 트릭이야		老套的把戏	needs_chinese_translation	False
 01255	35.38	36.66	空中浮遊は?	공중부양은?		空中飘浮呢？	needs_chinese_translation	False
 01256	37.26	41.96	紙をポマードで固めて飛び降りたところを写真で撮っただけだ	종이를 포마드로 굳혀서 뛰어내리는 순간을 사진으로 찍었을 뿐이야		只是把纸用发油固定，跳下来时拍了照片	needs_chinese_translation	False
-01257	41.96	43.44	なんやて	뭐라고		什么	needs_chinese_translation	False
+01257	41.96	43.44	なんやて	뭐라고		什么？	needs_chinese_translation	False
 01258	43.44	48.06	あんたたちも含めてみんな騙されてるだけなんだよ	너희를 포함해서 다들 속고 있을 뿐이야		包括你们，大家都只是被骗了	needs_chinese_translation	False
 01259	48.06	50.16	雑誌の連中は分かってたのかもしれないけど	잡지 쪽 사람들은 알고 있었을지도 모르지만		杂志那些人可能知道	needs_chinese_translation	False
 01260	50.16	52.6	とにかく僕は帰る!	아무튼 난 갈 거야!		总之我回去了！	needs_chinese_translation	False

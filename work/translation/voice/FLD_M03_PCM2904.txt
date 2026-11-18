@@ -3,11 +3,11 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02043	4.26	10.32	多少の妨害は予想されますが、こちらの与える被害はそれを上回るものと思われます。	다소의 방해는 예상됩니다만, 저희가 입힐 피해가 그를 웃돌 것으로 생각됩니다.		预料会有阻碍，但我方造成的损害会更大。	needs_chinese_translation	False
 02044	10.68	15.44	おお、そうだな。で、現在どの計画が実行段階までに至っておる?	오오, 그렇군. 그래서 지금 어느 계획이 실행 단계까지 이르렀나?		哦，是啊。那现在哪个计划到了执行阶段？	needs_chinese_translation	False
 02045	15.76	22.98	はい。トライアングル誘拐作戦、企業化セミナー入れ食い作戦などが実行可能な作戦です。	네. 트라이앵글 유괴 작전, 창업 세미나 입질 작전 등이 실행 가능한 작전입니다.		是。三角绑架作战、创业家研讨会诱捕作战等，都可执行。	needs_chinese_translation	False
-02046	23.16	26.96	そうか。よし、その二つを実行に移すぞ。	그런가. 좋아, 그 두 가지를 실행에 옮기겠다.		是吗。好，那两项执行。	needs_chinese_translation	False
+02046	23.16	26.96	そうか。よし、その二つを実行に移すぞ。	그런가. 좋아, 그 두 가지를 실행에 옮기겠다.		这样啊。好，那两项执行。	needs_chinese_translation	False
 02047	27.34	27.56	はい。	네.		是。	needs_chinese_translation	False
 02048	27.56	31.36	それと、サイキの抹殺計画は第三次段階に移行する	그리고, 사이키 말살 계획은 제3단계로 이행한다		还有，赛琪抹杀计划转入第三阶段	needs_chinese_translation	False
 02049	31.36	32.42	オルガは?	올가는?		奥尔加呢？	needs_chinese_translation	False
 02050	32.82	38.84	はい、現在もカンザキマリカ、金本アキラの暗殺活動を継続しております	네, 현재도 칸자키 마리카, 카네모토 아키라의 암살 활동을 계속하고 있습니다		是，目前仍在持续暗杀神崎玛丽卡和金本明	needs_chinese_translation	False
 02051	38.84	41.82	うん、計画にカオスも参加させろ	음, 계획에 카오스도 참가시켜라		嗯，让混沌也参加计划	needs_chinese_translation	False
-02052	41.82	47.1	オルガほど当てにはならんが、余剰戦力にしておくわけにもいかん	올가만큼 믿음직스럽진 않지만, 잉여 전력으로 놀려둘 수도 없지		不如奥尔加可靠，但也不能当余力放着	needs_chinese_translation	False
+02052	41.82	47.1	オルガほど当てにはならんが、余剰戦力にしておくわけにもいかん	올가만큼 믿음직스럽진 않지만, 잉여 전력으로 놀려둘 수도 없지		不如奥尔加可靠，但也不能让他们闲置	needs_chinese_translation	False
 02053	47.1	47.38	はい	네		是	needs_chinese_translation	False

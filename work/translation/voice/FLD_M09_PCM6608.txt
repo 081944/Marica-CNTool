@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04758	0.0	1.92	私が怖いの	내가 무서워?		你怕我？	needs_chinese_translation	False
-04759	1.92	5.68	マリカちゃんたちをどこに消したんだ	마리카 일행을 어디로 보냈어		你把玛丽卡她们弄到哪去了	needs_chinese_translation	False
+04759	1.92	5.68	マリカちゃんたちをどこに消したんだ	마리카 일행을 어디로 보냈어		你把玛丽卡她们弄到哪去了？	needs_chinese_translation	False
 04760	5.68	10.12	私はあの子たちを殺せない	나는 그 아이들을 죽일 수 없어		我杀不了那些孩子	needs_chinese_translation	False
 04761	10.12	14.16	だって殺してしまったら	왜냐하면 죽여 버리면		因为要是杀了	needs_chinese_translation	False
 04762	14.16	18.54	私はまた一人ぼっちになってしまうもの	나는 또 혼자가 되어 버리니까		我又会变成孤零零一个人	needs_chinese_translation	False

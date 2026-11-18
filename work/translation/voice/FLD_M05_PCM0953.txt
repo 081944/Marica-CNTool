@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03126	0.0	6.16	日本国民の諸君、私はファクション・オブ・トゥルー総帥、トゥルーマンだ	일본 국민 여러분, 나는 팩션 오브 트루스 총수, 트루먼이다		日本国民的诸位，我是真实派总帅，楚门。	needs_chinese_translation	False
+03126	0.0	6.16	日本国民の諸君、私はファクション・オブ・トゥルー総帥、トゥルーマンだ	일본 국민 여러분, 나는 팩션 오브 트루스 총수, 트루먼이다		日本国民诸位，我是真实派总帅，楚门。	needs_chinese_translation	False
 03127	6.16	12.7	このところ世間を騒がせているテロ事件、全ては我々の手によるものである	요즘 세간을 떠들썩하게 하고 있는 테러 사건, 모두 우리의 소행이다		近来搅得世间不宁的恐怖事件，全都是我们所为。	needs_chinese_translation	False

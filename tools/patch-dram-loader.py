@@ -15,7 +15,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--payload', type=Path, required=True)
     ap.add_argument('--output', type=Path, default=ROOT / 'work/build/japan/BOOT.BIN')
-    ap.add_argument('--report', type=Path, default=ROOT / 'work/build/dram-loader.json')
+    ap.add_argument('--report', type=Path, default=ROOT / 'work/build/reports/dram-loader.json')
     ap.add_argument('--payload-lba', type=int, default=273234)
     a = ap.parse_args()
     original = (ROOT / 'unpacked/japan/BOOT.BIN').read_bytes()

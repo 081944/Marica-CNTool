@@ -96,7 +96,7 @@ def main():
         # is rebuilt below with variable-length operands, so its slot-mode
         # "error" / "overflow" notes are expected noise, not a failure.  Only
         # abort when a genuine fixed-UI row did not get written.
-        wb = rows(ROOT / 'work/build/text-writeback.csv')
+        wb = rows(ROOT / 'work/build/data/text-writeback.csv')
         bad = [r['id'] for r in wb
                if not r['source'].startswith('FLD/') and r['status'] != 'written']
         if bad:
@@ -105,7 +105,7 @@ def main():
     walker = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(walker)
     code_map = {r['char']: r['reuse'] for r in rows(ROOT / 'work/fonts/chinese/code-map.csv')}
-    translations = {r['id']: r['translation'] for r in rows(ROOT / 'work/build/translations.csv')}
+    translations = {r['id']: r['translation'] for r in rows(ROOT / 'work/build/data/translations.csv')}
     grouped = defaultdict(list)
     catalog = rows(ROOT / 'work/text/catalog/text-catalog.csv')
     for r in catalog:
@@ -117,7 +117,7 @@ def main():
         (ROOT / 'work/build/japan' / rel).write_bytes(data)
         report.extend(records)
         jumps += count
-    fixed = {r['id']: r for r in rows(ROOT / 'work/build/text-writeback.csv')
+    fixed = {r['id']: r for r in rows(ROOT / 'work/build/data/text-writeback.csv')
              if not r['source'].startswith('FLD/')}
     for r in catalog:
         if translations.get(r['id']) and not r['source'].startswith('FLD/'):
@@ -130,8 +130,9 @@ def main():
     assert len(report) == len([t for t in translations.values() if t])
     output = dict(records=report, translated=len(report), pending=0, overflows=0,
                   relocated_branches=jumps, mac_files=len(grouped))
-    (ROOT / 'work/build/complete-text-writeback.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    csv_path = ROOT / 'work/build/text-writeback.csv'
+    data = ROOT / 'work/build/data'; data.mkdir(parents=True, exist_ok=True)
+    (data / 'complete-text-writeback.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    csv_path = data / 'text-writeback.csv'
     csv_rows = rows(csv_path)
     fields = list(csv_rows[0]) + ['original_offset', 'original_data_offset']
     complete = {r['id']: r for r in report}

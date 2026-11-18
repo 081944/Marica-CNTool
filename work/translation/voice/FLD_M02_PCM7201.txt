@@ -5,12 +5,12 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01658	9.72	12.84	ここはメタカフェ屋坂井	여기는 메타카페니까	받아쓰기 대조(2026-10-25 하스피 승인) — A «メタカフェやさかい» = 풀 메탈 카페(TITLE 장소 이름)	这里可是全金属咖啡馆	needs_chinese_translation	False
 01659	12.84	15.22	アキラ	아키라		明	needs_chinese_translation	False
 01660	15.22	17.36	そうか	그렇구나		这样	needs_chinese_translation	False
-01661	17.36	19.74	俺は助かったのか	나는 살았구나		我得救了吗	needs_chinese_translation	False
+01661	17.36	19.74	俺は助かったのか	나는 살았구나		我得救了吗？	needs_chinese_translation	False
 01662	19.74	20.52	そや	그렇다		是啊	needs_chinese_translation	False
 01663	20.52	22.72	ウチが助けたんやで	내가 구해 줬데이		是我救的	needs_chinese_translation	False
 01664	22.72	24.22	アキラが	아키라가		明你	needs_chinese_translation	False
 01665	24.22	26.56	一体どないしたんや	대체 우째 된 기고		到底怎么回事	needs_chinese_translation	False
-01666	26.56	28.0	なんで	왜		为什么	needs_chinese_translation	False
+01666	26.56	28.0	なんで	왜		为什么？	needs_chinese_translation	False
 01667	28.0	29.6	あないな連中に	저런 놈들한테		会被那种家伙	needs_chinese_translation	False
 01668	29.6	33.92	ああ、それがいきなりナイフで脅されてさ	아, 그게 갑자기 칼로 협박당해서		啊，突然被刀威胁	needs_chinese_translation	False
 01669	33.92	35.06	へえ	호오		哦	needs_chinese_translation	False

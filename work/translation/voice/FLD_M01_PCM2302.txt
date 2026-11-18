@@ -2,7 +2,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00661	0.0	3.82	ふぅー、やっと夏休みだねー	후-, 드디어 여름방학이네		呼～终于放暑假了	needs_chinese_translation	False
 00662	3.82	7.14	うん、マリカちゃんは家族でエジプトに行くんでしょ?	응, 마리카는 가족이랑 이집트 가는 거지?		嗯，玛丽卡要跟家人去埃及吧？	needs_chinese_translation	False
 00663	9.98	12.58	ん?マリカちゃん?	응? 마리카?		嗯？玛丽卡？	needs_chinese_translation	False
-00664	13.64	16.22	あ、結構…	아, 그게…		啊，还行……	needs_chinese_translation	False
+00664	13.64	16.22	あ、結構…	아, 그게…		啊，那个……	needs_chinese_translation	False
 00665	16.22	21.56	う、う、ほら、あっちの方って病気が多いって言うじゃな?	으, 음, 있잖아, 그쪽 지방은 병이 많다고 하잖아?		那、那个，听说那边疾病多嘛？	needs_chinese_translation	False
 00666	22.06	24.58	だから不安だなって、ね?	그래서 불안해서, 응?		所以有点不安，对吧？	needs_chinese_translation	False
 00667	24.58	27.3	病気	병		疾病	needs_chinese_translation	False

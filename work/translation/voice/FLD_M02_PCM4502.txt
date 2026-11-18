@@ -4,7 +4,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01359	7.56	12.84	今は不景気だ。犯人たちはリストラで会社をクビになった連中らしいよ。	지금은 불경기잖아. 범인들은 구조조정으로 회사에서 잘린 사람들이래.		现在不景气。犯人好像都是被裁员的。	needs_chinese_translation	False
 01360	13.16	13.98	みんながみんな?	전부 다?		全都是？	needs_chinese_translation	False
 01361	14.4	14.76	ああ。	응.		嗯。	needs_chinese_translation	False
-01362	15.22	22.16	犯人のいずれもが真実企業塾で抗議を受けており、逮捕後も真実の資本主義を実行した。	범인은 모두 진실 창업숙에서 강의를 들었으며, 체포 뒤에도 '진정한 자본주의를 실행했다'고.		犯人都曾在真实创业塾听讲	needs_chinese_translation	False
+01362	15.22	22.16	犯人のいずれもが真実企業塾で抗議を受けており、逮捕後も真実の資本主義を実行した。	범인은 모두 진실 창업숙에서 강의를 들었으며, 체포 뒤에도 '진정한 자본주의를 실행했다'고.		犯人都曾在真实创业塾听讲，被捕后也实行了真正的资本主义。	needs_chinese_translation	False
 01363	22.78	28.06	不当に資金を蓄える銀行に正義の鉄椎を振り下ろしたのだよ、などと供述。	부당하게 자금을 쌓아두는 은행에 정의의 철퇴를 내리쳤을 뿐이라고 진술.		供述说：对不正蓄资的银行挥下了正义之锤。	needs_chinese_translation	False
 01364	28.06	31.9	警察では同塾の事件との関連性を捜査中	경찰은 이 숙과 사건의 관련성을 수사 중		警方正在调查该塾与案件的关联	needs_chinese_translation	False
 01365	31.9	35.04	近く事務所を捜索する可能性も	조만간 사무소를 수색할 가능성도		近期可能搜查其事务所	needs_chinese_translation	False

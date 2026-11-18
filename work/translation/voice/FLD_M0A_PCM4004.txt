@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-04866	0.0	3.9	言っても仕方がないでしょ。あんな方法じゃどうしようもなかったわ。	말해 봤자 소용없잖아. 그런 방법으로는 어쩔 도리가 없었어.		说也没用吧。那种办法也没别的法子。	needs_chinese_translation	False
+04866	0.0	3.9	言っても仕方がないでしょ。あんな方法じゃどうしようもなかったわ。	말해 봤자 소용없잖아. 그런 방법으로는 어쩔 도리가 없었어.		说也没用吧。那种办法也行不通。	needs_chinese_translation	False
 04867	5.0	8.64	それより林、私を誘拐した連中は何者なのかしら?	그것보다 하야시, 나를 납치한 녀석들은 누구일까?		比起这个，林，绑架我的那帮人是什么来头？	needs_chinese_translation	False
 04868	9.2	13.98	組織力はかなりしっかりしたものだと、この林は考えます。	조직력은 상당히 탄탄하다고 이 하야시는 생각합니다.		我林认为，他们的组织力相当扎实。	needs_chinese_translation	False
 04869	14.64	16.36	お父様のライバル企業かもね。	아버님의 라이벌 기업일지도 모르겠네.		也许是父亲的竞争企业。	needs_chinese_translation	False

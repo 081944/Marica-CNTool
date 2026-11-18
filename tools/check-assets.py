@@ -391,7 +391,7 @@ def main() -> int:
             if len(noise_ids) != 4:
                 errors.append(f"expected 4 archived graphics-island rows, "
                               f"got {len(noise_ids)}")
-            tr_path = ROOT / "work" / "build" / "translations.csv"
+            tr_path = ROOT / "work" / "build" / "data" / "translations.csv"
             if tr_path.exists():
                 with tr_path.open(encoding="utf-8", newline="") as fh:
                     tr = {r["id"]: r["translation"] for r in csv.DictReader(fh)}

@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03272	0.0	2.94	ふん。治安を維持する国家警察か。	흥. 치안을 유지하는 국가경찰인가.		哼。维持治安的国家警察吗。	needs_chinese_translation	False
-03273	3.62	9.38	ま、しかし、計画機程度の装備では、俺たちの暴力に対抗することはできんだ。	뭐, 하지만 그 정도 장비로는 우리의 폭력에 대항할 수 없다.		不过，只有轻机枪那点装备，是没法对抗我们的暴力的。	needs_chinese_translation	False
+03272	0.0	2.94	ふん。治安を維持する国家警察か。	흥. 치안을 유지하는 국가경찰인가.		哼。维持治安的国家警察吗？	needs_chinese_translation	False
+03273	3.62	9.38	ま、しかし、計画機程度の装備では、俺たちの暴力に対抗することはできんだ。	뭐, 하지만 그 정도 장비로는 우리의 폭력에 대항할 수 없다.		不过，就那点装备，是没法对抗我们的暴力的。	needs_chinese_translation	False

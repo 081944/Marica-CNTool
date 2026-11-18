@@ -1,6 +1,6 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01163	0.0	5.84	アキラの子分、ツヨシは、アウトサイダーの中でも陽気な気性の少年だった。	아키라의 부하 츠요시는 아웃사이더들 가운데서도 쾌활한 성격의 소년이었다.		明的手下阿刚，是局外人中最开朗的少年。	needs_chinese_translation	False
-01164	7.04	8.2	どういうことなんや。	이게 무슨 일이야.		怎么回事。	needs_chinese_translation	False
+01164	7.04	8.2	どういうことなんや。	이게 무슨 일이야.		怎么回事？	needs_chinese_translation	False
 01165	9.24	12.52	こないにやつれて、まるで別人や。	이렇게 수척해져서, 완전 딴사람이야.		瘦成这样，简直像另一个人。	needs_chinese_translation	False
 01166	13.26	14.66	救急車呼ぼうか?	구급차 부를까?		要叫救护车吗？	needs_chinese_translation	False
 01167	15.3	18.72	その必要はあらへん。守るにでも引き取らせる境に。	그럴 필요 없어. 마모루한테라도 데려가라 할 테니까.		不用。让阿守来接他吧。	needs_chinese_translation	False

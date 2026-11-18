@@ -1,6 +1,6 @@
 # 汉化测试包验收（2026-11-10）
 
-交付目录：`D:\CN\Marica-CNTool\work\build\final-verified`。
+交付目录：`work/build/final`。
 打开 `Marica-CN.cue`，同目录保留 `Marica-CN.bin`，模拟器启用 **4 MiB DRAM 扩展卡**。
 这是一版供整体测试的镜像，尚未完成通关或实机验收。
 
@@ -57,6 +57,6 @@ BOOT 在原 19 个扇区内追加 660 B 加载器，通过文件偏移 0xEC 接�
 
 ## 重建
 
-在项目目录执行 `python tools/build-release.py --out-dir work/build/final-verified`。
+在项目目录执行 `python tools/build-release.py`。
 翻译工作表保持只读，汇总和报告输出到构建目录；有未完成译文会停止打包。
 镜像目录的 `SHA256SUMS.txt` 用于核对交付文件。

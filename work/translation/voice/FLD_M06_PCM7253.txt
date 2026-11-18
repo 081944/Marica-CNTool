@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03876	0.0	5.56	こら! 人手なし! 人の顔をかぶった悪魔め! 出てきやがれ!	이놈! 사람도 아닌! 사람 얼굴을 쓴 악마 놈아! 나와라!		喂！没人吗！披着人脸的恶魔！给我出来！	needs_chinese_translation	False
+03876	0.0	5.56	こら! 人手なし! 人の顔をかぶった悪魔め! 出てきやがれ!	이놈! 사람도 아닌! 사람 얼굴을 쓴 악마 놈아! 나와라!		喂！你这没人性的家伙！披着人脸的恶魔！给我出来！	needs_chinese_translation	False

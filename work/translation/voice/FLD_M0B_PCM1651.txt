@@ -4,6 +4,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05001	9.0	12.84	作戦は最終段階に移りつつあるのだし。	작전은 최종 단계로 접어들고 있으니까.		作战正在进入最终阶段。	needs_chinese_translation	False
 05002	12.84	14.88	分かっているわ。	알고 있어.		我知道。	needs_chinese_translation	False
 05003	14.88	18.88	次に会った時には、確実に仕留める。	다음에 만났을 땐 확실히 처치할 거야.		下次见面，一定了结她。	needs_chinese_translation	False
-05004	18.88	21.96	五星の意志じゃないわよね。	오성(五星)의 뜻은 아니겠지.		这不是五星的意志吧。	needs_chinese_translation	False
+05004	18.88	21.96	五星の意志じゃないわよね。	오성(五星)의 뜻은 아니겠지.		这不是五星的意志吧？	needs_chinese_translation	False
 05005	21.96	28.04	まさか、ブッフもライアも、今の私の動きには感知していないわ。	설마, 부프도 라이아도 지금 내 움직임은 감지하지 못했어.		不会的，布夫和莱娅都没察觉到我的动向。	needs_chinese_translation	False
 05006	28.04	37.48	スポンサー直轄の誤性会議。私やトゥルーマンでも知らないことは多いわ。不審な行動があった場合、疑われても仕方ないのよ。	스폰서 직할의 오성 회의. 나나 트루먼도 모르는 일이 많아. 수상한 행동이 있었을 경우 의심받아도 어쩔 수 없어.		赞助者直辖的五星会议。连我和楚门也有很多不知道的事。要是有可疑举动，被怀疑也没办法。	needs_chinese_translation	False

@@ -1,8 +1,8 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-02550	0.0	4.46	日本を破滅に導くって言葉、どこか信用できなかったのよ。	일본을 파멸로 이끈다는 말, 어딘가 믿기지 않았어.		引领日本毁灭这话，我总觉得不可信。	needs_chinese_translation	False
+02550	0.0	4.46	日本を破滅に導くって言葉、どこか信用できなかったのよ。	일본을 파멸로 이끈다는 말, 어딘가 믿기지 않았어.		引领日本走向毁灭这话，我总觉得不可信。	needs_chinese_translation	False
 02551	5.22	11.84	いくらすごい技術を持った秘密結社だって、国一個本当に滅ぼすなんてこと、できっこないもの。	아무리 대단한 기술을 가진 비밀 결사라도, 나라 하나를 진짜로 멸망시키다니, 그런 게 가능할 리 없잖아.		再厉害的秘密结社也不可能真灭掉一个国家。	needs_chinese_translation	False
 02552	12.52	13.18	マリカちゃん。	마리카.		玛丽卡。	needs_chinese_translation	False
-02553	14.18	20.54	今の日本を破滅させるっていうのが、軍事的な意味じゃなく、政治的な面での意味合いが強いのなら、	지금 일본을 파멸시킨다는 게, 군사적인 의미가 아니라, 정치적인 측면의 의미가 강한 거라면,		若毁灭不是军事而是政治意义	needs_chinese_translation	False
+02553	14.18	20.54	今の日本を破滅させるっていうのが、軍事的な意味じゃなく、政治的な面での意味合いが強いのなら、	지금 일본을 파멸시킨다는 게, 군사적인 의미가 아니라, 정치적인 측면의 의미가 강한 거라면,		若毁灭不是军事上的，而是政治意义上的	needs_chinese_translation	False
 02554	21.46	23.54	ファクト機関はかなりの成功を収めてるわ。	팩트 기관은 꽤나 성공을 거두고 있는 거야.		法克特已相当成功。	needs_chinese_translation	False
 02555	24.02	25.6	カナメ、そりゃどういうことや?	카나메, 그게 무슨 소리야?		卡娜美，那是什么意思？	needs_chinese_translation	False
 02556	25.6	27.74	はっきりとは言えないけど	확실하게는 말 못 하겠는데		说不清	needs_chinese_translation	False
@@ -10,4 +10,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02558	31.84	35.12	今までの作戦がみんな何かの意味を持っている	지금까지의 작전이 전부 뭔가 의미를 갖고 있어		之前的作战都有意义	needs_chinese_translation	False
 02559	35.12	37.1	そう思えるのよ	그런 생각이 들어		我这么觉得	needs_chinese_translation	False
 02560	37.1	40.44	どの道じっとしとっても始まらへんのや	어느 쪽이든 가만있어 봤자 시작도 안 돼		反正干等着也没用	needs_chinese_translation	False
-02561	40.44	44.16	書き込みが多くて信憑性のあるネタから当たるやないか	글 많고 신빙성 있는 건부터 알아보면 되잖아		先查发帖多且可信的线索吧	needs_chinese_translation	False
+02561	40.44	44.16	書き込みが多くて信憑性のあるネタから当たるやないか	글 많고 신빙성 있는 건부터 알아보면 되잖아		先查发帖多且可信的线索吧。	needs_chinese_translation	False

@@ -66,7 +66,7 @@ for name in ('BOOT.BIN','DEBUG.BIN','OPEN.BIN','TITLE.BIN','SEN.BIN','LAST.BIN',
 一键重建这份表：
 
 ```bash
-python tools/analyze-programs.py --json work/build/program-map.json
+python tools/analyze-programs.py --json work/build/data/program-map.json
 ```
 
 ## 4. 文本渲染器只在 SEN.BIN
@@ -129,7 +129,7 @@ RPC 只有一个客户端。后台监听器运行时，第二个连接会报
 
 已完成：
 
-- 7 个 overlay 的基址、语音构造器位置全部定位并写入 `work/build/program-map.json`
+- 7 个 overlay 的基址、语音构造器位置全部定位并写入 `work/build/data/program-map.json`
 - 确认渲染器与字库引用仅存在于 `SEN.BIN`
 - 调试链路（断点、读内存、按键、抓图、CD trace）全部可用
 

@@ -1,3 +1,3 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 01242	0.0	3.98	今世紀最大の超能力少年、山木信長。	금세기 최대의 초능력 소년, 야마키 노부나가.		本世纪最强的超能力少年，八卷信长。	needs_chinese_translation	False
-01243	5.1	14.58	その力はスプーン曲げにとどまらず、鉄パイプ、鉄骨などもぐにゃり、また空中浮遊も、それだけできれば立派な才気や。	그 힘은 숟가락 구부리기에 그치지 않고, 쇠파이프, 철골 등도 우그러뜨리고, 공중부양까지, 그만큼 할 수 있으면 훌륭한 사이키지.		他的力量不止弯勺子，铁管、钢架都能弄弯，还能空中飘浮，这本事就是了不起的赛琪。	needs_chinese_translation	False
+01243	5.1	14.58	その力はスプーン曲げにとどまらず、鉄パイプ、鉄骨などもぐにゃり、また空中浮遊も、それだけできれば立派な才気や。	그 힘은 숟가락 구부리기에 그치지 않고, 쇠파이프, 철골 등도 우그러뜨리고, 공중부양까지, 그만큼 할 수 있으면 훌륭한 사이키지.		他的力量不止弯勺子，铁管、钢架都能弄弯，还能空中飘浮，有这本事就是了不起的赛琪了。	needs_chinese_translation	False

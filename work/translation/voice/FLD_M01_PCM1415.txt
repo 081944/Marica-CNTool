@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-00608	0.0	7.4	居たな、小娘。さっき知らせないと、そう言ったな。	거기 있었군, 꼬맹이. 아까 알려야 한다고, 그렇게 말했지.		在啊，小丫头。刚才你说得通知他们。	needs_chinese_translation	False
+00608	0.0	7.4	居たな、小娘。さっき知らせないと、そう言ったな。	거기 있었군, 꼬맹이. 아까 알려야 한다고, 그렇게 말했지.		在啊，小丫头。刚才你说过要通知他们。	needs_chinese_translation	False
 00609	8.1	8.6	ええ。	네.		是。	needs_chinese_translation	False
 00610	8.9	10.3	仲間はここか?	동료는 여기냐?		同伙在这儿吗？	needs_chinese_translation	False
 00611	13.5	17.3	まあいい!貴様を殺して探し出すまでのこと!	뭐 됐다! 네놈을 죽이고 찾아내면 될 일!		算了！杀了你再找出来！	needs_chinese_translation	False

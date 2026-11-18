@@ -2,7 +2,8 @@
 
 用户确认：**游戏正文对白与语音字幕都纳入本轮校对**。
 第 0 轮建立工作台与基线清单；**第 1 轮（2026-11-10）已完成工具根因修复、译文回填与镜像回归**，
-结果见第 10 节。第 5 节的 1,621 条是校准前的基线数字，已被第 10 节取代。
+**第 2 轮（2026-11-18）修正对白续行缩进**，结果分别见第 10、11 节。
+第 5 节的 1,621 条是校准前的基线数字，已被第 10 节取代。
 
 ## 1. 范围
 
@@ -114,7 +115,7 @@ translation, suggestion, status`（`status` 留作校对回填）。按 `high �
 - `work/translation/events/*.txt` 最后一个 `|` 之后的中文；
 - `work/translation/voice/*.txt` 的 `chinese` 列（9 列 Tab + CRLF，不动其它列）。
 
-`text-catalog.csv`、`work/build/translations.csv`、`text-writeback.csv` 都是自动生成，
+`text-catalog.csv`、`work/build/data/translations.csv`、`text-writeback.csv` 都是自动生成，
 手改会丢。每批 ≤50 条，改前留 SHA-256，回填清单 `status`：
 
 ```powershell
@@ -124,8 +125,8 @@ python tools/assemble-voice-subtitles.py
 python tools/build-voice-subtitle-assets.py     # 分页/时轴改动后必须重建 DRAM 资产
 python tools/proofread-layout.py --out-dir work/build/proofread/round1
 python tools/preview-layout.py --lists work/build/proofread/round1 --sample 4
-python tools/build-release.py --out-dir work/build/proofread-round1
-python tools/verify-disc-build.py --out-dir work/build/proofread-round1
+python tools/build-release.py
+python tools/verify-disc-build.py
 ```
 
 注意：`import-text.py` 对 FLD/MAC 用 slot 模式必然报 `error`/`overflow`，属已知噪声；
@@ -153,7 +154,7 @@ python tools/verify-disc-build.py --out-dir work/build/proofread-round1
 ## 10. 第一轮校对结果（2026-11-10）
 
 产物目录 `work/build/proofread/round1/`（三份清单、`summary.json`、`round1-changelog.csv`、
-`preview/*.png` 14 张、`backup/` 改前工作表副本）；镜像 `work/build/proofread-round1/`。
+`preview/*.png` 14 张、`backup/` 改前工作表副本）；验证镜像为临时构建，已清理。
 
 ### 10.1 先分清「伪问题 / 工具根因 / 译文问题」
 
@@ -227,3 +228,73 @@ python tools/verify-disc-build.py --out-dir work/build/proofread-round1
 
 下一轮顺序：按句群重排对白 → 长字幕补标点 → 拿到截图后定稿菜单列位 → 重建镜像实机抽样。
 改动前工作表副本在 `round1/backup/`，可逐文件回滚。
+
+## 11. 第二轮：续行缩进对齐（2026-11-18）
+
+产物目录 `work/build/proofread/round2-indent/`（`indent-changelog.csv` 512 行、
+`indent-fix-summary.json`、`backup/` 23 份改前工作表、`preview/*.png` 4 张、
+三份清单与检查器 `summary.json`）；改前基线在 `work/build/proofread/round2-indent-before/`；
+验证镜像为临时构建，已清理。
+
+### 11.1 根因
+
+引擎一条记录只画一行，句群换行全靠人工控制。日文续行的缩进值等于「首行说话人标记 + `「`」
+之后的正文列；中文化后说话人译名长度变了，引号也从 `「` 换成 `“`，但续行的全角空格数
+照抄日文，于是第二行起不再与首行引号后的正文对齐。
+
+实测：日文 764 个 `quote` 句群里 762 个符合该规则（另 2 个是说话中途插入旁白的例外）；
+中文 515 个错误续行的缩进值全部与对应日文行相同，说明是照抄而非排版随机。
+
+### 11.2 规则
+
+续行缩进 = 首行第一个开引号（`“` 或 `「`）之后的列号，全角空格数 = 列号 / 2。
+若首行引号前缀含半角字符（列号为奇数），检查器报 `continuation_indent` 并提示
+「首行前缀含半角字符，需手工确认续行缩进」，不做自动换算。
+
+### 11.3 改动范围
+
+| 项 | 数量 |
+| --- | ---: |
+| 工作表 | 23 |
+| `quote` 句群 | 353（按工作表计；去重后 142 种文本） |
+| 续行 | 512 |
+| 列位变化 | 8→6 323、10→6 72、6→10 56、10→8 38、10→12 8、4→6 6、6→4 6、8→4 3 |
+| 未改的旁白/告示句群 | 3（U1816/U1945/U2074） |
+
+只改续行行首的 U+3000，不动正文与控制标签；同源重复工作表同步修改，改后逐行一致。
+U1816/U1945/U2074 的引号出现在句子中间（如 `门上贴着“因恐怖袭击，` / `现暂停营业”`），
+`unit_type` 不是 `quote`，续行本就顶格，保持原样。
+
+### 11.4 工具改动
+
+| 文件 | 改动 |
+| --- | --- |
+| `tools/proofread-layout.py` | 新增 `quote_prefix()` 与 `continuation_indent` 规则（dialogue 口径，medium）；summary 规则表同步 |
+| `tools/reflow-dialogue.py` | 新增 `normalize_indents()`：句群重排后按新首行重算续行缩进，不再保留旧缩进；docstring 同步 |
+
+### 11.5 验收
+
+| 指标 | 改前 | 改后 |
+| --- | ---: | ---: |
+| `continuation_indent`（dialogue 口径） | 512（353 句群） | **0** |
+| 全量问题 | — | 6（既有 4 条菜单 `centered_broken`、2 条对白 `line_imbalance`） |
+| 字幕问题 | 0 | 0 |
+
+回归链：`assemble-translations` → `proofread-layout`（6 条既有项）→ `import-complete-text`
+（5,316 条、0 待译、0 溢出、412 处 MAC 分支重定位、24 个 MAC 文件）→ `build-release`
+→ `verify-disc-build`：
+
+- 镜像 644,763,168 B / 274,134 帧 / 2 轨，81 个补丁文件、4,690 扇区，EDC/ECC 全通过；
+- DRAM payload 275,854 B，距 300 KiB 上限余 31,346 B；
+- SHA256：BIN `2fda89ce0f91272ec9d28ff38dbcd23b348976711ba108bde99db75ef1ce092c`，
+  CUE `7d4c64bd79fbbc33e42f230287bb1f4737c82d7d2a025f230e959b16180626fc`。
+
+### 11.6 字库计划自动重排
+
+续行缩进减少后，全库 U+3000 出现次数从 5,916 降到 5,525（净 −391）。
+`build-release.py` 按字频重新排序 `work/fonts/chinese/charset-plan.csv`，并重建字模、
+码表与 shared 字宽资源，属预期副作用。已复核 1,476 个已译汉字在字库计划中均有槽位；
+码表未收录的仅为复用槽/原槽字符。
+
+改动前工作表副本在 `round2-indent/backup/`，可逐文件回滚；逐行变化见
+`round2-indent/indent-changelog.csv`。

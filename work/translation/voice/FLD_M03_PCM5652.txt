@@ -10,8 +10,8 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02174	38.18	42.06	もう終わりだ	이제 끝이다		完了	needs_chinese_translation	False
 02175	42.06	47.36	この本部に神崎マリカが侵入しないとも限りません	이 본부에 칸자키 마리카가 침입하지 않으리라는 보장도 없습니다		神崎玛丽卡未必不会侵入这本部	needs_chinese_translation	False
 02176	47.36	48.98	こうなれば	이렇게 된 이상		既然这样	needs_chinese_translation	False
-02177	48.98	49.56	は?	예?		是？	needs_chinese_translation	False
-02178	50.74	57.56	こうなればあの忌々しいサイキどもを始末するより他に我々が生き延びる手はない	이렇게 된 이상 그 지긋지긋한 사이키놈들을 처리하는 것 외에 우리가 살아남을 방법은 없다		既然这样只能除掉那些赛琪	needs_chinese_translation	False
+02177	48.98	49.56	は?	예?		嗯？	needs_chinese_translation	False
+02178	50.74	57.56	こうなればあの忌々しいサイキどもを始末するより他に我々が生き延びる手はない	이렇게 된 이상 그 지긋지긋한 사이키놈들을 처리하는 것 외에 우리가 살아남을 방법은 없다		既然这样只能除掉那些赛琪，否则我们活不下去。	needs_chinese_translation	False
 02179	57.56	63.38	事実、政府レベルでの対決ではことごとく勝利しておるのだ	사실, 정부 차원의 대결에서는 하나같이 승리해왔다		事实上政府层面的对决我们全胜	needs_chinese_translation	False
 02180	63.38	67.26	しかしトゥルーマン、ムハマドも敗れたのです	하지만 트루먼, 무하마드도 패배했습니다		可是楚门，穆罕默德也败了	needs_chinese_translation	False
 02181	67.26	71.94	我々にはもうあの三人に対抗する手立てはありません	저희에게는 더 이상 그 셋에 대항할 방법이 없습니다		我们已无对抗那三人的手段	needs_chinese_translation	False
@@ -20,7 +20,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02184	75.94	79.96	そうだ、もうこの手しか残っておらん	그렇다, 이제 이 방법밖에 남지 않았다		没错，只剩这手了	needs_chinese_translation	False
 02185	79.96	81.46	しかし	하지만		可是	needs_chinese_translation	False
 02186	81.46	83.72	どの道私は解任されるであろう	어차피 나는 해임될 것이다		反正我会被解任	needs_chinese_translation	False
-02187	83.72	87.88	そうなれば惨めな生活か死が待っているのみ	그렇게 되면 비참한 생활이나 죽음만이 기다릴 뿐		那样只有悲惨生活或死	needs_chinese_translation	False
+02187	83.72	87.88	そうなれば惨めな生活か死が待っているのみ	그렇게 되면 비참한 생활이나 죽음만이 기다릴 뿐		那样等待我的只有悲惨生活或死亡	needs_chinese_translation	False
 02188	87.88	90.56	第六研究室を呼び出せ	제6연구실을 호출해라		叫第六研究室	needs_chinese_translation	False
 02189	90.56	92.34	トゥルーマン	트루먼		楚门	needs_chinese_translation	False
 02190	92.34	95.62	全ては私の爪の甘さが原因なのだ	모든 건 나의 물러터진 판단이 원인이다		全怪我不够狠	needs_chinese_translation	False

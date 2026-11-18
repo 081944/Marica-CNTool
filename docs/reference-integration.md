@@ -32,7 +32,7 @@ python tools/assemble-voice-subtitles.py
 ```
 
 首两步用于重建参考底稿/创建缺少的工作台，不覆盖现有 `.txt`。
-最后一步校验来源编号、台词参考和时间，输出 `work/build/voice-subtitles.json`。
+最后一步校验来源编号、台词参考和时间，输出 `work/build/data/voice-subtitles.json`。
 未翻译的段落不生成中文字幕，不能将空结果标为完成。当前未连接运行时 DRAM 字幕表。
 
 ## 原盘文本漏项：已补入提取及回写链

@@ -2,14 +2,14 @@
 # only edit the text after the last '|'; local ids are per-file
 # metadata: work/text/catalog/japan/TITLE.BIN.json
 
-[0000] @0x0229d5 len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00
+[0000] @0x0229d5 len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00      明LV00  卡娜美LV00
 [0001] @0x066810 len=6 kind=fixed_text | ロード | 读档
 [0002] @0x066819 len=5 kind=fixed_text | 切 替 | 切 换
 [0003] @0x066821 len=10 kind=fixed_text | 本体ＲＡＭ | 主机内存
 [0004] @0x06682e len=18 kind=fixed_text | カートリッジＲＡＭ | 卡带内存
-[0005] @0x06684d len=4 kind=fixed_text | はい | 是
-[0006] @0x066853 len=6 kind=fixed_text | いいえ | 否
-[0007] @0x06685c len=18 kind=fixed_text | セーブポイント：E8 | 存档点：E8
+[0005] @0x06684d len=4 kind=fixed_text | はい |  是
+[0006] @0x066853 len=6 kind=fixed_text | いいえ |  否
+[0007] @0x06685c len=18 kind=fixed_text | セーブポイント：E8 | 　　　　存档点：E8
 [0008] @0x066881 len=10 kind=fixed_text | オプション | 选项
 [0009] @0x06688f len=30 kind=fixed_text | サウンド出力　　　　　　　　E0 | 声音输出　　　　　　　　　　E0
 [0010] @0x0668b1 len=12 kind=fixed_text | ＢＧＭテスト | ＢＧＭ测试
@@ -69,52 +69,61 @@
 [0064] @0x066b5c len=8 kind=fixed_text | モノラル | 单声道
 [0065] @0x066b67 len=4 kind=fixed_text | 標準 | 标准
 [0066] @0x066b6e len=4 kind=fixed_text | 高速 | 高速
-[0067] @0x066b7d len=14 kind=fixed_text | メインタイトル | 主标题
-[0068] @0x066b9b len=12 kind=fixed_text | オープニング | 片头
+[0067] @0x066b7d len=14 kind=fixed_text | メインタイトル | 　　　　主标题
+[0068] @0x066b9b len=12 kind=fixed_text | オープニング | 　　　　片头
 [0069] @0x066bb9 len=10 kind=fixed_text | 平和な町並 | 平静的街景
-[0070] @0x066bd5 len=10 kind=fixed_text | 戒厳令の街 | 戒严之街
+[0070] @0x066bd5 len=10 kind=fixed_text | 戒厳令の街 | 　戒严之街
 [0071] @0x066c11 len=6 kind=fixed_text | まりか | 玛丽卡
-[0072] @0x066c5f len=12 kind=fixed_text | 迫りくる恐怖 | 逼近的恐惧
+[0072] @0x066c5f len=12 kind=fixed_text | 迫りくる恐怖 | 　逼近的恐惧
 [0073] @0x066c7f len=8 kind=fixed_text | 真実の徒 | 真实之徒
 [0074] @0x066c9b len=8 kind=fixed_text | 獣人来襲 | 兽人来袭
-[0075] @0x066cb1 len=14 kind=fixed_text | 対決・ブリッジ | 桥上的对决
-[0076] @0x066cc5 len=22 kind=fixed_text | 対決・ロングバージョン | 桥上的对决·加长版
+[0075] @0x066cb1 len=14 kind=fixed_text | 対決・ブリッジ | 　　桥上的对决
+[0076] @0x066cc5 len=22 kind=fixed_text | 対決・ロングバージョン | 　　桥上的对决·加长版
 [0077] @0x066ceb len=12 kind=fixed_text | 高校生の日常 | 高中生的日常
 [0078] @0x066d2b len=4 kind=fixed_text | 始動 | 启动
 [0079] @0x066d63 len=4 kind=fixed_text | 救出 | 营救
-[0080] @0x066d77 len=12 kind=fixed_text | トゥルーマン | 楚门
-[0081] @0x066d99 len=6 kind=fixed_text | あきら | 明
-[0082] @0x066dab len=16 kind=fixed_text | フルメタルカフェ | 全金属咖啡馆
+[0080] @0x066d77 len=12 kind=fixed_text | トゥルーマン | 　　　　楚门
+[0081] @0x066d99 len=6 kind=fixed_text | あきら | 　　明
+[0082] @0x066dab len=16 kind=fixed_text | フルメタルカフェ | 　　全金属咖啡馆
 [0083] @0x066ded len=6 kind=fixed_text | 時計男 | 钟表男
 [0084] @0x066dfd len=18 kind=fixed_text | 超能力剣士・オルガ | 超能力剑士·奥尔加
-[0085] @0x066e15 len=22 kind=fixed_text | マーダーチーム・カオス | 杀人小队·混沌
+[0085] @0x066e15 len=22 kind=fixed_text | マーダーチーム・カオス | 　　　　杀人小队·混沌
 [0086] @0x066e3f len=8 kind=fixed_text | 装甲姉妹 | 装甲姐妹
 [0087] @0x066e59 len=10 kind=fixed_text | 不定形の罠 | 不定形陷阱
 [0088] @0x066e77 len=8 kind=fixed_text | 茨研究所 | 茨研究所
 [0089] @0x066e93 len=8 kind=fixed_text | 故郷の里 | 故乡之里
-[0090] @0x066eab len=12 kind=fixed_text | ガリーナの笛 | 加莉娜之笛
-[0091] @0x066ec7 len=12 kind=fixed_text | 静かなる衝動 | 寂静的冲动
-[0092] @0x066ee1 len=14 kind=fixed_text | アジト潜入・１ | 潜入据点·1
-[0093] @0x066efd len=14 kind=fixed_text | アジト潜入・２ | 潜入据点·2
+[0090] @0x066eab len=12 kind=fixed_text | ガリーナの笛 | 　加莉娜之笛
+[0091] @0x066ec7 len=12 kind=fixed_text | 静かなる衝動 | 　寂静的冲动
+[0092] @0x066ee1 len=14 kind=fixed_text | アジト潜入・１ | 　潜入据点·1
+[0093] @0x066efd len=14 kind=fixed_text | アジト潜入・２ | 　潜入据点·2
 [0094] @0x066f1b len=12 kind=fixed_text | オルガの真実 | 奥尔加的真实
 [0095] @0x066f37 len=12 kind=fixed_text | オルガの決意 | 奥尔加的决心
-[0096] @0x066f53 len=12 kind=fixed_text | サイキの宿命 | 赛琪的宿命
-[0097] @0x066f6d len=14 kind=fixed_text | それぞれの心情 | 各自的心绪
-[0098] @0x066f89 len=14 kind=fixed_text | ブリッジ・翌日 | 桥·次日
-[0099] @0x066fa5 len=14 kind=fixed_text | ブリッジ・一方 | 桥·另一方
-[0100] @0x066fbd len=18 kind=fixed_text | ブリッジ・ショック | 桥·冲击
-[0101] @0x066fd7 len=20 kind=fixed_text | ブリッジ・味方の登場 | 桥·同伴登场
-[0102] @0x066ff5 len=18 kind=fixed_text | ブリッジ・敵の出現 | 桥·敌人出现
-[0103] @0x067015 len=14 kind=fixed_text | バトル・まりか | 战斗·玛丽卡
-[0104] @0x067031 len=14 kind=fixed_text | バトル・あきら | 战斗·明
-[0105] @0x06704d len=14 kind=fixed_text | バトル・かなめ | 战斗·卡娜美
-[0106] @0x067069 len=14 kind=fixed_text | バトル・オルガ | 战斗·奥尔加
-[0107] @0x06707f len=20 kind=fixed_text | バトル・三人のサイキ | 战斗·三名赛琪
-[0108] @0x06709d len=18 kind=fixed_text | バトル・真実の刺客 | 战斗·真实的刺客
-[0109] @0x0670b9 len=18 kind=fixed_text | バトル・究極日本人 | 战斗·究极日本人
+[0096] @0x066f53 len=12 kind=fixed_text | サイキの宿命 | 　赛琪的宿命
+[0097] @0x066f6d len=14 kind=fixed_text | それぞれの心情 | 　　各自的心绪
+[0098] @0x066f89 len=14 kind=fixed_text | ブリッジ・翌日 | 　　　桥·次日
+[0099] @0x066fa5 len=14 kind=fixed_text | ブリッジ・一方 | 　　桥·另一方
+[0100] @0x066fbd len=18 kind=fixed_text | ブリッジ・ショック | 　　　　　桥·冲击
+[0101] @0x066fd7 len=20 kind=fixed_text | ブリッジ・味方の登場 | 　　　　桥·同伴登场
+[0102] @0x066ff5 len=18 kind=fixed_text | ブリッジ・敵の出現 | 　　　桥·敌人出现
+[0103] @0x067015 len=14 kind=fixed_text | バトル・まりか | 　战斗·玛丽卡
+[0104] @0x067031 len=14 kind=fixed_text | バトル・あきら | 　　　战斗·明
+[0105] @0x06704d len=14 kind=fixed_text | バトル・かなめ | 　战斗·卡娜美
+[0106] @0x067069 len=14 kind=fixed_text | バトル・オルガ | 　战斗·奥尔加
+[0107] @0x06707f len=20 kind=fixed_text | バトル・三人のサイキ | 　　　战斗·三名赛琪
+[0108] @0x06709d len=18 kind=fixed_text | バトル・真実の刺客 | 　战斗·真实的刺客
+[0109] @0x0670b9 len=18 kind=fixed_text | バトル・究極日本人 | 　战斗·究极日本人
 [0110] @0x067112 len=6 kind=fixed_text | ＯＦＦ | 关闭
-[0111] @0x06711b len=26 kind=fixed_text | ファイル1 1999.12.31-23:12 | 存档1     1999.12.31-23:12
-[0112] @0x067138 len=25 kind=fixed_text | ファイル1  未    使    用 | 存档1      未    使    用
-[0113] @0x067154 len=25 kind=fixed_text | ファイル1  壊 れ て い る | 存档1      已损坏
-[0114] @0x067170 len=25 kind=fixed_text | ファイル1  使  用  不  可 | 存档1      无法使用
+[0111] @0x06711b len=26 kind=fixed_text | ファイル1 1999.12.31-23:12 | 存档      1999.12.31-23:12
+[0112] @0x067138 len=25 kind=fixed_text | ファイル1  未    使    用 | 存档       未    使    用
+[0113] @0x067154 len=25 kind=fixed_text | ファイル1  壊 れ て い る | 存档       已损坏
+[0114] @0x067170 len=25 kind=fixed_text | ファイル1  使  用  不  可 | 存档       无法使用
 [0115] @0x06718c len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00
+[0116] @0x066bf7 len=4 kind=fixed_text | 潜入 | 潜入
+[0117] @0x066c2f len=4 kind=fixed_text | 家族 | 家族
+[0118] @0x066c4b len=4 kind=fixed_text | 不審 | 可疑
+[0119] @0x066d0f len=4 kind=fixed_text | 恵子 | 惠子
+[0120] @0x066d47 len=4 kind=fixed_text | 蕪木 | 芜木
+[0121] @0x066dd3 len=4 kind=fixed_text | 惨劇 | 惨剧
+[0122] @0x0670e3 len=4 kind=fixed_text | 勝利 | 胜利
+[0123] @0x0670ff len=4 kind=fixed_text | 敗北 | 败北
+[0124] @0x067109 len=6 kind=fixed_text | Ｏ　Ｎ | 开启

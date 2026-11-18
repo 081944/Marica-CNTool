@@ -1,8 +1,8 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-01580	0.0	2.0	ほら、タレメちゃん。	자, 처진눈 아가씨.		喂，娇小姐。	needs_chinese_translation	False
+01580	0.0	2.0	ほら、タレメちゃん。	자, 처진눈 아가씨.		喂，睡眼妹。	needs_chinese_translation	False
 01581	2.0	3.0	マスター。	마스터.		老板。	needs_chinese_translation	False
 01582	3.0	4.0	ん?	응?		嗯？	needs_chinese_translation	False
-01583	4.0	6.0	ウチはタレメちゃんやらへん。	난 처진눈 아가씨 아이다.		我不是娇小姐。	needs_chinese_translation	False
+01583	4.0	6.0	ウチはタレメちゃんやらへん。	난 처진눈 아가씨 아이다.		我不是睡眼妹。	needs_chinese_translation	False
 01584	6.0	13.0	だって、ここに顔見せてから名前も教えてくれないじゃないか。そう呼ばれても仕方ないだろ?	그치만 여기 얼굴 비추고서 이름도 안 알려 주잖아. 그렇게 불려도 어쩔 수 없잖아?		可你来了也不肯说名字。这么叫也没办法吧？	needs_chinese_translation	False
 01585	13.0	16.0	ウチの名は、アキラ。	내 이름은 아키라.		我叫明。	needs_chinese_translation	False
 01586	16.0	17.0	ん?	응?		嗯？	needs_chinese_translation	False

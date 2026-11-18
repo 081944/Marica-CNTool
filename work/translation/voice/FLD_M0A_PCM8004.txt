@@ -4,6 +4,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04926	3.44	5.14	慣れているからいいわ	익숙하니까 괜찮아		我习惯了，没事	needs_chinese_translation	False
 04927	5.14	8.46	ところで今日はどことどこの試合なの?	그런데 오늘은 어느 팀이랑 어느 팀 시합이야?		话说今天是谁对谁的比赛？	needs_chinese_translation	False
 04928	8.76	13.3	はい、フランス代表チームと武蔵野ライズの親善試合です	네, 프랑스 대표팀과 무사시노 라이즈의 친선 경기입니다		是法国国家队和武藏野莱斯的友谊赛	needs_chinese_translation	False
-04929	13.3	17.1	ライズはうちの会社がメインスポンサーだったわよね	라이즈는 우리 회사가 메인 스폰서였지?		Rise是我们公司主赞助的吧	needs_chinese_translation	False
+04929	13.3	17.1	ライズはうちの会社がメインスポンサーだったわよね	라이즈는 우리 회사가 메인 스폰서였지?		莱斯是我们公司主赞助的吧	needs_chinese_translation	False
 04930	17.1	21.56	はいお嬢様、現在Fリーグ首位独走中です	네 아가씨, 현재 F리그 단독 선두 질주 중입니다		是，小姐，目前正在F联赛领跑	needs_chinese_translation	False
 04931	21.56	22.58	ふーん	흐음		哦——	needs_chinese_translation	False

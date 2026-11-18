@@ -55,6 +55,16 @@
 成片 SHA256 `8d974ccededd348f23a9ca63c76069660adc9e61886ac29ba3e76496fb775da1`。
 方法与限制见 [作者初期剧本与游戏文本的逐句比对](docs/author-script-matching.md)。
 
+**对白续行缩进（2026-11-18）**：修正中文化后第二行起与首行引号后正文不对齐的问题。
+日文续行按「说话人 + `「`」的列宽缩进；中文说话人长度与引号字形都变了，照抄日文空格就会错位。
+按「续行缩进 = 首行开引号后列号」重算了 353 个 `quote` 句群 / 512 行（23 份工作表），
+3 个引号在句中的旁白/告示句群保持顶格；检查器新增 `continuation_indent` 规则，
+`reflow-dialogue.py` 在重排时同步重算缩进。该问题 512 → **0**，全量仅余 6 条既有菜单/行长项；
+回填 5,316 条、0 溢出，镜像重建与 EDC/ECC 校验通过，成片 SHA256
+`2fda89ce0f91272ec9d28ff38dbcd23b348976711ba108bde99db75ef1ce092c`。
+U+3000 减少 391 次使字库计划按频重排，字模/码表/shared 资源由构建脚本重新生成。
+详见 [版面校对 §11](docs/layout-proofreading.md#11-第二轮续行缩进对齐2026-11-18)。
+
 **韩文资料整合（2026-11-09）**：已采用上游韩文语音表及最终修正表，
 1,214 个音频 / 5,907 段已接入 `work/translation/voice/`，5,717 段待中文翻译，
 190 段按上游停用。补回 1,155 个漏提文本槽，原有 4,161 条中文全部保留；
@@ -168,9 +178,9 @@ python tools/check-assets.py
 | `tools/extract-font.py` | `work/fonts/original/` 字模库（`font-16x14.bin`）、字表 CSV、6 张接触表 PNG、`font-verify.png` 对齐核对图、元数据；**现在自动从盘上码表回填映射** |
 | `tools/build-font-map.py` | 单独重填 `font-map.csv` 的 `char`/`note`、`font-code-template.csv` 的 `char`/`sjis`/`note`、以及 `font-meta.json` 的码表元信息（幂等，可选） |
 | `tools/extract-text.py` | `work/text/japan/` 逐源原文、`work/text/catalog/` 翻译总目录（4 类文本 + `text_quality` 标注）、`excluded-noise.csv` 越界噪声归档、审计清单、报告 |
-| `tools/import-text.py` | **文本回写**：读 `work/build/translations.csv` 生成 `work/build/japan/`（`--mode slot` 零偏移漂移 / `--mode reflow` 支持超长行）、`text-writeback.csv` 逐行报告、汇总 JSON；`--code-map` 接简体字复用码位 |
+| `tools/import-text.py` | **文本回写**：读 `work/build/data/translations.csv` 生成 `work/build/japan/`（`--mode slot` 零偏移漂移 / `--mode reflow` 支持超长行）、`text-writeback.csv` 逐行报告、汇总 JSON；`--code-map` 接简体字复用码位 |
 | `tools/build-translation-catalog.py` | 按资源生成 `work/text/catalog/japan/*.txt` + `*.json` 与 `work/translation/events/`、`units/` 模板；**绝不覆盖已有译文**，原文/偏移变化直接报错要求人工合并 |
-| `tools/assemble-translations.py` | 逐文件核对 sha256、局域 id、偏移、长度、原文后，汇总成 `work/build/translations.csv` 与 `translation-units.txt`（机器产物） |
+| `tools/assemble-translations.py` | 逐文件核对 sha256、局域 id、偏移、长度、原文后，汇总成 `work/build/data/translations.csv` 与 `translation-units.txt`（机器产物） |
 | `tools/analyze-font-demand.py` | 从逐文件译文统计字库需求：`work/fonts/chinese/charset-needed.csv`（待造字）、`charset-reuse-slots.csv`（可分配槽位）、`charset-demand.txt` / `charset-summary.json`；改译文或补漏后重跑即自动更新 |
 | `tools/build-font-plan.py` | 槽位分配（全量重绘策略）：`charset-plan.csv`（char→slot→sjis→reuse）、`code-map.csv`（`import-text --code-map` 用）、`font-plan.txt`；分配为快照，重跑只追加不重排 |
 | `tools/build-chinese-font.py` | 用 TTF 渲染 16×14 1bpp 字模：`font-16x14-cn.bin`、5 张接触表、`font-verify-cn.png`、`font-meta-cn.json`；`--font` 可换字体 |
@@ -181,7 +191,7 @@ python tools/check-assets.py
 | `tools/patch-subtitle-hook.py` | **第一版字幕 hook**：在 `SEN.BIN` 的 `0x0600FB5C`（脚本 op `0x1D` 播语音）打 12 字节跳转，trampoline 调引擎自己的 `0x06004ECA(layout=40, scale=3, text, VDP1 槽地址)`；字幕文本用现有中文字模码，`--text/--slot/--dry-run` 可调 |
 | `tools/verify-subtitle-hook.py` | 静态校验补丁 12 项：hook 字节、重放序列、栈配平、字面量池、文本 `00 1B` 结尾、渲染函数序言未变、除补丁窗口外零改动 |
 | `tools/check-hook-anchors.py` | 只读锚点自检：语音入口/渲染入口/12 个 VDP1 纹理槽/代码洞是否仍与文档一致 |
-| `tools/analyze-programs.py` | 扫描 7 个 overlay，反推加载基址并定位各程序的语音构造器与渲染器，产出 `work/build/program-map.json` |
+| `tools/analyze-programs.py` | 扫描 7 个 overlay，反推加载基址并定位各程序的语音构造器与渲染器，产出 `work/build/data/program-map.json` |
 | `tools/debug/` | Ymir DebugRPC 调试链：`ymir_cmd.py` 单发请求、`marica-probe.py` 自动推进、`marica-watch.py` 断点监听、`marica-cdwatch.py` 监控语音加载、窗口抓图与按键脚本；profile 在 `tools/debug/profiles/ymir-marica` |
 | `tools/build-release.py` | 一键发布：`import-text --code-map` → `import-font` → `patch-subtitle-hook` → `verify-subtitle-hook` → `check-assets` → `build-disc-image` → `verify-disc-build`（`--no-subtitles` 可关掉字幕） |
 | `tools/sync-translation-events.py` | 把 `apply-units.py` 的汇总结果写回逐文件人工输入，只改最后一个 `|` 后的译文列 |
@@ -196,7 +206,7 @@ python tools/check-assets.py
 | `work/text/catalog/japan/<资源>.json` | 只读元数据（源 sha256、偏移、长度、`kind`、局域 id → catalog id 映射），自动生成；TXT 原文副本需按研究选项导出 |
 | `work/translation/events/<资源>.txt` | **唯一人工译文输入**，双栏 `[0000] @0x01040c len=20 kind=dialogue \| 原文 \| 译文`；只改最后一个 `\|` 后面 |
 | `analysis/translation-sentence-groups.csv` | 句群分组及上下文元数据，不重复保存中文正文 |
-| `work/build/translations.csv` / `translation-units.txt` | 自动汇总，供校验器与回写器消费，**不人工编辑** |
+| `work/build/data/translations.csv` / `translation-units.txt` | 自动汇总，供校验器与回写器消费，**不人工编辑** |
 
 一条记录只是一屏幕行，翻译时应结合句群上下文，按中文语义安排分行，
 最终中文统一编辑在 `events/`。句群汇总表自动生成，不再保留重复的 `units/` 正文。
@@ -253,7 +263,7 @@ ECC（`tools/mode1_ecc.py`，等价于参考项目的 `chd-disc-tool rewrite-ecc
 所以 `0x0600FB5C` 那段代码根本不会被执行。另外**文本渲染器与字库引用只存在于
 `SEN.BIN`**，`OPEN`/`TITLE`/`LAST` 里一处都没有。
 各程序的基址、语音构造器位置见[多程序覆盖架构](docs/overlay-architecture.md)，
-机器可读版为 `work/build/program-map.json`（`python tools/analyze-programs.py` 重建）。
+机器可读版为 `work/build/data/program-map.json`（`python tools/analyze-programs.py` 重建）。
 
 **字幕续查（2026-11-09）**：修复第一版 trampoline 的 PR 恢复顺序错误与 r2/r3
 未保护问题；新增执行模拟校验、5 项回归测试和只读现场诊断工具
@@ -385,7 +395,7 @@ python tools/make-previews.py --manifest work/imageall/manifests/image-all-manif
 | `work/imageori/` | 盘上解出的原图：`<类别>/<源路径>/<条目>.png` + `-indexed.png` + `.palette.csv`，清单在 `manifests/`（CSV 入库，PNG 不入库） |
 | `work/imageall/` | 全量不筛选集合：全部 5,370 条 LHA 资源的 PNG + 清单 + 183 页预览拼图（不入库） |
 | `work/imageedit/` | 人工修改后的图片，镜像 `imageori` 的相对路径（入库） |
-| `work/build/` | 回写后的模块与后续镜像构建产物（不入库） |
+| `work/build/` | 构建区（不入库）：`japan/` 回写模块、`release-staging/` 暂存树、`voice-subtitle-assets/` DRAM 资产、`final/` 成品镜像、`data/` 汇总表、`reports/` 校验报告、`previews/` 预览图、`archive/` 历史资料 |
 | `work/decoded/` | LHA 条目解压缓存，可删（不入库） |
 | `work/text/japan/` | 逐源原文脚本（不入库） |
 | `work/text/catalog/` | `text-catalog.csv` 全局索引 + `japan/` 按资源原文与元数据 + 审计清单（不入库） |

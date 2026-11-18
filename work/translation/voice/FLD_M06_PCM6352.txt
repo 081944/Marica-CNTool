@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03822	2.4	3.82	ん?なんだい、マリカちゃん	응? 왜, 마리카짱		嗯？什么事，玛丽卡	needs_chinese_translation	False
 03823	3.82	7.86	実際、アキラさんとはどこまで行ったのよ	실제로, 아키라 씨랑은 어디까지 간 거야		说真的，你跟明到哪一步了？	needs_chinese_translation	False
 03824	7.86	8.62	はあ?	하아?		啊？	needs_chinese_translation	False
-03825	9.3	10.98	な、何言い出すんだ急に	무, 무슨 소릴 갑자기 꺼내는 거야		你、你突然说什么	needs_chinese_translation	False
+03825	9.3	10.98	な、何言い出すんだ急に	무, 무슨 소릴 갑자기 꺼내는 거야		你、你突然说什么？	needs_chinese_translation	False
 03826	10.98	13.3	別に何もなってないよ	딱히 아무 일도 없었어		什么都没发生	needs_chinese_translation	False
 03827	13.3	16.16	ふーん、つまんないよ	흐응, 재미없네		哼——真没意思	needs_chinese_translation	False
 03828	16.16	19.28	僕が結論を出さないと	내가 결론을 내지 않으면		得我自己下结论才行	needs_chinese_translation	False

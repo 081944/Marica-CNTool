@@ -10,5 +10,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02747	17.62	19.64	ずるいぞドグラン	치사해 도구란		太狡猾了多格兰	needs_chinese_translation	False
 02748	19.64	22.66	ロネット様	로네트 님		罗内特大人	needs_chinese_translation	False
 02749	22.66	25.26	こいつ俺たちのコレクションに	이거 우리 컬렉션에		这家伙能加进我们的	needs_chinese_translation	False
-02750	25.26	26.54	加えてもいいかな	추가해도 될까		收藏吗	needs_chinese_translation	False
+02750	25.26	26.54	加えてもいいかな	추가해도 될까		收藏吗？	needs_chinese_translation	False
 02751	26.54	28.12	こいつ	이 녀석		这家伙	needs_chinese_translation	False

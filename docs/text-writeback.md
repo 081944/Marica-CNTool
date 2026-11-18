@@ -85,7 +85,7 @@ python tools/check-assets.py                      # 回归
 | 文件 | 内容 |
 | --- | --- |
 | `work/build/japan/**` | 打过补丁的模块，大小与原盘一致 |
-| `work/build/text-writeback.csv` | 逐行报告：`slot_bytes / new_bytes / delta_bytes / padded_bytes / status / note`；`status` 为 `written` / `overflow` / `error` |
+| `work/build/data/text-writeback.csv` | 逐行报告：`slot_bytes / new_bytes / delta_bytes / padded_bytes / status / note`；`status` 为 `written` / `overflow` / `error` |
 | `work/extracted/text-writeback-report.json` | 汇总：模式、状态计数、长度变化分布、写入模块数 |
 
 `status=error` 时退出码为 1；`overflow` 不算失败（该行跳过，其余照写）。

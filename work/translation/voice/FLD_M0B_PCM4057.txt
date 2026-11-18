@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05528	0.0	3.24	アキラさんの面倒ってどうすりゃいいんだよ	아키라 씨를 돌보라니 어떻게 하라는 거야		照顾明到底该怎么做啊	needs_chinese_translation	False
+05528	0.0	3.24	アキラさんの面倒ってどうすりゃいいんだよ	아키라 씨를 돌보라니 어떻게 하라는 거야		照顾明到底该怎么做啊？	needs_chinese_translation	False

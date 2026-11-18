@@ -11,5 +11,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02793	28.06	32.68	でも、うちにはなんもあらへん。ひとりぼっちや。	근데, 나한텐 아무것도 없어. 혼자야.		可我什么都没有。孤零零一人。	needs_chinese_translation	False
 02794	34.38	39.52	僕はどうしよう。僕にも帰る家はない。	나는 어떡하지. 나한테도 돌아갈 집은 없어.		我怎么办。我也没有家。	needs_chinese_translation	False
 02795	41.06	42.32	自分で決めたらええ。	스스로 정하면 돼.		自己决定就好。	needs_chinese_translation	False
-02796	42.88	43.5	秋田さん。	아키타 씨.		秋田。	needs_chinese_translation	False
+02796	42.88	43.5	秋田さん。	아키타 씨.		明。	needs_chinese_translation	False
 02797	44.18	47.92	うちはずっとそうしてきた。自分もそうしたらええんや。	나는 계속 그렇게 해 왔어. 너도 그렇게 하면 돼.		我一直这样。你也这样就好。	needs_chinese_translation	False

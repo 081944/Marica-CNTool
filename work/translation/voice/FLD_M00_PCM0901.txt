@@ -3,7 +3,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00420	2.68	4.6	うん、怖かったのよ	응, 무서웠어		嗯，好可怕	needs_chinese_translation	False
 00421	4.6	7.02	結局何だったの?	결국 뭐였던 거야?		到底是怎么回事？	needs_chinese_translation	False
 00422	7.22	11.72	うん、なんか警察の人が父さんに言ってたらしいんだけど	음, 경찰 아저씨가 아빠한테 말했던 것 같은데		嗯，好像警察跟爸爸说了	needs_chinese_translation	False
-00423	11.72	14.94	うちって放火のあった工場の近所でしょ	우리 집이 방화 있었던 공장 근처잖아		我们家不是在那座被烧的工厂附近吗	needs_chinese_translation	False
+00423	11.72	14.94	うちって放火のあった工場の近所でしょ	우리 집이 방화 있었던 공장 근처잖아		我们家不是在那座被烧的工厂附近吗？	needs_chinese_translation	False
 00424	14.94	15.44	うん	응		嗯	needs_chinese_translation	False
 00425	15.44	21.38	だからその犯人が私たち家族の中に目撃者がいると思って来たんだって	그래서 그 범인이 우리 가족 중에 목격자가 있다고 생각해서 온 거래		所以那犯人以为我们家里有目击者才来的	needs_chinese_translation	False
 00426	21.38	22.8	へー	오-		哦～	needs_chinese_translation	False
@@ -17,7 +17,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00434	39.5	41.98	運が良かったのよ	운이 좋았던 거야		是运气好	needs_chinese_translation	False
 00435	41.98	43.56	そっか	그렇구나		这样啊	needs_chinese_translation	False
 00436	43.56	46.04	あそうだマリカちゃん	아 맞다 마리카		啊对了玛丽卡	needs_chinese_translation	False
-00437	46.04	46.98	何	왜		什么	needs_chinese_translation	False
+00437	46.04	46.98	何	왜		什么？	needs_chinese_translation	False
 00438	46.98	50.5	だったら昨日のテレビは見逃しちゃったんだ	그럼 어제 티비는 못 봤겠네		那你昨天错过电视了	needs_chinese_translation	False
 00439	50.5	51.28	うん	응		嗯	needs_chinese_translation	False
 00440	51.28	53.42	面白かったのよ	재밌었어		很有意思哦	needs_chinese_translation	False
@@ -27,4 +27,4 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00444	58.82	61.0	それだけじゃないんだよ	그뿐만이 아니야		还不止这样	needs_chinese_translation	False
 00445	61.0	63.56	スプーンもグニャって曲がっちゃったんだよ	숟가락도 휘어져 버렸어		勺子也弯得软趴趴的	needs_chinese_translation	False
 00446	63.56	64.68	すごいね	대단하다		好厉害	needs_chinese_translation	False
-00447	64.68	65.2	でしょ	그치		对吧	needs_chinese_translation	False
+00447	64.68	65.2	でしょ	그치		对吧？	needs_chinese_translation	False

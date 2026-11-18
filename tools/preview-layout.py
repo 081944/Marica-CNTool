@@ -40,10 +40,10 @@ from marica_subtitle_layout import (  # noqa: E402
 )
 
 CATALOG = ROOT / "work/text/catalog/text-catalog.csv"
-TRANSLATIONS = ROOT / "work/build/translations.csv"
-WRITEBACK = ROOT / "work/build/text-writeback.csv"
+TRANSLATIONS = ROOT / "work/build/data/translations.csv"
+WRITEBACK = ROOT / "work/build/data/text-writeback.csv"
 GROUPS = ROOT / "analysis/translation-sentence-groups.csv"
-VOICE_JSON = ROOT / "work/build/voice-subtitles.json"
+VOICE_JSON = ROOT / "work/build/data/voice-subtitles.json"
 PROOFREAD = ROOT / "work/build/proofread"
 CN_BANK = ROOT / "work/fonts/chinese/font-16x14-cn.bin"
 JP_BANK = ROOT / "work/fonts/original/font-16x14.bin"

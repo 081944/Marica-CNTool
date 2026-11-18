@@ -1,9 +1,9 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02814	0.0	1.38	あのさ、アキラさん。	저기, 아키라 씨.		那个，明。	needs_chinese_translation	False
 02815	2.24	2.6	なんや?	뭔데?		什么？	needs_chinese_translation	False
-02816	3.28	11.98	加藤さんってさ、アキラさんのグループがその後どうなったかとか、今アキラさんが何をしてるのかとか、今まで聞いてきた?	카토 씨 있잖아, 아키라 씨 그룹이 그 후 어떻게 됐는지라든가, 지금 아키라 씨가 뭘 하고 있는지라든가, 지금까지 물어본 적 있어?		加藤他，问过你集团后来怎样、你现在在做什么吗？	needs_chinese_translation	False
+02816	3.28	11.98	加藤さんってさ、アキラさんのグループがその後どうなったかとか、今アキラさんが何をしてるのかとか、今まで聞いてきた?	카토 씨 있잖아, 아키라 씨 그룹이 그 후 어떻게 됐는지라든가, 지금 아키라 씨가 뭘 하고 있는지라든가, 지금까지 물어본 적 있어?		加藤他啊，有没有问过你，集团后来怎样、你现在在做什么？	needs_chinese_translation	False
 02817	13.04	15.76	別に、そないな話はしてへんで。	딱히, 그런 얘긴 안 했는데.		没，没说过那种话。	needs_chinese_translation	False
-02818	16.9	17.78	おかしくないかな。	이상하지 않아?		不奇怪吗。	needs_chinese_translation	False
+02818	16.9	17.78	おかしくないかな。	이상하지 않아?		不奇怪吗？	needs_chinese_translation	False
 02819	18.74	19.28	どこがや?	뭐가?		哪里？	needs_chinese_translation	False
 02820	19.4	25.7	だって、加藤さんはアキラさんのグループの前のリーダーだったんだろ?聞かないのは変だよ。	그야, 카토 씨는 아키라 씨 그룹의 전 리더였잖아? 안 묻는 게 이상해.		他是你集团的前头目吧？不问才怪。	needs_chinese_translation	False
 02821	26.2	27.42	何が言いたいんや?	뭘 말하고 싶은 건데?		你想说什么？	needs_chinese_translation	False

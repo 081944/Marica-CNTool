@@ -1,2 +1,2 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-03021	0.0	2.44	接触テレパスか。構わんぞ。	접촉 텔레파스인가. 상관없네.		接触式读心吗。无妨。	needs_chinese_translation	False
+03021	0.0	2.44	接触テレパスか。構わんぞ。	접촉 텔레파스인가. 상관없네.		接触式读心吗？无妨。	needs_chinese_translation	False

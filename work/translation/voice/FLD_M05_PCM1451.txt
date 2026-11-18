@@ -8,5 +8,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 03183	26.58	31.42	超能力は遺伝するというがやはりな	초능력은 유전된다더니 역시나		都说超能力会遗传，果然如此	needs_chinese_translation	False
 03184	31.42	36.1	ちょっと茨博士はおばあちゃんのこと知ってるんですか	잠깐, 이바라 박사님은 할머니를 아세요?		等等，茨博士你认识我外婆？	needs_chinese_translation	False
 03185	36.1	38.32	それに超能力って	게다가 초능력이라니		还有超能力是……	needs_chinese_translation	False
-03186	38.32	41.44	なんじゃ君は何も知らないのか	뭐야, 자네는 아무것도 모르나		什么，你什么都不知道吗	needs_chinese_translation	False
+03186	38.32	41.44	なんじゃ君は何も知らないのか	뭐야, 자네는 아무것도 모르나		什么，你什么都不知道吗？	needs_chinese_translation	False
 03187	41.44	42.06	はい	네		是	needs_chinese_translation	False

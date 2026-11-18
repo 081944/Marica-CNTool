@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-05206	0.0	4.16	何かしら。母さんへの手紙だ。	뭘까. 엄마에게 보낸 편지다.		是什么呢。是写给妈妈的信。	needs_chinese_translation	False
+05206	0.0	4.16	何かしら。母さんへの手紙だ。	뭘까. 엄마에게 보낸 편지다.		是什么呢？是写给妈妈的信。	needs_chinese_translation	False
 05207	5.18	11.46	その手紙は、祖母が母にあてた非常時における力の使い方を示唆したものであった。	그 편지는 할머니가 어머니에게 보낸, 비상시의 힘 사용법을 알려 주는 것이었다.		那封信是外婆写给母亲、暗示非常时期如何使用力量的东西。	needs_chinese_translation	False
 05208	13.08	15.04	これは、何の手紙なの?	이건 무슨 편지야?		这是什么信？	needs_chinese_translation	False
 05209	15.68	19.06	おばあちゃんが母さんに力の使い方を教えた手紙。	할머니가 엄마에게 힘 사용법을 가르쳐 준 편지.		外婆教妈妈怎么用力量的信。	needs_chinese_translation	False

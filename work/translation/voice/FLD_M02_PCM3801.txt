@@ -2,10 +2,10 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01301	0.0	1.12	東堂かなめ?	토도 카나메?		东堂卡娜美？	needs_chinese_translation	False
 01302	1.38	4.54	うん。僕が中学校の頃のクラスメイトでさ。	응. 내가 중학교 때 같은 반이었던 애야.		嗯。我初中时的同班同学。	needs_chinese_translation	False
 01303	5.0	6.24	それがどないしたんや?	그게 어쨌다는 거야?		那又怎样？	needs_chinese_translation	False
-01304	6.52	11.02	ほら、神崎さんも金本さんも言ってたでしょ。仲間が必要だって。	있잖아, 칸자키 씨도 카네모토 씨도 말했잖아. 동료가 필요하다고.		你看，神崎和金本都说过吧。需要同伴。	needs_chinese_translation	False
+01304	6.52	11.02	ほら、神崎さんも金本さんも言ってたでしょ。仲間が必要だって。	있잖아, 칸자키 씨도 카네모토 씨도 말했잖아. 동료가 필요하다고.		你看，神崎和金本都说过吧，需要同伴。	needs_chinese_translation	False
 01305	11.36	11.6	ええ。	네.		是的。	needs_chinese_translation	False
 01306	12.4	15.22	かなめちゃんは不思議な力を持っていた子だったんだ。	카나메는 신기한 힘을 가진 아이였어.		卡娜美是个有神奇力量的孩子。	needs_chinese_translation	False
-01307	16.14	18.18	あんたみたいなイカ様やないやろな。	너 같은 사기꾼은 아니겠지.		不会像你这种假的吧。	needs_chinese_translation	False
+01307	16.14	18.18	あんたみたいなイカ様やないやろな。	너 같은 사기꾼은 아니겠지.		不会像你这种假货吧？	needs_chinese_translation	False
 01308	18.3	22.12	そんなことないよ。かなめちゃんは正真正銘の超能力者さ。	그렇지 않아. 카나메는 정말 진짜 초능력자야.		不是的。卡娜美是货真价实的超能力者。	needs_chinese_translation	False
 01309	22.94	26.74	お嬢様だったから、僕みたいに雑誌とかに応募してたわけじゃないけど。	아가씨였으니까, 나처럼 잡지 같은 데 응모한 건 아니지만.		因为她是大小姐，不像我去杂志投稿。	needs_chinese_translation	False
 01310	27.1	28.26	あんたはペテン氏。	넌 사기꾼이잖아.		你是骗子。	needs_chinese_translation	False

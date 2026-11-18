@@ -1,5 +1,5 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
-02644	0.0	4.12	情報だと、この地区の午後3時ちょうどに海音波が流れるそうなんだ。	정보에 따르면, 이 지역 오후 3시 정각에 괴음파가 흐른다고 해.		据说这地区下午3点整会播放海音波。	needs_chinese_translation	False
+02644	0.0	4.12	情報だと、この地区の午後3時ちょうどに海音波が流れるそうなんだ。	정보에 따르면, 이 지역 오후 3시 정각에 괴음파가 흐른다고 해.		据说这地区下午3点整会播放怪音波。	needs_chinese_translation	False
 02645	4.82	6.28	で、今は1時。	그리고 지금은 1시.		现在1点。	needs_chinese_translation	False
 02646	6.74	7.48	ふーん。	흐음.		哦～	needs_chinese_translation	False
 02647	7.86	11.48	確かにここ数週間で、この地区の犯罪発生率が上がってる。	확실히 최근 몇 주 사이, 이 지역 범죄 발생률이 올라가고 있어.		这几周这地区犯罪率确实上升。	needs_chinese_translation	False

@@ -1,18 +1,18 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 03535	0.0	4.06	コンドルを破壊するには、内部からバラバラにするしか方法がない。	콘도르를 파괴하려면, 내부에서 산산조각 내는 수밖에 방법이 없다.		要破坏康多尔，只能从内部把它拆散。	needs_chinese_translation	False
 03536	4.8	7.54	しかしこの爆撃機、なかなかの設計でな。	하지만 이 폭격기, 꽤나 공들여 설계됐어.		不过这轰炸机设计得相当不错。	needs_chinese_translation	False
-03537	7.82	12.32	何言うてん。エンジン切り離せば墜落するだけの話やろ?	뭔 소리야. 엔진 떼어내면 추락할 뿐인 거 아니야?		说什么呢。把引擎切掉不就掉下来了？	needs_chinese_translation	False
+03537	7.82	12.32	何言うてん。エンジン切り離せば墜落するだけの話やろ?	뭔 소리야. 엔진 떼어내면 추락할 뿐인 거 아니야?		说什么呢，把引擎切掉不就掉下来了？	needs_chinese_translation	False
 03538	12.72	12.98	うん。	응.		嗯。	needs_chinese_translation	False
 03539	14.04	23.38	ところがコンドルには、翼下左右4機、胴体2機、尾翼に1機と、実に7機ものエンジンが搭載されておってな。	하지만 콘도르에는, 날개 아래 좌우 4기, 동체 2기, 꼬리날개에 1기, 실로 7기나 되는 엔진이 탑재돼 있지.		可康多尔上装了足足七台引擎：翼下左右四台、机身两台、尾翼一台。	needs_chinese_translation	False
 03540	24.28	29.24	このうち2機が稼働すれば、揚力を得られるようになっておる。	이 중 2기만 가동되면, 양력을 얻을 수 있게 돼 있다.		其中只要有两台运转，就能获得升力。	needs_chinese_translation	False
-03541	29.24	30.6	なんのこっちゃ	무슨 소리야		什么跟什么啊	needs_chinese_translation	False
+03541	29.24	30.6	なんのこっちゃ	무슨 소리야		什么跟什么啊？	needs_chinese_translation	False
 03542	30.6	36.44	つまり7機中6機のエンジンを切り離さないとコンドルは墜落しないんですね	즉, 7기 중 6기의 엔진을 떼어내지 않으면 콘도르는 추락하지 않는다는 거네요		也就是说，不切掉七台里的六台，康多尔就不会坠落。	needs_chinese_translation	False
 03543	36.44	37.72	その通りじゃ	그렇다		正是。	needs_chinese_translation	False
 03544	37.72	40.9	他にも墜落させる手段はあるが	다른 추락시킬 수단도 있지만		虽然还有别的让它坠落的办法	needs_chinese_translation	False
 03545	40.9	46.28	このエンジンを切り離すという方法が一番簡単で確実じゃ	이 엔진을 떼어내는 방법이 제일 간단하고 확실하다		但切掉引擎这个办法最简单也最可靠	needs_chinese_translation	False
 03546	46.28	48.52	方法はわかったわ	방법은 알았어		办法知道了	needs_chinese_translation	False
 03547	48.52	51.96	あとはコンドルが出てくるのを待つしかないわね	이제 콘도르가 나오기를 기다리는 수밖에 없겠네		剩下就只能等康多尔出来了	needs_chinese_translation	False
-03548	51.96	57.88	イバラ博士はコンドルの発信場所とか連中の本拠地なんかは知らないんですか	이바라 박사님은 콘도르의 발신 장소라든가 놈들의 본거지 같은 건 모르시나요		茨博士不知道康多尔的发信地点或者那帮人的据点吗	needs_chinese_translation	False
+03548	51.96	57.88	イバラ博士はコンドルの発信場所とか連中の本拠地なんかは知らないんですか	이바라 박사님은 콘도르의 발신 장소라든가 놈들의 본거지 같은 건 모르시나요		茨博士不知道康多尔的发信地点或者那帮人的据点吗？	needs_chinese_translation	False
 03549	57.88	60.0	それが分かれば苦労もせんわい	그걸 알면 고생도 안 하지		知道的话我就不用这么费劲了	needs_chinese_translation	False
 03550	60.0	65.92	俺が脱走した後、九州にあった本拠地は撤収されていたよ	내가 탈주한 후, 규슈에 있던 본거지는 철수했더군		我逃走之后，九州的据点就被撤掉了	needs_chinese_translation	False
 03551	65.92	69.34	連中の愚かさにも限度がある	놈들의 어리석음에도 한계가 있지		那帮人再蠢也有个限度	needs_chinese_translation	False

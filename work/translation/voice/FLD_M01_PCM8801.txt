@@ -5,11 +5,11 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01019	8.5	10.1	うん、昨日ね	응, 어제		嗯，昨天	needs_chinese_translation	False
 01020	10.2	14.7	ふーん、日本じゃ大変だったんだよ	흐응, 일본에선 큰일이었다고		哦～日本可出了大事	needs_chinese_translation	False
 01021	14.8	15.9	みたいね	그런가 보네		好像是	needs_chinese_translation	False
-01022	16.8	19.7	あれ?ケイコ、制服着てるけど	어라? 케이코, 교복 입었네		咦？惠子穿着校服	needs_chinese_translation	False
+01022	16.8	19.7	あれ?ケイコ、制服着てるけど	어라? 케이코, 교복 입었네		咦？惠子穿着制服	needs_chinese_translation	False
 01023	20.5	22.3	だって部活があったんだもん	동아리 활동이 있었거든		因为我有社团活动嘛	needs_chinese_translation	False
 01024	22.8	25.8	マリカちゃんこそどうして着てるの?	마리카야말로 왜 입고 있어?		玛丽卡才是，为什么穿着？	needs_chinese_translation	False
 01025	25.8	30.46	え、ああ、私はなんとなくかな	어, 아, 나는 그냥 왠지?		诶，啊，我随便穿的	needs_chinese_translation	False
-01026	30.46	33.48	な、なによ	뭐, 뭐야		什、什么啊	needs_chinese_translation	False
+01026	30.46	33.48	な、なによ	뭐, 뭐야		什、什么啊？	needs_chinese_translation	False
 01027	33.48	42.3	んー、んー、マリカちゃんなんか変わったかなーってね	음~, 음~, 마리카 뭔가 달라졌나 싶어서		嗯～嗯～觉得玛丽卡好像变了	needs_chinese_translation	False
 01028	42.3	48.24	そりゃ、エジプトに行ったのよ、人生観だって変わったわよ	그야, 이집트에 다녀왔는걸, 인생관도 바뀌지		那当然，去了埃及，人生观都变了	needs_chinese_translation	False
 01029	48.24	49.68	はは、そうだよね	하하, 그렇겠지		哈哈，是啊	needs_chinese_translation	False

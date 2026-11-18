@@ -6,7 +6,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00156	10.86	13.72	犯人外国人って噂もあるんでしょ	범인 외국인이라는 소문도 있다며		也有传闻说犯人是外国人吧	needs_chinese_translation	False
 00157	13.72	14.24	ああ	아아		嗯	needs_chinese_translation	False
 00158	14.24	19.18	日本は世界中から嫌われてるし金もあるからな	일본은 전 세계에서 미움받고 돈도 있으니까		日本被全世界讨厌，又有钱嘛	needs_chinese_translation	False
-00159	19.18	23.26	脅し目的の国際テロがあっても仕方がないさ	협박 목적 국제 테러가 있어도 어쩔 수 없지		有以恐吓为目的的国际袭击也不奇怪	needs_chinese_translation	False
+00159	19.18	23.26	脅し目的の国際テロがあっても仕方がないさ	협박 목적 국제 테러가 있어도 어쩔 수 없지		有以恐吓为目的的国际恐怖袭击也不奇怪。	needs_chinese_translation	False
 00160	23.26	24.7	外国人	외국인		外国人	needs_chinese_translation	False
 00161	24.7	27.52	でもあいつら日本語使ってた	근데 걔네 일본어 쓰던데		可那些家伙说的是日语	needs_chinese_translation	False
 00162	27.52	32.2	マリカは遅刻しそうな時よくあそこを通るんでしょ	마리카는 지각할 것 같을 때 자주 거길 지나가지?		玛丽卡快迟到的时候常从那儿走吧	needs_chinese_translation	False
@@ -17,14 +17,14 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00167	41.52	43.94	あ、わ、悪いな	아, 미, 미안한데		啊，不、不好意思	needs_chinese_translation	False
 00168	43.94	47.18	この連休ずっと仕事が入ってて	이번 연휴 내내 일이 들어와서		这个长假一直有工作	needs_chinese_translation	False
 00169	47.18	48.92	わかってますけどね	알고는 있지만요		我明白啦	needs_chinese_translation	False
-00170	48.92	51.4	お休みなんでしょ、ねえパパ	쉬는 날이잖아요, 그치 아빠		是休息吧，呐爸爸	needs_chinese_translation	False
+00170	48.92	51.4	お休みなんでしょ、ねえパパ	쉬는 날이잖아요, 그치 아빠		是休息吧，喂，爸爸	needs_chinese_translation	False
 00171	51.4	52.34	すまん、ハルミ	미안하다, 하루미		抱歉，晴美	needs_chinese_translation	False
 00172	52.34	53.8	それにマリカも	게다가 마리카도		还有玛丽卡	needs_chinese_translation	False
 00173	53.8	57.06	あ、このお目合わせは夏休みにきっとする	아, 이 미팅은 여름방학에 꼭 할게		这个补偿，暑假一定补上	needs_chinese_translation	False
 00174	57.06	58.8	へー	헤—		哦～	needs_chinese_translation	False
 00175	58.8	62.38	そうだ今年の夏は外国に連れてってやろう	그래 올여름은 외국에 데려가 주마		对了，今年夏天带你们去国外吧	needs_chinese_translation	False
 00176	62.38	63.06	外国	외국		国外	needs_chinese_translation	False
-00177	63.06	65.46	いいのそんな約束しちゃって	그런 약속 해도 괜찮아?		许这种承诺好吗	needs_chinese_translation	False
+00177	63.06	65.46	いいのそんな約束しちゃって	그런 약속 해도 괜찮아?		许这种承诺好吗？	needs_chinese_translation	False
 00178	65.46	69.64	ああ今世話をしているお客さんが旅行代理店の社長さんでな	아아 지금 담당하는 손님이 여행사 사장님이시거든		我现在接待的客人是旅行社的社长	needs_chinese_translation	False
 00179	69.64	72.4	いろいろと安くしてもらえそうなんだ	여러모로 싸게 해 주실 것 같아		好像能便宜不少	needs_chinese_translation	False
 00180	72.4	74.8	へー素敵じゃない	헤— 멋지다		哦～那不错啊	needs_chinese_translation	False
@@ -40,6 +40,6 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00190	95.56	99.16	だがエジプト一面大砂漠	하지만 이집트는 온통 대사막		可埃及是一片大沙漠	needs_chinese_translation	False
 00191	99.16	103.22	文明の発祥の地ロマンがあるぞ	문명 발상지, 낭만이 있지		是文明发祥地，很有浪漫气息	needs_chinese_translation	False
 00192	103.22	105.26	ロマンロマン	낭만 낭만		浪漫浪漫	needs_chinese_translation	False
-00193	105.26	107.48	だからなパパを許してくれるか	그러니까 말이야 아빠 용서해 줄 거지		所以能原谅爸爸吗	needs_chinese_translation	False
+00193	105.26	107.48	だからなパパを許してくれるか	그러니까 말이야 아빠 용서해 줄 거지		所以能原谅爸爸吗？	needs_chinese_translation	False
 00194	107.48	109.22	許す許す許す	용서 용서 용서		原谅原谅原谅	needs_chinese_translation	False
 00195	109.22	111.5	エジプトか楽しそうよね	이집트라, 재밌겠다		埃及啊，好像很好玩	needs_chinese_translation	False

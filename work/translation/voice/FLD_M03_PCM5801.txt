@@ -1,7 +1,7 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 02221	0.0	3.12	日本の夏は暑いのだよ、フランソワーズ君	일본의 여름은 덥단 말이야, 프랑소와즈 군		日本的夏天很热啊，弗朗索瓦兹	needs_chinese_translation	False
 02222	3.12	5.14	はい、トゥルーマン	네, 트루먼		是，楚门	needs_chinese_translation	False
-02223	5.14	11.3	特に、夜の蒸し暑さなどは、イギリス人の君からすればまさに地獄だ	특히 밤의 후텁지근함 같은 건, 영국인인 자네 입장에서는 그야말로 지옥이지		尤其夜晚的闷热，对英国人的你简直是地狱	needs_chinese_translation	False
+02223	5.14	11.3	特に、夜の蒸し暑さなどは、イギリス人の君からすればまさに地獄だ	특히 밤의 후텁지근함 같은 건, 영국인인 자네 입장에서는 그야말로 지옥이지		尤其夜晚的闷热，对身为英国人的你来说简直是地狱	needs_chinese_translation	False
 02224	11.3	11.88	はい	네		是	needs_chinese_translation	False
 02225	11.88	17.58	ま、この本部は完全空調だからな、そうした辛さとは無縁だが	뭐, 이 본부는 완전 공조니까 말이야, 그런 괴로움과는 무관하다만		不过这本部全空调，与那种苦无缘	needs_chinese_translation	False
 02226	17.58	18.12	はい	네		是	needs_chinese_translation	False
@@ -10,13 +10,13 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 02229	27.76	28.46	はい	네		是	needs_chinese_translation	False
 02230	28.46	33.76	虫熱くて眠れんのなら夜そのものをなくせばよい	무더워서 잠을 못 잔다면 밤 자체를 없애버리면 된다		热得睡不着就把夜晚本身消除	needs_chinese_translation	False
 02231	33.76	40.14	失敗作である人工太陽ホワイトを使い数十日間の白夜を提供する	실패작인 인공태양 화이트를 이용해 수십 일간의 백야를 제공한다		用失败作人工太阳“白色”提供数十天的白夜	needs_chinese_translation	False
-02232	40.14	45.6	私はなんと親切な人間なのだ	나는 참으로 친절한 인간이구나		我多么亲切	needs_chinese_translation	False
+02232	40.14	45.6	私はなんと親切な人間なのだ	나는 참으로 친절한 인간이구나		我是多么亲切的人啊	needs_chinese_translation	False
 02233	45.6	45.94	はい	네		是	needs_chinese_translation	False
 02234	45.94	48.56	ついでに日出りにもしてしまおう	겸사겸사 가뭄도 만들어버리지		顺便让它也造成干旱	needs_chinese_translation	False
 02235	48.56	53.22	そうすれば海外の安くておいしい農産物を今以上輸入しなければならん	그러면 해외의 싸고 맛있는 농산물을 지금보다 더 수입해야만 하게 된다		那样就得进口更多便宜好吃的海外农产品	needs_chinese_translation	False
 02236	53.22	53.74	はい	네		是	needs_chinese_translation	False
 02237	53.74	57.52	眠れない夜もなくなりうまいものまで食べられるのだ	잠 못 드는 밤도 없어지고 맛있는 것까지 먹을 수 있게 되는 거다		没有失眠之夜还能吃到美味	needs_chinese_translation	False
-02238	57.52	61.12	おお、私にしてはなんと慈悲深い作戦	오오, 나답지 않게 참으로 자비로운 작전이구나		哦，对我来说多么慈悲的作战	needs_chinese_translation	False
+02238	57.52	61.12	おお、私にしてはなんと慈悲深い作戦	오오, 나답지 않게 참으로 자비로운 작전이구나		哦，真不像我，多么慈悲的作战	needs_chinese_translation	False
 02239	61.12	65.06	フランス・オアズ君、具体的な立案に入りたまえ	프랑소와즈 군, 구체적인 입안에 들어가도록		弗朗索瓦兹，开始具体立案	needs_chinese_translation	False
 02240	65.06	67.18	あとは君に任せる	나머지는 자네에게 맡기겠다		之后交给你	needs_chinese_translation	False
 02241	67.18	69.08	はい、トゥルーマン	네, 트루먼		是，楚门	needs_chinese_translation	False

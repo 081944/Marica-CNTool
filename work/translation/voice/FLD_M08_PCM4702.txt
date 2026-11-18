@@ -18,7 +18,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04200	60.64	62.72	実践できる可能性を秘めた	실천할 가능성을 품은		有实践它的可能性	needs_chinese_translation	False
 04201	62.72	64.4	エリートなのです	엘리트입니다		你是精英	needs_chinese_translation	False
 04202	64.4	65.58	エリート?	엘리트?		精英？	needs_chinese_translation	False
-04203	66.38	68.54	会社から落語者の落雲をされた	회사에서 낙오자 낙인을 찍힌		被公司当成落伍者扫地出门	needs_chinese_translation	False
+04203	66.38	68.54	会社から落語者の落雲をされた	회사에서 낙오자 낙인을 찍힌		被公司打上落伍者的烙印	needs_chinese_translation	False
 04204	68.54	69.62	この私が?	이런 제가?		就我？	needs_chinese_translation	False
 04205	70.0	72.22	あなたは失敗などしてはいません	당신은 실패 같은 건 하지 않았습니다		你并没有失败	needs_chinese_translation	False
 04206	72.22	74.16	落雲をした資本家が	낙인을 찍은 자본가가		给你打上烙印的资本家	needs_chinese_translation	False
@@ -29,7 +29,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04211	83.56	85.26	よかったですね	다행이네요		太好了	needs_chinese_translation	False
 04212	85.26	89.52	言っていることの意味がよくわからないんですが	하시는 말씀의 뜻을 잘 모르겠는데요		我不太明白你说的话是什么意思	needs_chinese_translation	False
 04213	89.52	93.92	理解は言葉ではなく感覚によってなされるもの	이해는 말이 아니라 감각으로 이루어지는 것입니다		理解不是靠语言，而是靠感觉	needs_chinese_translation	False
-04214	93.92	98.44	あなた会社に対して恨みありますか	당신, 회사에 원한이 있습니까		你对公司有怨恨吗	needs_chinese_translation	False
+04214	93.92	98.44	あなた会社に対して恨みありますか	당신, 회사에 원한이 있습니까		你对公司有怨恨吗？	needs_chinese_translation	False
 04215	98.44	100.34	そりゃあまあ	그야 뭐		那倒是有	needs_chinese_translation	False
 04216	100.34	104.32	オッケーその感覚は正常です	좋습니다, 그 감각은 정상입니다		很好，那种感觉是正常的	needs_chinese_translation	False
 04217	104.32	109.44	しかしあなたは今後おそらくどのような企業に就職しても	하지만 당신은 앞으로 아마 어떤 기업에 취직하더라도		不过你今后不管进哪家公司	needs_chinese_translation	False
@@ -47,10 +47,10 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04229	138.46	141.02	真実は欺瞞を駆逐するもの	진실은 기만을 몰아내는 법		真实会驱逐欺瞒	needs_chinese_translation	False
 04230	141.02	143.58	あなたが真実の資本主義に目覚め	당신이 진실의 자본주의에 눈뜨고		只要你觉醒于真实的资本主义	needs_chinese_translation	False
 04231	143.58	145.48	実践することができるのなら	실천할 수 있다면		只要能够实践	needs_chinese_translation	False
-04232	145.48	149.68	欺瞞たるこの国の資本主義を必ず打倒できます	기만적인 이 나라의 자본주의를 반드시 타도할 수 있습니다		就一定能打倒这个欺瞒的资本主义	needs_chinese_translation	False
+04232	145.48	149.68	欺瞞たるこの国の資本主義を必ず打倒できます	기만적인 이 나라의 자본주의를 반드시 타도할 수 있습니다		就一定能打倒这个国家充满欺瞒的资本主义	needs_chinese_translation	False
 04233	149.68	154.72	あなたは真実の資本主義にのっとった起業主となるのです	당신은 진실의 자본주의에 입각한 기업주가 될 것입니다		你要成为遵循真实资本主义的创业主	needs_chinese_translation	False
 04234	154.72	158.54	そのためには	그러기 위해서는		为此	needs_chinese_translation	False
-04235	158.54	163.4	まずこの国の経済体系をそのから破壊することが必要です	먼저 이 나라의 경제 체계를 근본부터 파괴해야 합니다		首先必须把这个国家的经济体系从根基上破坏	needs_chinese_translation	False
+04235	158.54	163.4	まずこの国の経済体系をそのから破壊することが必要です	먼저 이 나라의 경제 체계를 근본부터 파괴해야 합니다		首先必须把这个国家的经济体系从根本上破坏	needs_chinese_translation	False
 04236	163.4	166.7	不当な中間手数料を取る小売店	부당한 중간 수수료를 챙기는 소매점		收取不当中间手续费的小零售店	needs_chinese_translation	False
 04237	166.7	168.92	資金運用を名目に	자금 운용을 명목으로		以资金运用为名	needs_chinese_translation	False
 04238	168.92	171.72	バータリ的な顧客拡大を図る銀行	주먹구구식으로 고객 확대를 꾀하는 은행	받아쓰기 대조(2026-10-25 하스피 승인) — A·B «場当たり的»	只顾眼前乱扩大客户的银行	needs_chinese_translation	False

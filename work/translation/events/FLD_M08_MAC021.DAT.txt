@@ -9,31 +9,31 @@
 [0004] @0x010496 len=18 kind=dialogue | シスター布地商倉庫 | 修女布商仓库
 [0005] @0x0104ac len=22 kind=dialogue | 関係者以外立ち入り禁止 | 无关人员禁止入内
 [0006] @0x0104d2 len=28 kind=dialogue | 会社員「渋谷の西徳デパートが | 职员“听说涩谷的西德百货
-[0007] @0x0104f2 len=30 kind=dialogue | 　　　　外国人テロに襲われたん | 　　　　被外国恐怖分子
-[0008] @0x010514 len=18 kind=dialogue | 　　　　だってね」 | 　　　　袭击了”
+[0007] @0x0104f2 len=30 kind=dialogue | 　　　　外国人テロに襲われたん | 　　　被外国恐怖分子
+[0008] @0x010514 len=18 kind=dialogue | 　　　　だってね」 | 　　　袭击了”
 [0009] @0x010532 len=32 kind=dialogue | 会社員「品川インペリアルホテルは | 职员“品川帝国饭店
-[0010] @0x010556 len=36 kind=dialogue | 　　　　建設に三年もかけたらしいよ」 | 　　　　听说建了整整三年呢”
+[0010] @0x010556 len=36 kind=dialogue | 　　　　建設に三年もかけたらしいよ」 | 　　　听说建了整整三年呢”
 [0011] @0x010586 len=40 kind=dialogue | 会社員「冬木堂ってどこにでもあるよなぁ」 | 职员“冬木堂真是哪儿都有啊”
 [0012] @0x0105ba len=36 kind=dialogue | 会社員「テロリストって正体がまったく | 职员“恐怖分子的真面目
-[0013] @0x0105e2 len=28 kind=dialogue | 　　　　わかってないんだろ？ | 　　　　还完全没查清吧？
-[0014] @0x010602 len=32 kind=dialogue | 　　　　警察もだらしないよなぁ」 | 　　　　警察也太不像话了”
+[0013] @0x0105e2 len=28 kind=dialogue | 　　　　わかってないんだろ？ | 　　　还完全没查清吧？
+[0014] @0x010602 len=32 kind=dialogue | 　　　　警察もだらしないよなぁ」 | 　　　警察也太不像话了”
 [0015] @0x01062e len=36 kind=dialogue | 会社員「この街にあるシスター布地商は | 职员“这城里的修女布商，
-[0016] @0x010656 len=22 kind=dialogue | 　　　　質の高い品物を | 　　　　卖的货
-[0017] @0x010670 len=28 kind=dialogue | 　　　　取り扱っているんだ」 | 　　　　都是上等货色”
+[0016] @0x010656 len=22 kind=dialogue | 　　　　質の高い品物を | 　　　卖的货
+[0017] @0x010670 len=28 kind=dialogue | 　　　　取り扱っているんだ」 | 　　　都是上等货色”
 [0018] @0x010698 len=12 kind=dialogue | 会社員の様だ | 像是职员
 [0019] @0x0106b0 len=30 kind=dialogue | 会社員「忙しい　まったくもって | 职员“忙，真是
-[0020] @0x0106d2 len=16 kind=dialogue | 　　　　忙しい」 | 　　　　忙得要命”
+[0020] @0x0106d2 len=16 kind=dialogue | 　　　　忙しい」 | 　　　忙得要命”
 [0021] @0x0106ee len=34 kind=dialogue | 会社員「私の会社も例のテロリストに | 职员“我们公司也被那伙
-[0022] @0x010714 len=32 kind=dialogue | 　　　　工場を爆破されたんだ…」 | 　　　　恐怖分子炸了工厂……”
+[0022] @0x010714 len=32 kind=dialogue | 　　　　工場を爆破されたんだ…」 | 　　　恐怖分子炸了工厂……”
 [0023] @0x010740 len=30 kind=dialogue | 会社員「不況のうえテロリスト… | 职员“不景气又闹恐怖分子，
-[0024] @0x010762 len=28 kind=dialogue | 　　　　いいことなんて何一つ | 　　　　一桩好事
-[0025] @0x010782 len=22 kind=dialogue | 　　　　ありゃせんよ」 | 　　　　都没有啊”
+[0024] @0x010762 len=28 kind=dialogue | 　　　　いいことなんて何一つ | 　　　一桩好事
+[0025] @0x010782 len=22 kind=dialogue | 　　　　ありゃせんよ」 | 　　　都没有啊”
 [0026] @0x0107a4 len=26 kind=dialogue | 中年「こんなときだからこそ | 中年男子“越是这样，
-[0027] @0x0107c2 len=34 kind=dialogue | 　　　僕たち大人がしっかりしないと | 　　　我们大人越得稳住，
-[0028] @0x0107e8 len=26 kind=dialogue | 　　　いけないんだよなぁ」 | 　　　才行啊”
+[0027] @0x0107c2 len=34 kind=dialogue | 　　　僕たち大人がしっかりしないと | 　　　　　我们大人越得稳住，
+[0028] @0x0107e8 len=26 kind=dialogue | 　　　いけないんだよなぁ」 | 　　　　　才行啊”
 [0029] @0x01080e len=28 kind=dialogue | 中年「品川インペリアルホテル | 中年男子“品川帝国饭店
-[0030] @0x01082e len=24 kind=dialogue | 　　　泊まってみたいけど | 　　　倒想住一晚，
-[0031] @0x01084a len=24 kind=dialogue | 　　　高いんだろうなぁ」 | 　　　就是贵吧”
+[0030] @0x01082e len=24 kind=dialogue | 　　　泊まってみたいけど | 　　　　　倒想住一晚，
+[0031] @0x01084a len=24 kind=dialogue | 　　　高いんだろうなぁ」 | 　　　　　就是贵吧”
 [0032] @0x01086e len=30 kind=dialogue | 主婦「今度のテロは無差別でしょ | 主妇“这回是无差别袭击，
 [0033] @0x010890 len=28 kind=dialogue | 　　　私たちもいつ狙われるか | 　　　我们也不知何时会
 [0034] @0x0108b0 len=26 kind=dialogue | 　　　わかんないわよねぇ」 | 　　　被盯上呢”
@@ -42,14 +42,14 @@
 [0037] @0x01092e len=30 kind=dialogue | 店主「買い物ならカウンターから | 店主“要买东西的话
 [0038] @0x010950 len=22 kind=dialogue | 　　　話しかけてくれ」 | 　　　到柜台来找我”
 [0039] @0x010a70 len=30 kind=dialogue | フロント「部屋は４０１号室です | 前台“房间是４０１，
-[0040] @0x010a92 len=30 kind=dialogue | 　　　　　左上のエレベーターを | 　　　　　电梯在左上方，
-[0041] @0x010ab4 len=26 kind=dialogue | 　　　　　お使いください」 | 　　　　　请自行使用”
+[0040] @0x010a92 len=30 kind=dialogue | 　　　　　左上のエレベーターを | 　　　电梯在左上方，
+[0041] @0x010ab4 len=26 kind=dialogue | 　　　　　お使いください」 | 　　　请自行使用”
 [0042] @0x010ada len=32 kind=dialogue | ボーイ「お客様　どうぞごゆっくり | 服务生“客人请在这儿
 [0043] @0x010afe len=28 kind=dialogue | 　　　　していってください」 | 　　　　好好休息”
 [0044] @0x010b2e len=36 kind=dialogue | フロント「お客様　御用がありましたら | 前台“客人有什么需要，
-[0045] @0x010b56 len=40 kind=dialogue | 　　　　　なんなりとお申しつけください」 | 　　　　　尽管吩咐就是”
+[0045] @0x010b56 len=40 kind=dialogue | 　　　　　なんなりとお申しつけください」 | 　　　尽管吩咐就是”
 [0046] @0x010b8a len=36 kind=dialogue | フロント「お客様　御用がありましたら | 前台“客人有什么需要，
-[0047] @0x010bb2 len=40 kind=dialogue | 　　　　　なんなりとお申しつけください」 | 　　　　　尽管吩咐就是”
+[0047] @0x010bb2 len=40 kind=dialogue | 　　　　　なんなりとお申しつけください」 | 　　　尽管吩咐就是”
 [0048] @0x010be4 len=22 kind=dialogue | まりか「学生服を着た子 | 玛丽卡“穿校服的孩子，
 [0049] @0x010bfe len=28 kind=dialogue | 　　　　見ませんでしたか？」 | 　　　　您见过吗？”
 [0050] @0x010c24 len=18 kind=dialogue | フロント「さぁ…」 | 前台“这个嘛……”
@@ -87,24 +87,24 @@
 [0082] @0x011160 len=20 kind=dialogue | 店主「いらっしゃい」 | 店主“欢迎光临”
 [0083] @0x011184 len=28 kind=dialogue | 会社員「ここは西麻布ですよ」 | 职员“这里是西麻布”
 [0084] @0x0111ac len=36 kind=dialogue | 会社員「私はテレビ局に勤めてるんだが | 职员“我在电视台上班，
-[0085] @0x0111d4 len=36 kind=dialogue | 　　　　テロリスト絡みの特番が多くて | 　　　　恐怖袭击的特别节目多，
-[0086] @0x0111fc len=26 kind=dialogue | 　　　　視聴率も安泰だよ」 | 　　　　收视率稳得很”
+[0085] @0x0111d4 len=36 kind=dialogue | 　　　　テロリスト絡みの特番が多くて | 　　　恐怖袭击的特别节目多，
+[0086] @0x0111fc len=26 kind=dialogue | 　　　　視聴率も安泰だよ」 | 　　　收视率稳得很”
 [0087] @0x011222 len=30 kind=dialogue | 会社員「私は昔からここに住んで | 职员“我打小就住这儿，
-[0088] @0x011244 len=28 kind=dialogue | 　　　　いるんだが　この辺も | 　　　　可这一带
-[0089] @0x011264 len=32 kind=dialogue | 　　　　すっかり変わったなぁ…」 | 　　　　也彻底变样了……”
+[0088] @0x011244 len=28 kind=dialogue | 　　　　いるんだが　この辺も | 　　　可这一带
+[0089] @0x011264 len=32 kind=dialogue | 　　　　すっかり変わったなぁ…」 | 　　　也彻底变样了……”
 [0090] @0x011290 len=20 kind=dialogue | 男性「麻布っつっても | 男性“说是麻布，
 [0091] @0x0112a8 len=30 kind=dialogue | 　　　この辺になると遊ぶとこも | 　　　到这一带连玩的地方
 [0092] @0x0112ca len=20 kind=dialogue | 　　　少ないよなぁ」 | 　　　都少得很”
 [0093] @0x0112ea len=26 kind=dialogue | 男性「やぁ　きみ可愛いね」 | 男性“哟，你真可爱”
 [0094] @0x011310 len=24 kind=dialogue | 中年「最近太り気味なんで | 中年男子“最近胖了点，
-[0095] @0x01132c len=32 kind=dialogue | 　　　こうして散歩してるんだよ」 | 　　　所以才出来散步”
+[0095] @0x01132c len=32 kind=dialogue | 　　　こうして散歩してるんだよ」 | 　　　　　所以才出来散步”
 [0096] @0x011358 len=26 kind=dialogue | かなめは男の手を握った！！ | 卡娜美握住了男人的手！！
 [0097] @0x01137e len=34 kind=dialogue | 会社員「首位のチームが誘拐されて… | 职员“领头球队被绑了……
-[0098] @0x0113a4 len=26 kind=dialogue | 　　　　日本のサッカー界は | 　　　　日本足坛这下
-[0099] @0x0113c2 len=30 kind=dialogue | 　　　　どうなってしまうんだ」 | 　　　　可怎么办啊”
+[0098] @0x0113a4 len=26 kind=dialogue | 　　　　日本のサッカー界は | 　　　日本足坛这下
+[0099] @0x0113c2 len=30 kind=dialogue | 　　　　どうなってしまうんだ」 | 　　　可怎么办啊”
 [0100] @0x0113ec len=30 kind=dialogue | 会社員「僕はアンチ武蔵野ライズ | 职员“我是反武藏野莱斯的粉丝，
-[0101] @0x01140e len=20 kind=dialogue | 　　　　ファンだけど | 　　　　不过这种事
-[0102] @0x011426 len=34 kind=dialogue | 　　　　こんな事件は喜べないなぁ」 | 　　　　实在高兴不起来”
+[0101] @0x01140e len=20 kind=dialogue | 　　　　ファンだけど | 　　　不过这种事
+[0102] @0x011426 len=34 kind=dialogue | 　　　　こんな事件は喜べないなぁ」 | 　　　实在高兴不起来”
 [0103] @0x011454 len=18 kind=dialogue | 男性「なんだなんだ | 男性“怎么回事，
 [0104] @0x01146a len=28 kind=dialogue | 　　　どうして警官がこんなに | 　　　怎么聚了这么多
 [0105] @0x01148a len=24 kind=dialogue | 　　　集まってんだ！？」 | 　　　警察！？”
@@ -155,7 +155,7 @@
 [0150] @0x011a00 len=38 kind=dialogue | ロッカーには#1リーディンググリップ#0が | 储物柜里
 [0151] @0x011a2a len=10 kind=dialogue | 入っていた | 放着#1引导握把#0
 [0152] @0x011a44 len=24 kind=dialogue | ロッカーには#1極意書#0が | 储物柜里
-[0153] @0x011a60 len=10 kind=dialogue | 入っていた | 放着#1秘传书#0
+[0153] @0x011a60 len=10 kind=dialogue | 入っていた | 放着#1极意书#0
 [0154] @0x011a7a len=30 kind=dialogue | ロッカーには#1真実の特効薬#0が | 储物柜里
 [0155] @0x011a9c len=10 kind=dialogue | 入っていた | 放着#1真实特效药#0
 [0156] @0x011ab6 len=34 kind=dialogue | ロッカーには#1真実の人のマスク#0が | 储物柜里

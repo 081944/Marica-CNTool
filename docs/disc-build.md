@@ -23,7 +23,7 @@
 ## 流程
 
 ```
-python tools/build-release.py --out-dir work/build/final-verified
+python tools/build-release.py
 ```
 
 入口依次完成译文汇总、共享字库、MDRS v2、完整文本反写、原生函数补丁、BOOT、
@@ -59,7 +59,7 @@ SH-2 测试、资源审计、明确列出的文件暂存、BIN/CUE 和成品回�
 
 | 路径 | 说明 |
 | --- | --- |
-| `work/build/temp/track01-patched.bin` | 覆盖后的数据轨中间件（可删） |
+| `work/build/temp/track01-patched.bin` | 覆盖后的数据轨中间件，每次构建自动重建 |
 | `work/build/final/Marica-CN.bin` | 644,763,168 B / 274,134 帧 / 2 轨（数据轨 + CD-DA） |
 | `work/build/final/Marica-CN.cue` | `TRACK 01 MODE1/2352 INDEX 01 00:00:00`、`TRACK 02 AUDIO INDEX 00 60:45:09 / INDEX 01 60:47:09` |
 | `work/build/final/build-manifest.json` | 源 CUE、每个文件的 LBA/尺寸/扇区/MD5、回读结果、输出轨表 |

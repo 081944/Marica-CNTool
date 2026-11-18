@@ -1,4 +1,4 @@
 source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correction_note	chinese	status	timing_review_required
 04710	0.0	4.0	ココロ貧しき黄色い豚どもよ	마음이 가난한 노란 돼지들이여		心灵贫乏的黄皮猪们啊	needs_chinese_translation	False
-04711	4.0	8.24	私が君たちに真実のヒロをプレゼントしよう	내가 너희에게 진실의 빛을 선물해 주마		我来送你们真实的英雄吧	needs_chinese_translation	False
+04711	4.0	8.24	私が君たちに真実のヒロをプレゼントしよう	내가 너희에게 진실의 빛을 선물해 주마		我来送你们真实之光吧	needs_chinese_translation	False
 04712	8.24	10.56	あれにトゥルーマンが乗ってる?	저기에 트루먼이 타고 있어?		楚门在那上面？	needs_chinese_translation	False

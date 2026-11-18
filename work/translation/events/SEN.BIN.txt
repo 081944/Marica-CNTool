@@ -18,7 +18,7 @@
 [0013] @0x064034 len=14 kind=fixed_text | はい　　いいえ | 是　　否
 [0014] @0x0640a6 len=18 kind=fixed_text | 自動で整頓します。 | 将自动整理。
 [0015] @0x0640ba len=34 kind=fixed_text | よろしいですか？　　　 はい いいえ | 可以吗？　　　 是 否
-[0016] @0x0640de len=31 kind=fixed_text | 合体超能力は使えません。  12/34 | 无法使用合体超能力。  12/34
+[0016] @0x0640de len=31 kind=fixed_text | 合体超能力は使えません。  12/34 | 无法使用合体超能力。　　  12/34
 [0017] @0x0654b4 len=6 kind=fixed_text | まりか | 玛丽卡
 [0018] @0x0654ba len=6 kind=fixed_text | あきら | 明
 [0019] @0x0654c0 len=6 kind=fixed_text | かなめ | 卡娜美

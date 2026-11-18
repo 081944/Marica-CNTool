@@ -12,7 +12,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01047	26.0	28.0	新しくできた芸能プロダクションの	새로 생긴 연예 기획사의		新成立的演艺公司	needs_chinese_translation	False
 01048	28.0	29.0	すごいでしょ!	대단하지!		厉害吧！	needs_chinese_translation	False
 01049	29.0	31.0	うん、すごい!	응, 대단해!		嗯，厉害！	needs_chinese_translation	False
-01050	31.0	36.0	でさ、もしマリカちゃんがよければついてきてくれないかなーって	그래서 말인데, 마리카만 괜찮으면 같이 가주지 않을까 해서		所以，玛丽卡愿意的话能陪我去吗	needs_chinese_translation	False
+01050	31.0	36.0	でさ、もしマリカちゃんがよければついてきてくれないかなーって	그래서 말인데, 마리카만 괜찮으면 같이 가주지 않을까 해서		所以，玛丽卡愿意的话能陪我去吗？	needs_chinese_translation	False
 01051	36.0	38.0	いくいく!	갈래 갈래!		去去！	needs_chinese_translation	False
 01052	38.0	40.0	と、だめだ	아, 안 되겠다		不、不行	needs_chinese_translation	False
 01053	40.0	42.0	え?どうして?	어? 왜?		诶？为什么？	needs_chinese_translation	False
@@ -23,7 +23,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 01058	55.0	58.0	でも、もし起きたらいっぱい愚痴聞かせちゃうぞ	하지만 만약 떨어지면 푸념 잔뜩 들려줄 거야		可要是我落选了，你可要听我大吐苦水	needs_chinese_translation	False
 01059	59.0	61.54	ケーコなら大丈夫だよ	케이코라면 괜찮아		惠子的话没问题	needs_chinese_translation	False
 01060	61.54	64.52	だって可愛いし明るいもん	귀엽고 밝잖아		因为又可爱又开朗	needs_chinese_translation	False
-01061	64.52	67.44	何よ	뭐야 그게		什么啊	needs_chinese_translation	False
+01061	64.52	67.44	何よ	뭐야 그게		什么啊？	needs_chinese_translation	False
 01062	67.44	69.06	ありがとう	고마워		谢谢	needs_chinese_translation	False
 01063	69.06	72.2	やっぱり不安だもん	역시 불안하거든		还是会不安嘛	needs_chinese_translation	False
 01064	72.2	74.82	マリカちゃんにそう言ってもらえると嬉しい	마리카가 그렇게 말해주니 기뻐		玛丽卡这么说我很高兴	needs_chinese_translation	False

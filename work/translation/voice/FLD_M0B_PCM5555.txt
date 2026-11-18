@@ -3,5 +3,5 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 05566	2.44	5.42	ファクションオブトゥルー幹部にして	팩션 오브 트루의 간부이자		身为真实派干部	needs_chinese_translation	False
 05567	5.42	7.44	装甲アサシン狩猟	장갑 암살 수렵자		装甲刺客·狩猎	needs_chinese_translation	False
 05568	7.44	10.24	大物のご登場ってわけね	거물 등장이라는 거네		大人物登场啊	needs_chinese_translation	False
-05569	10.24	14.44	あと15分でこの木は日本本土に到達する	앞으로 15분이면 이 기체는 일본 본토에 도달한다		还有十五分钟，这架就到达日本本土	needs_chinese_translation	False
+05569	10.24	14.44	あと15分でこの木は日本本土に到達する	앞으로 15분이면 이 기체는 일본 본토에 도달한다		还有十五分钟，这架机体就会到达日本本土	needs_chinese_translation	False
 05570	14.44	16.12	勝負だ	승부다		决胜负	needs_chinese_translation	False

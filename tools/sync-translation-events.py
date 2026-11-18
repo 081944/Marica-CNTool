@@ -1,7 +1,7 @@
 """Sync apply-units.py output back into the per-file translation inputs.
 
 External sentence-group tools can write the machine aggregate
-work/build/translations.csv. This tool writes those
+work/build/data/translations.csv. This tool writes those
 translations back into work/translation/events/*.txt, touching ONLY the
 last column. Rows that a human filled directly in events are preserved
 (the aggregate is allowed to be a subset).
@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = ROOT / "work" / "text" / "catalog" / "japan"
 EVENTS = ROOT / "work" / "translation" / "events"
-AGGREGATE = ROOT / "work" / "build" / "translations.csv"
+AGGREGATE = ROOT / "work" / "build" / "data" / "translations.csv"
 
 _spec = importlib.util.spec_from_file_location(
     "catalog_builder", Path(__file__).with_name("build-translation-catalog.py"))

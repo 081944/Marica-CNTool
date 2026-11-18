@@ -47,7 +47,7 @@ BASE = 0x06002000
 SEN_SRC = ROOT / "unpacked" / "japan" / "SEN.BIN"
 SEN_OUT = ROOT / "work" / "build" / "japan" / "SEN.BIN"
 CHARSET_PLAN = ROOT / "work" / "fonts" / "chinese" / "charset-plan.csv"
-REPORT = ROOT / "work" / "build" / "subtitle-hook.json"
+REPORT = ROOT / "work" / "build" / "reports" / "subtitle-hook.json"
 
 SEN_SIZE = 0x7A894
 
@@ -278,6 +278,7 @@ def main() -> int:
 
     SEN_OUT.parent.mkdir(parents=True, exist_ok=True)
     SEN_OUT.write_bytes(data)
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
                       encoding="utf-8")
 

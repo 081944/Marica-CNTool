@@ -27,8 +27,9 @@ SRC_DIR = ROOT / "work" / "text" / "catalog" / "japan"
 EVENTS = ROOT / "work" / "translation" / "events"
 UNPACKED = ROOT / "unpacked" / "japan"
 BUILD = ROOT / "work" / "build"
-OUT_TRANSLATIONS = BUILD / "translations.csv"
-OUT_UNITS = BUILD / "translation-units.txt"
+BUILD_DATA = BUILD / "data"
+OUT_TRANSLATIONS = BUILD_DATA / "translations.csv"
+OUT_UNITS = BUILD_DATA / "translation-units.txt"
 
 _spec = importlib.util.spec_from_file_location(
     "catalog_builder", Path(__file__).with_name("build-translation-catalog.py"))
@@ -126,7 +127,7 @@ def main() -> int:
                          "nothing assembled")
 
     if not args.check:
-        BUILD.mkdir(parents=True, exist_ok=True)
+        BUILD_DATA.mkdir(parents=True, exist_ok=True)
         collected.sort(key=lambda r: int(r["id"]))
         with OUT_TRANSLATIONS.open("w", encoding="utf-8", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=["id", "original", "translation"],

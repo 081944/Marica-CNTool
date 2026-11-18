@@ -9,8 +9,9 @@ the rules that actually match the shipped image:
 
 * ``menu``    - SEN_DATA.DAT fixed slots: alignment spaces, tail padding,
                 column anchors, runtime placeholders, control tags.
-* ``dialogue``- FLD/MAC variable operands: renderer column budget, and
-                sentence-group level quotes / control tags / line balance.
+* ``dialogue``- FLD/MAC variable operands: renderer column budget,
+                sentence-group level quotes / control tags / line balance, and
+                continuation-line indentation.
 * ``subtitle``- voice runtime: page splitting by glyph advances, punctuation
                 kinsoku, per-page duration, forbidden characters.
 
@@ -42,10 +43,10 @@ from marica_subtitle_layout import (  # noqa: E402
 INFO = Counter()
 
 CATALOG = ROOT / "work/text/catalog/text-catalog.csv"
-TRANSLATIONS = ROOT / "work/build/translations.csv"
-WRITEBACK = ROOT / "work/build/text-writeback.csv"
+TRANSLATIONS = ROOT / "work/build/data/translations.csv"
+WRITEBACK = ROOT / "work/build/data/text-writeback.csv"
 GROUPS = ROOT / "analysis/translation-sentence-groups.csv"
-VOICE_JSON = ROOT / "work/build/voice-subtitles.json"
+VOICE_JSON = ROOT / "work/build/data/voice-subtitles.json"
 ADVANCES = ROOT / "work/build/voice-subtitle-assets/shared-advances.bin"
 PLAN = ROOT / "work/fonts/chinese/charset-plan.csv"
 ORIGINAL_MAP = ROOT / "work/fonts/original/font-map.csv"
@@ -111,6 +112,21 @@ def byte_len(text: str) -> int:
 def render_cols(text: str) -> int:
     """Display columns; ``#N`` is a palette control and draws no glyph."""
     return byte_len(CTRL.sub("", text))
+
+
+def quote_prefix(text: str) -> str | None:
+    """Text from the line start through the first opening quote.
+
+    The engine draws one record per line, so continuation lines of a spoken
+    unit must be padded to the column where the first line's quote text starts
+    (e.g. ``职员“`` -> 3 fullwidth cells).
+    """
+    clean = CTRL.sub("", text)
+    for mark in "“「":
+        pos = clean.find(mark)
+        if pos >= 0:
+            return clean[:pos + 1]
+    return None
 
 
 def space_counts(text: str) -> tuple[int, int]:
@@ -259,6 +275,23 @@ def scan_dialogue(catalog: dict, trans: dict, groups: list, max_cols: int) -> li
             add(rows, "dialogue", "|".join(ids), src, unit, "partial_unit", "high",
                 "单元内部分行无译文", " / ".join(originals), " / ".join(texts),
                 "整单元同时补译或同时留空")
+        # Spoken units: every continuation line must start where the first
+        # line's quoted text starts.  The Japanese bank uses fullwidth cells,
+        # so a shorter/longer Chinese speaker label shifts the required pad.
+        prefix = quote_prefix(texts[0]) if texts and texts[0] else None
+        if len(ids) > 1 and g.get("unit_type") == "quote" and prefix:
+            want = render_cols(prefix)
+            for i, text in zip(ids[1:], texts[1:]):
+                if not text:
+                    continue
+                got = space_counts(text)[0]
+                if got != want:
+                    fix = (f"改为 {want // 2} 个全角空格，与首行引号后正文对齐"
+                           if want % 2 == 0 else
+                           "首行前缀含半角字符，需手工确认续行缩进")
+                    add(rows, "dialogue", i, src, unit, "continuation_indent", "medium",
+                        f"续行缩进 {got} 列，首行引号后正文从 {want} 列开始",
+                        catalog[i]["original"] if i in catalog else "", text, fix)
         widths = [render_cols(t) for t in texts if t]
         for i, text in zip(ids, texts):
             if not text:
@@ -458,6 +491,7 @@ def write_report(rows: list[dict], out: Path) -> dict:
                    menu_padding="tail padding is expected for left-aligned fixed slots",
                    control_tags="menu: per line; dialogue: aggregated per sentence group",
                    quotes="compared against Japanese quote structure, not self-balanced",
+                   continuation_indent="dialogue quote units: line 2+ starts at the first line's quote column",
                    read_only=True),
     )
     (out / "summary.json").write_text(

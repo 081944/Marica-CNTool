@@ -50,7 +50,7 @@ def main():
     report = dict(format='marica-voice-subtitles-v1', voices=voices,
                   summary=dict(voice_files=len(voices),worksheet_files=len(expected_worksheets),translated_cues=translated,pending_cues=pending,
                                suppressed_cues=suppressed,ready=translated>0 and pending==0))
-    target=ROOT / 'work/build/voice-subtitles.json'
+    target=ROOT / 'work/build/data/voice-subtitles.json'
     target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(report['summary'],ensure_ascii=False,indent=2))

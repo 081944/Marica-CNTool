@@ -2,7 +2,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 04518	0.0	1.66	アキラさん! カナメさん!	아키라 씨! 카나메 씨!		明！卡娜美！	needs_chinese_translation	False
 04519	1.66	2.34	マリカ!	마리카!		玛丽卡！	needs_chinese_translation	False
 04520	2.34	3.3	敵がいたわ!	적이 있었어!		有敌人！	needs_chinese_translation	False
-04521	3.3	5.58	ああ、うちも命狙われたで!	아아, 나도 목숨을 노려졌어!		是啊，我也被盯上命了！	needs_chinese_translation	False
+04521	3.3	5.58	ああ、うちも命狙われたで!	아아, 나도 목숨을 노려졌어!		是啊，我也被人盯上性命了！	needs_chinese_translation	False
 04522	5.58	8.84	色々形を変えるアメーバみたいなやつよ!	색색으로 형태를 바꾸는 아메바 같은 녀석이야!		是那种能变各种形状、像变形虫一样的家伙！	needs_chinese_translation	False
 04523	8.84	10.38	ディスクを取られた!	디스크를 빼앗겼어!		光盘被抢走了！	needs_chinese_translation	False
 04524	10.38	12.3	ヤマキ君は無事なのかしら?	야마키 군은 무사할까?		八卷没事吗？	needs_chinese_translation	False

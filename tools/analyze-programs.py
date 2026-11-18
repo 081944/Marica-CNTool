@@ -11,7 +11,7 @@ This tool finds, for each overlay:
   * the SHIFT-JIS text renderer, by matching the SEN.BIN byte signature
 
     python tools/analyze-programs.py
-    python tools/analyze-programs.py --json work/build/program-map.json
+    python tools/analyze-programs.py --json work/build/data/program-map.json
 """
 from __future__ import annotations
 

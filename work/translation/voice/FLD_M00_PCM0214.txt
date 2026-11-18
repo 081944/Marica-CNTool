@@ -4,7 +4,7 @@ source_row_id	start	end	japanese_asr_original	korean_reference	upstream_correcti
 00096	4.4	5.4	仲ねえよ	상관없어		不算同伙	needs_chinese_translation	False
 00097	5.4	6.72	どうする兄貴	어떻게 할까요 형님		怎么办，大哥	needs_chinese_translation	False
 00098	6.72	9.94	どうするってやるに決まってんだろ	어떻게 하긴 해치우는 거지		什么怎么办，当然动手	needs_chinese_translation	False
-00099	9.94	11.82	ソロモンに食わせるか	솔로몬한테 먹일까요		喂给所罗门吗	needs_chinese_translation	False
+00099	9.94	11.82	ソロモンに食わせるか	솔로몬한테 먹일까요		喂给所罗门吗？	needs_chinese_translation	False
 00100	11.82	15.58	それもいいがこの場で俺が始末する	그것도 좋지만 이 자리에서 내가 처리하지		那也行，不过就在这由我解决	needs_chinese_translation	False
 00101	15.58	16.48	早がけ!	하야가케!		疾驰！	needs_chinese_translation	False
 00102	16.82	18.9	俺に指図はできんはずだ影文	나한테 지시는 못 할 텐데, 카게부미		你可没资格指使我，影踏	needs_chinese_translation	False
