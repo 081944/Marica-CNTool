@@ -118,12 +118,4 @@
 [0113] @0x067154 len=25 kind=fixed_text | ファイル1  壊 れ て い る | 存档       已损坏
 [0114] @0x067170 len=25 kind=fixed_text | ファイル1  使  用  不  可 | 存档       无法使用
 [0115] @0x06718c len=34 kind=fixed_text | まりかLV00  あきらLV00  かなめLV00 | 玛丽卡LV00  明LV00    卡娜美LV00
-[0116] @0x066bf7 len=4 kind=fixed_text | 潜入 | 潜入
-[0117] @0x066c2f len=4 kind=fixed_text | 家族 | 家族
-[0118] @0x066c4b len=4 kind=fixed_text | 不審 | 可疑
-[0119] @0x066d0f len=4 kind=fixed_text | 恵子 | 惠子
-[0120] @0x066d47 len=4 kind=fixed_text | 蕪木 | 芜木
-[0121] @0x066dd3 len=4 kind=fixed_text | 惨劇 | 惨剧
-[0122] @0x0670e3 len=4 kind=fixed_text | 勝利 | 胜利
-[0123] @0x0670ff len=4 kind=fixed_text | 敗北 | 败北
-[0124] @0x067109 len=6 kind=fixed_text | Ｏ　Ｎ | 开启
+[0116] @0x067109 len=6 kind=fixed_text | Ｏ　Ｎ | 开启
